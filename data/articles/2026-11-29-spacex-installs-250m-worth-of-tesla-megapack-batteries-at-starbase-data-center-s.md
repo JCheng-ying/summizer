@@ -1,0 +1,10 @@
+# SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report
+https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/
+
+这条消息背后的命题是:当 AI 数据中心开始"表后供电"(behind-the-meter)、不再等电网接入时,储能就从数据中心的辅助设备变成了供电系统的核心组件。文章指出,据 Tesla 投资者 Sawyer Merritt 在 X 上的说法,SpaceX 在德州 Starbase 规划中的数据中心已经安装了价值超过 2.5 亿美元的 Tesla Megapack,而这块地不到 90 天前还是一片空地。需要先说明,这个金额来自社交媒体观察,DCD 表示已联系求证,尚未得到确认。
+
+文章提到,这个储能部署和 SpaceX 近期公开的计划有关:在 Brownsville 以东、Boca Chica 大道和布朗斯维尔港之间一块 444 英亩的地块上,投资超过 240 亿美元建设大型数据中心,并配套建设天然气发电厂,数据中心计划表后供电,不依赖更大的电网。SpaceX 已经拿到了一项重要的空气污染许可(德州本月刚恢复数据中心环评,和 [Texas environmental regulator resumes data center permitting following ERCOT review](2026-11-18-texas-environmental-regulator-resumes-data-center-permitting-following-ercot-rev.md) 那篇说的是同一件事的后续),但向 Cameron 县申请的税收减免被县委员会否决。文章还回顾,去年 5 月公司 AI 部门(当时还叫 xAI)在孟菲斯 Colossus 超算安装了 168 台 Megapack,此前那里因为装了 35 台合计 422MW、超出许可一倍多的现场燃气轮机而引发争议。每台 Megapack 可存储超过 3.9MWh。
+
+拆开来看,一个表后供电的 AI 园区其实要解决三件事:第一是基荷电力,由现场燃气电厂提供;第二是负载波动,AI 训练任务在同步通信和计算阶段之间切换,功率可以在秒级大幅摆动,燃气轮机跟不上这种瞬态变化,电池负责削峰填谷;第三是可靠性,脱离电网之后没有外部备用,储能同时承担一部分 UPS 和黑启动角色。所以 Megapack 在这里不是"绿色点缀",而是让燃气电厂能稳定带动 GPU 集群的缓冲层。
+
+个人看法:这和 [SpaceXAI plans data center in Arizona](2026-11-08-spacexai-plans-data-center-in-arizona-musk-s-firm-claims-it-will-have-6gw-capaci.md)、[Apollo and Goldman Sachs lead $44bn SpaceX GPU financing deal](2026-11-23-apollo-and-goldman-sachs-lead-44bn-spacex-gpu-financing-deal.md) 连在一起看,Musk 体系的打法很清楚:资金由 SpaceX 的融资能力解决,GPU 靠大额采购解决,而真正的瓶颈——电网接入排队——用"自建燃气电厂 + 自家储能"绕过去。先找瓶颈,瓶颈是电,那么受益的层次是:第一层是现场发电设备,燃气轮机和往复式发电机厂商(GE Vernova、Siemens Energy、Caterpillar 等);第二层是储能,这里 Tesla 能源业务是直接受益方,属于关联方内部交易,对 Tesla 是确定的出货但也意味着订单集中;第三层是电力电子和配电,和 [Tesla unveils PowerCore solid-state transformer platform](2026-11-19-tesla-unveils-powercore-solid-state-transformer-platform-aimed-at-data-centers.md) 的方向一致。这条消息利好能源板块,机制是表后供电模式把储能和现场发电变成 AI 园区的刚需;对 AI 板块则是又一个 GW 级算力在快速落地的信号。需要保留的是,2.5 亿美元的数字未经确认,税收减免被否、燃气电厂的排放争议也可能像孟菲斯一样反复,值得关注的是这块地的首批 GPU 何时上线,以及燃气电厂许可是否顺利。

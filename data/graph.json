@@ -259,9 +259,9 @@
         "GPUs / AI accelerators",
         "AI GPUs / data center"
       ],
-      "mentions": 115,
+      "mentions": 116,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-11-26T20:35:54.835850+00:00",
+      "last_seen": "2026-11-29T15:55:33.781850+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -437,9 +437,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 45,
+      "mentions": 46,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-24T22:11:15.108060+00:00"
+      "last_seen": "2026-11-29T15:56:19.266669+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -491,7 +491,8 @@
         "AI models / hyperscaler",
         "social media & AI",
         "hyperscaler / social media",
-        "personal AI agent Muse"
+        "personal AI agent Muse",
+        "social media / open-weight models"
       ],
       "sector_tags": [
         "AI板块",
@@ -499,9 +500,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 19,
+      "mentions": 20,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-24T22:11:15.674698+00:00"
+      "last_seen": "2026-11-29T15:56:19.266669+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -794,7 +795,8 @@
         "launch / satellite communications (Starlink)",
         "launch / satellite / AI compute",
         "launch / Starlink LEO network",
-        "launch / satellites / orbital data centers"
+        "launch / satellites / orbital data centers",
+        "launch / satellites / AI data centers"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -802,9 +804,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 23,
+      "mentions": 24,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-26T02:37:36.421572+00:00"
+      "last_seen": "2026-11-29T15:56:13.884898+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -952,9 +954,9 @@
       ],
       "hot": "hot",
       "ticker": "IRDM",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-24T19:10:33.151625+00:00"
+      "last_seen": "2026-11-29T15:56:09.136703+00:00"
     },
     "intuitive machines": {
       "name": "Intuitive Machines",
@@ -1032,16 +1034,17 @@
       "name": "Planet Labs PBC",
       "type": "company",
       "sectors": [
-        "earth observation satellites"
+        "earth observation satellites",
+        "earth observation"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "cold",
       "ticker": "PL",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-10-15T05:35:20.148398+00:00"
+      "last_seen": "2026-11-29T15:55:40.835125+00:00"
     },
     "firefly aerospace": {
       "name": "Firefly Aerospace",
@@ -1227,9 +1230,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 18,
+      "mentions": 19,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-26T02:37:38.588989+00:00"
+      "last_seen": "2026-11-29T15:55:33.781850+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -1293,9 +1296,9 @@
       ],
       "hot": "hot",
       "ticker": "INTC",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-26T20:35:56.612938+00:00"
+      "last_seen": "2026-11-29T15:55:33.781850+00:00"
     },
     "arqit quantum": {
       "name": "Arqit Quantum",
@@ -1479,7 +1482,8 @@
       "sectors": [
         "EV / energy storage / power electronics",
         "EV / robotics / AI",
-        "EV / energy storage"
+        "EV / energy storage",
+        "EVs / energy storage"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1488,9 +1492,9 @@
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-11-23T11:10:20.553198+00:00"
+      "last_seen": "2026-11-29T15:56:13.884898+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -1796,7 +1800,8 @@
         "mobile SoC / edge AI",
         "semiconductors / 5G",
         "mobile / PC SoCs",
-        "edge AI chips"
+        "edge AI chips",
+        "mobile / edge SoCs"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1804,9 +1809,9 @@
       ],
       "hot": "hot",
       "ticker": "QCOM",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-11-20T11:11:37.975324+00:00"
+      "last_seen": "2026-11-29T15:55:33.781850+00:00"
     },
     "apple": {
       "name": "Apple Inc.",
@@ -1832,7 +1837,8 @@
       "type": "company",
       "sectors": [
         "chip IP licensing",
-        "CPU IP / data center chips"
+        "CPU IP / data center chips",
+        "CPU IP"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1840,9 +1846,9 @@
       ],
       "hot": "hot",
       "ticker": "ARM",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-11-23T15:12:30.792188+00:00"
+      "last_seen": "2026-11-29T15:55:33.781850+00:00"
     },
     "advanced micro devices": {
       "name": "Advanced Micro Devices, Inc.",
@@ -2844,16 +2850,17 @@
       "sectors": [
         "open model hub",
         "open-source AI platform",
-        "open-source AI model platform"
+        "open-source AI model platform",
+        "model hub / open-source AI"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-11-25T16:11:19.738108+00:00"
+      "last_seen": "2026-11-29T15:55:33.781850+00:00"
     },
     "servicenow": {
       "name": "ServiceNow",
@@ -2890,16 +2897,17 @@
       "sectors": [
         "open-weight LLM lab",
         "AI models",
-        "open-source LLMs"
+        "open-source LLMs",
+        "open-weight foundation models"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-09T05:41:43.881750+00:00",
-      "last_seen": "2026-11-25T01:10:08.010525+00:00"
+      "last_seen": "2026-11-29T15:56:19.266669+00:00"
     },
     "stanford university": {
       "name": "Stanford University",
@@ -3681,7 +3689,8 @@
         "frontier AI models (Grok series)",
         "AI compute / cloud",
         "frontier AI lab",
-        "foundation models (Grok)"
+        "foundation models (Grok)",
+        "AI division (formerly xAI)"
       ],
       "sector_tags": [
         "AI板块",
@@ -3689,9 +3698,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-11-23T14:11:05.024385+00:00"
+      "last_seen": "2026-11-29T15:56:13.884898+00:00"
     },
     "cursor": {
       "name": "Cursor",
@@ -5754,31 +5763,33 @@
       "name": "Stoke Space",
       "type": "company",
       "sectors": [
-        "fully reusable launch vehicles"
+        "fully reusable launch vehicles",
+        "reusable launch"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-09T06:06:02.324434+00:00",
-      "last_seen": "2026-11-09T06:06:02.324434+00:00"
+      "last_seen": "2026-11-29T15:55:40.835125+00:00"
     },
     "space launch delta 45": {
       "name": "Space Launch Delta 45",
       "type": "institution",
       "sectors": [
-        "US Space Force Eastern Range"
+        "US Space Force Eastern Range",
+        "U.S. Space Force range"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-09T06:06:02.324434+00:00",
-      "last_seen": "2026-11-09T06:06:02.324434+00:00"
+      "last_seen": "2026-11-29T15:55:40.835125+00:00"
     },
     "physical superintelligence": {
       "name": "Physical Superintelligence",
@@ -11142,16 +11153,17 @@
       "type": "institution",
       "sectors": [
         "EU innovation funding body / EIC Fund",
-        "EU deep-tech funding program"
+        "EU deep-tech funding program",
+        "EU deep tech funding"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T14:12:03.725041+00:00",
-      "last_seen": "2026-11-23T17:11:37.406033+00:00"
+      "last_seen": "2026-11-29T15:55:45.991811+00:00"
     },
     "robert bosch gmbh": {
       "name": "Robert Bosch GmbH",
@@ -12382,14 +12394,15 @@
       "name": "Ericsson",
       "type": "company",
       "sectors": [
-        "telecom equipment"
+        "telecom equipment",
+        "telecom equipment / RAN"
       ],
       "sector_tags": [],
       "hot": null,
-      "ticker": null,
-      "mentions": 1,
+      "ticker": "ERIC",
+      "mentions": 2,
       "first_seen": "2026-11-18T02:10:31.786956+00:00",
-      "last_seen": "2026-11-18T02:10:31.786956+00:00"
+      "last_seen": "2026-11-29T15:56:09.136703+00:00"
     },
     "eric schmidt": {
       "name": "Eric Schmidt",
@@ -15530,9 +15543,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T13:11:51.320621+00:00",
-      "last_seen": "2026-11-23T13:11:51.320621+00:00"
+      "last_seen": "2026-11-29T15:55:54.143166+00:00"
     },
     "german aerospace center dlr": {
       "name": "German Aerospace Center (DLR)",
@@ -16146,9 +16159,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T18:11:07.905197+00:00",
-      "last_seen": "2026-11-24T13:11:32.578952+00:00"
+      "last_seen": "2026-11-29T15:55:33.781850+00:00"
     },
     "mext": {
       "name": "Mext",
@@ -18225,16 +18238,17 @@
       "name": "Equal1",
       "type": "company",
       "sectors": [
-        "silicon spin qubit quantum-on-chip"
+        "silicon spin qubit quantum-on-chip",
+        "silicon spin qubits / CMOS quantum"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-26T15:43:05.242255+00:00",
-      "last_seen": "2026-11-26T15:43:05.242255+00:00"
+      "last_seen": "2026-11-29T15:55:45.991811+00:00"
     },
     "quantum emotion": {
       "name": "Quantum eMotion",
@@ -18486,6 +18500,159 @@
       "mentions": 1,
       "first_seen": "2026-11-26T20:35:57.811442+00:00",
       "last_seen": "2026-11-26T20:35:57.811442+00:00"
+    },
+    "llamacpp": {
+      "name": "llama.cpp",
+      "type": "product",
+      "sectors": [
+        "open-source local LLM inference"
+      ],
+      "sector_tags": [
+        "edge AI板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:55:33.781850+00:00",
+      "last_seen": "2026-11-29T15:55:33.781850+00:00"
+    },
+    "enterprise ireland": {
+      "name": "Enterprise Ireland",
+      "type": "institution",
+      "sectors": [
+        "Irish government enterprise agency"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:55:45.991811+00:00",
+      "last_seen": "2026-11-29T15:55:45.991811+00:00"
+    },
+    "university college dublin": {
+      "name": "University College Dublin",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:55:45.991811+00:00",
+      "last_seen": "2026-11-29T15:55:45.991811+00:00"
+    },
+    "sap": {
+      "name": "SAP",
+      "type": "company",
+      "sectors": [
+        "enterprise software"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": "SAP",
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:55:54.143166+00:00",
+      "last_seen": "2026-11-29T15:55:54.143166+00:00"
+    },
+    "altair semiconductor": {
+      "name": "Altair Semiconductor",
+      "type": "company",
+      "sectors": [
+        "low-power cellular modem chips"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:56:09.136703+00:00",
+      "last_seen": "2026-11-29T15:56:09.136703+00:00"
+    },
+    "maverick silicon": {
+      "name": "Maverick Silicon",
+      "type": "company",
+      "sectors": [
+        "semiconductor venture fund"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:56:09.136703+00:00",
+      "last_seen": "2026-11-29T15:56:09.136703+00:00"
+    },
+    "pitango": {
+      "name": "Pitango",
+      "type": "company",
+      "sectors": [
+        "Israeli venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:56:09.136703+00:00",
+      "last_seen": "2026-11-29T15:56:09.136703+00:00"
+    },
+    "sony": {
+      "name": "Sony Group Corporation",
+      "type": "company",
+      "sectors": [
+        "electronics / semiconductors"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "SONY",
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:56:09.136703+00:00",
+      "last_seen": "2026-11-29T15:56:09.136703+00:00"
+    },
+    "sakana ai": {
+      "name": "Sakana AI",
+      "type": "company",
+      "sectors": [
+        "Japanese AI lab / foundation models"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:56:19.266669+00:00",
+      "last_seen": "2026-11-29T15:56:19.266669+00:00"
+    },
+    "japan ministry of defense": {
+      "name": "Japan Ministry of Defense",
+      "type": "institution",
+      "sectors": [
+        "defense"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:56:19.266669+00:00",
+      "last_seen": "2026-11-29T15:56:19.266669+00:00"
+    },
+    "japan ministry of internal affairs and communications": {
+      "name": "Japan Ministry of Internal Affairs and Communications",
+      "type": "institution",
+      "sectors": [
+        "government ministry"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-29T15:56:19.266669+00:00",
+      "last_seen": "2026-11-29T15:56:19.266669+00:00"
     }
   },
   "edges": [
@@ -25555,6 +25722,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Fri, 06 Nov 2026 21:19:28 +0000",
           "added_at": "2026-11-09T06:06:02.324434+00:00"
+        },
+        {
+          "description": "第 45 发射联队授予 Stoke 在 SLC-14 北侧勘察和环评的进入许可,为第二座 Nova 发射台做准备",
+          "article_title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
+          "article_url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Fri, 27 Nov 2026 14:52:40 +0000",
+          "added_at": "2026-11-29T15:55:40.835125+00:00"
         }
       ]
     },
@@ -43686,6 +43861,366 @@
           "added_at": "2026-11-26T20:35:57.811442+00:00"
         }
       ]
+    },
+    {
+      "source": "hugging face",
+      "target": "llamacpp",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "ggml 团队 2026 年 2 月加入 Hugging Face,由其提供长期资源;llama.cpp 与 ggml 发布 1.0.0",
+          "article_title": "Open Software Package Behind Ollama and LM Studio Gets 1.0 Release",
+          "article_url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-11-27T08:05:00.000-08:00",
+          "added_at": "2026-11-29T15:55:33.781850+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "llamacpp",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Nvidia 为 llama.cpp 自托管测试机提供硬件",
+          "article_title": "Open Software Package Behind Ollama and LM Studio Gets 1.0 Release",
+          "article_url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-11-27T08:05:00.000-08:00",
+          "added_at": "2026-11-29T15:55:33.781850+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amd",
+      "target": "llamacpp",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "AMD 为 llama.cpp 自托管测试机提供硬件",
+          "article_title": "Open Software Package Behind Ollama and LM Studio Gets 1.0 Release",
+          "article_url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-11-27T08:05:00.000-08:00",
+          "added_at": "2026-11-29T15:55:33.781850+00:00"
+        }
+      ]
+    },
+    {
+      "source": "qualcomm incorporated",
+      "target": "llamacpp",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Qualcomm 为 llama.cpp 自托管测试机提供硬件",
+          "article_title": "Open Software Package Behind Ollama and LM Studio Gets 1.0 Release",
+          "article_url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-11-27T08:05:00.000-08:00",
+          "added_at": "2026-11-29T15:55:33.781850+00:00"
+        }
+      ]
+    },
+    {
+      "source": "arm plc",
+      "target": "llamacpp",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Arm 为 llama.cpp 自托管测试机提供硬件",
+          "article_title": "Open Software Package Behind Ollama and LM Studio Gets 1.0 Release",
+          "article_url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-11-27T08:05:00.000-08:00",
+          "added_at": "2026-11-29T15:55:33.781850+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibm",
+      "target": "llamacpp",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "IBM 为 llama.cpp 自托管测试机提供硬件",
+          "article_title": "Open Software Package Behind Ollama and LM Studio Gets 1.0 Release",
+          "article_url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-11-27T08:05:00.000-08:00",
+          "added_at": "2026-11-29T15:55:33.781850+00:00"
+        }
+      ]
+    },
+    {
+      "source": "intel",
+      "target": "llamacpp",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Intel 为 llama.cpp 自托管测试机提供硬件",
+          "article_title": "Open Software Package Behind Ollama and LM Studio Gets 1.0 Release",
+          "article_url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-11-27T08:05:00.000-08:00",
+          "added_at": "2026-11-29T15:55:33.781850+00:00"
+        }
+      ]
+    },
+    {
+      "source": "planet labs pbc",
+      "target": "stoke space",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Planet Labs 与 Stoke 近期签署多次发射协议,将由 Nova 支持星座部署",
+          "article_title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
+          "article_url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Fri, 27 Nov 2026 14:52:40 +0000",
+          "added_at": "2026-11-29T15:55:40.835125+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european innovation council",
+      "target": "equal1",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Equal1 进入 EIC 基金 STEP Scale Up 计划尽调阶段,有望获得最高 3000 万欧元股权投资(尚未落地)",
+          "article_title": "Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million",
+          "article_url": "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 27 Nov 2026 15:13:24 +0000",
+          "added_at": "2026-11-29T15:55:45.991811+00:00"
+        }
+      ]
+    },
+    {
+      "source": "enterprise ireland",
+      "target": "equal1",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Equal1 获 Enterprise Ireland 持续支持",
+          "article_title": "Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million",
+          "article_url": "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 27 Nov 2026 15:13:24 +0000",
+          "added_at": "2026-11-29T15:55:45.991811+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university college dublin",
+      "target": "equal1",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Equal1 是 UCD 衍生公司",
+          "article_title": "Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million",
+          "article_url": "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 27 Nov 2026 15:13:24 +0000",
+          "added_at": "2026-11-29T15:55:45.991811+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sap",
+      "target": "planqc",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "SAP 与 planqc 扩大合作,通过云接口把 SAP 应用连到 planqc 中性原子平台,演示卡车装载优化(在模拟器上运行),计划 2027 年在真实硬件上测试业务场景",
+          "article_title": "SAP and planqc Expand Quantum Computing Partnership, Plan Hardware Tests in 2027",
+          "article_url": "https://thequantuminsider.com/2026/11/26/sap-and-planqc-expand-quantum-computing-partnership-plan-hardware-tests-in-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 26 Nov 2026 14:30:00 +0000",
+          "added_at": "2026-11-29T15:55:54.143166+00:00"
+        }
+      ]
+    },
+    {
+      "source": "maverick silicon",
+      "target": "altair semiconductor",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "据 Globes,Maverick Silicon 领投 Altair 1 亿美元融资",
+          "article_title": "Sony spin-off Altair targets Edge AI connectivity with $100m raise - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sony-spin-off-altair-targets-edge-ai-connectivity-with-100m-raise-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 27 Nov 2026 15:12:39 +0000",
+          "added_at": "2026-11-29T15:56:09.136703+00:00"
+        }
+      ]
+    },
+    {
+      "source": "pitango",
+      "target": "altair semiconductor",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Pitango 参与领投 Altair 1 亿美元融资,此前在索尼收购前也投资过 Altair",
+          "article_title": "Sony spin-off Altair targets Edge AI connectivity with $100m raise - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sony-spin-off-altair-targets-edge-ai-connectivity-with-100m-raise-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 27 Nov 2026 15:12:39 +0000",
+          "added_at": "2026-11-29T15:56:09.136703+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sony",
+      "target": "altair semiconductor",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "索尼 2016 年以 2.12 亿美元收购 Altair,2025 年将其分拆,仍持有未披露比例股份",
+          "article_title": "Sony spin-off Altair targets Edge AI connectivity with $100m raise - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sony-spin-off-altair-targets-edge-ai-connectivity-with-100m-raise-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 27 Nov 2026 15:12:39 +0000",
+          "added_at": "2026-11-29T15:56:09.136703+00:00"
+        }
+      ]
+    },
+    {
+      "source": "altair semiconductor",
+      "target": "ericsson",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Altair 将 ALT1550 与 Ericsson 无线接入网软件配对试验,演示连接设备支持",
+          "article_title": "Sony spin-off Altair targets Edge AI connectivity with $100m raise - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sony-spin-off-altair-targets-edge-ai-connectivity-with-100m-raise-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 27 Nov 2026 15:12:39 +0000",
+          "added_at": "2026-11-29T15:56:09.136703+00:00"
+        }
+      ]
+    },
+    {
+      "source": "altair semiconductor",
+      "target": "iridium communications",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ALT1550 支持 Iridium 的 NTN Direct 非地面网络连接",
+          "article_title": "Sony spin-off Altair targets Edge AI connectivity with $100m raise - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sony-spin-off-altair-targets-edge-ai-connectivity-with-100m-raise-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 27 Nov 2026 15:12:39 +0000",
+          "added_at": "2026-11-29T15:56:09.136703+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "tesla",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据 Sawyer Merritt(未经 DCD 确认),SpaceX 在 Starbase 数据中心场址安装了价值超 2.5 亿美元的 Tesla Megapack,配合 240 亿美元数据中心与现场燃气电厂表后供电",
+          "article_title": "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 27 Nov 2026 14:00:38 +0000",
+          "added_at": "2026-11-29T15:56:13.884898+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacexai",
+      "target": "tesla",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "公司 AI 部门(当时为 xAI)去年 5 月在孟菲斯 Colossus 超算安装 168 台 Megapack",
+          "article_title": "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 27 Nov 2026 14:00:38 +0000",
+          "added_at": "2026-11-29T15:56:13.884898+00:00"
+        }
+      ]
+    },
+    {
+      "source": "japan ministry of defense",
+      "target": "sakana ai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Sakana 7 月与日本防卫省签研究合同,探索用 AI 分析整合多来源信息",
+          "article_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "article_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+          "added_at": "2026-11-29T15:56:19.266669+00:00"
+        }
+      ]
+    },
+    {
+      "source": "japan ministry of internal affairs and communications",
+      "target": "sakana ai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Sakana 与总务省合作开发虚假信息检测系统",
+          "article_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "article_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+          "added_at": "2026-11-29T15:56:19.266669+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sakana ai",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Sakana 的编排系统 Fugu 调用 OpenAI 等美国实验室模型组装 agent",
+          "article_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "article_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+          "added_at": "2026-11-29T15:56:19.266669+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sakana ai",
+      "target": "meta platforms",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Sakana 的日语模型 Namazu 基于 Meta 开源权重模型微调",
+          "article_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "article_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+          "added_at": "2026-11-29T15:56:19.266669+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sakana ai",
+      "target": "deepseek",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Sakana 的日语模型 Namazu 基于 DeepSeek 开源权重模型微调",
+          "article_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "article_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+          "added_at": "2026-11-29T15:56:19.266669+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -52103,6 +52638,123 @@
       "source_name": "DataCenterDynamics",
       "published": "Thu, 26 Nov 2026 12:10:37 +0000",
       "added_at": "2026-11-26T20:35:58.327276+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "llama.cpp/ggml 发布 1.0,支持 150+ 架构变体、量化、CUDA/Metal/Vulkan/CPU 多后端和 OpenAI 兼容接口,Nvidia/AMD/Qualcomm/Arm/IBM/Intel 均提供测试硬件;端侧部署门槛下降,受益的是端侧芯片与统一内存架构、DRAM 容量带宽和 Hugging Face 这类模型分发平台",
+      "article_title": "Open Software Package Behind Ollama and LM Studio Gets 1.0 Release",
+      "article_url": "https://www.deeplearning.ai/the-batch/llama-cpp-makes-it-official/",
+      "source_name": "DeepLearning.AI - The Batch (Research)",
+      "published": "2026-11-27T08:05:00.000-08:00",
+      "added_at": "2026-11-29T15:55:35.259623+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Novaspace 报告(利益相关:付费报告新闻稿,数据未经独立验证)称 2025 年全球政府太空国防投入约 718 亿美元,其中 336 亿美元合同流向产业界,五国占 90%,主权-商业混合架构兴起;国防采购为商业航天提供稳定现金流,利好安全卫星通信、ISR 遥感、太空态势感知,但高度依赖少数国家预算周期",
+      "article_title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
+      "article_url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
+      "source_name": "SpaceNews",
+      "published": "Fri, 27 Nov 2026 15:35:22 +0000",
+      "added_at": "2026-11-29T15:55:37.528948+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Stoke Nova Pathfinder 一级运抵 SLC-14,7 台 Zenith 中 4 台完成验收,二级主动冷却金属热防护 Andromeda 完成湿彩排,目标 2027 年初首飞,Block 2 计划 2029 年完全复用 15 吨入轨;第二家可复用发射供应商缓解发射供给瓶颈,利好 Planet Labs 等星座客户和发动机供应链,但首飞风险高、上面级复用尚未经再入验证",
+      "article_title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
+      "article_url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Fri, 27 Nov 2026 14:52:40 +0000",
+      "added_at": "2026-11-29T15:55:41.915618+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Equal1(公司新闻稿,技术说法未经验证)进入 EIC STEP Scale Up 尽调,有望获最高 3000 万欧元股权,用标准 CMOS 工艺把硅自旋比特、控制电子和纠错集成在单芯片;扩展性是量子瓶颈,硅基路线若成立利好代工与 cryo-CMOS 供应链,但金额小、仍在尽调、缺良率数据,只能观望",
+      "article_title": "Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million",
+      "article_url": "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 27 Nov 2026 15:13:24 +0000",
+      "added_at": "2026-11-29T15:55:47.079951+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "以太坊基金会计划 2029 年 12 月前把验证者、钱包和 blob 从椭圆曲线迁移到 Keccak-256 哈希签名,签名从 96 字节增至约 3000 字节且失去聚合能力,正开发 leanVM zkVM 压缩;后量子迁移进入排期执行,利好 PQC 厂商、硬件安全模块和 zk 证明层,属量子安全的确定性需求而非量子硬件商业化",
+      "article_title": "Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security",
+      "article_url": "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 27 Nov 2026 10:51:41 +0000",
+      "added_at": "2026-11-29T15:55:51.046913+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "英格兰银行把后量子迁移列为金融稳定当务之急,要求系统重要性机构快于 NCSC 2028/2031/2035 时间表,并警示迁移顺序错位、共享供应商延误和人才争夺本身是风险;瓶颈在密码资产盘点、供应商依赖和人才,利好密码资产发现工具、PQC/HSM 厂商和迁移集成服务商,与量子硬件关系不大",
+      "article_title": "Bank of England Urges Firms to Move Faster on Quantum Security",
+      "article_url": "https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 27 Nov 2026 09:12:21 +0000",
+      "added_at": "2026-11-29T15:55:53.034402+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "SAP 与 planqc(联合新闻稿)演示 SAP 物流流程经云接口调用 planqc 量子环境求解装箱问题,但实际跑在模拟器上,2027 年才上真实中性原子硬件;企业软件集成解决了量子'缺用例和集成路径'的瓶颈,利好掌握流程入口的软件平台和中性原子硬件及激光光学供应链,量子优势相对经典求解器仍未证明",
+      "article_title": "SAP and planqc Expand Quantum Computing Partnership, Plan Hardware Tests in 2027",
+      "article_url": "https://thequantuminsider.com/2026/11/26/sap-and-planqc-expand-quantum-computing-partnership-plan-hardware-tests-in-2027/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 26 Nov 2026 14:30:00 +0000",
+      "added_at": "2026-11-29T15:55:55.160941+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "据 Globes,前索尼子公司 Altair 获 Maverick Silicon、Pitango 领投 1 亿美元,用 ALT1550 低功耗 eRedCap/NTN 调制解调器支持智能眼镜和可穿戴设备脱离手机独立运行 AI agent;低功耗连接是独立 AI 可穿戴的必要组件,利好低功耗基带、网络设备侧 eRedCap 支持,但公司规模小,需求超预期仅为 CEO 说法",
+      "article_title": "Sony spin-off Altair targets Edge AI connectivity with $100m raise - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/sony-spin-off-altair-targets-edge-ai-connectivity-with-100m-raise-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 27 Nov 2026 15:12:39 +0000",
+      "added_at": "2026-11-29T15:56:10.212466+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Altair ALT1550 集成 Iridium NTN Direct 卫星直连,若进入主流可穿戴设备会扩大卫星直连终端数,对太空经济板块是较弱的间接利好",
+      "article_title": "Sony spin-off Altair targets Edge AI connectivity with $100m raise - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/sony-spin-off-altair-targets-edge-ai-connectivity-with-100m-raise-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 27 Nov 2026 15:12:39 +0000",
+      "added_at": "2026-11-29T15:56:11.161366+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "据未经确认的报道,SpaceX 在 Starbase 240 亿美元数据中心场址装了超 2.5 亿美元 Tesla Megapack,配现场燃气电厂表后供电、不依赖电网;电网接入是瓶颈,现场发电(燃气轮机)+储能+电力电子成为 AI 园区刚需,Tesla 能源业务直接受益但属关联方订单,税收减免被否、排放许可仍有反复风险",
+      "article_title": "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 27 Nov 2026 14:00:38 +0000",
+      "added_at": "2026-11-29T15:56:14.811587+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "SpaceX 不到 90 天把空地建成 GW 级数据中心工地,配合此前 440 亿美元 GPU 融资,Musk 体系用自建电源绕过电网排队,算力扩张继续落地;关注首批 GPU 上线时间",
+      "article_title": "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 27 Nov 2026 14:00:38 +0000",
+      "added_at": "2026-11-29T15:56:15.802469+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Sakana AI 本月开始训练自有基础模型 Sawara,2027 年初发布小模型,与防卫省、总务省合作,政府要求可审计训练数据、定制和本地部署;主权 AI 需求延伸到模型层,基础模型市场多元化并拉动日本本土 GPU 云算力,但 Sakana 规模有限,IPO 仍为传闻",
+      "article_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "article_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "added_at": "2026-11-29T15:56:20.233118+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Sakana CEO 称 Sawara 小模型特别适合本地部署,日本网络安全和国防要求定制模型 on-premises;主权需求推动小模型本地推理和本地推理硬件需求",
+      "article_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "article_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "added_at": "2026-11-29T15:56:21.259267+00:00"
     }
   ]
 }
