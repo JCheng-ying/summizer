@@ -2913,7 +2913,8 @@
       "name": "Stanford University",
       "type": "institution",
       "sectors": [
-        "research university"
+        "research university",
+        "university"
       ],
       "sector_tags": [
         "AI板块",
@@ -2921,9 +2922,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-09T21:12:08.362431+00:00",
-      "last_seen": "2026-11-14T05:09:59.228591+00:00"
+      "last_seen": "2026-11-30T02:05:32.065724+00:00"
     },
     "intology": {
       "name": "Intology",
@@ -4203,7 +4204,8 @@
       "sectors": [
         "insect-scale flapping-wing microrobotics and AI control",
         "biohybrid robotics",
-        "quantum research"
+        "quantum research",
+        "university"
       ],
       "sector_tags": [
         "机器人板块",
@@ -4211,9 +4213,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-10-02T05:12:16.946688+00:00",
-      "last_seen": "2026-11-23T19:10:19.232862+00:00"
+      "last_seen": "2026-11-30T02:05:32.065724+00:00"
     },
     "twelvelabs": {
       "name": "TwelveLabs",
@@ -18935,6 +18937,61 @@
       "mentions": 1,
       "first_seen": "2026-11-30T02:03:16.927724+00:00",
       "last_seen": "2026-11-30T02:03:16.927724+00:00"
+    },
+    "cryptography incident review cirg": {
+      "name": "Cryptography Incident Review Group (CIRG)",
+      "type": "institution",
+      "sectors": [
+        "cryptographic incident disclosure advisory"
+      ],
+      "sector_tags": [
+        "量子计算板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:05:32.065724+00:00",
+      "last_seen": "2026-11-30T02:05:32.065724+00:00"
+    },
+    "johns hopkins university": {
+      "name": "Johns Hopkins University",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:05:32.065724+00:00",
+      "last_seen": "2026-11-30T02:05:32.065724+00:00"
+    },
+    "blockstream": {
+      "name": "Blockstream",
+      "type": "company",
+      "sectors": [
+        "bitcoin infrastructure"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:05:32.065724+00:00",
+      "last_seen": "2026-11-30T02:05:32.065724+00:00"
+    },
+    "galaxy digital": {
+      "name": "Galaxy Digital",
+      "type": "company",
+      "sectors": [
+        "digital asset financial services"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:05:32.065724+00:00",
+      "last_seen": "2026-11-30T02:05:32.065724+00:00"
     }
   },
   "edges": [
@@ -44803,6 +44860,51 @@
           "added_at": "2026-11-30T02:03:16.927724+00:00"
         }
       ]
+    },
+    {
+      "source": "stanford university",
+      "target": "cryptography incident review cirg",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "斯坦福密码学家 Dan Boneh 是 CIRG 成员",
+          "article_title": "Cryptography researchers form new group amid rising speculation about AI’s ability to break encryption",
+          "article_url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 30 Nov 2026 00:40:49 +0000",
+          "added_at": "2026-11-30T02:05:32.065724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "massachusetts institute of",
+      "target": "cryptography incident review cirg",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "MIT 的 Yael Tauman Kalai 和 Vinod Vaikuntanathan 是 CIRG 成员",
+          "article_title": "Cryptography researchers form new group amid rising speculation about AI’s ability to break encryption",
+          "article_url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 30 Nov 2026 00:40:49 +0000",
+          "added_at": "2026-11-30T02:05:32.065724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "johns hopkins university",
+      "target": "cryptography incident review cirg",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "约翰霍普金斯的 Matthew Green 是 CIRG 成员",
+          "article_title": "Cryptography researchers form new group amid rising speculation about AI’s ability to break encryption",
+          "article_url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 30 Nov 2026 00:40:49 +0000",
+          "added_at": "2026-11-30T02:05:32.065724+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -53382,6 +53484,24 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 26 Nov 2026 21:13:23 +0000",
       "added_at": "2026-11-30T02:03:17.200524+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "密码学家成立 CIRG 应对 AI/量子破解加密的传言与潜在事件披露,强化后量子迁移紧迫性;利好后量子密码、密码敏捷性和 QKD 等安全层,对量子硬件实际进度无直接影响",
+      "article_title": "Cryptography researchers form new group amid rising speculation about AI’s ability to break encryption",
+      "article_url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 30 Nov 2026 00:40:49 +0000",
+      "added_at": "2026-11-30T02:05:32.334496+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AI 辅助数学和密码分析能力被反复验证,强化前沿模型能力叙事;但'AI 实验室破解加密'传言若持续发酵,前沿实验室可能面临更严格的负责任披露要求,偏中性",
+      "article_title": "Cryptography researchers form new group amid rising speculation about AI’s ability to break encryption",
+      "article_url": "https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 30 Nov 2026 00:40:49 +0000",
+      "added_at": "2026-11-30T02:05:32.595671+00:00"
     }
   ]
 }
