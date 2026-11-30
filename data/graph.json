@@ -259,9 +259,9 @@
         "GPUs / AI accelerators",
         "AI GPUs / data center"
       ],
-      "mentions": 118,
+      "mentions": 120,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-11-30T02:03:16.927724+00:00",
+      "last_seen": "2026-11-30T23:06:09.454460+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -437,9 +437,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 46,
+      "mentions": 47,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-29T15:56:19.266669+00:00"
+      "last_seen": "2026-11-30T23:06:10.005222+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -474,9 +474,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 36,
+      "mentions": 37,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-26T02:37:36.421572+00:00"
+      "last_seen": "2026-11-30T23:06:07.777586+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -520,9 +520,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 64,
+      "mentions": 65,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-25T05:10:16.935965+00:00"
+      "last_seen": "2026-11-30T23:06:10.005222+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -599,16 +599,17 @@
       "sectors": [
         "neocloud",
         "AI neocloud",
-        "GPU cloud / neocloud"
+        "GPU cloud / neocloud",
+        "AI cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-26T02:37:38.588989+00:00"
+      "last_seen": "2026-11-30T23:06:05.641528+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -1188,9 +1189,9 @@
       ],
       "hot": "hot",
       "ticker": "RGTI",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-25T09:11:15.662318+00:00"
+      "last_seen": "2026-11-30T23:06:03.162474+00:00"
     },
     "dwave quantum": {
       "name": "D-Wave Quantum",
@@ -1296,9 +1297,9 @@
       ],
       "hot": "hot",
       "ticker": "INTC",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-29T15:55:33.781850+00:00"
+      "last_seen": "2026-11-30T23:06:10.549510+00:00"
     },
     "arqit quantum": {
       "name": "Arqit Quantum",
@@ -1846,9 +1847,9 @@
       ],
       "hot": "hot",
       "ticker": "ARM",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-11-29T15:55:33.781850+00:00"
+      "last_seen": "2026-11-30T23:06:10.549510+00:00"
     },
     "advanced micro devices": {
       "name": "Advanced Micro Devices, Inc.",
@@ -1940,7 +1941,8 @@
         "hyperscaler / AI",
         "big tech",
         "hyperscaler / cloud",
-        "Google parent"
+        "Google parent",
+        "AI & cloud"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1952,22 +1954,25 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 61,
+      "mentions": 62,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-25T21:47:16.077532+00:00"
+      "last_seen": "2026-11-30T23:06:08.621643+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "microcontrollers & analog"
+      ],
       "sector_tags": [
-        "edge AI板块"
+        "edge AI板块",
+        "AI板块"
       ],
       "hot": "hot",
       "ticker": "MCHP",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-08-06T04:58:40.050696+00:00"
+      "last_seen": "2026-11-30T23:06:04.829859+00:00"
     },
     "texas instruments incorporated": {
       "name": "Texas Instruments Incorporated",
@@ -4448,16 +4453,17 @@
       "type": "product",
       "sectors": [
         "multimodal foundation model",
-        "LLM"
+        "LLM",
+        "large language model"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-10-20T06:47:38.225415+00:00",
-      "last_seen": "2026-11-13T06:17:18.646640+00:00"
+      "last_seen": "2026-11-30T23:06:08.621643+00:00"
     },
     "disney research": {
       "name": "Disney Research",
@@ -5129,9 +5135,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 5,
       "first_seen": "2026-11-06T06:49:28.119096+00:00",
-      "last_seen": "2026-11-26T15:43:05.242255+00:00"
+      "last_seen": "2026-11-30T23:06:03.995113+00:00"
     },
     "draco": {
       "name": "DRACO",
@@ -6727,16 +6733,17 @@
       "type": "institution",
       "sectors": [
         "AI evaluation organization",
-        "AI safety evaluation"
+        "AI safety evaluation",
+        "AI evaluation"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-10T05:12:46.498387+00:00",
-      "last_seen": "2026-11-16T17:10:40.450981+00:00"
+      "last_seen": "2026-11-30T23:06:10.005222+00:00"
     },
     "culper research": {
       "name": "Culper Research",
@@ -7991,13 +7998,14 @@
         "spacecraft modules"
       ],
       "sector_tags": [
-        "太空经济板块"
+        "太空经济板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T10:11:33.875226+00:00",
-      "last_seen": "2026-11-24T02:26:57.490067+00:00"
+      "last_seen": "2026-11-30T23:06:03.995113+00:00"
     },
     "edge aerospace": {
       "name": "Edge Aerospace",
@@ -8021,7 +8029,8 @@
       "sectors": [
         "aerospace & defense",
         "aerospace / defense",
-        "defense / IT / sovereign cloud"
+        "defense / IT / sovereign cloud",
+        "defense & aerospace"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -8029,24 +8038,25 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-13T10:11:33.875226+00:00",
-      "last_seen": "2026-11-25T09:11:19.252647+00:00"
+      "last_seen": "2026-11-30T23:06:03.995113+00:00"
     },
     "leonardo": {
       "name": "Leonardo",
       "type": "company",
       "sectors": [
-        "aerospace & defense"
+        "aerospace & defense",
+        "defense & aerospace"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T10:11:33.875226+00:00",
-      "last_seen": "2026-11-13T10:11:33.875226+00:00"
+      "last_seen": "2026-11-30T23:06:03.995113+00:00"
     },
     "rowan digital infrastructure": {
       "name": "Rowan Digital Infrastructure",
@@ -8122,16 +8132,17 @@
       "sectors": [
         "banking",
         "investment bank",
-        "investment bank / infrastructure investing"
+        "investment bank / infrastructure investing",
+        "investment banking"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "GS",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-13T10:11:34.590052+00:00",
-      "last_seen": "2026-11-26T02:37:34.827755+00:00"
+      "last_seen": "2026-11-30T23:06:05.641528+00:00"
     },
     "quinbrook infrastructure partners": {
       "name": "Quinbrook Infrastructure Partners",
@@ -9635,7 +9646,8 @@
       "type": "company",
       "sectors": [
         "AI colocation / former bitcoin miner",
-        "AI colocation / data centers"
+        "AI colocation / data centers",
+        "AI data centers"
       ],
       "sector_tags": [
         "AI板块",
@@ -9643,9 +9655,9 @@
       ],
       "hot": null,
       "ticker": "CORZ",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-16T11:12:03.664623+00:00",
-      "last_seen": "2026-11-20T16:12:07.131582+00:00"
+      "last_seen": "2026-11-30T23:06:05.641528+00:00"
     },
     "polaris ds": {
       "name": "Polaris DS",
@@ -10423,9 +10435,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-11-23T02:10:00.339300+00:00"
+      "last_seen": "2026-11-30T23:06:10.549510+00:00"
     },
     "sequoia capital": {
       "name": "Sequoia Capital",
@@ -10438,9 +10450,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-11-23T15:12:31.554681+00:00"
+      "last_seen": "2026-11-30T23:06:10.549510+00:00"
     },
     "noeri": {
       "name": "Noeri",
@@ -15578,9 +15590,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T13:11:51.320621+00:00",
-      "last_seen": "2026-11-23T13:11:51.320621+00:00"
+      "last_seen": "2026-11-30T23:06:03.995113+00:00"
     },
     "amadeus capital partners": {
       "name": "Amadeus Capital Partners",
@@ -16157,16 +16169,18 @@
       "type": "company",
       "sectors": [
         "CPUs / GPUs",
-        "GPU / CPU"
+        "GPU / CPU",
+        "semiconductors"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 3,
+      "mentions": 5,
       "first_seen": "2026-11-23T18:11:07.905197+00:00",
-      "last_seen": "2026-11-29T15:55:33.781850+00:00"
+      "last_seen": "2026-11-30T23:06:05.641528+00:00"
     },
     "mext": {
       "name": "Mext",
@@ -18992,6 +19006,198 @@
       "mentions": 1,
       "first_seen": "2026-11-30T02:05:32.065724+00:00",
       "last_seen": "2026-11-30T02:05:32.065724+00:00"
+    },
+    "isar aerospace": {
+      "name": "Isar Aerospace",
+      "type": "company",
+      "sectors": [
+        "launch vehicles"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:02.618781+00:00",
+      "last_seen": "2026-11-30T23:06:02.618781+00:00"
+    },
+    "riverlane": {
+      "name": "Riverlane",
+      "type": "company",
+      "sectors": [
+        "quantum error correction"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:03.162474+00:00",
+      "last_seen": "2026-11-30T23:06:03.162474+00:00"
+    },
+    "planet first partners": {
+      "name": "Planet First Partners",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:03.162474+00:00",
+      "last_seen": "2026-11-30T23:06:03.162474+00:00"
+    },
+    "cnes": {
+      "name": "CNES",
+      "type": "institution",
+      "sectors": [
+        "French space agency"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:03.995113+00:00",
+      "last_seen": "2026-11-30T23:06:03.995113+00:00"
+    },
+    "pmc solutions": {
+      "name": "PMC Solutions Inc.",
+      "type": "company",
+      "sectors": [
+        "data center semiconductors"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:04.829859+00:00",
+      "last_seen": "2026-11-30T23:06:04.829859+00:00"
+    },
+    "morgan stanley": {
+      "name": "Morgan Stanley",
+      "type": "company",
+      "sectors": [
+        "investment banking"
+      ],
+      "sector_tags": [],
+      "hot": "hot",
+      "ticker": "MS",
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:05.641528+00:00",
+      "last_seen": "2026-11-30T23:06:05.641528+00:00"
+    },
+    "td securities": {
+      "name": "TD Securities",
+      "type": "company",
+      "sectors": [
+        "investment banking"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:05.641528+00:00",
+      "last_seen": "2026-11-30T23:06:05.641528+00:00"
+    },
+    "sk ecoplant": {
+      "name": "SK ecoplant",
+      "type": "company",
+      "sectors": [
+        "EPC & infrastructure"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:07.777586+00:00",
+      "last_seen": "2026-11-30T23:06:07.777586+00:00"
+    },
+    "hyosung heavy industries": {
+      "name": "Hyosung Heavy Industries",
+      "type": "company",
+      "sectors": [
+        "power transmission equipment"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:07.777586+00:00",
+      "last_seen": "2026-11-30T23:06:07.777586+00:00"
+    },
+    "sk telecom": {
+      "name": "SK Telecom",
+      "type": "company",
+      "sectors": [
+        "telecom"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:07.777586+00:00",
+      "last_seen": "2026-11-30T23:06:07.777586+00:00"
+    },
+    "moleculeone": {
+      "name": "Molecule.one",
+      "type": "company",
+      "sectors": [
+        "AI drug discovery & autonomous lab"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:08.621643+00:00",
+      "last_seen": "2026-11-30T23:06:08.621643+00:00"
+    },
+    "gigabyte": {
+      "name": "Gigabyte",
+      "type": "company",
+      "sectors": [
+        "AI servers"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "2376.TW",
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:09.454460+00:00",
+      "last_seen": "2026-11-30T23:06:09.454460+00:00"
+    },
+    "nuvacore": {
+      "name": "Nuvacore",
+      "type": "company",
+      "sectors": [
+        "CPU design"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T23:06:10.549510+00:00",
+      "last_seen": "2026-11-30T23:06:10.549510+00:00"
     }
   },
   "edges": [
@@ -20053,6 +20259,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 24 Nov 2026 21:33:29 +0000",
           "added_at": "2026-11-24T22:11:15.108060+00:00"
+        },
+        {
+          "description": "两家同日发文主张为前沿 AI 设限:Anthropic 提出政府执行与 RSI 限速,OpenAI 提出动态能力上限但无执行机制",
+          "article_title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "article_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 30 Nov 2026 15:59:45 +0000",
+          "added_at": "2026-11-30T23:06:10.005222+00:00"
         }
       ]
     },
@@ -27472,6 +27686,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 10 Nov 2026 00:08:34 +0000",
           "added_at": "2026-11-10T05:12:46.498387+00:00"
+        },
+        {
+          "description": "METR 独立评估发现 Anthropic 过去一年能力进展近乎翻倍且主要来自使用自家 AI,Anthropic 以商业敏感为由删减了大部分证据",
+          "article_title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "article_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 30 Nov 2026 15:59:45 +0000",
+          "added_at": "2026-11-30T23:06:10.005222+00:00"
         }
       ]
     },
@@ -29876,6 +30098,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 09:55:55 +0000",
           "added_at": "2026-11-13T10:11:33.875226+00:00"
+        },
+        {
+          "description": "Thales 持有 Thales Alenia Space 67% 股权",
+          "article_title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
+          "article_url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 09:25:36 +0000",
+          "added_at": "2026-11-30T23:06:03.995113+00:00"
         }
       ]
     },
@@ -29891,6 +30121,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 09:55:55 +0000",
           "added_at": "2026-11-13T10:11:33.875226+00:00"
+        },
+        {
+          "description": "Leonardo 持有 Thales Alenia Space 33% 股权",
+          "article_title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
+          "article_url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 09:25:36 +0000",
+          "added_at": "2026-11-30T23:06:03.995113+00:00"
         }
       ]
     },
@@ -44905,6 +45143,351 @@
           "added_at": "2026-11-30T02:05:32.065724+00:00"
         }
       ]
+    },
+    {
+      "source": "european space agency",
+      "target": "isar aerospace",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ESA 总干事出席 Isar 新总部落成并见证 Spectrum Super Heavy 发布,欧洲政治层面为本土私营发射公司背书",
+          "article_title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
+          "article_url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Mon, 30 Nov 2026 13:04:28 +0000",
+          "added_at": "2026-11-30T23:06:02.618781+00:00"
+        }
+      ]
+    },
+    {
+      "source": "planet first partners",
+      "target": "riverlane",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Riverlane 1.4 亿美元 D 轮,估值超 12 亿美元",
+          "article_title": "Riverlane Raises $140 Million in Series D Funding",
+          "article_url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 10:21:20 +0000",
+          "added_at": "2026-11-30T23:06:03.162474+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "riverlane",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "作为战略投资方参与 D 轮;双方合作把一项关键纠错任务从几分钟缩短到几秒",
+          "article_title": "Riverlane Raises $140 Million in Series D Funding",
+          "article_url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 10:21:20 +0000",
+          "added_at": "2026-11-30T23:06:03.162474+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amd",
+      "target": "riverlane",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "AMD Ventures 作为战略投资方参与 D 轮,AMD 同时是其 HPC 合作方",
+          "article_title": "Riverlane Raises $140 Million in Series D Funding",
+          "article_url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 10:21:20 +0000",
+          "added_at": "2026-11-30T23:06:03.162474+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rigetti computing",
+      "target": "riverlane",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 Riverlane D 轮,同时是其纠错硬件合作方",
+          "article_title": "Riverlane Raises $140 Million in Series D Funding",
+          "article_url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 10:21:20 +0000",
+          "added_at": "2026-11-30T23:06:03.162474+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european space agency",
+      "target": "thales alenia space",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ESA 与总承包商 Thales Alenia Space 签署 TeQuantS 星地量子通信项目两份合同修订",
+          "article_title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
+          "article_url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 09:25:36 +0000",
+          "added_at": "2026-11-30T23:06:03.995113+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cnes",
+      "target": "thales alenia space",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "TeQuantS 下一阶段在 CNES 建量子实验室,测试纠缠光子源、星地时间同步与光子探测设备",
+          "article_title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
+          "article_url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 09:25:36 +0000",
+          "added_at": "2026-11-30T23:06:03.995113+00:00"
+        }
+      ]
+    },
+    {
+      "source": "airbus",
+      "target": "thales alenia space",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Airbus Defence and Space 是 TeQuantS 项目联合体成员",
+          "article_title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
+          "article_url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 09:25:36 +0000",
+          "added_at": "2026-11-30T23:06:03.995113+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microchip incorporated",
+      "target": "pmc solutions",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Microchip 将数据中心解决方案业务分拆为 PMCS,2027 年 4 月独立运营,计划 12–18 个月内 IPO 并保留 80% 股权",
+          "article_title": "Microchip Technology to spin out data center unit into standalone company dubbed PMCS",
+          "article_url": "https://www.datacenterdynamics.com/en/news/microchip-technology-to-spin-out-data-center-unit-into-standalone-company-dubbed-pmcs/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 30 Nov 2026 17:40:24 +0000",
+          "added_at": "2026-11-30T23:06:04.829859+00:00"
+        }
+      ]
+    },
+    {
+      "source": "morgan stanley",
+      "target": "core scientific",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Morgan Stanley Senior Funding 担任 11.25 亿美元过桥信贷的行政与抵押代理及联席牵头安排行",
+          "article_title": "Core Scientific closes $1 billion+ credit agreement",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 30 Nov 2026 16:38:29 +0000",
+          "added_at": "2026-11-30T23:06:05.641528+00:00"
+        }
+      ]
+    },
+    {
+      "source": "goldman sachs",
+      "target": "core scientific",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "担任 11.25 亿美元过桥信贷的联席牵头安排行和簿记行",
+          "article_title": "Core Scientific closes $1 billion+ credit agreement",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 30 Nov 2026 16:38:29 +0000",
+          "added_at": "2026-11-30T23:06:05.641528+00:00"
+        }
+      ]
+    },
+    {
+      "source": "td securities",
+      "target": "core scientific",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "担任 11.25 亿美元过桥信贷的联席牵头安排行和簿记行",
+          "article_title": "Core Scientific closes $1 billion+ credit agreement",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 30 Nov 2026 16:38:29 +0000",
+          "added_at": "2026-11-30T23:06:05.641528+00:00"
+        }
+      ]
+    },
+    {
+      "source": "coreweave",
+      "target": "core scientific",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "CoreWeave 是 Core Scientific AI 数据中心的主要客户",
+          "article_title": "Core Scientific closes $1 billion+ credit agreement",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 30 Nov 2026 16:38:29 +0000",
+          "added_at": "2026-11-30T23:06:05.641528+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amd",
+      "target": "core scientific",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "AMD 是 Core Scientific AI 数据中心的主要客户",
+          "article_title": "Core Scientific closes $1 billion+ credit agreement",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 30 Nov 2026 16:38:29 +0000",
+          "added_at": "2026-11-30T23:06:05.641528+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sk ecoplant",
+      "target": "hyosung heavy industries",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "签署不具约束力 MoU,合作开发 AI 数据中心 800VDC 配电系统并做示范项目",
+          "article_title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 30 Nov 2026 12:19:30 +0000",
+          "added_at": "2026-11-30T23:06:07.777586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sk telecom",
+      "target": "hyosung heavy industries",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "本月早些时候签 MoU 合作吉瓦级 AI 数据中心,HHI 供应 345kV 变电站核心设备并测试 800VDC",
+          "article_title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 30 Nov 2026 12:19:30 +0000",
+          "added_at": "2026-11-30T23:06:07.777586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sk ecoplant",
+      "target": "amazoncom",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 Amazon 合作开发蔚山 103MW 数据中心,一期预计明年底通电",
+          "article_title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 30 Nov 2026 12:19:30 +0000",
+          "added_at": "2026-11-30T23:06:07.777586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "moleculeone",
+      "target": "alphabet",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Molecule.one 与 Google 联合将 Gemini 4 Argon 与 Maria 平台及机器人实验室配对,一个月内自主发现一锅法骨架编辑反应",
+          "article_title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+          "article_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+          "added_at": "2026-11-30T23:06:08.621643+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gigabyte",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "技嘉是采用 Nvidia 芯片的台湾 AI 服务器厂商,称其 2025 年底合规发往马来西亚客户的 GB300 样机后被报道出现在上海",
+          "article_title": "Nvidia tightens chip controls with new hires and tracking requirements",
+          "article_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 30 Nov 2026 16:15:45 +0000",
+          "added_at": "2026-11-30T23:06:09.454460+00:00"
+        }
+      ]
+    },
+    {
+      "source": "coatue",
+      "target": "nuvacore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Nuvacore 超 2 亿美元 A 轮,估值超 22 亿美元,联合创始人 Thomas Laffont 加入董事会",
+          "article_title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+          "article_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 30 Nov 2026 14:11:43 +0000",
+          "added_at": "2026-11-30T23:06:10.549510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sequoia capital",
+      "target": "nuvacore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Nuvacore 数月前完成的种子轮",
+          "article_title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+          "article_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 30 Nov 2026 14:11:43 +0000",
+          "added_at": "2026-11-30T23:06:10.549510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "arm plc",
+      "target": "nuvacore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Arm 是 Nuvacore 的战略投资方,同时也是其潜在竞争对手",
+          "article_title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+          "article_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 30 Nov 2026 14:11:43 +0000",
+          "added_at": "2026-11-30T23:06:10.549510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nuvacore",
+      "target": "intel",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Nuvacore 计划做高能效 CPU,与 Intel、Arm 等巨头正面竞争",
+          "article_title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+          "article_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 30 Nov 2026 14:11:43 +0000",
+          "added_at": "2026-11-30T23:06:10.549510+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -53502,6 +54085,204 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 30 Nov 2026 00:40:49 +0000",
       "added_at": "2026-11-30T02:05:32.595671+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google HardwareDx 在 50 多个集群上把 GPU/TPU 停机时间降低 16%–18%,说明万卡集群的可用率是确定性瓶颈,算力与集群运维软件持续受益",
+      "article_title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "article_url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "source_name": "Import AI (Substack)",
+      "published": "Mon, 30 Nov 2026 13:31:36 GMT",
+      "added_at": "2026-11-30T23:06:02.087792+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "WorldLeague 最好模型成功率仅约 21.67%,FrontierEE 一次通过率 36.7%,机器人基础模型差距被量化而非弥补,自动化实验台仍处 benchmark 阶段",
+      "article_title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "article_url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "source_name": "Import AI (Substack)",
+      "published": "Mon, 30 Nov 2026 13:31:36 GMT",
+      "added_at": "2026-11-30T23:06:02.352603+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Isar 发布 50 吨可复用 Spectrum Super Heavy(2031 年首飞)且 Spectrum 档期卖到 2028 年,欧洲主权发射需求真实、运力仍是瓶颈,但重型箭尚属远期规划",
+      "article_title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
+      "article_url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Mon, 30 Nov 2026 13:04:28 +0000",
+      "added_at": "2026-11-30T23:06:02.892805+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Riverlane 以超 12 亿美元估值融资 1.4 亿美元,资本为跨硬件路线的实时纠错中间层付溢价,量子竞争进入逻辑比特阶段",
+      "article_title": "Riverlane Raises $140 Million in Series D Funding",
+      "article_url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 30 Nov 2026 10:21:20 +0000",
+      "added_at": "2026-11-30T23:06:03.444365+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 与 AMD 同时战略入股量子纠错公司,纠错实时解码成为 GPU/FPGA 等经典算力的新增量",
+      "article_title": "Riverlane Raises $140 Million in Series D Funding",
+      "article_url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 30 Nov 2026 10:21:20 +0000",
+      "added_at": "2026-11-30T23:06:03.724147+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "TeQuantS 进入 CNES 实验室测试阶段,卫星纠缠分发补齐光纤约 150 公里的距离短板,但仍属政府资助研发、未见商业收入(公司新闻稿)",
+      "article_title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
+      "article_url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 30 Nov 2026 09:25:36 +0000",
+      "added_at": "2026-11-30T23:06:04.275777+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "星地量子通信为欧洲防务航天集团(Thales、Leonardo、Airbus)带来主权安全通信的新载荷需求,QINSAT 发射时间未定,属长期信号",
+      "article_title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
+      "article_url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 30 Nov 2026 09:25:36 +0000",
+      "added_at": "2026-11-30T23:06:04.545390+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Microchip 分拆数据中心业务 PMCS 寻求独立估值,说明 AI 服务器连接与存储芯片这类非 GPU 半导体获得资本市场溢价,但母公司指引下调 1%",
+      "article_title": "Microchip Technology to spin out data center unit into standalone company dubbed PMCS",
+      "article_url": "https://www.datacenterdynamics.com/en/news/microchip-technology-to-spin-out-data-center-unit-into-standalone-company-dubbed-pmcs/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 30 Nov 2026 17:40:24 +0000",
+      "added_at": "2026-11-30T23:06:05.099629+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Microchip 将边缘 AI 保留为母公司五大支柱之一,但其复苏取决于工业与汽车库存周期,本次分拆不直接改变边缘业务基本面",
+      "article_title": "Microchip Technology to spin out data center unit into standalone company dubbed PMCS",
+      "article_url": "https://www.datacenterdynamics.com/en/news/microchip-technology-to-spin-out-data-center-unit-into-standalone-company-dubbed-pmcs/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 30 Nov 2026 17:40:24 +0000",
+      "added_at": "2026-11-30T23:06:05.366080+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Core Scientific 拿到 11.25 亿美元过桥贷款推进已签客户合同的 AI 数据中心,前矿企的现成电力补充算力供给,但融资市场'越来越挑剔'",
+      "article_title": "Core Scientific closes $1 billion+ credit agreement",
+      "article_url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 30 Nov 2026 16:38:29 +0000",
+      "added_at": "2026-11-30T23:06:05.913388+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "过桥资金主要用于设备采购与电力相关押金,开工前的电力接入与电力设备支出是 AI 数据中心的直接瓶颈",
+      "article_title": "Core Scientific closes $1 billion+ credit agreement",
+      "article_url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 30 Nov 2026 16:38:29 +0000",
+      "added_at": "2026-11-30T23:06:06.181855+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "RETN 白皮书称网络设备交期拉长到 12–18 个月、DWDM 光设备 2026 年涨价约 50%,EML 激光器与玻璃基板紧缺,光器件与光传输厂商拥有定价权",
+      "article_title": "AI data centers force network operators to wait up to 18 months for equipment",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 30 Nov 2026 14:29:58 +0000",
+      "added_at": "2026-11-30T23:06:06.700051+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "EIA 拟对 1MW 以上数据中心强制年度用能申报,BloombergNEF 预测 2030 年美国数据中心容量 118GW(上调 52%),负荷被低估,电网与计量管理需求上升",
+      "article_title": "EIA opens consultation on mandatory data center energy reporting in US market",
+      "article_url": "https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 30 Nov 2026 12:50:34 +0000",
+      "added_at": "2026-11-30T23:06:07.226722+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "用能数据公开后地方对新建数据中心的审批可能更严,对 AI 基础设施扩张构成潜在约束",
+      "article_title": "EIA opens consultation on mandatory data center energy reporting in US market",
+      "article_url": "https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 30 Nov 2026 12:50:34 +0000",
+      "added_at": "2026-11-30T23:06:07.505055+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "SK ecoplant 与 Hyosung 重工合作 800VDC 配电,AI 机柜功率密度推动供电架构向高压直流切换,利好功率器件、变压器与电力设备商(仅为 MoU)",
+      "article_title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 30 Nov 2026 12:19:30 +0000",
+      "added_at": "2026-11-30T23:06:08.061288+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "EPC 与电力设备商结盟提升吉瓦级 AI 数据中心的电力交付能力,间接缓解 AI 基础设施的电力瓶颈",
+      "article_title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 30 Nov 2026 12:19:30 +0000",
+      "added_at": "2026-11-30T23:06:08.337267+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Molecule.one 为 AI 设计的自动化实验室 30 分钟设计 384 个实验、两天完成,科研瓶颈转向实验室自动化,利好实验室机器人与高通量平台",
+      "article_title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "article_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "added_at": "2026-11-30T23:06:08.900392+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 用 Gemini 做科研 agent,AI for Science 闭环为算力带来与企业生产力无关的高价值负载,利好 AI 基础设施层",
+      "article_title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "article_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "added_at": "2026-11-30T23:06:09.178902+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 要求海外 neocloud 使用可追踪软件并暂停东南亚发货,技嘉东南亚出货占比最高 25%,短期利空服务器 OEM 东南亚渠道与 Nvidia 治理溢价,长期需求不变",
+      "article_title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "article_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 30 Nov 2026 16:15:45 +0000",
+      "added_at": "2026-11-30T23:06:09.730478+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic 推迟下一代模型预训练至少六周并呼吁立法为前沿与 RSI 限速,OpenAI 同日跟进,前沿迭代首次出现政策天花板讨论,对 AI 板块中性偏谨慎,安全评估与权重防护需求上升",
+      "article_title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "article_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 30 Nov 2026 15:59:45 +0000",
+      "added_at": "2026-11-30T23:06:10.282412+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "前 Nuvia 团队创立的 Nuvacore 以 22 亿美元估值融资,资本押注 agent 推理推动高能效 CPU 复兴,但公司尚处设计早期,属情绪信号",
+      "article_title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "article_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 30 Nov 2026 14:11:43 +0000",
+      "added_at": "2026-11-30T23:06:10.827216+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Nuvia 团队擅长把高性能核做进低功耗设备,高能效 CPU 设计若延伸到边缘设备将利好边缘推理,目前仍是远期推测",
+      "article_title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "article_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 30 Nov 2026 14:11:43 +0000",
+      "added_at": "2026-11-30T23:06:11.093925+00:00"
     }
   ]
 }
