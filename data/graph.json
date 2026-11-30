@@ -259,9 +259,9 @@
         "GPUs / AI accelerators",
         "AI GPUs / data center"
       ],
-      "mentions": 116,
+      "mentions": 118,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-11-29T15:55:33.781850+00:00",
+      "last_seen": "2026-11-30T02:03:16.927724+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -6228,7 +6228,8 @@
         "AI data centers",
         "neocloud",
         "AI data center developer",
-        "AI data center developer / cloud"
+        "AI data center developer / cloud",
+        "AI neocloud"
       ],
       "sector_tags": [
         "AI板块",
@@ -6236,9 +6237,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-09T06:06:09.263035+00:00",
-      "last_seen": "2026-11-24T17:10:57.349456+00:00"
+      "last_seen": "2026-11-30T02:03:15.016136+00:00"
     },
     "megaspeed": {
       "name": "Megaspeed",
@@ -6255,16 +6256,17 @@
         "cloud / AI data center (Singapore)",
         "Singapore cloud operator",
         "GPU cloud / chip reseller",
-        "Singapore IT / cloud"
+        "Singapore IT / cloud",
+        "Singapore cloud provider"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-11-26T20:35:46.329007+00:00"
+      "last_seen": "2026-11-30T02:03:16.388571+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -6349,9 +6351,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-09T06:06:12.402871+00:00",
-      "last_seen": "2026-11-24T13:11:32.578952+00:00"
+      "last_seen": "2026-11-30T02:03:15.841679+00:00"
     },
     "marvell": {
       "name": "Marvell Technology",
@@ -7153,9 +7155,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-11T06:19:45.925248+00:00",
-      "last_seen": "2026-11-26T20:35:56.612938+00:00"
+      "last_seen": "2026-11-30T02:03:16.927724+00:00"
     },
     "applied digital": {
       "name": "Applied Digital",
@@ -7728,9 +7730,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T06:17:13.844681+00:00",
-      "last_seen": "2026-11-20T01:11:34.801951+00:00"
+      "last_seen": "2026-11-30T02:03:15.841679+00:00"
     },
     "applied materials": {
       "name": "Applied Materials",
@@ -9384,16 +9386,17 @@
       "name": "2CRSi",
       "type": "company",
       "sectors": [
-        "server manufacturing"
+        "server manufacturing",
+        "GPU server OEM"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-15T11:09:42.651751+00:00",
-      "last_seen": "2026-11-15T11:09:42.651751+00:00"
+      "last_seen": "2026-11-30T02:03:16.927724+00:00"
     },
     "sunamp": {
       "name": "Sunamp",
@@ -18653,6 +18656,285 @@
       "mentions": 1,
       "first_seen": "2026-11-29T15:56:19.266669+00:00",
       "last_seen": "2026-11-29T15:56:19.266669+00:00"
+    },
+    "lian": {
+      "name": "Lian Group",
+      "type": "company",
+      "sectors": [
+        "AI data center developer"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.016136+00:00",
+      "last_seen": "2026-11-30T02:03:15.016136+00:00"
+    },
+    "polardc": {
+      "name": "PolarDC",
+      "type": "company",
+      "sectors": [
+        "Nordic data center platform"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.016136+00:00",
+      "last_seen": "2026-11-30T02:03:15.016136+00:00"
+    },
+    "anan": {
+      "name": "Anan",
+      "type": "company",
+      "sectors": [
+        "Israeli data center developer"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.016136+00:00",
+      "last_seen": "2026-11-30T02:03:15.016136+00:00"
+    },
+    "lume": {
+      "name": "Lume",
+      "type": "company",
+      "sectors": [
+        "European data center power sites"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.016136+00:00",
+      "last_seen": "2026-11-30T02:03:15.016136+00:00"
+    },
+    "hig capital": {
+      "name": "HIG Capital",
+      "type": "company",
+      "sectors": [
+        "private capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.016136+00:00",
+      "last_seen": "2026-11-30T02:03:15.016136+00:00"
+    },
+    "pallistar capital": {
+      "name": "Pallistar Capital",
+      "type": "company",
+      "sectors": [
+        "investment firm"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.016136+00:00",
+      "last_seen": "2026-11-30T02:03:15.016136+00:00"
+    },
+    "rocket dhiwise": {
+      "name": "Rocket (DhiWise)",
+      "type": "company",
+      "sectors": [
+        "vibe-coding platform (India)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.841679+00:00",
+      "last_seen": "2026-11-30T02:03:15.841679+00:00"
+    },
+    "together fund": {
+      "name": "Together Fund",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.841679+00:00",
+      "last_seen": "2026-11-30T02:03:15.841679+00:00"
+    },
+    "lovable": {
+      "name": "Lovable",
+      "type": "company",
+      "sectors": [
+        "vibe-coding platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.841679+00:00",
+      "last_seen": "2026-11-30T02:03:15.841679+00:00"
+    },
+    "replit": {
+      "name": "Replit",
+      "type": "company",
+      "sectors": [
+        "vibe-coding platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:15.841679+00:00",
+      "last_seen": "2026-11-30T02:03:15.841679+00:00"
+    },
+    "yangtze river delta project": {
+      "name": "Yangtze River Delta Project",
+      "type": "institution",
+      "sectors": [
+        "data center campus in China"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:16.388571+00:00",
+      "last_seen": "2026-11-30T02:03:16.388571+00:00"
+    },
+    "shanghai kezhan": {
+      "name": "Shanghai Kezhan",
+      "type": "company",
+      "sectors": [
+        "GPU server hosting (China)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:16.388571+00:00",
+      "last_seen": "2026-11-30T02:03:16.388571+00:00"
+    },
+    "shanghai shuoyao": {
+      "name": "Shanghai Shuoyao",
+      "type": "company",
+      "sectors": [
+        "GPU server hosting (China)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:16.388571+00:00",
+      "last_seen": "2026-11-30T02:03:16.388571+00:00"
+    },
+    "ricloud ai": {
+      "name": "RiCloud AI",
+      "type": "company",
+      "sectors": [
+        "GPU server leasing"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:16.927724+00:00",
+      "last_seen": "2026-11-30T02:03:16.927724+00:00"
+    },
+    "yuxing infotech investment": {
+      "name": "Yuxing InfoTech Investment Holdings",
+      "type": "company",
+      "sectors": [
+        "Shenzhen holding company"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:16.927724+00:00",
+      "last_seen": "2026-11-30T02:03:16.927724+00:00"
+    },
+    "topmost": {
+      "name": "Topmost Corp",
+      "type": "company",
+      "sectors": [
+        "server reseller"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:16.927724+00:00",
+      "last_seen": "2026-11-30T02:03:16.927724+00:00"
+    },
+    "aivres": {
+      "name": "Aivres",
+      "type": "company",
+      "sectors": [
+        "GPU server maker"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:16.927724+00:00",
+      "last_seen": "2026-11-30T02:03:16.927724+00:00"
+    },
+    "inspur": {
+      "name": "Inspur",
+      "type": "company",
+      "sectors": [
+        "Chinese server maker"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:16.927724+00:00",
+      "last_seen": "2026-11-30T02:03:16.927724+00:00"
+    },
+    "c4ads": {
+      "name": "C4ADS",
+      "type": "institution",
+      "sectors": [
+        "nonprofit research"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-11-30T02:03:16.927724+00:00",
+      "last_seen": "2026-11-30T02:03:16.927724+00:00"
     }
   },
   "edges": [
@@ -44221,6 +44503,306 @@
           "added_at": "2026-11-29T15:56:19.266669+00:00"
         }
       ]
+    },
+    {
+      "source": "lian",
+      "target": "polardc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Lian 的投资组合包括挪威数据中心平台 PolarDC",
+          "article_title": "AI data center developer Lian plans $500m IPO in London, UK",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sun, 29 Nov 2026 06:00:42 +0000",
+          "added_at": "2026-11-30T02:03:15.016136+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hig capital",
+      "target": "polardc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "HIG Capital 于 2024 年收购 PolarDC 多数股权",
+          "article_title": "AI data center developer Lian plans $500m IPO in London, UK",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sun, 29 Nov 2026 06:00:42 +0000",
+          "added_at": "2026-11-30T02:03:15.016136+00:00"
+        }
+      ]
+    },
+    {
+      "source": "pallistar capital",
+      "target": "polardc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Pallistar Capital 本月投资 PolarDC",
+          "article_title": "AI data center developer Lian plans $500m IPO in London, UK",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sun, 29 Nov 2026 06:00:42 +0000",
+          "added_at": "2026-11-30T02:03:15.016136+00:00"
+        }
+      ]
+    },
+    {
+      "source": "crusoe",
+      "target": "polardc",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Crusoe 签约租用 PolarDC Tørdal 园区 12MW 和 40MW 两座数据中心",
+          "article_title": "AI data center developer Lian plans $500m IPO in London, UK",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sun, 29 Nov 2026 06:00:42 +0000",
+          "added_at": "2026-11-30T02:03:15.016136+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lian",
+      "target": "anan",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Lian 创立以色列数据中心开发商 Anan，规划 Afula 100MW 和 Tzora 32MW 项目",
+          "article_title": "AI data center developer Lian plans $500m IPO in London, UK",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sun, 29 Nov 2026 06:00:42 +0000",
+          "added_at": "2026-11-30T02:03:15.016136+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lian",
+      "target": "lume",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Lian 旗下 Lume 自称在欧洲三处站点拥有 40MW 已签约电力",
+          "article_title": "AI data center developer Lian plans $500m IPO in London, UK",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sun, 29 Nov 2026 06:00:42 +0000",
+          "added_at": "2026-11-30T02:03:15.016136+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce ventures",
+      "target": "rocket dhiwise",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Salesforce Ventures 领投 Rocket 1500 万美元种子轮",
+          "article_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "article_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+          "added_at": "2026-11-30T02:03:15.841679+00:00"
+        }
+      ]
+    },
+    {
+      "source": "accel",
+      "target": "rocket dhiwise",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Accel 参与 Rocket 种子轮",
+          "article_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "article_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+          "added_at": "2026-11-30T02:03:15.841679+00:00"
+        }
+      ]
+    },
+    {
+      "source": "together fund",
+      "target": "rocket dhiwise",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Together Fund 参与 Rocket 种子轮",
+          "article_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "article_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+          "added_at": "2026-11-30T02:03:15.841679+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rocket dhiwise",
+      "target": "lovable",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Rocket 在 vibe coding 工具市场与 Lovable 竞争",
+          "article_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "article_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+          "added_at": "2026-11-30T02:03:15.841679+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rocket dhiwise",
+      "target": "replit",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Rocket 在 vibe coding 工具市场与 Replit 竞争",
+          "article_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "article_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+          "added_at": "2026-11-30T02:03:15.841679+00:00"
+        }
+      ]
+    },
+    {
+      "source": "megaspeed",
+      "target": "yangtze river delta project",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Bloomberg 发现长三角数据中心园区与 Megaspeed 有关联，Megaspeed 曾称其为自己最大的数据中心",
+          "article_title": "Report links Alice Huang to Chinese firms with smuggled Nvidia chips",
+          "article_url": "https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 28 Nov 2026 00:13:33 +0000",
+          "added_at": "2026-11-30T02:03:16.388571+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shanghai kezhan",
+      "target": "yangtze river delta project",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Kezhan 在该园区托管 32 台 H200 服务器和一个 GB200 机柜，并以此作贷款抵押",
+          "article_title": "Report links Alice Huang to Chinese firms with smuggled Nvidia chips",
+          "article_url": "https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 28 Nov 2026 00:13:33 +0000",
+          "added_at": "2026-11-30T02:03:16.388571+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shanghai shuoyao",
+      "target": "yangtze river delta project",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Shuoyao 据称在该园区部署了一个 GB300 机柜，并以此作贷款抵押",
+          "article_title": "Report links Alice Huang to Chinese firms with smuggled Nvidia chips",
+          "article_url": "https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 28 Nov 2026 00:13:33 +0000",
+          "added_at": "2026-11-30T02:03:16.388571+00:00"
+        }
+      ]
+    },
+    {
+      "source": "yuxing infotech investment",
+      "target": "ricloud ai",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "调查认定 RiCloud AI 是深圳 Yuxing 的子公司",
+          "article_title": "Report sheds light on China ties of some US-based Nvidia partners",
+          "article_url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 26 Nov 2026 21:13:23 +0000",
+          "added_at": "2026-11-30T02:03:16.927724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ricloud ai",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "RiCloud AI 是英伟达 preferred partner，可采购高端 GPU",
+          "article_title": "Report sheds light on China ties of some US-based Nvidia partners",
+          "article_url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 26 Nov 2026 21:13:23 +0000",
+          "added_at": "2026-11-30T02:03:16.927724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "topmost",
+      "target": "2crsi",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Topmost 网站称自己是 2CRSi 的授权经销商",
+          "article_title": "Report sheds light on China ties of some US-based Nvidia partners",
+          "article_url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 26 Nov 2026 21:13:23 +0000",
+          "added_at": "2026-11-30T02:03:16.927724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "2crsi",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "2CRSi 是生产英伟达 GPU 服务器的合作伙伴",
+          "article_title": "Report sheds light on China ties of some US-based Nvidia partners",
+          "article_url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 26 Nov 2026 21:13:23 +0000",
+          "added_at": "2026-11-30T02:03:16.927724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "inspur",
+      "target": "aivres",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Aivres 是浪潮子公司，自 2024 年起向东南亚出口 30 亿美元英伟达服务器",
+          "article_title": "Report sheds light on China ties of some US-based Nvidia partners",
+          "article_url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 26 Nov 2026 21:13:23 +0000",
+          "added_at": "2026-11-30T02:03:16.927724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "c4ads",
+      "target": "ricloud ai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "C4ADS 应 CBS News 要求调查 RiCloud AI 等英伟达合作伙伴的中国关联",
+          "article_title": "Report sheds light on China ties of some US-based Nvidia partners",
+          "article_url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 26 Nov 2026 21:13:23 +0000",
+          "added_at": "2026-11-30T02:03:16.927724+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -52755,6 +53337,51 @@
       "source_name": "TechCrunch - AI",
       "published": "Sat, 28 Nov 2026 14:00:00 +0000",
       "added_at": "2026-11-29T15:56:21.259267+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Lian 计划 2027 年在伦敦 IPO 募资约 5 亿美元，核心资产是已签约电力和 Crusoe 等租户；在挪威暂停新数据中心并网的背景下，已锁定的电网容量更稀缺，利好拥有电力接入的开发商和配电/散热设备商",
+      "article_title": "AI data center developer Lian plans $500m IPO in London, UK",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+      "source_name": "DataCenterDynamics",
+      "published": "Sun, 29 Nov 2026 06:00:42 +0000",
+      "added_at": "2026-11-30T02:03:15.295363+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AI 数据中心开发商走向公开市场融资，说明算力基础设施需求仍在扩张，但依赖 neocloud 租户，若其融资收紧租约风险上升，偏中性利好",
+      "article_title": "AI data center developer Lian plans $500m IPO in London, UK",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+      "source_name": "DataCenterDynamics",
+      "published": "Sun, 29 Nov 2026 06:00:42 +0000",
+      "added_at": "2026-11-30T02:03:15.563618+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "印度 vibe coding 公司 Rocket 在融资取消、收入数字遭尽调质疑后关停，说明资本对 AI 应用层 ARR 口径会更严格，应用层估值承压；模型和算力层仍是相对确定受益方，整体偏小幅利空应用层",
+      "article_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "article_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "added_at": "2026-11-30T02:03:16.114067+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Bloomberg 发现受出口管制的 H200、GB200、GB300 出现在与 Megaspeed 相关的中国数据中心并被用作贷款抵押，英伟达合规可信度和听证会政策风险上升，短期对龙头偏利空，对可审计的合规云厂商相对利好",
+      "article_title": "Report links Alice Huang to Chinese firms with smuggled Nvidia chips",
+      "article_url": "https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 28 Nov 2026 00:13:33 +0000",
+      "added_at": "2026-11-30T02:03:16.659285+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "C4ADS 调查揭示多家美国英伟达合作伙伴与中国或涉嫌违规出口方有关，叠加东南亚发货暂停和二手 B300 大量挂牌，英伟达面临合规成本与灰色需求流失，偏利空龙头；合规 neocloud 可能以更低价获得被抛售 GPU",
+      "article_title": "Report sheds light on China ties of some US-based Nvidia partners",
+      "article_url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 26 Nov 2026 21:13:23 +0000",
+      "added_at": "2026-11-30T02:03:17.200524+00:00"
     }
   ]
 }
