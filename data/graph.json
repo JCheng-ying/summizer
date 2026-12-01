@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 128,
+      "mentions": 130,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T16:12:38.116165+00:00",
+      "last_seen": "2026-12-01T17:11:40.472139+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -479,9 +479,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 39,
+      "mentions": 40,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T14:12:23.490531+00:00"
+      "last_seen": "2026-12-01T17:11:41.236359+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -768,9 +768,9 @@
       ],
       "hot": "cold",
       "ticker": "NBIS",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-01T17:11:40.472139+00:00"
     },
     "langchain": {
       "name": "LangChain",
@@ -805,7 +805,8 @@
         "launch / Starlink LEO network",
         "launch / satellites / orbital data centers",
         "launch / satellites / AI data centers",
-        "launch vehicles / Starship"
+        "launch vehicles / Starship",
+        "launch & satellites"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -813,9 +814,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 27,
+      "mentions": 28,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-01T16:12:36.827995+00:00"
+      "last_seen": "2026-12-01T17:11:39.432822+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -2885,15 +2886,17 @@
     "servicenow": {
       "name": "ServiceNow",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "enterprise workflow software"
+      ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "NOW",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-08-09T05:41:43.395872+00:00"
+      "last_seen": "2026-12-01T17:11:41.236359+00:00"
     },
     "nist": {
       "name": "NIST",
@@ -6260,7 +6263,8 @@
         "neocloud",
         "AI data center developer",
         "AI data center developer / cloud",
-        "AI neocloud"
+        "AI neocloud",
+        "neocloud / AI data centers"
       ],
       "sector_tags": [
         "AI板块",
@@ -6268,9 +6272,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-09T06:06:09.263035+00:00",
-      "last_seen": "2026-11-30T02:03:15.016136+00:00"
+      "last_seen": "2026-12-01T17:11:40.472139+00:00"
     },
     "megaspeed": {
       "name": "Megaspeed",
@@ -9291,16 +9295,17 @@
       "type": "company",
       "sectors": [
         "PC & devices",
-        "PCs / printers"
+        "PCs / printers",
+        "PCs / AI PCs"
       ],
       "sector_tags": [
         "edge AI板块"
       ],
       "hot": null,
       "ticker": "HPQ",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-14T18:10:00.752904+00:00",
-      "last_seen": "2026-11-25T00:10:13.607740+00:00"
+      "last_seen": "2026-12-01T17:11:41.236359+00:00"
     },
     "relay": {
       "name": "Relay",
@@ -15018,7 +15023,8 @@
       "name": "Mega Or",
       "type": "company",
       "sectors": [
-        "Israeli real estate & AI data center developer (Mega DC)"
+        "Israeli real estate & AI data center developer (Mega DC)",
+        "data center real estate (Israel)"
       ],
       "sector_tags": [
         "AI板块",
@@ -15026,9 +15032,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-20T14:10:00.542805+00:00",
-      "last_seen": "2026-11-20T14:10:00.542805+00:00"
+      "last_seen": "2026-12-01T17:11:40.472139+00:00"
     },
     "qscale": {
       "name": "QScale",
@@ -19896,6 +19902,126 @@
       "mentions": 1,
       "first_seen": "2026-12-01T14:12:24.336274+00:00",
       "last_seen": "2026-12-01T14:12:24.336274+00:00"
+    },
+    "nvidia space computing": {
+      "name": "Nvidia Space Computing",
+      "type": "product",
+      "sectors": [
+        "orbital compute platform (Kyber Galaxy, Vera Rubin NVL72)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "太空经济板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T17:11:39.432822+00:00",
+      "last_seen": "2026-12-01T17:11:39.432822+00:00"
+    },
+    "highrise ai": {
+      "name": "Highrise AI",
+      "type": "company",
+      "sectors": [
+        "AI cloud"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T17:11:40.472139+00:00",
+      "last_seen": "2026-12-01T17:11:40.472139+00:00"
+    },
+    "sds ai": {
+      "name": "SDS AI",
+      "type": "company",
+      "sectors": [
+        "AI cloud (Israel)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T17:11:40.472139+00:00",
+      "last_seen": "2026-12-01T17:11:40.472139+00:00"
+    },
+    "kardan": {
+      "name": "Kardan",
+      "type": "company",
+      "sectors": [
+        "infrastructure provider (Israel)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T17:11:40.472139+00:00",
+      "last_seen": "2026-12-01T17:11:40.472139+00:00"
+    },
+    "israeli electrical authority": {
+      "name": "Israeli Electrical Authority",
+      "type": "institution",
+      "sectors": [
+        "grid regulator"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T17:11:40.472139+00:00",
+      "last_seen": "2026-12-01T17:11:40.472139+00:00"
+    },
+    "aws greenlight": {
+      "name": "AWS Greenlight",
+      "type": "product",
+      "sectors": [
+        "AI agent governance / automated reasoning"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T17:11:41.236359+00:00",
+      "last_seen": "2026-12-01T17:11:41.236359+00:00"
+    },
+    "delta air lines": {
+      "name": "Delta Air Lines",
+      "type": "company",
+      "sectors": [
+        "airline"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "DAL",
+      "mentions": 1,
+      "first_seen": "2026-12-01T17:11:41.236359+00:00",
+      "last_seen": "2026-12-01T17:11:41.236359+00:00"
+    },
+    "duckdb": {
+      "name": "DuckDB",
+      "type": "technology",
+      "sectors": [
+        "analytical database"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T17:11:41.236359+00:00",
+      "last_seen": "2026-12-01T17:11:41.236359+00:00"
     }
   },
   "edges": [
@@ -40195,6 +40321,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 20 Nov 2026 13:07:03 +0000",
           "added_at": "2026-11-20T14:10:00.542805+00:00"
+        },
+        {
+          "description": "Nebius 扩大向 Mega Or 租赁的以色列数据中心容量 134MW",
+          "article_title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 16:48:00 +0000",
+          "added_at": "2026-12-01T17:11:40.472139+00:00"
         }
       ]
     },
@@ -47518,6 +47652,186 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 01 Dec 2026 15:10:22 +0000",
           "added_at": "2026-12-01T16:12:38.116165+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "spacex",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nvidia 与 SpaceX 联合设计面向轨道数据中心的 Kyber Galaxy 太空级计算系统，并将集成到 SpaceX 近地轨道卫星上",
+          "article_title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 16:45:06 +0000",
+          "added_at": "2026-12-01T17:11:39.432822+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "nvidia space computing",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Nvidia 发布的轨道数据中心全栈计算平台，基于 Vera Rubin NVL72，具备抗辐射与单粒子翻转恢复设计",
+          "article_title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 16:45:06 +0000",
+          "added_at": "2026-12-01T17:11:39.432822+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "crusoe",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "合作在以色列部署数万块 Nvidia Rubin GPU，属于 20 万块 GPU 以色列算力计划的一部分",
+          "article_title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 16:48:00 +0000",
+          "added_at": "2026-12-01T17:11:40.472139+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "nebius",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "合作在以色列部署数万块 Blackwell 和 Rubin GPU",
+          "article_title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 16:48:00 +0000",
+          "added_at": "2026-12-01T17:11:40.472139+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "highrise ai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "合作在以色列大规模引入 Blackwell 与 Vera Rubin 算力",
+          "article_title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 16:48:00 +0000",
+          "added_at": "2026-12-01T17:11:40.472139+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "sds ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SDS AI 计划 2027 年新增 30,240 块 Rubin GPU，2029 年前分期部署到 10 万块",
+          "article_title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 16:48:00 +0000",
+          "added_at": "2026-12-01T17:11:40.472139+00:00"
+        }
+      ]
+    },
+    {
+      "source": "highrise ai",
+      "target": "kardan",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Highrise AI 与以色列本地基础设施商 Kardan 合作引入 Nvidia 算力",
+          "article_title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 16:48:00 +0000",
+          "added_at": "2026-12-01T17:11:40.472139+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "aws greenlight",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AWS 在 re:Invent 2026 发布的预览服务，用自动推理数学验证 AI agent 是否遵守规则",
+          "article_title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+          "article_url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 16:22:37 +0000",
+          "added_at": "2026-12-01T17:11:41.236359+00:00"
+        }
+      ]
+    },
+    {
+      "source": "delta air lines",
+      "target": "aws greenlight",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Delta 已试用 Greenlight，计划用于保护面向客户的改签 agent",
+          "article_title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+          "article_url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 16:22:37 +0000",
+          "added_at": "2026-12-01T17:11:41.236359+00:00"
+        }
+      ]
+    },
+    {
+      "source": "servicenow",
+      "target": "aws greenlight",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ServiceNow 将把 Greenlight 与自家控制塔产品配合，识别 agent 护栏缺口",
+          "article_title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+          "article_url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 16:22:37 +0000",
+          "added_at": "2026-12-01T17:11:41.236359+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "duckdb",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "DuckDB 团队转到 AWS 后，AWS 将其引入分析服务以支撑 agent 驱动的查询",
+          "article_title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+          "article_url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 16:22:37 +0000",
+          "added_at": "2026-12-01T17:11:41.236359+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "hp",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Amazon Quick 将在 HP 支持的 AI PC 上提供，并支持本地与云端混合推理",
+          "article_title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+          "article_url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 16:22:37 +0000",
+          "added_at": "2026-12-01T17:11:41.236359+00:00"
         }
       ]
     }
@@ -56711,6 +57025,69 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 01 Dec 2026 16:01:24 +0000",
       "added_at": "2026-12-01T16:12:40.400162+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Nvidia 与 SpaceX 推出轨道算力参考架构 Kyber Galaxy，太空算力开始平台化；但瓶颈仍在 Starship 完全复用与散热，发射、航天电源和热控层最受益",
+      "article_title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 16:45:06 +0000",
+      "added_at": "2026-12-01T17:11:39.689597+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 从卖芯片升级为定义太空级计算参考架构，把平台地位延伸到轨道，算力层继续确定性受益",
+      "article_title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 16:45:06 +0000",
+      "added_at": "2026-12-01T17:11:39.949796+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "在轨推理用于灾害响应、气候监测等本就产生在太空的数据，属于极端环境下的边缘计算，'就地处理只回传结论'的逻辑与 edge AI 一致",
+      "article_title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 16:45:06 +0000",
+      "added_at": "2026-12-01T17:11:40.213348+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 联合 Crusoe、Nebius 等在以色列分期部署 20 万块 GPU，订单覆盖 GPU 与 Spectrum-X/InfiniBand/BlueField 全栈网络，算力层受益",
+      "article_title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 16:48:00 +0000",
+      "added_at": "2026-12-01T17:11:40.727845+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "以色列对新数据中心设 200MW 上限并要求每 MW 保证金，20 万块 GPU 的需求被电网接入卡住，现场发电、储能、配电设备层议价权上升",
+      "article_title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 16:48:00 +0000",
+      "added_at": "2026-12-01T17:11:40.979048+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 把 agent 视为云的新客户并推出 Greenlight 用数学证明约束 agent，瓶颈从模型能力转向信任；agent 并行调用放大推理需求，算力层与 agent 治理/数据层受益（厂商自述，未经独立验证）",
+      "article_title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+      "article_url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 16:22:37 +0000",
+      "added_at": "2026-12-01T17:11:41.491330+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Amazon Quick 与 HP 合作在 AI PC 上做本地+云端混合推理，部分 agent 任务明确设计为端侧执行，属小信号（厂商自述）",
+      "article_title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+      "article_url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 16:22:37 +0000",
+      "added_at": "2026-12-01T17:11:41.744098+00:00"
     }
   ]
 }
