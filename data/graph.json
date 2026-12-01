@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 125,
+      "mentions": 126,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T12:11:20.582907+00:00",
+      "last_seen": "2026-12-01T14:12:23.490531+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -467,7 +467,8 @@
         "cloud (Amazon Braket)",
         "e-commerce",
         "cloud / Amazon Leo satellites",
-        "cloud computing / e-commerce"
+        "cloud computing / e-commerce",
+        "cloud computing and AI infrastructure"
       ],
       "sector_tags": [
         "AI板块",
@@ -478,9 +479,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 38,
+      "mentions": 39,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T04:10:25.534964+00:00"
+      "last_seen": "2026-12-01T14:12:23.490531+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -524,9 +525,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 67,
+      "mentions": 68,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T04:10:25.534964+00:00"
+      "last_seen": "2026-12-01T14:12:23.490531+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1332,9 +1333,9 @@
       ],
       "hot": "cold",
       "ticker": "IQMX",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-26T15:43:05.242255+00:00"
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
     },
     "pasqal": {
       "name": "Pasqal",
@@ -1348,9 +1349,9 @@
       ],
       "hot": "cold",
       "ticker": "PSQL",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-24T14:10:55.001873+00:00"
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
     },
     "xanadu quantum": {
       "name": "Xanadu Quantum Technologies",
@@ -6466,16 +6467,17 @@
       "type": "company",
       "sectors": [
         "silicon spin quantum computing",
-        "silicon spin qubits"
+        "silicon spin qubits",
+        "silicon spin-qubit quantum computing"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-10T05:12:44.190729+00:00",
-      "last_seen": "2026-11-24T13:11:31.200127+00:00"
+      "last_seen": "2026-12-01T14:12:22.921665+00:00"
     },
     "qant": {
       "name": "Q.ANT",
@@ -6985,9 +6987,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-11T06:19:42.857993+00:00",
-      "last_seen": "2026-11-17T14:12:02.702650+00:00"
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
     },
     "photondelta": {
       "name": "PhotonDelta",
@@ -7074,7 +7076,8 @@
       "sectors": [
         "EU supercomputing programme",
         "EU HPC funding body",
-        "European HPC & quantum infrastructure"
+        "European HPC & quantum infrastructure",
+        "European HPC and quantum funding body"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -7082,9 +7085,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-11T06:19:44.111949+00:00",
-      "last_seen": "2026-11-25T12:11:39.102475+00:00"
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
     },
     "special competitive studies project": {
       "name": "Special Competitive Studies Project",
@@ -11176,16 +11179,17 @@
       "name": "Planckian",
       "type": "company",
       "sectors": [
-        "superconducting quantum processors with shared control lines"
+        "superconducting quantum processors with shared control lines",
+        "superconducting quantum computing"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T14:12:03.725041+00:00",
-      "last_seen": "2026-11-17T14:12:03.725041+00:00"
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
     },
     "european innovation council": {
       "name": "European Innovation Council",
@@ -11611,9 +11615,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T16:10:36.970756+00:00",
-      "last_seen": "2026-11-17T16:10:36.970756+00:00"
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
     },
     "cudaq": {
       "name": "CUDA-Q",
@@ -12283,16 +12287,17 @@
       "type": "company",
       "sectors": [
         "cat-qubit quantum",
-        "cat-qubit fault-tolerant quantum computing"
+        "cat-qubit fault-tolerant quantum computing",
+        "cat-qubit superconducting quantum computing"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T21:11:21.777206+00:00",
-      "last_seen": "2026-11-18T13:11:49.640058+00:00"
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
     },
     "motiv space systems": {
       "name": "Motiv Space Systems",
@@ -13829,9 +13834,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-19T12:12:40.065276+00:00",
-      "last_seen": "2026-12-01T09:10:53.591226+00:00"
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
     },
     "hermesepitek": {
       "name": "Hermes-Epitek",
@@ -18268,23 +18273,8 @@
       "name": "Sparrow Quantum",
       "type": "company",
       "sectors": [
-        "photonic quantum / single-photon sources"
-      ],
-      "sector_tags": [
-        "量子计算板块"
-      ],
-      "hot": null,
-      "ticker": null,
-      "mentions": 1,
-      "first_seen": "2026-11-26T15:43:05.242255+00:00",
-      "last_seen": "2026-11-26T15:43:05.242255+00:00"
-    },
-    "equal1": {
-      "name": "Equal1",
-      "type": "company",
-      "sectors": [
-        "silicon spin qubit quantum-on-chip",
-        "silicon spin qubits / CMOS quantum"
+        "photonic quantum / single-photon sources",
+        "deterministic photonic quantum computing"
       ],
       "sector_tags": [
         "量子计算板块"
@@ -18293,7 +18283,24 @@
       "ticker": null,
       "mentions": 2,
       "first_seen": "2026-11-26T15:43:05.242255+00:00",
-      "last_seen": "2026-11-29T15:55:45.991811+00:00"
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+    },
+    "equal1": {
+      "name": "Equal1",
+      "type": "company",
+      "sectors": [
+        "silicon spin qubit quantum-on-chip",
+        "silicon spin qubits / CMOS quantum",
+        "silicon quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 3,
+      "first_seen": "2026-11-26T15:43:05.242255+00:00",
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
     },
     "quantum emotion": {
       "name": "Quantum eMotion",
@@ -19707,6 +19714,184 @@
       "mentions": 1,
       "first_seen": "2026-12-01T12:11:20.582907+00:00",
       "last_seen": "2026-12-01T12:11:20.582907+00:00"
+    },
+    "eleqtron": {
+      "name": "EleQtron",
+      "type": "company",
+      "sectors": [
+        "microwave-controlled trapped-ion quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:22.361559+00:00",
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+    },
+    "groove quantum": {
+      "name": "Groove Quantum",
+      "type": "company",
+      "sectors": [
+        "germanium spin-qubit quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:22.361559+00:00",
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+    },
+    "nvision imaging": {
+      "name": "NVision Imaging Technologies",
+      "type": "company",
+      "sectors": [
+        "molecular spin-qubit quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:22.361559+00:00",
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+    },
+    "qilimanjaro quantum tech": {
+      "name": "Qilimanjaro Quantum Tech",
+      "type": "company",
+      "sectors": [
+        "multimodal quantum computing integration"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:22.361559+00:00",
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+    },
+    "quobly": {
+      "name": "Quobly",
+      "type": "company",
+      "sectors": [
+        "silicon spin-qubit quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:22.361559+00:00",
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+    },
+    "c12 quantum electronics": {
+      "name": "C12 Quantum Electronics",
+      "type": "company",
+      "sectors": [
+        "carbon-nanotube spin-qubit quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:22.361559+00:00",
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+    },
+    "neqxt": {
+      "name": "neQxt",
+      "type": "company",
+      "sectors": [
+        "modular trapped-ion quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:22.361559+00:00",
+      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+    },
+    "classiq": {
+      "name": "Classiq",
+      "type": "company",
+      "sectors": [
+        "quantum software and fault-tolerant compilation"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:22.921665+00:00",
+      "last_seen": "2026-12-01T14:12:22.921665+00:00"
+    },
+    "bluecore energy": {
+      "name": "Bluecore Energy",
+      "type": "company",
+      "sectors": [
+        "floating nuclear power plant"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:24.336274+00:00",
+      "last_seen": "2026-12-01T14:12:24.336274+00:00"
+    },
+    "idaho national laboratory": {
+      "name": "Idaho National Laboratory",
+      "type": "institution",
+      "sectors": [
+        "nuclear research and demonstration"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:24.336274+00:00",
+      "last_seen": "2026-12-01T14:12:24.336274+00:00"
+    },
+    "wmc": {
+      "name": "WMC Group",
+      "type": "company",
+      "sectors": [
+        "nuclear fuel intermediary"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:24.336274+00:00",
+      "last_seen": "2026-12-01T14:12:24.336274+00:00"
+    },
+    "silverton partners": {
+      "name": "Silverton Partners",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T14:12:24.336274+00:00",
+      "last_seen": "2026-12-01T14:12:24.336274+00:00"
     }
   },
   "edges": [
@@ -29202,6 +29387,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 11 Nov 2026 01:01:35 +0000",
           "added_at": "2026-11-11T06:19:50.194926+00:00"
+        },
+        {
+          "description": "AWS 通过 AI Factories 和 Bedrock 首次让企业在自有数据中心本地运行 Claude,并推出 Claude Managed Agents for Amazon Bedrock;Nitro v7 隔离数据使双方都无法访问客户数据",
+          "article_title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "article_url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 14:00:00 +0000",
+          "added_at": "2026-12-01T14:12:23.490531+00:00"
         }
       ]
     },
@@ -46947,6 +47140,321 @@
           "added_at": "2026-12-01T12:11:20.582907+00:00"
         }
       ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "alice bob",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;CAT-DRIVE 项目:猫比特容错量子计算机路线图",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "eleqtron",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;MAGICMAPPING 项目:微波控制离子阱,目标 2030 年超 1000 比特",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "equal1",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;BLUE 项目:基于 Bell-1 六比特处理器的硅基扩展路线图",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "groove quantum",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;MusiQ 项目:基于 18 比特锗基原型的扩展路线图",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "iqm quantum computers",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;QC-Stride 项目:技术与融资路线图",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "nvision imaging",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;QOSMOS 项目:分子自旋比特平台基准与路线图",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "planckian",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;SQALE 项目:可扩展超导架构原型处理器",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "qilimanjaro quantum tech",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;EuroQ-Stack 项目:多模态量子计算接入超大规模数据中心",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "quandela",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;EUROSPOQC 项目:自旋-光混合容错量子计算机路线图",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "qudora",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;NEQTAR 项目:近场量子控制,1000 比特系统架构",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "quix quantum",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;QuiX 项目:数据中心兼容的光量子容错计算机",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "quobly",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;QRUX 项目:利用欧洲半导体产线的硅基平台",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "sparrow quantum",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;EU-SCALE 项目:确定性纠缠光源全栈路线图",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "c12 quantum electronics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;CARBON-Q 项目:碳纳米管自旋比特全栈演示",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "neqxt",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;STAQ 项目:模块化离子阱,目标数万比特",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "pasqal",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "入选 Quantum Grand Challenge 第一阶段,四个月内最多获 30 万欧元资助;CONSTELLATION 项目:中性原子面向工业应用的路线图",
+          "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+          "added_at": "2026-12-01T14:12:22.361559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "classiq",
+      "target": "diraq",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Classiq 的容错编译软件(Fault Tolerance Engine)与 Diraq 硅基自旋比特架构对齐,初期聚焦表面码纠错和格点手术的映射、路由、调度与资源分析(公司新闻稿)",
+          "article_title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 13:03:41 +0000",
+          "added_at": "2026-12-01T14:12:22.921665+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "amazoncom",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "AWS AI Factories 本地部署方案可配置 Nvidia GPU(与自研 Trainium 并列)",
+          "article_title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "article_url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 14:00:00 +0000",
+          "added_at": "2026-12-01T14:12:23.490531+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bluecore energy",
+      "target": "idaho national laboratory",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Bluecore 与 INL 国家反应堆创新中心推进 Nautilus 浮动核电站(45MWt 压水堆驳船)的测试路径,获取验证反应堆物理的实测数据;低浓铀燃料计划存放于 INL",
+          "article_title": "Bluecore Energy lines up Idaho lab testing for its proposed floating nuclear power plant",
+          "article_url": "https://siliconangle.com/2026/12/01/bluecore-energy-lines-up-idaho-lab-testing-for-its-proposed-floating-nuclear-power-plant/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 14:00:34 +0000",
+          "added_at": "2026-12-01T14:12:24.336274+00:00"
+        }
+      ]
+    },
+    {
+      "source": "wmc",
+      "target": "bluecore energy",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Bluecore 10 月通过核燃料中间商 WMC Group 购买低浓铀",
+          "article_title": "Bluecore Energy lines up Idaho lab testing for its proposed floating nuclear power plant",
+          "article_url": "https://siliconangle.com/2026/12/01/bluecore-energy-lines-up-idaho-lab-testing-for-its-proposed-floating-nuclear-power-plant/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 14:00:34 +0000",
+          "added_at": "2026-12-01T14:12:24.336274+00:00"
+        }
+      ]
+    },
+    {
+      "source": "silverton partners",
+      "target": "bluecore energy",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Silverton Partners 9 月领投 Bluecore 5000 万美元种子轮,公司累计融资 6000 万美元",
+          "article_title": "Bluecore Energy lines up Idaho lab testing for its proposed floating nuclear power plant",
+          "article_url": "https://siliconangle.com/2026/12/01/bluecore-energy-lines-up-idaho-lab-testing-for-its-proposed-floating-nuclear-power-plant/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 14:00:34 +0000",
+          "added_at": "2026-12-01T14:12:24.336274+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -55976,6 +56484,69 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 01 Dec 2026 12:34:43 +0000",
       "added_at": "2026-12-01T13:10:10.768692+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "EuroHPC 为 16 家覆盖超导/离子阱/光量子/中性原子/硅基路线的欧洲量子初创各给最多 30 万欧元做路线图,优胜者可向 EIB 申请第二阶段融资;政策与资金方向持续明确,但金额象征性,小利好,受益偏向 HPC-量子集成层和上游设备商",
+      "article_title": "16 European Startups Selected for Quantum Grand Challenge to Advance European Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/01/16-european-startups-selected-quantum-grand-challenge/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 13:10:13 +0000",
+      "added_at": "2026-12-01T14:12:22.639687+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Classiq 与 Diraq 做容错编译与硅基硬件的软硬协同设计,瓶颈在逻辑比特资源开销,路线中立的容错编译/资源估算软件层受益;目前仅为架构模型仿真,方向性小利好(公司新闻稿,未经独立验证)",
+      "article_title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 13:03:41 +0000",
+      "added_at": "2026-12-01T14:12:23.213748+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 通过 AI Factories + Nitro v7 硬件隔离首次把闭源 Claude 部署进客户机房,解决受监管行业的数据主权瓶颈,利好 Amazon(Trainium 出货与云服务外延)、加速芯片和 Anthropic,对开源权重模型构成竞争压力",
+      "article_title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "article_url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "added_at": "2026-12-01T14:12:23.777951+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "AI Factories 由客户自备电力和机房空间,本地 AI 部署把电力与散热需求转回企业数据中心,对电力设备、液冷和托管机房是间接需求支撑;机制间接,影响较小",
+      "article_title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "article_url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "added_at": "2026-12-01T14:12:24.074068+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Bluecore 浮动核电站(45MWt 轻水堆驳船)获 INL 测试通道、进入 NRC 预申请并累计融资 6000 万美元;先进核能瓶颈在许可与首堆数据,燃料供应链更确定受益,规模偏小、处于非常早期,情绪层面小利好(主要基于公司公告)",
+      "article_title": "Bluecore Energy lines up Idaho lab testing for its proposed floating nuclear power plant",
+      "article_url": "https://siliconangle.com/2026/12/01/bluecore-energy-lines-up-idaho-lab-testing-for-its-proposed-floating-nuclear-power-plant/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 14:00:34 +0000",
+      "added_at": "2026-12-01T14:12:24.593026+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "维尔茨堡团队用 LAO/STO 氧化物界面做出可兼作晶体管/忆阻器/忆容器的类脑器件,面向可穿戴本地分析,契合边缘端功耗瓶颈;纯基础研究、无可制造性数据,只是非常远期的方向性信号",
+      "article_title": "A tiny electronic device that learns like the brain could transform AI",
+      "article_url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "source_name": "ScienceDaily - Robotics",
+      "published": "Tue, 01 Dec 2026 07:25:47 EST",
+      "added_at": "2026-12-01T14:12:25.074869+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "MIT 与 Northeastern 的 SOGRAND 解码器在 qLDPC(量子 Tanner 码)仿真中把逻辑错误率降低 100 倍以上且收敛更快,指向实时解码瓶颈的算法解法;仅小规模仿真、假设测量无误,长期技术性利好,短期影响很小",
+      "article_title": "Method Cuts Quantum Error Rate More Than 100-Fold in Simulations",
+      "article_url": "https://thequantuminsider.com/2026/12/01/method-cuts-quantum-error-rate-more-than-100-fold-in-simulations/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 13:03:30 +0000",
+      "added_at": "2026-12-01T14:12:25.568548+00:00"
     }
   ]
 }
