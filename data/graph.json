@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 134,
+      "mentions": 135,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T20:10:11.413540+00:00",
+      "last_seen": "2026-12-01T21:11:01.224495+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -525,9 +525,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 71,
+      "mentions": 72,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T19:11:29.973787+00:00"
+      "last_seen": "2026-12-01T21:11:01.224495+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -806,7 +806,8 @@
         "launch / satellites / orbital data centers",
         "launch / satellites / AI data centers",
         "launch vehicles / Starship",
-        "launch & satellites"
+        "launch & satellites",
+        "launch / satellites / AI compute"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -814,9 +815,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 28,
+      "mentions": 29,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-01T17:11:39.432822+00:00"
+      "last_seen": "2026-12-01T21:11:00.713062+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -2350,9 +2351,9 @@
       ],
       "hot": "hot",
       "ticker": "BE",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-01T11:11:23.281228+00:00"
+      "last_seen": "2026-12-01T21:11:00.713062+00:00"
     },
     "oklo": {
       "name": "Oklo Inc",
@@ -4665,9 +4666,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-11-02T01:41:24.097297+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-01T21:11:01.224495+00:00"
     },
     "krafton": {
       "name": "Krafton",
@@ -16323,16 +16324,17 @@
       "name": "CrowdStrike",
       "type": "company",
       "sectors": [
-        "endpoint security / AI security platform"
+        "endpoint security / AI security platform",
+        "cybersecurity"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRWD",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T22:12:37.614249+00:00",
-      "last_seen": "2026-11-23T22:12:38.615695+00:00"
+      "last_seen": "2026-12-01T21:11:01.224495+00:00"
     },
     "zscaler": {
       "name": "Zscaler",
@@ -20286,6 +20288,49 @@
       "mentions": 1,
       "first_seen": "2026-12-01T20:10:11.413540+00:00",
       "last_seen": "2026-12-01T20:10:11.413540+00:00"
+    },
+    "foxconn": {
+      "name": "Foxconn",
+      "type": "company",
+      "sectors": [
+        "electronics manufacturing / AI server assembly"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": "hot",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T21:11:01.224495+00:00",
+      "last_seen": "2026-12-01T21:11:01.224495+00:00"
+    },
+    "artificial analysis": {
+      "name": "Artificial Analysis",
+      "type": "institution",
+      "sectors": [
+        "AI model benchmarking"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T21:11:01.224495+00:00",
+      "last_seen": "2026-12-01T21:11:01.224495+00:00"
+    },
+    "ibew local 26": {
+      "name": "IBEW Local 26",
+      "type": "institution",
+      "sectors": [
+        "electrical workers union"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T21:11:01.224495+00:00",
+      "last_seen": "2026-12-01T21:11:01.224495+00:00"
     }
   },
   "edges": [
@@ -39063,6 +39108,14 @@
           "source_name": "The Quantum Insider",
           "published": "Tue, 01 Dec 2026 11:13:08 +0000",
           "added_at": "2026-12-01T12:11:19.550045+00:00"
+        },
+        {
+          "description": "Nvidia 称 Nscale 早期测试 DSX 电网灵活调度,在电网压力信号下 GPU 用电降低 25%",
+          "article_title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+          "article_url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 21:03:10 +0000",
+          "added_at": "2026-12-01T21:11:01.224495+00:00"
         }
       ]
     },
@@ -47295,6 +47348,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 01 Dec 2026 10:55:51 +0000",
           "added_at": "2026-12-01T11:11:23.281228+00:00"
+        },
+        {
+          "description": "SpaceX 计划用 4.3GW、超过 13,000 台 Bloom 燃料电池为 Boca Chica 的 Starmind 数据中心供电;燃料电池年排放一氧化碳 245 吨,刚好低于 250 吨主要排放源门槛,但与同址 8 台燃气轮机合并计算会超标,空气许可取决于德州监管方的裁定",
+          "article_title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+          "article_url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 20:16:23 +0000",
+          "added_at": "2026-12-01T21:11:00.713062+00:00"
         }
       ]
     },
@@ -48631,6 +48692,81 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 01 Dec 2026 19:54:48 +0000",
           "added_at": "2026-12-01T20:10:11.413540+00:00"
+        }
+      ]
+    },
+    {
+      "source": "foxconn",
+      "target": "nvidia",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Foxconn 将在休斯敦生产 Nvidia 的模块化 DSX POD 数据中心集装箱,预集成 Vera Rubin,预计 2027 年初推出,Nvidia 称现场建设从约六个月缩短到 14 天",
+          "article_title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+          "article_url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 21:03:10 +0000",
+          "added_at": "2026-12-01T21:11:01.224495+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Anthropic 将自托管的 Claude agent 与 Nvidia 开放的 OpenShell agent 运行时搭配,面向受监管行业",
+          "article_title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+          "article_url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 21:03:10 +0000",
+          "added_at": "2026-12-01T21:11:01.224495+00:00"
+        }
+      ]
+    },
+    {
+      "source": "crowdstrike",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "CrowdStrike 把 agent 紧急停止开关接入 Nvidia OpenShell;Nvidia 自测其模型在 Nvidia 系统上最高快 20 倍(未经独立验证)",
+          "article_title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+          "article_url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 21:03:10 +0000",
+          "added_at": "2026-12-01T21:11:01.224495+00:00"
+        }
+      ]
+    },
+    {
+      "source": "artificial analysis",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nvidia 新的 Model Risk Bench(五个风险领域 65 项以上评测)数据进入 Artificial Analysis 独立运营的排行榜",
+          "article_title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+          "article_url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 21:03:10 +0000",
+          "added_at": "2026-12-01T21:11:01.224495+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibew local 26",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nvidia 与 IBEW Local 26 试点数据中心施工认证(电力、冷却、机柜安装、布线),第一年目标约 6,000 名电工和 2,400 名学徒",
+          "article_title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+          "article_url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 21:03:10 +0000",
+          "added_at": "2026-12-01T21:11:01.224495+00:00"
         }
       ]
     }
@@ -58040,6 +58176,42 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 01 Dec 2026 19:54:48 +0000",
       "added_at": "2026-12-01T20:10:11.683097+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "SpaceX Starmind 用 4.3GW Bloom 燃料电池供电,燃气轮机积压排到 2030 年代初、Bloom 计划明年底产能翻倍到 4-5GW/年,燃料电池的低排放在空气许可上被量化为优势;但与同址轮机是否合并计算主要排放源尚待德州监管方裁定,许可成为表后发电的新瓶颈",
+      "article_title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "article_url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 20:16:23 +0000",
+      "added_at": "2026-12-01T21:11:00.968011+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "GTC DC 上 Nvidia 针对时间、劳动力、电力、信任四个非芯片瓶颈分别推出 DSX POD 预制模块、施工认证、电网调度和 OpenShell 安全运行时,每移除一个约束都扩大 Nvidia 的价值主张;agent 每个动作一次安全判断把安全变成新的推理算力需求(多项数据为 Nvidia 自述)",
+      "article_title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+      "article_url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 21:03:10 +0000",
+      "added_at": "2026-12-01T21:11:01.488452+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Nvidia DSX 让数据中心在电网压力时降载,Nscale 早期测试 GPU 用电降 25%(Nvidia 口径),可调节负载更容易获批接入,利好需求响应、储能与电网调度;但主要适用于可延迟的训练负载",
+      "article_title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+      "article_url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 21:03:10 +0000",
+      "added_at": "2026-12-01T21:11:01.739135+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Nvidia 计划 2027 年把体积压缩到三分之一的 Vera Rubin 机柜 Kyber Galaxy 送入轨道,是方向性信号;分析师认为近期价值在在轨处理卫星数据,发射与散热仍是约束",
+      "article_title": "At GTC DC, Nvidia takes aim at AI’s bottlenecks beyond the chip",
+      "article_url": "https://siliconangle.com/2026/12/01/at-gtc-dc-nvidia-takes-aim-at-ais-bottlenecks-beyond-the-chip/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 21:03:10 +0000",
+      "added_at": "2026-12-01T21:11:01.990752+00:00"
     }
   ]
 }
