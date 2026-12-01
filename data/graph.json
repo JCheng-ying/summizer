@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 127,
+      "mentions": 128,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T15:10:02.066495+00:00",
+      "last_seen": "2026-12-01T16:12:38.116165+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -525,9 +525,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 68,
+      "mentions": 69,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T14:12:23.490531+00:00"
+      "last_seen": "2026-12-01T16:12:37.336398+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -804,7 +804,8 @@
         "launch / satellite / AI compute",
         "launch / Starlink LEO network",
         "launch / satellites / orbital data centers",
-        "launch / satellites / AI data centers"
+        "launch / satellites / AI data centers",
+        "launch vehicles / Starship"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -812,9 +813,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 26,
+      "mentions": 27,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-01T11:11:23.281228+00:00"
+      "last_seen": "2026-12-01T16:12:36.827995+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -2833,9 +2834,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-01T11:11:21.462610+00:00"
+      "last_seen": "2026-12-01T16:12:36.827995+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -6287,16 +6288,17 @@
         "Singapore cloud operator",
         "GPU cloud / chip reseller",
         "Singapore IT / cloud",
-        "Singapore cloud provider"
+        "Singapore cloud provider",
+        "Southeast Asia GPU cloud / reseller"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-11-30T02:03:16.388571+00:00"
+      "last_seen": "2026-12-01T16:12:38.116165+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -10819,9 +10821,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-17T13:11:15.970027+00:00",
-      "last_seen": "2026-11-25T13:12:04.820549+00:00"
+      "last_seen": "2026-12-01T16:12:38.116165+00:00"
     },
     "pure dc": {
       "name": "Pure DC",
@@ -18991,7 +18993,8 @@
       "type": "institution",
       "sectors": [
         "cryptographic incident disclosure advisory",
-        "cryptography review body"
+        "cryptography review body",
+        "cryptography incident review"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -18999,9 +19002,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-30T02:05:32.065724+00:00",
-      "last_seen": "2026-12-01T02:13:35.844474+00:00"
+      "last_seen": "2026-12-01T16:12:37.336398+00:00"
     },
     "johns hopkins university": {
       "name": "Johns Hopkins University",
@@ -25283,6 +25286,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Sun, 01 Nov 2026 03:36:55 +0000",
           "added_at": "2026-11-02T01:41:34.966764+00:00"
+        },
+        {
+          "description": "Starship V3 的生产与测试节拍被视为 SpaceX 满足 NASA Artemis 计划要求的关键线索;单艘船堆叠已压到三到四周,助推器建造从 85 天降到 36 天",
+          "article_title": "Starship V3 build and test timelines point toward rapid cadence",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 01 Dec 2026 15:44:49 +0000",
+          "added_at": "2026-12-01T16:12:36.827995+00:00"
         }
       ]
     },
@@ -28531,6 +28542,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 24 Nov 2026 21:12:30 +0000",
           "added_at": "2026-11-24T22:11:16.482729+00:00"
+        },
+        {
+          "description": "Megaspeed 被指通过东南亚把受限 Nvidia AI 芯片转运到中国;Huang 在国会书面证词中称就其所知 Megaspeed 没有转运",
+          "article_title": "Huang defends China chip strategy, denies national security violations",
+          "article_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 15:10:22 +0000",
+          "added_at": "2026-12-01T16:12:38.116165+00:00"
         }
       ]
     },
@@ -47471,6 +47490,36 @@
           "added_at": "2026-12-01T15:10:02.066495+00:00"
         }
       ]
+    },
+    {
+      "source": "cryptography incident review cirg",
+      "target": "anthropic",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "CIRG 对 Anthropic 借助 Claude 发现的结构化格量子算法发布评估,认为即使 2^1000 次量子操作也远不足以攻破最小参数的 ML-KEM/ML-DSA",
+          "article_title": "Could Anthropic’s Lattice Research Be the Start of QKD’s ChatGPT Moment?",
+          "article_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 14:28:19 +0000",
+          "added_at": "2026-12-01T16:12:37.336398+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "huawei",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Huang 在国会证词中称限制美国供应商会给 Huawei 一个受保护的本土市场,使其积累规模并发展与美国竞争的技术和标准",
+          "article_title": "Huang defends China chip strategy, denies national security violations",
+          "article_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 15:10:22 +0000",
+          "added_at": "2026-12-01T16:12:38.116165+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -56581,6 +56630,87 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 01 Dec 2026 14:43:00 +0000",
       "added_at": "2026-12-01T15:10:02.581014+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Starship V3 单船堆叠稳定在三到四周、助推器建造降到 36 天,制造已不再是瓶颈,瓶颈转向 Raptor 可靠性和发动机测试周期;高频发射路径更可信,利好 Starlink 部署、Artemis 与太空数据中心等下游,但 SpaceX 未上市,传导以情绪为主",
+      "article_title": "Starship V3 build and test timelines point toward rapid cadence",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Tue, 01 Dec 2026 15:44:49 +0000",
+      "added_at": "2026-12-01T16:12:37.081855+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "客座评论借 Anthropic 格密码研究为 QKD 发声,论证 QKD+PQC 混合可防'先收集后解密';但 NSA 与 NCSC 仍不推荐 QKD,监管认可是瓶颈,对量子通信情绪温和利好,确定性受益仍在 PQC 迁移层(作者立场偏向 QKD)",
+      "article_title": "Could Anthropic’s Lattice Research Be the Start of QKD’s ChatGPT Moment?",
+      "article_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 14:28:19 +0000",
+      "added_at": "2026-12-01T16:12:37.593940+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "前沿模型参与密码分析被安全行业当作真实变量讨论,强化 AI 在专业数学研究上的能力叙事,影响偏情绪层面",
+      "article_title": "Could Anthropic’s Lattice Research Be the Start of QKD’s ChatGPT Moment?",
+      "article_url": "https://thequantuminsider.com/2026/12/01/could-anthropics-lattice-research-be-the-start-of-qkds-chatgpt-moment/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 14:28:19 +0000",
+      "added_at": "2026-12-01T16:12:37.859108+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Huang 国会证词接受'国家安全设定边界',但辩护依赖'就他所知',后续调查与周四参议院公开作证仍可能冲击 Nvidia 治理溢价;中国收入预期近零、东南亚渠道收缩,短期偏利空、长期需求不变偏中性,Huawei 等本土芯片厂与 GPU 合规追踪技术是潜在受益方",
+      "article_title": "Huang defends China chip strategy, denies national security violations",
+      "article_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 15:10:22 +0000",
+      "added_at": "2026-12-01T16:12:38.380084+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Pasqal 新闻稿(利益相关、NeurIPS 2026 接收):在 QPU 上对 MUTAG 全部 188 个分子跑出量子结构特征,混合方法 12 种配置中 10 种持平或超越最佳经典方法,不声称量子优势;为含噪声硬件找到 AI 特征工程这一付费场景,利好中性原子路线,但数据集小、待独立复现",
+      "article_title": "Pasqal Uses Neutral-Atom Quantum Processor to Improve Molecular AI Models",
+      "article_url": "https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 14:37:22 +0000",
+      "added_at": "2026-12-01T16:12:38.885580+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "量子测量作为 GNN 的补充结构特征,为药物与材料 AI 多提供一个潜在输入,对 AI 板块影响很小",
+      "article_title": "Pasqal Uses Neutral-Atom Quantum Processor to Improve Molecular AI Models",
+      "article_url": "https://thequantuminsider.com/2026/12/01/pasqal-quantum-enhanced-features-machine-learning-molecules/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 14:37:22 +0000",
+      "added_at": "2026-12-01T16:12:39.145641+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Schneider Electric 赞助文章(利益相关,数据未经独立验证):把 AI 负载波动拆为高频、检查点深度循环、爬坡速率三维,爬坡速率与故障穿越需要能量型储能并决定并网许可;利好 BESS、UPS、800VDC 电力电子与仿真验证层",
+      "article_title": "Sponsored: Beyond AI load smoothing: Why the industry is missing the real grid threat",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/beyond-ai-load-smoothing-why-the-industry-is-missing-the-real-grid-threat/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-01T16:12:39.639979+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "满足爬坡速率和故障穿越要求会提高每兆瓦算力配套的储能与电力电子成本,挤占部分算力资本开支,间接偏负面",
+      "article_title": "Sponsored: Beyond AI load smoothing: Why the industry is missing the real grid threat",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/beyond-ai-load-smoothing-why-the-industry-is-missing-the-real-grid-threat/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-01T16:12:39.908440+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 财报显示 AI 搜索赚得比传统搜索少、只能靠增加广告加载,出版商流量一年降 40.2%;说明 AI 应用层瓶颈在单位经济性,应用层偏利空,但 AI 回答推理调用增长对算力层仍是支撑",
+      "article_title": "Google expands its tools for publishers as search traffic dries up",
+      "article_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 16:01:24 +0000",
+      "added_at": "2026-12-01T16:12:40.400162+00:00"
     }
   ]
 }
