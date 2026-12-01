@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 133,
+      "mentions": 134,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T19:11:29.973787+00:00",
+      "last_seen": "2026-12-01T20:10:11.413540+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -479,9 +479,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 44,
+      "mentions": 45,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T19:11:30.486545+00:00"
+      "last_seen": "2026-12-01T20:10:11.413540+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -505,9 +505,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 20,
+      "mentions": 21,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-29T15:56:19.266669+00:00"
+      "last_seen": "2026-12-01T20:10:11.413540+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -1859,9 +1859,9 @@
       ],
       "hot": "hot",
       "ticker": "ARM",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-11-30T23:06:10.549510+00:00"
+      "last_seen": "2026-12-01T20:10:11.413540+00:00"
     },
     "advanced micro devices": {
       "name": "Advanced Micro Devices, Inc.",
@@ -6408,9 +6408,9 @@
       ],
       "hot": "hot",
       "ticker": "MRVL",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-09T06:06:12.877653+00:00",
-      "last_seen": "2026-11-18T15:11:10.700482+00:00"
+      "last_seen": "2026-12-01T20:10:11.413540+00:00"
     },
     "lumentum": {
       "name": "Lumentum",
@@ -20147,9 +20147,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T18:12:54.083625+00:00",
-      "last_seen": "2026-12-01T18:12:54.083625+00:00"
+      "last_seen": "2026-12-01T20:10:11.413540+00:00"
     },
     "quantized": {
       "name": "Quantized Technologies",
@@ -20273,6 +20273,19 @@
       "mentions": 1,
       "first_seen": "2026-12-01T19:11:30.486545+00:00",
       "last_seen": "2026-12-01T19:11:30.486545+00:00"
+    },
+    "nxp semiconductors": {
+      "name": "NXP Semiconductors",
+      "type": "company",
+      "sectors": [
+        "semiconductors"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "NXPI",
+      "mentions": 1,
+      "first_seen": "2026-12-01T20:10:11.413540+00:00",
+      "last_seen": "2026-12-01T20:10:11.413540+00:00"
     }
   },
   "edges": [
@@ -48340,6 +48353,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 01 Dec 2026 17:45:47 +0000",
           "added_at": "2026-12-01T18:12:54.083625+00:00"
+        },
+        {
+          "description": "AWS 推出六款 Graviton5 新实例，C9gn 首搭 Nitro v7(1.6Tbps，四倍于上代)；Graviton 客户超 18 万家，前 1000 大 EC2 客户超 98% 在用",
+          "article_title": "AWS launches seventh generation Nitro card",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 19:54:48 +0000",
+          "added_at": "2026-12-01T20:10:11.413540+00:00"
         }
       ]
     },
@@ -48535,6 +48556,81 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 01 Dec 2026 18:15:33 +0000",
           "added_at": "2026-12-01T19:11:30.486545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "amazoncom",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Garman 称 Meta 用数百亿个 Graviton 核支撑 agent Muse 的 agentic 工作流",
+          "article_title": "AWS launches seventh generation Nitro card",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 19:54:48 +0000",
+          "added_at": "2026-12-01T20:10:11.413540+00:00"
+        }
+      ]
+    },
+    {
+      "source": "marvell",
+      "target": "amazoncom",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Marvell 在 AWS 上做 EDA 芯片设计，AWS 推出面向 EDA 的 X9gdz 实例",
+          "article_title": "AWS launches seventh generation Nitro card",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 19:54:48 +0000",
+          "added_at": "2026-12-01T20:10:11.413540+00:00"
+        }
+      ]
+    },
+    {
+      "source": "arm plc",
+      "target": "amazoncom",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Arm 在 AWS 上做 EDA 芯片设计(X9gdz 目标客户之一)",
+          "article_title": "AWS launches seventh generation Nitro card",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 19:54:48 +0000",
+          "added_at": "2026-12-01T20:10:11.413540+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "amazoncom",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Nvidia 在 AWS 上做 EDA 芯片设计(X9gdz 目标客户之一)",
+          "article_title": "AWS launches seventh generation Nitro card",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 19:54:48 +0000",
+          "added_at": "2026-12-01T20:10:11.413540+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nxp semiconductors",
+      "target": "amazoncom",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "NXP 在 AWS 上做 EDA 芯片设计(X9gdz 目标客户之一)",
+          "article_title": "AWS launches seventh generation Nitro card",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 19:54:48 +0000",
+          "added_at": "2026-12-01T20:10:11.413540+00:00"
         }
       ]
     }
@@ -57935,6 +58031,15 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 01 Dec 2026 18:15:33 +0000",
       "added_at": "2026-12-01T19:11:30.741087+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 称 Graviton 部署量超过其他所有 CPU 总和、Meta 用数百亿 Graviton 核跑 Muse agent，Nitro v7 提升消息速率十倍：agent 工作流让 CPU 与数据中心网络重新成为瓶颈，Arm 服务器 CPU 生态、DPU/网卡和 EDA 层受益(数据为 AWS 自述)",
+      "article_title": "AWS launches seventh generation Nitro card",
+      "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 19:54:48 +0000",
+      "added_at": "2026-12-01T20:10:11.683097+00:00"
     }
   ]
 }
