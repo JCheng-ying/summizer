@@ -520,9 +520,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 65,
+      "mentions": 66,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-30T23:06:10.005222+00:00"
+      "last_seen": "2026-12-01T02:13:35.844474+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -2892,9 +2892,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-09T05:41:43.641813+00:00",
-      "last_seen": "2026-11-20T10:10:31.250550+00:00"
+      "last_seen": "2026-12-01T02:13:35.844474+00:00"
     },
     "deepseek": {
       "name": "DeepSeek",
@@ -3412,13 +3412,14 @@
         "optical data relay constellation"
       ],
       "sector_tags": [
-        "太空经济板块"
+        "太空经济板块",
+        "edge AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-15T06:02:52.895690+00:00",
-      "last_seen": "2026-11-20T11:11:37.975324+00:00"
+      "last_seen": "2026-12-01T02:13:36.704962+00:00"
     },
     "photonic": {
       "name": "Photonic Inc.",
@@ -7240,9 +7241,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-11T06:19:49.688854+00:00",
-      "last_seen": "2026-11-11T06:19:49.688854+00:00"
+      "last_seen": "2026-12-01T02:13:36.704962+00:00"
     },
     "yamaha motor": {
       "name": "Yamaha Motor",
@@ -18956,7 +18957,8 @@
       "name": "Cryptography Incident Review Group (CIRG)",
       "type": "institution",
       "sectors": [
-        "cryptographic incident disclosure advisory"
+        "cryptographic incident disclosure advisory",
+        "cryptography review body"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -18964,9 +18966,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-30T02:05:32.065724+00:00",
-      "last_seen": "2026-11-30T02:05:32.065724+00:00"
+      "last_seen": "2026-12-01T02:13:35.844474+00:00"
     },
     "johns hopkins university": {
       "name": "Johns Hopkins University",
@@ -19198,6 +19200,64 @@
       "mentions": 1,
       "first_seen": "2026-11-30T23:06:10.549510+00:00",
       "last_seen": "2026-11-30T23:06:10.549510+00:00"
+    },
+    "canada infrastructure bank": {
+      "name": "Canada Infrastructure Bank",
+      "type": "institution",
+      "sectors": [
+        "public infrastructure bank"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T02:13:36.704962+00:00",
+      "last_seen": "2026-12-01T02:13:36.704962+00:00"
+    },
+    "vyoma gmbh": {
+      "name": "Vyoma GmbH",
+      "type": "company",
+      "sectors": [
+        "space situational awareness"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T02:13:36.704962+00:00",
+      "last_seen": "2026-12-01T02:13:36.704962+00:00"
+    },
+    "satelyx": {
+      "name": "Satelyx",
+      "type": "company",
+      "sectors": [
+        "in-orbit demonstration as a service"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T02:13:37.821169+00:00",
+      "last_seen": "2026-12-01T02:13:37.821169+00:00"
+    },
+    "headline asia": {
+      "name": "Headline Asia",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T02:13:37.821169+00:00",
+      "last_seen": "2026-12-01T02:13:37.821169+00:00"
     }
   },
   "edges": [
@@ -45488,6 +45548,96 @@
           "added_at": "2026-11-30T23:06:10.549510+00:00"
         }
       ]
+    },
+    {
+      "source": "anthropic",
+      "target": "cryptography incident review cirg",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Anthropic 于 11 月 16 日把针对模格的理论量子攻击交给 CIRG 成员评估,CIRG 结论是对 ML-KEM/ML-DSA 无即时威胁",
+          "article_title": "Anthropic Finds Theoretical Quantum Attack on Math Behind U.S. Security Standards",
+          "article_url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 23:23:35 +0000",
+          "added_at": "2026-12-01T02:13:35.844474+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cryptography incident review cirg",
+      "target": "nist",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "CIRG 评估 NIST 2024 年发布的 ML-KEM 与 ML-DSA 标准,建议选用最高安全等级并推动 HQC、SLH-DSA 等非格备选",
+          "article_title": "Anthropic Finds Theoretical Quantum Attack on Math Behind U.S. Security Standards",
+          "article_url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 30 Nov 2026 23:23:35 +0000",
+          "added_at": "2026-12-01T02:13:35.844474+00:00"
+        }
+      ]
+    },
+    {
+      "source": "georgian",
+      "target": "kepler communications",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Kepler 4.3 亿美元融资,Kepler 外部融资总额超过 6.5 亿美元",
+          "article_title": "Satellite developer Kepler raises $430M in funding",
+          "article_url": "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 01:42:23 +0000",
+          "added_at": "2026-12-01T02:13:36.704962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "canada infrastructure bank",
+      "target": "kepler communications",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 Kepler 4.3 亿美元融资",
+          "article_title": "Satellite developer Kepler raises $430M in funding",
+          "article_url": "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 01:42:23 +0000",
+          "added_at": "2026-12-01T02:13:36.704962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vyoma gmbh",
+      "target": "kepler communications",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "签约在 Kepler 2028 年发射的 10 颗中继卫星上搭载轨道交通监测传感器",
+          "article_title": "Satellite developer Kepler raises $430M in funding",
+          "article_url": "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 01:42:23 +0000",
+          "added_at": "2026-12-01T02:13:36.704962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "headline asia",
+      "target": "satelyx",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Satelyx 金额未披露的战略融资,并帮助其拓展日本市场",
+          "article_title": "Satelyx closes Headline Asia-led round to bring a Raspberry Pi-style model to space",
+          "article_url": "https://siliconangle.com/2026/11/30/satelyx-closes-headline-asia-led-round-to-bring-a-raspberry-pi-style-model-to-space/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 00:00:28 +0000",
+          "added_at": "2026-12-01T02:13:37.821169+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -54283,6 +54433,60 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 30 Nov 2026 14:11:43 +0000",
       "added_at": "2026-11-30T23:06:11.093925+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Anthropic 发现针对模格的理论量子攻击但破解 NIST 最小参数仍需远超 2^1000 次量子操作,Q-Day 叙事被强化,真实瓶颈仍是后量子迁移速度与密码敏捷性",
+      "article_title": "Anthropic Finds Theoretical Quantum Attack on Math Behind U.S. Security Standards",
+      "article_url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 30 Nov 2026 23:23:35 +0000",
+      "added_at": "2026-12-01T02:13:36.135447+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "前沿 AI 实质参与密码分析且经独立密码学家正式评估,能力叙事加分,但 CIRG 要求 AI 公司提高测试透明度,外部披露要求上升",
+      "article_title": "Anthropic Finds Theoretical Quantum Attack on Math Behind U.S. Security Standards",
+      "article_url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 30 Nov 2026 23:23:35 +0000",
+      "added_at": "2026-12-01T02:13:36.421573+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Kepler 融资 4.3 亿美元扩建光学中继星座,2028 年覆盖 95% 近地轨道并开放托管载荷,直击卫星数据下传窗口瓶颈,但新一批卫星两年后才发射",
+      "article_title": "Satellite developer Kepler raises $430M in funding",
+      "article_url": "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 01:42:23 +0000",
+      "added_at": "2026-12-01T02:13:36.996903+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Kepler 卫星搭载 GPU 在轨运行 AI 模型、只下传分析结果,轨道上的功耗与散热约束让低功耗边缘 AI 芯片成为太空算力的关键一层",
+      "article_title": "Satellite developer Kepler raises $430M in funding",
+      "article_url": "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 01:42:23 +0000",
+      "added_at": "2026-12-01T02:13:37.268981+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "在轨 AI 分析(如为投资机构提取作物产量)为推理需求提供小但真实的增量,属长期信号",
+      "article_title": "Satellite developer Kepler raises $430M in funding",
+      "article_url": "https://siliconangle.com/2026/11/30/satellite-developer-kepler-raises-430m-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 01:42:23 +0000",
+      "added_at": "2026-12-01T02:13:37.546611+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Satelyx 以共享任务做在轨验证即服务,降低太空硬件拿到飞行履历的门槛(公司说法,未经独立验证),首次自主 VLEO 任务 2027 年底,融资额未披露,只能观望",
+      "article_title": "Satelyx closes Headline Asia-led round to bring a Raspberry Pi-style model to space",
+      "article_url": "https://siliconangle.com/2026/11/30/satelyx-closes-headline-asia-led-round-to-bring-a-raspberry-pi-style-model-to-space/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 00:00:28 +0000",
+      "added_at": "2026-12-01T02:13:38.098237+00:00"
     }
   ]
 }
