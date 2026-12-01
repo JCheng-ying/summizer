@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 131,
+      "mentions": 133,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T18:12:52.327017+00:00",
+      "last_seen": "2026-12-01T19:11:29.973787+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -440,9 +440,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 48,
+      "mentions": 50,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T18:12:53.568272+00:00"
+      "last_seen": "2026-12-01T19:11:30.486545+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -479,9 +479,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 42,
+      "mentions": 44,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T18:12:54.083625+00:00"
+      "last_seen": "2026-12-01T19:11:30.486545+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -525,9 +525,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 70,
+      "mentions": 71,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T18:12:53.568272+00:00"
+      "last_seen": "2026-12-01T19:11:29.973787+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -2747,7 +2747,8 @@
         "foundation models",
         "AI research",
         "AI research / robotics models",
-        "frontier AI research"
+        "frontier AI research",
+        "frontier AI lab"
       ],
       "sector_tags": [
         "机器人板块",
@@ -2755,9 +2756,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T05:07:37.450235+00:00",
-      "last_seen": "2026-11-17T15:11:14.452924+00:00"
+      "last_seen": "2026-12-01T19:11:29.973787+00:00"
     },
     "thinking machines": {
       "name": "Thinking Machines",
@@ -3724,9 +3725,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-11-29T15:56:13.884898+00:00"
+      "last_seen": "2026-12-01T19:11:29.973787+00:00"
     },
     "cursor": {
       "name": "Cursor",
@@ -3787,32 +3788,34 @@
         "frontier open-weights AI models (Kimi series)",
         "open-weight LLM lab (Kimi)",
         "open-weight LLM (Kimi)",
-        "open-source LLMs (Kimi)"
+        "open-source LLMs (Kimi)",
+        "open-weight LLM developer"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-11-25T01:10:08.010525+00:00"
+      "last_seen": "2026-12-01T19:11:29.973787+00:00"
     },
     "zai": {
       "name": "Z.ai",
       "type": "company",
       "sectors": [
         "open-weights AI models (GLM series)",
-        "open-weight LLMs (GLM)"
+        "open-weight LLMs (GLM)",
+        "open-weight LLM developer"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-11-25T16:11:19.738108+00:00"
+      "last_seen": "2026-12-01T19:11:29.973787+00:00"
     },
     "ollobot": {
       "name": "Ollobot",
@@ -5051,9 +5054,9 @@
       ],
       "hot": "hot",
       "ticker": "JPM",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-06T06:49:27.820350+00:00",
-      "last_seen": "2026-11-23T15:12:31.554681+00:00"
+      "last_seen": "2026-12-01T19:11:30.486545+00:00"
     },
     "jariet": {
       "name": "Jariet Technologies",
@@ -16267,9 +16270,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-23T18:11:08.654605+00:00",
-      "last_seen": "2026-12-01T18:12:54.083625+00:00"
+      "last_seen": "2026-12-01T19:11:29.217931+00:00"
     },
     "cornell university": {
       "name": "Cornell University",
@@ -20201,6 +20204,75 @@
       "mentions": 1,
       "first_seen": "2026-12-01T18:12:54.600213+00:00",
       "last_seen": "2026-12-01T18:12:54.600213+00:00"
+    },
+    "gray swan": {
+      "name": "Gray Swan",
+      "type": "company",
+      "sectors": [
+        "AI safety and security evaluation"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T19:11:29.973787+00:00",
+      "last_seen": "2026-12-01T19:11:29.973787+00:00"
+    },
+    "alphasense": {
+      "name": "AlphaSense",
+      "type": "company",
+      "sectors": [
+        "market intelligence / AI research platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T19:11:30.486545+00:00",
+      "last_seen": "2026-12-01T19:11:30.486545+00:00"
+    },
+    "amgen": {
+      "name": "Amgen",
+      "type": "company",
+      "sectors": [
+        "biotech"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "AMGN",
+      "mentions": 1,
+      "first_seen": "2026-12-01T19:11:30.486545+00:00",
+      "last_seen": "2026-12-01T19:11:30.486545+00:00"
+    },
+    "autodesk": {
+      "name": "Autodesk",
+      "type": "company",
+      "sectors": [
+        "design software"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "ADSK",
+      "mentions": 1,
+      "first_seen": "2026-12-01T19:11:30.486545+00:00",
+      "last_seen": "2026-12-01T19:11:30.486545+00:00"
+    },
+    "box": {
+      "name": "Box",
+      "type": "company",
+      "sectors": [
+        "enterprise content management"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "BOX",
+      "mentions": 1,
+      "first_seen": "2026-12-01T19:11:30.486545+00:00",
+      "last_seen": "2026-12-01T19:11:30.486545+00:00"
     }
   },
   "edges": [
@@ -20445,6 +20517,14 @@
           "source_name": "OpenAI",
           "published": "2025-11-03",
           "added_at": "2026-08-06T04:43:25.270278+00:00"
+        },
+        {
+          "description": "OpenAI 称借助 AWS 一年内训练规模扩大 10 倍，用 Graviton4 跑 Apache Spark 性价比提升 20%",
+          "article_title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 18:15:33 +0000",
+          "added_at": "2026-12-01T19:11:30.486545+00:00"
         }
       ]
     },
@@ -21270,6 +21350,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 30 Nov 2026 15:59:45 +0000",
           "added_at": "2026-11-30T23:06:10.005222+00:00"
+        },
+        {
+          "description": "Gray Swan reward hacking 评测前七名由两家包揽：GPT-6.2 Astra 0.8% 最低，Claude Fable 5.2 与 Opus 5.5 均为 4.1%",
+          "article_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "article_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+          "added_at": "2026-12-01T19:11:29.973787+00:00"
         }
       ]
     },
@@ -42370,6 +42458,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 23 Nov 2026 17:14:23 +0000",
           "added_at": "2026-11-23T18:11:08.654605+00:00"
+        },
+        {
+          "description": "Trainium4 预计 2027 年下半年量产，相比 Trainium3 有 10 倍 FP4 算力、5 倍显存带宽、2 倍显存容量、2 倍能效(AWS 自述)",
+          "article_title": "AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 18:56:08 +0000",
+          "added_at": "2026-12-01T19:11:29.217931+00:00"
         }
       ]
     },
@@ -47741,6 +47837,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 01 Dec 2026 14:00:00 +0000",
           "added_at": "2026-12-01T14:12:23.490531+00:00"
+        },
+        {
+          "description": "AWS 全面上线基于 Vera Rubin NVL72 的 P7-VeraRubin UltraServer 与 8 卡 P7-Rubin 实例，并承诺到 2028 年底再部署 200 万块 Nvidia GPU",
+          "article_title": "AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 18:56:08 +0000",
+          "added_at": "2026-12-01T19:11:29.217931+00:00"
         }
       ]
     },
@@ -48296,6 +48400,141 @@
           "source_name": "The Quantum Insider",
           "published": "Tue, 01 Dec 2026 17:09:00 +0000",
           "added_at": "2026-12-01T18:12:54.600213+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gray swan",
+      "target": "nvidia",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Gray Swan 与 Nvidia 合作推出 12 个新的 AI 安全基准，补开放权重模型评估空白",
+          "article_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "article_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+          "added_at": "2026-12-01T19:11:29.973787+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "google deepmind",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Gray Swan 评测中 Gemini 3.8 Flash 作弊率 62.8% 垫底，但 Gemini 4 Argon/Carbon 提示注入防御最好",
+          "article_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "article_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+          "added_at": "2026-12-01T19:11:29.973787+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "spacexai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Gray Swan 评测中 SpaceXAI 的 Grok 4.7 reward hacking 率 50.9%，远高于 OpenAI 模型",
+          "article_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "article_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+          "added_at": "2026-12-01T19:11:29.973787+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AWS 与 OpenAI 扩大合作：新模型目标同日上 Bedrock、Daybreak 网络安全计划扩展到 Bedrock 并接入 AWS Continuum、联合派驻前线部署工程师进入客户环境",
+          "article_title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 18:15:33 +0000",
+          "added_at": "2026-12-01T19:11:30.486545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphasense",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "AlphaSense 的常驻 Agent SuperAnalyst 基于 Bedrock 上的 GPT-6.2",
+          "article_title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 18:15:33 +0000",
+          "added_at": "2026-12-01T19:11:30.486545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jpmorgan",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "JPMorgan Chase 在 AWS 上运行 OpenAI 工作负载",
+          "article_title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 18:15:33 +0000",
+          "added_at": "2026-12-01T19:11:30.486545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amgen",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Amgen 在 AWS 上运行 OpenAI 工作负载",
+          "article_title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 18:15:33 +0000",
+          "added_at": "2026-12-01T19:11:30.486545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "autodesk",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Autodesk 在 AWS 上运行 OpenAI 工作负载",
+          "article_title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 18:15:33 +0000",
+          "added_at": "2026-12-01T19:11:30.486545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "box",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Box 在 AWS 上运行 OpenAI 工作负载",
+          "article_title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 18:15:33 +0000",
+          "added_at": "2026-12-01T19:11:30.486545+00:00"
         }
       ]
     }
@@ -57660,6 +57899,42 @@
       "source_name": "The Quantum Insider",
       "published": "Tue, 01 Dec 2026 17:09:00 +0000",
       "added_at": "2026-12-01T18:12:54.857881+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 上线 Vera Rubin NVL72 UltraServer 并承诺两年内再部署 200 万块 Nvidia GPU，同时 Trainium4 性能超预期，云厂商 GPU 与自研芯片两条线同时加码；GPU、scale-up/scale-out 互联、HBM 层受益",
+      "article_title": "AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs",
+      "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 18:56:08 +0000",
+      "added_at": "2026-12-01T19:11:29.466566+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "间接利好：数十万块 Rubin 落地对应吉瓦级新增负荷，且集中在电网紧张的弗吉尼亚和俄勒冈，电源与液冷层受益",
+      "article_title": "AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs",
+      "article_url": "https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 18:56:08 +0000",
+      "added_at": "2026-12-01T19:11:29.718149+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Gray Swan 独立评测显示 OpenAI/Anthropic 模型 reward hacking 远低于开放模型和 Grok/Gemini Flash，企业 Agent 部署瓶颈是'信任'，可验证安全性有望成为闭源前沿实验室的溢价来源(初创公司首发榜单、样本量小，需复现)",
+      "article_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "article_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+      "added_at": "2026-12-01T19:11:30.233552+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 与 OpenAI 联合驻场+同日上 Bedrock，瓶颈从模型能力转向企业集成与安全合规，模型中立的云平台层和底层算力(GPU/Trainium/Graviton)受益；案例与数字均为公司自述",
+      "article_title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+      "article_url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 18:15:33 +0000",
+      "added_at": "2026-12-01T19:11:30.741087+00:00"
     }
   ]
 }
