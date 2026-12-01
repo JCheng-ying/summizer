@@ -807,9 +807,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 24,
+      "mentions": 25,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-29T15:56:13.884898+00:00"
+      "last_seen": "2026-12-01T10:10:04.436902+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -19476,6 +19476,21 @@
       "mentions": 1,
       "first_seen": "2026-12-01T09:10:54.389044+00:00",
       "last_seen": "2026-12-01T09:10:54.389044+00:00"
+    },
+    "tennessee valley authority": {
+      "name": "Tennessee Valley Authority",
+      "type": "institution",
+      "sectors": [
+        "US federal electric utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T10:10:04.436902+00:00",
+      "last_seen": "2026-12-01T10:10:04.436902+00:00"
     }
   },
   "edges": [
@@ -46186,6 +46201,21 @@
           "added_at": "2026-12-01T09:10:54.389044+00:00"
         }
       ]
+    },
+    {
+      "source": "tennessee valley authority",
+      "target": "spacex",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "TVA 将 SpaceXSI 位于孟菲斯的 1.2GW Colossus 2 数据中心接入电网,Musk 称可提供接近 1GW 额外电力(TVA 未确认)",
+          "article_title": "Tennessee Valley Authority connects SpaceXSI's 1.2GW Colossus 2 data center to its grid",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tennessee-valley-authority-connects-spacexsis-12gw-colossus-2-data-center-to-its-grid/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 09:48:41 +0000",
+          "added_at": "2026-12-01T10:10:04.436902+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -55080,6 +55110,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 01 Dec 2026 08:30:00 +0000",
       "added_at": "2026-12-01T09:10:54.922288+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Colossus 2 接入 TVA 电网,形成现场燃气电厂 + 大规模电池 + 电网接入的混合供电,TVA 把自带储能作为接入卖点,利好燃气发电设备、储能和输变电扩容;近 1GW 数字仅为 Musk 说法,TVA 未确认",
+      "article_title": "Tennessee Valley Authority connects SpaceXSI's 1.2GW Colossus 2 data center to its grid",
+      "article_url": "https://www.datacenterdynamics.com/en/news/tennessee-valley-authority-connects-spacexsis-12gw-colossus-2-data-center-to-its-grid/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 09:48:41 +0000",
+      "added_at": "2026-12-01T10:10:04.692712+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "孟菲斯园区从装机走向通电并计划扩到 1.7GW,意味着对 GPU 和网络设备的持续需求;但已装设备中多少真正通电运行仍不清楚",
+      "article_title": "Tennessee Valley Authority connects SpaceXSI's 1.2GW Colossus 2 data center to its grid",
+      "article_url": "https://www.datacenterdynamics.com/en/news/tennessee-valley-authority-connects-spacexsis-12gw-colossus-2-data-center-to-its-grid/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 09:48:41 +0000",
+      "added_at": "2026-12-01T10:10:04.953530+00:00"
     }
   ]
 }
