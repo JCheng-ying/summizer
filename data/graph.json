@@ -463,7 +463,8 @@
         "e-commerce / cloud / custom AI chips",
         "cloud (Amazon Braket)",
         "e-commerce",
-        "cloud / Amazon Leo satellites"
+        "cloud / Amazon Leo satellites",
+        "cloud computing / e-commerce"
       ],
       "sector_tags": [
         "AI板块",
@@ -474,9 +475,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 37,
+      "mentions": 38,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-30T23:06:07.777586+00:00"
+      "last_seen": "2026-12-01T04:10:25.534964+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -520,9 +521,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 66,
+      "mentions": 67,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T02:13:35.844474+00:00"
+      "last_seen": "2026-12-01T04:10:25.534964+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -3713,16 +3714,17 @@
       "name": "Cursor",
       "type": "company",
       "sectors": [
-        "AI coding agent / code hosting"
+        "AI coding agent / code hosting",
+        "AI coding tool"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-08-23T05:51:54.682460+00:00"
+      "last_seen": "2026-12-01T04:10:25.534964+00:00"
     },
     "xiaoice": {
       "name": "Xiaoice",
@@ -19258,6 +19260,66 @@
       "mentions": 1,
       "first_seen": "2026-12-01T02:13:37.821169+00:00",
       "last_seen": "2026-12-01T02:13:37.821169+00:00"
+    },
+    "project code confidence project c2": {
+      "name": "Project Code Confidence (Project C2)",
+      "type": "product",
+      "sectors": [
+        "LLM + formal verification bug hunting"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T04:10:25.534964+00:00",
+      "last_seen": "2026-12-01T04:10:25.534964+00:00"
+    },
+    "aws kiro": {
+      "name": "AWS Kiro",
+      "type": "product",
+      "sectors": [
+        "agentic coding IDE"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T04:10:25.534964+00:00",
+      "last_seen": "2026-12-01T04:10:25.534964+00:00"
+    },
+    "aws amplify": {
+      "name": "AWS Amplify",
+      "type": "product",
+      "sectors": [
+        "agent-oriented app hosting platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T04:10:25.534964+00:00",
+      "last_seen": "2026-12-01T04:10:25.534964+00:00"
+    },
+    "lean theorem prover": {
+      "name": "Lean theorem prover",
+      "type": "technology",
+      "sectors": [
+        "formal verification / proof assistant"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T04:10:25.534964+00:00",
+      "last_seen": "2026-12-01T04:10:25.534964+00:00"
     }
   },
   "edges": [
@@ -45638,6 +45700,96 @@
           "added_at": "2026-12-01T02:13:37.821169+00:00"
         }
       ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "project code confidence project c2",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AWS 在 re:Invent 2026 发布 Project C2,早期访问,并用于加固 Aurora、DynamoDB、EBS",
+          "article_title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+          "article_url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 03:30:24 +0000",
+          "added_at": "2026-12-01T04:10:25.534964+00:00"
+        }
+      ]
+    },
+    {
+      "source": "project code confidence project c2",
+      "target": "lean theorem prover",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Project C2 把大模型与 Lean 等数学验证工具配对,构造证明以发现代码缺陷",
+          "article_title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+          "article_url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 03:30:24 +0000",
+          "added_at": "2026-12-01T04:10:25.534964+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "aws kiro",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AWS 推出 Kiro Crews,让 Kiro 编码 agent 组队并以 skill 形式共享纠错经验",
+          "article_title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+          "article_url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 03:30:24 +0000",
+          "added_at": "2026-12-01T04:10:25.534964+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "aws amplify",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AWS 改版 Amplify,打包托管、数据库与登录,面向使用自主 agent 的开发者",
+          "article_title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+          "article_url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 03:30:24 +0000",
+          "added_at": "2026-12-01T04:10:25.534964+00:00"
+        }
+      ]
+    },
+    {
+      "source": "aws amplify",
+      "target": "anthropic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "新版 Amplify 为 Claude Code 等 agent 提供专用工具",
+          "article_title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+          "article_url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 03:30:24 +0000",
+          "added_at": "2026-12-01T04:10:25.534964+00:00"
+        }
+      ]
+    },
+    {
+      "source": "aws amplify",
+      "target": "cursor",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "新版 Amplify 为 Cursor 等 agent 提供专用工具",
+          "article_title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+          "article_url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 03:30:24 +0000",
+          "added_at": "2026-12-01T04:10:25.534964+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -54487,6 +54639,15 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 01 Dec 2026 00:00:28 +0000",
       "added_at": "2026-12-01T02:13:38.098237+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 用 LLM+Lean 形式化验证找 bug(Project C2)、Kiro Crews 共享 agent 经验、Amplify 自动化部署,瓶颈从生成代码转向可验证正确性,利好推理算力与云平台层;测试结果为 AWS 自报、仅早期访问,未经独立验证",
+      "article_title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+      "article_url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 03:30:24 +0000",
+      "added_at": "2026-12-01T04:10:25.796032+00:00"
     }
   ]
 }
