@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 130,
+      "mentions": 131,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T17:11:40.472139+00:00",
+      "last_seen": "2026-12-01T18:12:52.327017+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -440,9 +440,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 47,
+      "mentions": 48,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-30T23:06:10.005222+00:00"
+      "last_seen": "2026-12-01T18:12:53.568272+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -479,9 +479,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 40,
+      "mentions": 42,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T17:11:41.236359+00:00"
+      "last_seen": "2026-12-01T18:12:54.083625+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -525,9 +525,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 69,
+      "mentions": 70,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T16:12:37.336398+00:00"
+      "last_seen": "2026-12-01T18:12:53.568272+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -613,9 +613,9 @@
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-30T23:06:05.641528+00:00"
+      "last_seen": "2026-12-01T18:12:50.794316+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -3767,7 +3767,8 @@
         "Chinese cloud / e-commerce",
         "cloud / internet",
         "cloud / AI chips (Zhenwu)",
-        "cloud / e-commerce / AI chips"
+        "cloud / e-commerce / AI chips",
+        "cloud"
       ],
       "sector_tags": [
         "AI板块",
@@ -3775,9 +3776,9 @@
       ],
       "hot": "hot",
       "ticker": "BABA",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-11-20T11:11:38.729940+00:00"
+      "last_seen": "2026-12-01T18:12:50.794316+00:00"
     },
     "moonshot ai": {
       "name": "Moonshot AI",
@@ -13086,16 +13087,18 @@
       "type": "company",
       "sectors": [
         "power distribution / automation",
-        "power equipment"
+        "power equipment",
+        "electrical infrastructure / automation"
       ],
       "sector_tags": [
-        "能源板块"
+        "能源板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-18T16:11:40.652756+00:00",
-      "last_seen": "2026-11-19T12:12:43.491454+00:00"
+      "last_seen": "2026-12-01T18:12:52.327017+00:00"
     },
     "alfa laval": {
       "name": "Alfa Laval",
@@ -14112,9 +14115,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T14:11:29.785687+00:00",
-      "last_seen": "2026-11-19T14:11:29.785687+00:00"
+      "last_seen": "2026-12-01T18:12:50.794316+00:00"
     },
     "jalapeño": {
       "name": "Jalapeño",
@@ -16256,16 +16259,17 @@
       "name": "Trainium",
       "type": "product",
       "sectors": [
-        "AWS custom AI accelerator"
+        "AWS custom AI accelerator",
+        "AI accelerator (AWS)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 3,
       "first_seen": "2026-11-23T18:11:08.654605+00:00",
-      "last_seen": "2026-11-23T18:11:08.654605+00:00"
+      "last_seen": "2026-12-01T18:12:54.083625+00:00"
     },
     "cornell university": {
       "name": "Cornell University",
@@ -17724,16 +17728,17 @@
       "name": "ComEd",
       "type": "company",
       "sectors": [
-        "electric utility (Exelon subsidiary)"
+        "electric utility (Exelon subsidiary)",
+        "electric utility (Illinois)"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T12:11:43.701842+00:00",
-      "last_seen": "2026-11-25T12:11:43.701842+00:00"
+      "last_seen": "2026-12-01T18:12:50.794316+00:00"
     },
     "stratum": {
       "name": "Stratum Holdings",
@@ -20022,6 +20027,180 @@
       "mentions": 1,
       "first_seen": "2026-12-01T17:11:41.236359+00:00",
       "last_seen": "2026-12-01T17:11:41.236359+00:00"
+    },
+    "hut 8": {
+      "name": "Hut 8",
+      "type": "company",
+      "sectors": [
+        "data centers / bitcoin mining sites"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "HUT",
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:51.559540+00:00",
+      "last_seen": "2026-12-01T18:12:51.559540+00:00"
+    },
+    "american bitcoin": {
+      "name": "American Bitcoin",
+      "type": "company",
+      "sectors": [
+        "bitcoin mining"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:51.559540+00:00",
+      "last_seen": "2026-12-01T18:12:51.559540+00:00"
+    },
+    "falconx": {
+      "name": "FalconX",
+      "type": "company",
+      "sectors": [
+        "digital asset prime broker"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:51.559540+00:00",
+      "last_seen": "2026-12-01T18:12:51.559540+00:00"
+    },
+    "stulz": {
+      "name": "Stulz",
+      "type": "company",
+      "sectors": [
+        "data center cooling"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:52.327017+00:00",
+      "last_seen": "2026-12-01T18:12:52.327017+00:00"
+    },
+    "fluence": {
+      "name": "Fluence",
+      "type": "company",
+      "sectors": [
+        "battery energy storage"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "FLNC",
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:52.327017+00:00",
+      "last_seen": "2026-12-01T18:12:52.327017+00:00"
+    },
+    "amazon ergo": {
+      "name": "Amazon Ergo",
+      "type": "product",
+      "sectors": [
+        "open-weight LLM (1.1T MoE, agentic coding)",
+        "open-weight LLM"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 2,
+      "first_seen": "2026-12-01T18:12:53.568272+00:00",
+      "last_seen": "2026-12-01T18:12:54.083625+00:00"
+    },
+    "trainium3sr": {
+      "name": "Trainium3SR",
+      "type": "product",
+      "sectors": [
+        "SRAM decode accelerator paired with Trainium3"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:54.083625+00:00",
+      "last_seen": "2026-12-01T18:12:54.083625+00:00"
+    },
+    "graviton5": {
+      "name": "Graviton5",
+      "type": "product",
+      "sectors": [
+        "Arm server CPU (AWS)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:54.083625+00:00",
+      "last_seen": "2026-12-01T18:12:54.083625+00:00"
+    },
+    "quantized": {
+      "name": "Quantized Technologies",
+      "type": "company",
+      "sectors": [
+        "quantum networking (entanglement distribution)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:54.600213+00:00",
+      "last_seen": "2026-12-01T18:12:54.600213+00:00"
+    },
+    "bdc capital": {
+      "name": "BDC Capital",
+      "type": "institution",
+      "sectors": [
+        "venture capital (Business Development Bank of Canada)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:54.600213+00:00",
+      "last_seen": "2026-12-01T18:12:54.600213+00:00"
+    },
+    "boss": {
+      "name": "BOSS Group",
+      "type": "company",
+      "sectors": [
+        "investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:54.600213+00:00",
+      "last_seen": "2026-12-01T18:12:54.600213+00:00"
+    },
+    "university of calgary": {
+      "name": "University of Calgary",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T18:12:54.600213+00:00",
+      "last_seen": "2026-12-01T18:12:54.600213+00:00"
     }
   },
   "edges": [
@@ -47834,6 +48013,291 @@
           "added_at": "2026-12-01T17:11:41.236359+00:00"
         }
       ]
+    },
+    {
+      "source": "comed",
+      "target": "edged",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ComEd 对 Edged 72MW 芝加哥 ORD 01-2 园区的供电延迟，使投运推迟至约 2028 年第二季度",
+          "article_title": "Edged sees credit ratings downgraded due to challenges at Chicago data center project",
+          "article_url": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 18:00:37 +0000",
+          "added_at": "2026-12-01T18:12:50.794316+00:00"
+        }
+      ]
+    },
+    {
+      "source": "coreweave",
+      "target": "edged",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "CoreWeave 与 Edged 签有芝加哥园区 16 年三净租约，电力延迟可触发租金抵扣和终止权",
+          "article_title": "Edged sees credit ratings downgraded due to challenges at Chicago data center project",
+          "article_url": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 18:00:37 +0000",
+          "added_at": "2026-12-01T18:12:50.794316+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alibaba",
+      "target": "edged",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Alibaba Cloud 租用 Edged 亚特兰大 42MW 园区，美国对中国企业的临时限制被评级机构列为潜在风险",
+          "article_title": "Edged sees credit ratings downgraded due to challenges at Chicago data center project",
+          "article_url": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 18:00:37 +0000",
+          "added_at": "2026-12-01T18:12:50.794316+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hut 8",
+      "target": "american bitcoin",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "American Bitcoin 由 Hut 8 分拆，Hut 8 签腾退协议，可要求其 45 天内撤出矿场，为 200MW AI 租约腾地，补偿总额最高约 4.6 亿美元",
+          "article_title": "Hut 8 to kick out American Bitcoin to accommodate $7bn lease with unnamed AI lab",
+          "article_url": "https://www.datacenterdynamics.com/en/news/hut-8-to-kick-out-american-bitcoin-to-accommodate-7bn-lease-with-unnamed-ai-lab/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 17:30:33 +0000",
+          "added_at": "2026-12-01T18:12:51.559540+00:00"
+        }
+      ]
+    },
+    {
+      "source": "falconx",
+      "target": "american bitcoin",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "FalconX 向 American Bitcoin 提供 1.5 亿美元循环信贷额度",
+          "article_title": "Hut 8 to kick out American Bitcoin to accommodate $7bn lease with unnamed AI lab",
+          "article_url": "https://www.datacenterdynamics.com/en/news/hut-8-to-kick-out-american-bitcoin-to-accommodate-7bn-lease-with-unnamed-ai-lab/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 17:30:33 +0000",
+          "added_at": "2026-12-01T18:12:51.559540+00:00"
+        }
+      ]
+    },
+    {
+      "source": "siemens",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "联合推出面向 GB300/Vera Rubin NVL72 的 100MW 一体化模块化数据中心参考设计，Siemens 负责中低压配电、能源管理与自动化",
+          "article_title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 17:30:31 +0000",
+          "added_at": "2026-12-01T18:12:52.327017+00:00"
+        }
+      ]
+    },
+    {
+      "source": "siemens",
+      "target": "stulz",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Stulz 的空液冷却单元由 Siemens Integrated Data Center Management Suite 统一热管理调度",
+          "article_title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 17:30:31 +0000",
+          "added_at": "2026-12-01T18:12:52.327017+00:00"
+        }
+      ]
+    },
+    {
+      "source": "siemens",
+      "target": "fluence",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "6 月与 Nvidia、Fluence 共同发布面向 Vera Rubin NVL72 的数据中心电力架构参考设计",
+          "article_title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 17:30:31 +0000",
+          "added_at": "2026-12-01T18:12:52.327017+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "amazon ergo",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Amazon 首个自研开放权重模型，1.1 万亿参数，面向长时程 agent 任务",
+          "article_title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "article_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+          "added_at": "2026-12-01T18:12:53.568272+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazon ergo",
+      "target": "trainium",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Ergo 针对 Trainium3 优化，Bedrock 上每秒超 400 token，turbo 模式约 2200 token",
+          "article_title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "article_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+          "added_at": "2026-12-01T18:12:53.568272+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazon ergo",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Ergo 定位为 AWS 上 Claude 等专有模型之外更快/更便宜的 agent 选项，Amazon 内部按成本与复杂度分工使用",
+          "article_title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "article_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+          "added_at": "2026-12-01T18:12:53.568272+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazon ergo",
+      "target": "openai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Ergo 作为 GPT 等专有推理模型的低成本替代，主打保护企业 context exhaust",
+          "article_title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "article_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+          "added_at": "2026-12-01T18:12:53.568272+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "trainium3sr",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AWS 推出将 Trainium3 与自研 SRAM 芯片配对的推理系统，prefill 由 Trainium、decode 由 SRAM 芯片承担，有限预览",
+          "article_title": "AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite",
+          "article_url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 17:45:47 +0000",
+          "added_at": "2026-12-01T18:12:54.083625+00:00"
+        }
+      ]
+    },
+    {
+      "source": "trainium3sr",
+      "target": "trainium",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Trainium3SR 与 Trainium3 配合，使 Ergo 输出峰值从每秒约 400 token 提升到 2200 token",
+          "article_title": "AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite",
+          "article_url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 17:45:47 +0000",
+          "added_at": "2026-12-01T18:12:54.083625+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "graviton5",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AWS 发布 Graviton5 新实例，G9gn 搭配 Nitro v7 提供最高 600Gbps 网络",
+          "article_title": "AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite",
+          "article_url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 17:45:47 +0000",
+          "added_at": "2026-12-01T18:12:54.083625+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazon ergo",
+      "target": "trainium3sr",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Ergo 作为 Trainium3SR 的性能演示模型",
+          "article_title": "AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite",
+          "article_url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 17:45:47 +0000",
+          "added_at": "2026-12-01T18:12:54.083625+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bdc capital",
+      "target": "quantized",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "BDC Capital Seed Venture Fund 领投 QTi 550 万美元种子轮",
+          "article_title": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 17:09:00 +0000",
+          "added_at": "2026-12-01T18:12:54.600213+00:00"
+        }
+      ]
+    },
+    {
+      "source": "boss",
+      "target": "quantized",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "BOSS Group 参投 QTi 种子轮",
+          "article_title": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 17:09:00 +0000",
+          "added_at": "2026-12-01T18:12:54.600213+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university of calgary",
+      "target": "quantized",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "QTi 联合创始人兼 CSO Daniel Oblak 为卡尔加里大学副教授，技术源自学术研究",
+          "article_title": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 17:09:00 +0000",
+          "added_at": "2026-12-01T18:12:54.600213+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -57088,6 +57552,114 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 01 Dec 2026 16:22:37 +0000",
       "added_at": "2026-12-01T17:11:41.744098+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Moody's 预计五大云厂商+CoreWeave 2027 年资本开支超 1 万亿美元且多已承诺，芯片层确定性高(每 1 美元数据中心投资最多 3 美元流向 GPU)；但现金流跟不上、表外承诺 2.8 万亿，高杠杆 neocloud/开发商层要打折看",
+      "article_title": "Moody’s: $1tn in capex for AI buildout in 2027 amid growing debt concerns",
+      "article_url": "https://www.datacenterdynamics.com/en/news/moodys-1tn-in-capex-for-ai-buildout-in-2027-amid-growing-debt-concerns/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 17:40:34 +0000",
+      "added_at": "2026-12-01T18:12:50.295244+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Moody's 明确点名公用事业是 AI 建设最大受益方之一，不论谁借钱建数据中心，电力供应层都受益",
+      "article_title": "Moody’s: $1tn in capex for AI buildout in 2027 amid growing debt concerns",
+      "article_url": "https://www.datacenterdynamics.com/en/news/moodys-1tn-in-capex-for-ai-buildout-in-2027-amid-growing-debt-concerns/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 17:40:34 +0000",
+      "added_at": "2026-12-01T18:12:50.539121+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "ComEd 供电延迟导致 Edged 芝加哥园区推迟投运并被下调评级，电力交付成为可量化的信用风险；能绕开电网更快供电的现场发电、储能、变配电层受益",
+      "article_title": "Edged sees credit ratings downgraded due to challenges at Chicago data center project",
+      "article_url": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 18:00:37 +0000",
+      "added_at": "2026-12-01T18:12:51.057719+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利空：需求仍在(CoreWeave 租户)，但电力延迟拖慢交付节奏并推高依赖电网的数据中心开发商融资成本",
+      "article_title": "Edged sees credit ratings downgraded due to challenges at Chicago data center project",
+      "article_url": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 18:00:37 +0000",
+      "added_at": "2026-12-01T18:12:51.310712+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Hut 8 与未具名前沿模型实验室签 18 年 72 亿美元 200MW 租约，利用已通电并网的矿场 2027 年中交付；瓶颈是'现在就能用的兆瓦'，持有并网容量的矿企/托管商议价权最高",
+      "article_title": "Hut 8 to kick out American Bitcoin to accommodate $7bn lease with unnamed AI lab",
+      "article_url": "https://www.datacenterdynamics.com/en/news/hut-8-to-kick-out-american-bitcoin-to-accommodate-7bn-lease-with-unnamed-ai-lab/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 17:30:33 +0000",
+      "added_at": "2026-12-01T18:12:51.814500+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "矿场被腾退给 AI，American Bitcoin 转向表后发电园区，可中断负荷被挤到电网边缘自建电源，现场发电需求上升",
+      "article_title": "Hut 8 to kick out American Bitcoin to accommodate $7bn lease with unnamed AI lab",
+      "article_url": "https://www.datacenterdynamics.com/en/news/hut-8-to-kick-out-american-bitcoin-to-accommodate-7bn-lease-with-unnamed-ai-lab/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 17:30:33 +0000",
+      "added_at": "2026-12-01T18:12:52.065589+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Siemens 预制模块化电源单元宣称让电力基础设施部署快 50%(厂商自述未经验证)，直接对应'通电到 GPU 上线'的工期瓶颈，电气设备层受益",
+      "article_title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 17:30:31 +0000",
+      "added_at": "2026-12-01T18:12:52.579485+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 参考架构从机柜延伸到 100MW 园区，平台锁定加深；高密度机柜让液冷厂商成必选项(合作方发布内容，暂无客户)",
+      "article_title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 17:30:31 +0000",
+      "added_at": "2026-12-01T18:12:52.829818+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Orrön 在德国拿到近 4GW 接入要约(2.1GW 数据中心、其余储能)但均在 2030 年后，并网排期是瓶颈，握有接入权的'带电土地'开发商与电池储能受益",
+      "article_title": "European energy firm Orrön Energy secures 2.1GW of grid connection offers for data center projects in Germany",
+      "article_url": "https://www.datacenterdynamics.com/en/news/european-energy-firm-orr%C3%B6n-energy-secures-21gw-of-grid-connection-offers-for-data-center-projects-in-germany/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 17:17:05 +0000",
+      "added_at": "2026-12-01T18:12:53.313081+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Amazon 首个开放权重模型 Ergo 同时瞄准 agent 的 token 成本与数据信任两个瓶颈，速度优势绑定 Trainium3，本质是用模型拉动自研芯片需求，定制 ASIC 与 agent 平台层受益(性能为厂商自述)",
+      "article_title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "article_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 17:45:00 +0000",
+      "added_at": "2026-12-01T18:12:53.828338+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 用 Trainium3SR 把 prefill/decode 拆分、片上 SRAM 加速 decode，Trainium4 目标上调至 10 倍算力并缩小 KV cache 3.5 倍；agent 推理瓶颈集中在 decode 与 KV cache，定制推理芯片与先进制程层受益，Nvidia 推理端竞争加剧(AWS 自述)",
+      "article_title": "AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite",
+      "article_url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 17:45:47 +0000",
+      "added_at": "2026-12-01T18:12:54.347043+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "QTi 550 万美元种子轮做跨平台纠缠分发网络 QuEDGE，资本开始关注量子互联层而非只押硬件路线；金额小、属公司新闻稿，仅为弱正面信号",
+      "article_title": "Quantized Technologies Raises $5.5 Million for Quantum Networking",
+      "article_url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 17:09:00 +0000",
+      "added_at": "2026-12-01T18:12:54.857881+00:00"
     }
   ]
 }
