@@ -257,11 +257,12 @@
         "AI accelerators / networking",
         "GPU / AI interconnect",
         "GPUs / AI accelerators",
-        "AI GPUs / data center"
+        "AI GPUs / data center",
+        "AI accelerators / GPU"
       ],
-      "mentions": 120,
+      "mentions": 122,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-11-30T23:06:09.454460+00:00",
+      "last_seen": "2026-12-01T09:10:54.389044+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -4705,9 +4706,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-11-25T17:12:12.617463+00:00"
+      "last_seen": "2026-12-01T09:10:53.591226+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -11119,9 +11120,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T14:12:03.245205+00:00",
-      "last_seen": "2026-11-17T14:12:03.245205+00:00"
+      "last_seen": "2026-12-01T09:10:53.591226+00:00"
     },
     "quantum launchpad": {
       "name": "Quantum Launchpad",
@@ -12688,16 +12689,17 @@
       "name": "PROQCIMA",
       "type": "institution",
       "sectors": [
-        "French national quantum computing program"
+        "French national quantum computing program",
+        "French defense quantum computing program"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T13:11:49.640058+00:00",
-      "last_seen": "2026-11-18T13:11:49.640058+00:00"
+      "last_seen": "2026-12-01T09:10:53.591226+00:00"
     },
     "giga energy": {
       "name": "Giga Energy",
@@ -13809,9 +13811,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-19T12:12:40.065276+00:00",
-      "last_seen": "2026-11-25T12:11:40.460951+00:00"
+      "last_seen": "2026-12-01T09:10:53.591226+00:00"
     },
     "hermesepitek": {
       "name": "Hermes-Epitek",
@@ -14702,16 +14704,17 @@
       "name": "Firgun Ventures",
       "type": "company",
       "sectors": [
-        "quantum venture capital"
+        "quantum venture capital",
+        "quantum-focused venture capital"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-20T10:10:31.739098+00:00",
-      "last_seen": "2026-11-20T10:10:31.739098+00:00"
+      "last_seen": "2026-12-01T09:10:53.591226+00:00"
     },
     "silicon quantum computing": {
       "name": "Silicon Quantum Computing",
@@ -19320,6 +19323,159 @@
       "mentions": 1,
       "first_seen": "2026-12-01T04:10:25.534964+00:00",
       "last_seen": "2026-12-01T04:10:25.534964+00:00"
+    },
+    "equans": {
+      "name": "Equans",
+      "type": "company",
+      "sectors": [
+        "engineering / facilities services"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:53.591226+00:00",
+      "last_seen": "2026-12-01T09:10:53.591226+00:00"
+    },
+    "eic fund": {
+      "name": "EIC Fund",
+      "type": "institution",
+      "sectors": [
+        "European Innovation Council VC arm"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:53.591226+00:00",
+      "last_seen": "2026-12-01T09:10:53.591226+00:00"
+    },
+    "ovhcloud": {
+      "name": "OVHcloud",
+      "type": "company",
+      "sectors": [
+        "cloud computing"
+      ],
+      "sector_tags": [
+        "量子计算板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:53.591226+00:00",
+      "last_seen": "2026-12-01T09:10:53.591226+00:00"
+    },
+    "soket ai": {
+      "name": "Soket AI",
+      "type": "company",
+      "sectors": [
+        "sovereign foundation models (India)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:54.389044+00:00",
+      "last_seen": "2026-12-01T09:10:54.389044+00:00"
+    },
+    "indiaai mission": {
+      "name": "IndiaAI Mission",
+      "type": "institution",
+      "sectors": [
+        "Indian government AI compute subsidy program"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:54.389044+00:00",
+      "last_seen": "2026-12-01T09:10:54.389044+00:00"
+    },
+    "yotta": {
+      "name": "Yotta",
+      "type": "company",
+      "sectors": [
+        "Indian data center / GPU cloud operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:54.389044+00:00",
+      "last_seen": "2026-12-01T09:10:54.389044+00:00"
+    },
+    "bajaj finserv": {
+      "name": "Bajaj Finserv",
+      "type": "company",
+      "sectors": [
+        "financial services"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:54.389044+00:00",
+      "last_seen": "2026-12-01T09:10:54.389044+00:00"
+    },
+    "eka1": {
+      "name": "Eka-1",
+      "type": "product",
+      "sectors": [
+        "26.3B-parameter sparse open-weight model"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:54.389044+00:00",
+      "last_seen": "2026-12-01T09:10:54.389044+00:00"
+    },
+    "sarvam": {
+      "name": "Sarvam",
+      "type": "company",
+      "sectors": [
+        "Indian foundation models"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:54.389044+00:00",
+      "last_seen": "2026-12-01T09:10:54.389044+00:00"
+    },
+    "bharatgen": {
+      "name": "BharatGen",
+      "type": "institution",
+      "sectors": [
+        "IIT Bombay-backed foundation model consortium"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T09:10:54.389044+00:00",
+      "last_seen": "2026-12-01T09:10:54.389044+00:00"
     }
   },
   "edges": [
@@ -45790,6 +45946,246 @@
           "added_at": "2026-12-01T04:10:25.534964+00:00"
         }
       ]
+    },
+    {
+      "source": "firgun ventures",
+      "target": "quandela",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Firgun Ventures 作为新投资方参与 Quandela 1.4 亿美元融资",
+          "article_title": "Quandela Announced $140 Million Funding Round",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+          "added_at": "2026-12-01T09:10:53.591226+00:00"
+        }
+      ]
+    },
+    {
+      "source": "equans",
+      "target": "quandela",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Equans 作为新投资方参与 Quandela 1.4 亿美元融资",
+          "article_title": "Quandela Announced $140 Million Funding Round",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+          "added_at": "2026-12-01T09:10:53.591226+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bpifrance",
+      "target": "quandela",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东 Bpifrance 在 1.4 亿美元融资中继续跟投",
+          "article_title": "Quandela Announced $140 Million Funding Round",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+          "added_at": "2026-12-01T09:10:53.591226+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eic fund",
+      "target": "quandela",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东 EIC Fund 在 1.4 亿美元融资中继续跟投",
+          "article_title": "Quandela Announced $140 Million Funding Round",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+          "added_at": "2026-12-01T09:10:53.591226+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ovhcloud",
+      "target": "quandela",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Quandela 的光量子处理器 Belenos 部署在 OVHcloud 量子平台上",
+          "article_title": "Quandela Announced $140 Million Funding Round",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+          "added_at": "2026-12-01T09:10:53.591226+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quandela",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Quandela 通过 NVQLink 参考架构把光量子处理器接入 NVIDIA 加速计算",
+          "article_title": "Quandela Announced $140 Million Funding Round",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+          "added_at": "2026-12-01T09:10:53.591226+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quandela",
+      "target": "darpa",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Quandela 参与 DARPA 量子基准计划(QBI)",
+          "article_title": "Quandela Announced $140 Million Funding Round",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+          "added_at": "2026-12-01T09:10:53.591226+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quandela",
+      "target": "proqcima",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Quandela 参与法国国防部 DGA 主导的 PROQCIMA 计划",
+          "article_title": "Quandela Announced $140 Million Funding Round",
+          "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+          "added_at": "2026-12-01T09:10:53.591226+00:00"
+        }
+      ]
+    },
+    {
+      "source": "indiaai mission",
+      "target": "soket ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "IndiaAI Mission 以约 2100 万美元算力、存储和现金领投 Soket 2700 万美元种子轮,60% 可转股、40% 为赠款",
+          "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+          "added_at": "2026-12-01T09:10:54.389044+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bajaj finserv",
+      "target": "soket ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Bajaj Finserv 参与 Soket 种子轮 600 万美元私人投资部分",
+          "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+          "added_at": "2026-12-01T09:10:54.389044+00:00"
+        }
+      ]
+    },
+    {
+      "source": "yotta",
+      "target": "soket ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Soket 通过 Yotta 获得约 1536 块 NVIDIA H100 一年的算力额度",
+          "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+          "added_at": "2026-12-01T09:10:54.389044+00:00"
+        }
+      ]
+    },
+    {
+      "source": "yotta",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Yotta 为 IndiaAI 补贴项目提供 NVIDIA H100 算力",
+          "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+          "added_at": "2026-12-01T09:10:54.389044+00:00"
+        }
+      ]
+    },
+    {
+      "source": "soket ai",
+      "target": "eka1",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Soket 开发并以 Apache 2.0 开源 263 亿参数、每 token 激活约 30 亿参数的 Eka-1",
+          "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+          "added_at": "2026-12-01T09:10:54.389044+00:00"
+        }
+      ]
+    },
+    {
+      "source": "soket ai",
+      "target": "sarvam",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Sarvam 同为印度本土基础模型开发者,早期即获私人资本支持",
+          "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+          "added_at": "2026-12-01T09:10:54.389044+00:00"
+        }
+      ]
+    },
+    {
+      "source": "indiaai mission",
+      "target": "bharatgen",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "印度政府本土基础模型拨款中近一半流向 BharatGen 联盟",
+          "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+          "added_at": "2026-12-01T09:10:54.389044+00:00"
+        }
+      ]
+    },
+    {
+      "source": "indiaai mission",
+      "target": "sarvam",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Sarvam 的 30B 和 105B 模型出自 IndiaAI 支持的基础模型计划",
+          "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+          "added_at": "2026-12-01T09:10:54.389044+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -54648,6 +55044,42 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 01 Dec 2026 03:30:24 +0000",
       "added_at": "2026-12-01T04:10:25.796032+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quandela 融资 1.4 亿美元,最大一块投向慕尼黑洁净室和巴黎-萨克雷工艺线扩产,说明光量子瓶颈已转向器件量产与低损耗互联,利好量子器件制造、低温与探测器供应链;2028-2033 路线图为公司自述,未经独立验证",
+      "article_title": "Quandela Announced $140 Million Funding Round",
+      "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+      "added_at": "2026-12-01T09:10:53.849486+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Quandela 通过 NVQLink 把光量子处理器作为 AI 工厂/超算中的专用加速器接入 NVIDIA GPU,强化 GPU 数据中心作为算力枢纽的地位",
+      "article_title": "Quandela Announced $140 Million Funding Round",
+      "article_url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 08:13:28 +0000",
+      "added_at": "2026-12-01T09:10:54.115119+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "印度政府以 GPU 算力替代风投领投 Soket,主权 AI 的资金首先流向 H100 和 Yotta 这类本地数据中心,利好 GPU 与本地算力基础设施层;模型层尚无付费客户,风险最高",
+      "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+      "added_at": "2026-12-01T09:10:54.657814+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Soket 的 Eka-1 每 token 仅激活约 30 亿参数、可在 M3 MacBook 本地运行,主权 AI 的数据不出境需求与端侧部署同向,利好端侧推理芯片与本地部署硬件",
+      "article_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "article_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 08:30:00 +0000",
+      "added_at": "2026-12-01T09:10:54.922288+00:00"
     }
   ]
 }
