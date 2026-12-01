@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 126,
+      "mentions": 127,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T14:12:23.490531+00:00",
+      "last_seen": "2026-12-01T15:10:02.066495+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -649,16 +649,17 @@
       "sectors": [
         "AI accelerators",
         "wafer-scale AI chips",
-        "AI chips"
+        "AI chips",
+        "wafer-scale AI inference chips"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": "CBRS",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-13T06:17:16.091747+00:00"
+      "last_seen": "2026-12-01T15:10:02.066495+00:00"
     },
     "sambanova systems": {
       "name": "SambaNova Systems",
@@ -47455,6 +47456,21 @@
           "added_at": "2026-12-01T14:12:24.336274+00:00"
         }
       ]
+    },
+    {
+      "source": "nvidia",
+      "target": "cerebras systems",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "多年合作做分离式推理:GB300 NVL72 负责 prefill,Cerebras CS-3 负责 decode,由 Nvidia Dynamo 软件协调;方案经 Cerebras Cloud 提供,2027 年扩展至 Vera Rubin NVL72 与 CS-4/CS-5",
+          "article_title": "Nvidia partners with big chip co. Cerebras to boost agentic AI inference",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-cerebras-to-boost-agentic-ai-inference/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 14:43:00 +0000",
+          "added_at": "2026-12-01T15:10:02.066495+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -56547,6 +56563,24 @@
       "source_name": "The Quantum Insider",
       "published": "Tue, 01 Dec 2026 13:03:30 +0000",
       "added_at": "2026-12-01T14:12:25.568548+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 与 Cerebras 做 prefill/decode 分离式推理,瓶颈在 agent 多步生成的 decode 内存带宽与延迟;Cerebras 可作为 GPU 集群插件卖入降低销售阻力,Nvidia 借 Dynamo 编排层保住系统控制权,高速互连与内存层同样受益;未给出性能数字",
+      "article_title": "Nvidia partners with big chip co. Cerebras to boost agentic AI inference",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-cerebras-to-boost-agentic-ai-inference/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 14:43:00 +0000",
+      "added_at": "2026-12-01T15:10:02.325508+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "两家以每兆瓦吞吐作为核心指标,说明推理约束正转向电力,每兆瓦产出 token 成为定价核心,对电力设备与数据中心电源效率方案是间接支撑,影响较弱",
+      "article_title": "Nvidia partners with big chip co. Cerebras to boost agentic AI inference",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-cerebras-to-boost-agentic-ai-inference/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 14:43:00 +0000",
+      "added_at": "2026-12-01T15:10:02.581014+00:00"
     }
   ]
 }
