@@ -479,9 +479,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 45,
+      "mentions": 46,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T20:10:11.413540+00:00"
+      "last_seen": "2026-12-01T23:10:58.364276+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -8957,9 +8957,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T22:09:22.018399+00:00",
-      "last_seen": "2026-11-13T22:09:22.018399+00:00"
+      "last_seen": "2026-12-01T23:10:57.549427+00:00"
     },
     "clearlake capital": {
       "name": "Clearlake Capital",
@@ -16333,9 +16333,9 @@
       ],
       "hot": "hot",
       "ticker": "CRWD",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-23T22:12:37.614249+00:00",
-      "last_seen": "2026-12-01T21:11:01.224495+00:00"
+      "last_seen": "2026-12-01T23:10:58.364276+00:00"
     },
     "zscaler": {
       "name": "Zscaler",
@@ -20332,6 +20332,105 @@
       "mentions": 1,
       "first_seen": "2026-12-01T21:11:01.224495+00:00",
       "last_seen": "2026-12-01T21:11:01.224495+00:00"
+    },
+    "terrafirma": {
+      "name": "TerraFirma",
+      "type": "company",
+      "sectors": [
+        "robotic construction / earthworks"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T23:10:57.549427+00:00",
+      "last_seen": "2026-12-01T23:10:57.549427+00:00"
+    },
+    "felicis ventures": {
+      "name": "Felicis Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T23:10:57.549427+00:00",
+      "last_seen": "2026-12-01T23:10:57.549427+00:00"
+    },
+    "bain capital ventures": {
+      "name": "Bain Capital Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T23:10:57.549427+00:00",
+      "last_seen": "2026-12-01T23:10:57.549427+00:00"
+    },
+    "bedrock": {
+      "name": "Bedrock Robotics",
+      "type": "company",
+      "sectors": [
+        "autonomy retrofit kits for heavy machinery"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T23:10:57.549427+00:00",
+      "last_seen": "2026-12-01T23:10:57.549427+00:00"
+    },
+    "rogersobrien construction": {
+      "name": "Rogers-O'Brien Construction",
+      "type": "company",
+      "sectors": [
+        "general contractor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T23:10:57.549427+00:00",
+      "last_seen": "2026-12-01T23:10:57.549427+00:00"
+    },
+    "okta": {
+      "name": "Okta",
+      "type": "company",
+      "sectors": [
+        "identity security / AI agent identity"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "OKTA",
+      "mentions": 1,
+      "first_seen": "2026-12-01T23:10:58.364276+00:00",
+      "last_seen": "2026-12-01T23:10:58.364276+00:00"
+    },
+    "permiso security": {
+      "name": "Permiso Security",
+      "type": "company",
+      "sectors": [
+        "identity threat detection"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T23:10:58.364276+00:00",
+      "last_seen": "2026-12-01T23:10:58.364276+00:00"
     }
   },
   "edges": [
@@ -48801,6 +48900,126 @@
           "added_at": "2026-12-01T22:10:49.873371+00:00"
         }
       ]
+    },
+    {
+      "source": "felicis ventures",
+      "target": "terrafirma",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Felicis 领投 TerraFirma 2.9 亿美元 B 轮,投后估值 29 亿美元,距上一轮不到五个月",
+          "article_title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+          "article_url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 22:54:22 +0000",
+          "added_at": "2026-12-01T23:10:57.549427+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kleiner perkins",
+      "target": "terrafirma",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Kleiner Perkins 7 月领投 TerraFirma 1 亿美元 A 轮,并参与本次 2.9 亿美元 B 轮",
+          "article_title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+          "article_url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 22:54:22 +0000",
+          "added_at": "2026-12-01T23:10:57.549427+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bain capital ventures",
+      "target": "terrafirma",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Bain Capital Ventures 参与 TerraFirma 2.9 亿美元 B 轮",
+          "article_title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+          "article_url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 22:54:22 +0000",
+          "added_at": "2026-12-01T23:10:57.549427+00:00"
+        }
+      ]
+    },
+    {
+      "source": "terrafirma",
+      "target": "bedrock",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家都做重型工程机械自动化:TerraFirma 自带机队按土方结果收费,Bedrock 向承包商出售自动驾驶改装套件(10 月以 41 亿美元估值融资 6 亿美元)",
+          "article_title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+          "article_url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 22:54:22 +0000",
+          "added_at": "2026-12-01T23:10:57.549427+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rogersobrien construction",
+      "target": "terrafirma",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "德州总包商 Rogers-O'Brien 采用 TerraFirma 的土方服务,称'不买机器人,为结果付钱'",
+          "article_title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+          "article_url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 22:54:22 +0000",
+          "added_at": "2026-12-01T23:10:57.549427+00:00"
+        }
+      ]
+    },
+    {
+      "source": "okta",
+      "target": "permiso security",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Okta 于 8 月 26 日完成收购身份威胁检测公司 Permiso Security,宣布时报道价格接近 2 亿美元",
+          "article_title": "Okta shares fall as soft fourth-quarter profit forecast overshadows third-quarter beat",
+          "article_url": "https://siliconangle.com/2026/12/01/okta-shares-fall-as-soft-fourth-quarter-profit-forecast-overshadows-third-quarter-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 22:26:22 +0000",
+          "added_at": "2026-12-01T23:10:58.364276+00:00"
+        }
+      ]
+    },
+    {
+      "source": "okta",
+      "target": "amazoncom",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AWS 加入 Okta 牵头的 Blueprint Alliance(12 家厂商),共建 agent 安全开放参考架构",
+          "article_title": "Okta shares fall as soft fourth-quarter profit forecast overshadows third-quarter beat",
+          "article_url": "https://siliconangle.com/2026/12/01/okta-shares-fall-as-soft-fourth-quarter-profit-forecast-overshadows-third-quarter-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 22:26:22 +0000",
+          "added_at": "2026-12-01T23:10:58.364276+00:00"
+        }
+      ]
+    },
+    {
+      "source": "okta",
+      "target": "crowdstrike",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "CrowdStrike 加入 Okta 牵头的 Blueprint Alliance,共建 agent 安全开放参考架构",
+          "article_title": "Okta shares fall as soft fourth-quarter profit forecast overshadows third-quarter beat",
+          "article_url": "https://siliconangle.com/2026/12/01/okta-shares-fall-as-soft-fourth-quarter-profit-forecast-overshadows-third-quarter-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 22:26:22 +0000",
+          "added_at": "2026-12-01T23:10:58.364276+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -58271,6 +58490,33 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 01 Dec 2026 21:25:09 +0000",
       "added_at": "2026-12-01T22:10:50.887560+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "TerraFirma 以 29 亿美元估值融资 2.9 亿美元,一人监管三到四台改装工程机械、异常时远程接管,按土方结果收费,自称今年收入超 9000 万美元且盈利(公司自述);监督式自主在施工场景跑通商业闭环,利好 LiDAR/线控改装、多机调度软件与工程机械主机厂",
+      "article_title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+      "article_url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 22:54:22 +0000",
+      "added_at": "2026-12-01T23:10:57.805440+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "TerraFirma 项目包括变电站、工厂、水库等,土方是电力与数据中心基建的第一道工序,能三班倒交付的机器人施工服务受益于电力基础设施赶工;属间接挂钩",
+      "article_title": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet",
+      "article_url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 22:54:22 +0000",
+      "added_at": "2026-12-01T23:10:58.087328+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Okta 三季度营收增 12%、cRPO 增速加速至 15%、百万美元客户增 21%、净留存回升至 109%,并推出 Okta for AI Agents 的 Agent Gateway,显示 agent 身份与权限预算在形成;但四季度利润指引低于预期致股价跌超 8%,且 AWS 推出 IAM for Agents,云厂商自带身份能力对独立厂商构成竞争,整体偏中性",
+      "article_title": "Okta shares fall as soft fourth-quarter profit forecast overshadows third-quarter beat",
+      "article_url": "https://siliconangle.com/2026/12/01/okta-shares-fall-as-soft-fourth-quarter-profit-forecast-overshadows-third-quarter-beat/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 22:26:22 +0000",
+      "added_at": "2026-12-01T23:10:58.626983+00:00"
     }
   ]
 }
