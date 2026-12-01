@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 135,
+      "mentions": 136,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T21:11:01.224495+00:00",
+      "last_seen": "2026-12-01T22:10:49.873371+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -815,9 +815,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 29,
+      "mentions": 30,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-01T21:11:00.713062+00:00"
+      "last_seen": "2026-12-01T22:10:49.873371+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -1308,9 +1308,9 @@
       ],
       "hot": "hot",
       "ticker": "INTC",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-30T23:06:10.549510+00:00"
+      "last_seen": "2026-12-01T22:10:49.873371+00:00"
     },
     "arqit quantum": {
       "name": "Arqit Quantum",
@@ -1496,7 +1496,8 @@
         "EV / energy storage / power electronics",
         "EV / robotics / AI",
         "EV / energy storage",
-        "EVs / energy storage"
+        "EVs / energy storage",
+        "EVs / robotics / AI"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1505,9 +1506,9 @@
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-11-29T15:56:13.884898+00:00"
+      "last_seen": "2026-12-01T22:10:49.873371+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -41000,6 +41001,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 20 Nov 2026 17:40:01 +0000",
           "added_at": "2026-11-22T02:16:01.522523+00:00"
+        },
+        {
+          "description": "SpaceX 表示将与 Tesla、Intel 合作建自有晶圆厂,为未来卫星生产芯片,建成时间不明",
+          "article_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "article_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 21:31:12 +0000",
+          "added_at": "2026-12-01T22:10:49.873371+00:00"
         }
       ]
     },
@@ -45233,6 +45242,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 25 Nov 2026 23:00:53 +0000",
           "added_at": "2026-11-26T02:37:36.421572+00:00"
+        },
+        {
+          "description": "Nvidia 发布与 SpaceX 联合设计的太空计算系统 Kyber Galaxy(72 颗 Vera Rubin GPU + 36 颗 Vera CPU,约 220kW,加辐射屏蔽与容错),取代未推出的 Vera Rubin Space-1,预计 2027 年供货;按文章估算单套芯片约 400 万美元",
+          "article_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "article_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 21:31:12 +0000",
+          "added_at": "2026-12-01T22:10:49.873371+00:00"
         }
       ]
     },
@@ -48767,6 +48784,21 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 01 Dec 2026 21:03:10 +0000",
           "added_at": "2026-12-01T21:11:01.224495+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "intel",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "SpaceX 表示将与 Tesla、Intel 合作建自有晶圆厂,为未来卫星生产芯片,资本需求巨大、时间表不明",
+          "article_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "article_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 01 Dec 2026 21:31:12 +0000",
+          "added_at": "2026-12-01T22:10:49.873371+00:00"
         }
       ]
     }
@@ -58212,6 +58244,33 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 01 Dec 2026 21:03:10 +0000",
       "added_at": "2026-12-01T21:11:01.990752+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "按 Musk 2027 年底年部署 1GW 轨道算力的目标估算,SpaceX 每年仅芯片采购约 190 亿美元(记者估算,非官方计划),Kyber Galaxy 是 Nvidia 与 SpaceX 联合设计的定制产品,为 Nvidia 新增一条太空需求曲线;但 2027 年才供货且 Musk 时间表偏乐观",
+      "article_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "article_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 21:31:12 +0000",
+      "added_at": "2026-12-01T22:10:50.127373+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Kyber Galaxy 发布、首批 Starmind 计划明年三季度发射,抗辐射、地面 burn-in 测试等太空专属环节带来增量;但 FCC 拒绝离轨豁免意味着上天芯片残值为零,与贷方对不可收回抵押品的顾虑叠加,资本成本仍是主要约束",
+      "article_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "article_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 01 Dec 2026 21:31:12 +0000",
+      "added_at": "2026-12-01T22:10:50.395102+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 预告 Nemotron 4(Super 明年初发布,称吞吐最高提升 5 倍但无参照基准)以提高每卡用户数和长上下文速度,另有可把超范围请求转交大模型或人类的 Nemotron 3.5 Decision;开源模型作为需求放大器改善 agent 单位经济性,最终落回 GPU,并利好推理路由与开放模型推理云",
+      "article_title": "Nvidia previews new Nemotron reasoning, decision models",
+      "article_url": "https://siliconangle.com/2026/12/01/nvidia-previews-new-nemotron-reasoning-decision-models/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 21:25:09 +0000",
+      "added_at": "2026-12-01T22:10:50.887560+00:00"
     }
   ]
 }
