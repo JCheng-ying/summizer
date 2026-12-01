@@ -258,11 +258,12 @@
         "GPU / AI interconnect",
         "GPUs / AI accelerators",
         "AI GPUs / data center",
-        "AI accelerators / GPU"
+        "AI accelerators / GPU",
+        "GPUs / CUDA-Q"
       ],
-      "mentions": 122,
+      "mentions": 123,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T09:10:54.389044+00:00",
+      "last_seen": "2026-12-01T11:11:22.517839+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -553,16 +554,17 @@
       "sectors": [
         "cloud / database",
         "cloud",
-        "cloud infrastructure"
+        "cloud infrastructure",
+        "cloud / AI data centers"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-26T15:43:06.719040+00:00"
+      "last_seen": "2026-12-01T11:11:23.281228+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -807,9 +809,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 25,
+      "mentions": 26,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-01T10:10:04.436902+00:00"
+      "last_seen": "2026-12-01T11:11:23.281228+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -867,16 +869,17 @@
       "sectors": [
         "aerospace and defense",
         "aerospace & defense",
-        "defense / aerospace"
+        "defense / aerospace",
+        "aerospace & defense prime"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "LMT",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-10T05:12:47.804011+00:00"
+      "last_seen": "2026-12-01T11:11:21.462610+00:00"
     },
     "northrop grumman": {
       "name": "Northrop Grumman",
@@ -1233,9 +1236,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 19,
+      "mentions": 20,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-29T15:55:33.781850+00:00"
+      "last_seen": "2026-12-01T11:11:22.517839+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -1462,9 +1465,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-23T19:10:19.232862+00:00"
+      "last_seen": "2026-12-01T11:11:22.517839+00:00"
     },
     "quantum circuits": {
       "name": "Quantum Circuits, Inc.",
@@ -2226,16 +2229,17 @@
       "type": "company",
       "sectors": [
         "electric utility",
-        "electric utility / transmission"
+        "electric utility / transmission",
+        "US electric utility"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "AEP",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-20T12:10:36.462064+00:00"
+      "last_seen": "2026-12-01T11:11:23.281228+00:00"
     },
     "southern": {
       "name": "Southern Company",
@@ -2337,9 +2341,9 @@
       ],
       "hot": "hot",
       "ticker": "BE",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-26T15:43:06.719040+00:00"
+      "last_seen": "2026-12-01T11:11:23.281228+00:00"
     },
     "oklo": {
       "name": "Oklo Inc",
@@ -2813,7 +2817,8 @@
       "sectors": [
         "U.S. civil space agency",
         "space agency",
-        "planetary exploration / rover autonomy"
+        "planetary exploration / rover autonomy",
+        "US space agency"
       ],
       "sector_tags": [
         "机器人板块",
@@ -2821,9 +2826,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-11-24T02:26:57.490067+00:00"
+      "last_seen": "2026-12-01T11:11:21.462610+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -3680,16 +3685,17 @@
       "name": "In-Q-Tel",
       "type": "institution",
       "sectors": [
-        "national security venture capital"
+        "national security venture capital",
+        "US national security strategic investor"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-21T07:05:13.721020+00:00",
-      "last_seen": "2026-08-21T07:05:13.721020+00:00"
+      "last_seen": "2026-12-01T11:11:21.462610+00:00"
     },
     "spacexai": {
       "name": "SpaceXAI",
@@ -5303,9 +5309,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-06T07:01:16.658721+00:00",
-      "last_seen": "2026-11-24T12:10:40.004834+00:00"
+      "last_seen": "2026-12-01T11:11:23.281228+00:00"
     },
     "zutacore": {
       "name": "ZutaCore",
@@ -6188,7 +6194,8 @@
       "type": "company",
       "sectors": [
         "data centers",
-        "colocation data centers"
+        "colocation data centers",
+        "data center REIT"
       ],
       "sector_tags": [
         "AI板块",
@@ -6196,9 +6203,9 @@
       ],
       "hot": "hot",
       "ticker": "EQIX",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-09T06:06:08.786657+00:00",
-      "last_seen": "2026-11-26T20:35:54.835850+00:00"
+      "last_seen": "2026-12-01T11:11:23.281228+00:00"
     },
     "tallgrass energy": {
       "name": "Tallgrass Energy",
@@ -7400,16 +7407,17 @@
       "type": "company",
       "sectors": [
         "quantum control software",
-        "quantum control software / quantum sensing"
+        "quantum control software / quantum sensing",
+        "quantum infrastructure software"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-12T04:06:39.295430+00:00",
-      "last_seen": "2026-11-13T06:17:13.844681+00:00"
+      "last_seen": "2026-12-01T11:11:22.517839+00:00"
     },
     "cleveland clinic": {
       "name": "Cleveland Clinic",
@@ -19491,6 +19499,96 @@
       "mentions": 1,
       "first_seen": "2026-12-01T10:10:04.436902+00:00",
       "last_seen": "2026-12-01T10:10:04.436902+00:00"
+    },
+    "proteus space": {
+      "name": "Proteus Space",
+      "type": "company",
+      "sectors": [
+        "custom spacecraft design / mission provider"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T11:11:21.462610+00:00",
+      "last_seen": "2026-12-01T11:11:21.462610+00:00"
+    },
+    "falqon systems": {
+      "name": "Falqon Systems",
+      "type": "company",
+      "sectors": [
+        "MDI-QKD quantum secure networks"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T11:11:22.003152+00:00",
+      "last_seen": "2026-12-01T11:11:22.003152+00:00"
+    },
+    "demcon": {
+      "name": "Demcon",
+      "type": "company",
+      "sectors": [
+        "high-tech systems industrial engineering"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T11:11:22.003152+00:00",
+      "last_seen": "2026-12-01T11:11:22.003152+00:00"
+    },
+    "austrian institute of": {
+      "name": "Austrian Institute of Technology",
+      "type": "institution",
+      "sectors": [
+        "applied research / optical quantum technologies"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T11:11:22.003152+00:00",
+      "last_seen": "2026-12-01T11:11:22.003152+00:00"
+    },
+    "xbcdigital": {
+      "name": "XBC-Digital",
+      "type": "company",
+      "sectors": [
+        "cybersecurity operations"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T11:11:22.003152+00:00",
+      "last_seen": "2026-12-01T11:11:22.003152+00:00"
+    },
+    "merqury cybersecurity": {
+      "name": "Merqury Cybersecurity",
+      "type": "company",
+      "sectors": [
+        "quantum key management systems"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T11:11:22.003152+00:00",
+      "last_seen": "2026-12-01T11:11:22.003152+00:00"
     }
   },
   "edges": [
@@ -22537,6 +22635,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 06 Nov 2026 11:56:37 +0000",
           "added_at": "2026-11-09T06:06:09.263035+00:00"
+        },
+        {
+          "description": "AEP 与 Bloom 签订最多 1GW SOFC 协议,用于为 AI 数据中心离网供电",
+          "article_title": "SpaceX to deploy Bloom fuel cells at Starbase data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 10:55:51 +0000",
+          "added_at": "2026-12-01T11:11:23.281228+00:00"
         }
       ]
     },
@@ -22568,6 +22674,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 26 Nov 2026 12:00:51 +0000",
           "added_at": "2026-11-26T15:43:06.719040+00:00"
+        },
+        {
+          "description": "Bloom 与 Oracle 的燃料电池供应协议从 1.2GW 扩大到最多 2.8GW,Jupiter 数据中心因燃气管道受阻",
+          "article_title": "SpaceX to deploy Bloom fuel cells at Starbase data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 10:55:51 +0000",
+          "added_at": "2026-12-01T11:11:23.281228+00:00"
         }
       ]
     },
@@ -27102,6 +27216,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 06 Nov 2026 13:25:48 +0000",
           "added_at": "2026-11-09T06:06:08.786657+00:00"
+        },
+        {
+          "description": "Bloom 与 NTT Data 签订 900MW 燃料电池供应协议",
+          "article_title": "SpaceX to deploy Bloom fuel cells at Starbase data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 10:55:51 +0000",
+          "added_at": "2026-12-01T11:11:23.281228+00:00"
         }
       ]
     },
@@ -27117,6 +27239,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 06 Nov 2026 13:25:48 +0000",
           "added_at": "2026-11-09T06:06:08.786657+00:00"
+        },
+        {
+          "description": "Bloom 为 Equinix 的 19 个数据中心部署超过 100MW 燃料电池",
+          "article_title": "SpaceX to deploy Bloom fuel cells at Starbase data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 10:55:51 +0000",
+          "added_at": "2026-12-01T11:11:23.281228+00:00"
         }
       ]
     },
@@ -29888,6 +30018,14 @@
           "source_name": "The Quantum Insider",
           "published": "Thu, 12 Nov 2026 13:05:33 +0000",
           "added_at": "2026-11-13T06:17:13.844681+00:00"
+        },
+        {
+          "description": "Fire Opal FTQC 合成器直接插入 Qiskit transpiler,Fire Opal 已在 IBM Quantum Functions 目录提供三个功能",
+          "article_title": "Q-CTRL Expands Fire Opal Into Fault-Tolerant Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:05:00 +0000",
+          "added_at": "2026-12-01T11:11:22.517839+00:00"
         }
       ]
     },
@@ -46216,6 +46354,156 @@
           "added_at": "2026-12-01T10:10:04.436902+00:00"
         }
       ]
+    },
+    {
+      "source": "lockheed martin",
+      "target": "proteus space",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Lockheed Martin Ventures 战略投资 Proteus Space,支持其快速定制航天器的数字化工程(金额未披露)",
+          "article_title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+          "article_url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+          "source_name": "SpaceNews",
+          "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-01T11:11:21.462610+00:00"
+        }
+      ]
+    },
+    {
+      "source": "inqtel",
+      "target": "proteus space",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "In-Q-Tel 参与投资 Proteus Space,看重其面向军民两用客户的快速航天器数字工程和高保真建模能力",
+          "article_title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+          "article_url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+          "source_name": "SpaceNews",
+          "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-01T11:11:21.462610+00:00"
+        }
+      ]
+    },
+    {
+      "source": "proteus space",
+      "target": "nasa",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Proteus 首颗航天器 MERCURY ONE 自 2025 年 11 月在轨,为 NASA-JPL 等合作方搭载载荷",
+          "article_title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+          "article_url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+          "source_name": "SpaceNews",
+          "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-01T11:11:21.462610+00:00"
+        }
+      ]
+    },
+    {
+      "source": "falqon systems",
+      "target": "demcon",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Falqon 牵头的 750 万欧元 EMPRESS-Q 项目中,Demcon 负责把 QKD 设计成可高效制造和部署的系统",
+          "article_title": "Falqon Systems to Lead €7.5 Million European QKD Project",
+          "article_url": "https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:14:35 +0000",
+          "added_at": "2026-12-01T11:11:22.003152+00:00"
+        }
+      ]
+    },
+    {
+      "source": "falqon systems",
+      "target": "austrian institute of",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "EMPRESS-Q 项目中 AIT 负责 QKD 技术工业化",
+          "article_title": "Falqon Systems to Lead €7.5 Million European QKD Project",
+          "article_url": "https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:14:35 +0000",
+          "added_at": "2026-12-01T11:11:22.003152+00:00"
+        }
+      ]
+    },
+    {
+      "source": "falqon systems",
+      "target": "xbcdigital",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "EMPRESS-Q 项目中 XBC-Digital 用传统网络安全运营经验验证部署准备度",
+          "article_title": "Falqon Systems to Lead €7.5 Million European QKD Project",
+          "article_url": "https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:14:35 +0000",
+          "added_at": "2026-12-01T11:11:22.003152+00:00"
+        }
+      ]
+    },
+    {
+      "source": "falqon systems",
+      "target": "merqury cybersecurity",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "EMPRESS-Q 项目中 Merqury 负责量子密钥管理与多厂商网络控制",
+          "article_title": "Falqon Systems to Lead €7.5 Million European QKD Project",
+          "article_url": "https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:14:35 +0000",
+          "added_at": "2026-12-01T11:11:22.003152+00:00"
+        }
+      ]
+    },
+    {
+      "source": "qctrl",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Fire Opal FTQC 合成器集成到 NVIDIA CUDA-Q 的容错逻辑层工作流,在 GPU 上做设计与资源估算",
+          "article_title": "Q-CTRL Expands Fire Opal Into Fault-Tolerant Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:05:00 +0000",
+          "added_at": "2026-12-01T11:11:22.517839+00:00"
+        }
+      ]
+    },
+    {
+      "source": "qctrl",
+      "target": "quera computing",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "QuEra 称 Fire Opal FTQC 降低 T 门开销,有助于在 256 逻辑比特的 Libra 上运行更大问题",
+          "article_title": "Q-CTRL Expands Fire Opal Into Fault-Tolerant Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:05:00 +0000",
+          "added_at": "2026-12-01T11:11:22.517839+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bloom energy",
+      "target": "spacex",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "据 Bloomberg,SpaceX 计划在 Starbase 数据中心部署最多 4.3GW 的 Bloom SOFC,已向 TCEQ 提交空气许可申请",
+          "article_title": "SpaceX to deploy Bloom fuel cells at Starbase data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 01 Dec 2026 10:55:51 +0000",
+          "added_at": "2026-12-01T11:11:23.281228+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -55128,6 +55416,60 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 01 Dec 2026 09:48:41 +0000",
       "added_at": "2026-12-01T10:10:04.953530+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "利益相关:公司新闻稿。Proteus 用组件库+约束求解自动化设计定制航天器,宣称 100 天内交付 PDR 级成果(未经独立验证),获 Lockheed Martin Ventures 和 In-Q-Tel 投资,缩短航天器设计交付周期、利好有飞行履历的组件供应商;公司体量小、金额未披露,仅观望",
+      "article_title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "article_url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+      "source_name": "SpaceNews",
+      "published": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "added_at": "2026-12-01T11:11:21.716660+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利益相关:公司新闻稿。欧盟资助 750 万欧元 EMPRESS-Q 项目攻关 QKD 的量产、互通与认证,瓶颈从物理层转向工程化和标准化,利好能把 QKD 做成标准网络设备的厂商和密钥管理软件;规模小、更多是政策方向信号,QKD 与 PQC 路线之争仍在",
+      "article_title": "Falqon Systems to Lead €7.5 Million European QKD Project",
+      "article_url": "https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 10:14:35 +0000",
+      "added_at": "2026-12-01T11:11:22.263429+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利益相关:公司新闻稿。Q-CTRL 推出 Fire Opal FTQC,自称 T 门效率提升 3 倍以上(未经独立验证),瓶颈从比特数转向纠错开销,软件压缩开销利好 IBM、QuEra 等有容错路线图的硬件商和硬件无关的量子中间件;容错机最早 2028-2029 年,尚早",
+      "article_title": "Q-CTRL Expands Fire Opal Into Fault-Tolerant Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 10:05:00 +0000",
+      "added_at": "2026-12-01T11:11:22.774840+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Fire Opal FTQC 集成 NVIDIA CUDA-Q,资源估算、解码和电路合成都跑在 GPU 上,GPU 正成为量子研发的标准基础设施,是对 AI 算力层的间接利好",
+      "article_title": "Q-CTRL Expands Fire Opal Into Fault-Tolerant Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 10:05:00 +0000",
+      "added_at": "2026-12-01T11:11:23.026388+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "SpaceX 拟在 Starbase 数据中心部署最多 4.3GW Bloom 燃料电池,GW 级 AI 园区在电网排队下转向现场发电,燃料电池凭模块化和交付速度切入,利好 Bloom、燃气轮机厂商和天然气中游;4.3GW 只是许可申请上限,环评和社区阻力仍在",
+      "article_title": "SpaceX to deploy Bloom fuel cells at Starbase data center in Texas - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 10:55:51 +0000",
+      "added_at": "2026-12-01T11:11:23.540148+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Starbase 与 Colossus 2 同时推进,Musk 体系走接电网和自发电两条路,又一个 GW 级算力园区加速落地,利好 GPU 和网络设备需求",
+      "article_title": "SpaceX to deploy Bloom fuel cells at Starbase data center in Texas - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/spacex-to-deploy-bloom-fuel-cells-at-starbase-data-center-in-texas-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 01 Dec 2026 10:55:51 +0000",
+      "added_at": "2026-12-01T11:11:23.796765+00:00"
     }
   ]
 }

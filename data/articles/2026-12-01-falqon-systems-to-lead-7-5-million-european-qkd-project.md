@@ -1,0 +1,10 @@
+# Falqon Systems to Lead €7.5 Million European QKD Project
+https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/
+
+(注:原文是 Falqon Systems 发布的新闻稿,对自身技术和市场地位的描述属于公司自述。)
+
+这条消息金额不大,但它点出的问题很具体:量子密钥分发(QKD)在技术上早已能跑通,真正卡住它的是"能不能像普通网络设备一样被量产、互通、认证和运维"。如果欧洲开始用公共资金专门解决这一段,说明 QKD 正在从实验室示范走向基础设施采购的前夜。
+
+文章指出,荷兰公司 Falqon Systems 牵头启动了 EMPRESS-Q 项目,总额 750 万欧元,由欧盟资金支持,周期从 2026 年 10 月到 2029 年 9 月。参与方共五家:荷兰的 Falqon Systems 和 Demcon high-tech systems、奥地利的 Austrian Institute of Technology(AIT)和 XBC-Digital、马耳他的 Merqury Cybersecurity。文章把 QKD 普及的障碍归纳为几类:传输距离有限、不同厂商设备难以互通、难以和现有的网络安全管理系统集成,以及缺少成熟的安全评估与认证流程。五家的分工也大致对应这几类:第一是技术本身,Falqon 提供它的"网络优先"MDI-QKD 技术(测量设备无关 QKD,把最容易被攻击的探测端放到不可信的中继节点上,更适合组网);第二是工业化,AIT 负责技术工业化、Demcon 负责把设备设计成可高效制造和部署的系统;第三是网络管理与互通,Merqury 负责量子密钥管理系统和多厂商环境下的网络控制;第四是落地验证,XBC-Digital 用传统网络安全运营经验去验证实际部署的准备度。目标场景是电信运营商、数据中心、政府和关键基础设施。
+
+个人看法:这篇和之前几篇 QKD 文章是同一条线索的不同侧面。[NEC and IBM Japan demonstrate integrated QKD and PQC communications](2026-11-17-nec-and-ibm-japan-demonstrate-integrated-qkd-and-pqc-communications.md) 和 [Hybrid QKD and PQC network connects Chicago and Europe across 8,000 km](2026-11-18-hybrid-qkd-and-pqc-network-connects-chicago-and-europe-across-8-000-km.md) 证明的是"能连通",[IDEMIA and IonQ validate QKD interoperability for enterprise security](2026-11-17-idemia-and-ionq-validate-qkd-interoperability-for-enterprise-security.md) 处理的是互通,而 EMPRESS-Q 盯的是量产和认证——这其实是一个新技术进入运营商采购清单前必须过的最后一关,运营商不会采购没有认证、无法统一网管的设备。先找瓶颈:QKD 的瓶颈已经从物理层转移到工程化和标准化层。那么受益的层次是:第一层是能把 QKD 做成标准网络设备的厂商,Toshiba、ID Quantique 这类已有产品线的公司以及 Falqon 这种新进入者;第二层是密钥管理和网络编排软件,这一层和传统网络安全厂商的产品最容易融合;第三层是光通信器件,单光子探测器、低损耗光纤和可信中继节点。这篇勉强能挂上量子计算板块,机制是量子通信的商业化准备,但要说清楚,750 万欧元分给五家、跑三年,规模远不足以改变产业格局,更多是政策方向的信号。另外,QKD 和后量子密码(PQC)之间的路线之争仍然存在,很多安全机构更倾向于先上 PQC,[Guest Post: After DeepMind's RSA Results, the Case for QKD on Critical Links](2026-11-25-guest-post-after-deepmind-s-rsa-results-the-case-for-qkd-on-critical-links.md) 那篇也是在为 QKD 在关键链路上的位置辩护。现阶段只能观望,值得关注的是项目期间能否产出可认证的设备,以及欧洲电信运营商有没有据此下第一批商用订单。
