@@ -259,11 +259,12 @@
         "GPUs / AI accelerators",
         "AI GPUs / data center",
         "AI accelerators / GPU",
-        "GPUs / CUDA-Q"
+        "GPUs / CUDA-Q",
+        "AI accelerated computing"
       ],
-      "mentions": 123,
+      "mentions": 125,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T11:11:22.517839+00:00",
+      "last_seen": "2026-12-01T12:11:20.582907+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -765,9 +766,9 @@
       ],
       "hot": "cold",
       "ticker": "NBIS",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-20T14:10:00.542805+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "langchain": {
       "name": "LangChain",
@@ -1178,9 +1179,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-17T12:10:22.559762+00:00"
+      "last_seen": "2026-12-01T12:11:20.582907+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -1399,16 +1400,17 @@
       "name": "Quantum Machines",
       "type": "company",
       "sectors": [
-        "quantum control systems"
+        "quantum control systems",
+        "quantum control electronics"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-23T09:11:15.089884+00:00"
+      "last_seen": "2026-12-01T12:11:20.582907+00:00"
     },
     "seeqc": {
       "name": "SEEQC",
@@ -1434,9 +1436,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-22T02:15:56.564982+00:00"
+      "last_seen": "2026-12-01T12:11:20.582907+00:00"
     },
     "oxford quantum circuits oqc": {
       "name": "Oxford Quantum Circuits (OQC)",
@@ -1524,16 +1526,17 @@
       "sectors": [
         "humanoid & legged robotics",
         "legged / humanoid robotics",
-        "quadruped robots (Spot)"
+        "quadruped robots (Spot)",
+        "mobile robotics"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-11-25T17:12:12.617463+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "hyundai motor": {
       "name": "Hyundai Motor Group",
@@ -1741,9 +1744,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-11-06T07:01:18.386391+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "robosense suteng innovation": {
       "name": "RoboSense (Suteng Innovation Technology)",
@@ -2185,16 +2188,17 @@
       "name": "Constellation Energy",
       "type": "company",
       "sectors": [
-        "nuclear power"
+        "nuclear power",
+        "nuclear power utility"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "CEG",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-20T11:11:37.215462+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "vistra": {
       "name": "Vistra Corp",
@@ -2294,9 +2298,9 @@
       ],
       "hot": "hot",
       "ticker": "GEV",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-23T11:10:20.553198+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "vertiv": {
       "name": "Vertiv Holdings",
@@ -2318,16 +2322,17 @@
       "name": "Eaton Corporation",
       "type": "company",
       "sectors": [
-        "power equipment"
+        "power equipment",
+        "power management"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "ETN",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-19T12:12:43.491454+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "bloom energy": {
       "name": "Bloom Energy",
@@ -4424,9 +4429,9 @@
       ],
       "hot": null,
       "ticker": "GXO",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-10-20T06:47:37.936735+00:00",
-      "last_seen": "2026-11-06T07:01:18.386391+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "ford motor": {
       "name": "Ford Motor Company",
@@ -4641,7 +4646,8 @@
         "neocloud",
         "AI cloud / neocloud",
         "AI cloud / data centers",
-        "AI neocloud / data centers"
+        "AI neocloud / data centers",
+        "AI infrastructure developer"
       ],
       "sector_tags": [
         "AI板块",
@@ -4649,9 +4655,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-11-02T01:41:24.097297+00:00",
-      "last_seen": "2026-11-22T11:10:14.679720+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "krafton": {
       "name": "Krafton",
@@ -6088,14 +6094,17 @@
       "name": "T-Mobile US",
       "type": "company",
       "sectors": [
-        "telecom operator"
+        "telecom operator",
+        "telecom"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "edge AI板块"
+      ],
       "hot": null,
       "ticker": "TMUS",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-09T06:06:06.638896+00:00",
-      "last_seen": "2026-11-09T06:06:06.638896+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "grain management": {
       "name": "Grain Management",
@@ -9763,16 +9772,17 @@
       "type": "company",
       "sectors": [
         "utility / energy management",
-        "utility / energy supply"
+        "utility / energy supply",
+        "utility"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-16T12:09:37.105953+00:00",
-      "last_seen": "2026-11-25T09:11:19.252647+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "arianespace": {
       "name": "Arianespace",
@@ -11008,9 +11018,9 @@
       ],
       "hot": "hot",
       "ticker": "NOK",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T14:12:01.977494+00:00",
-      "last_seen": "2026-11-19T12:12:44.240338+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "qmill": {
       "name": "QMill",
@@ -12264,9 +12274,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T21:11:21.777206+00:00",
-      "last_seen": "2026-11-22T02:16:00.556874+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "alice bob": {
       "name": "Alice & Bob",
@@ -15114,9 +15124,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-22T02:15:56.564982+00:00",
-      "last_seen": "2026-11-22T02:15:56.564982+00:00"
+      "last_seen": "2026-12-01T12:11:20.582907+00:00"
     },
     "scaleway": {
       "name": "Scaleway",
@@ -15730,16 +15740,18 @@
       "name": "Lawrence Livermore National Laboratory",
       "type": "institution",
       "sectors": [
-        "national lab / AI for science"
+        "national lab / AI for science",
+        "national lab"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T15:12:29.533876+00:00",
-      "last_seen": "2026-11-23T15:12:29.533876+00:00"
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
     },
     "nanjing university of aeronautics and astronautics": {
       "name": "Nanjing University of Aeronautics and Astronautics",
@@ -19589,6 +19601,112 @@
       "mentions": 1,
       "first_seen": "2026-12-01T11:11:22.003152+00:00",
       "last_seen": "2026-12-01T11:11:22.003152+00:00"
+    },
+    "hitachi energy": {
+      "name": "Hitachi Energy",
+      "type": "company",
+      "sectors": [
+        "grid equipment"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T12:11:19.550045+00:00",
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+    },
+    "commonwealth fusion systems": {
+      "name": "Commonwealth Fusion Systems",
+      "type": "company",
+      "sectors": [
+        "fusion energy"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T12:11:19.550045+00:00",
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+    },
+    "skild ai": {
+      "name": "Skild AI",
+      "type": "company",
+      "sectors": [
+        "robot foundation model"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T12:11:19.550045+00:00",
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+    },
+    "schaeffler": {
+      "name": "Schaeffler",
+      "type": "company",
+      "sectors": [
+        "industrial manufacturing"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T12:11:19.550045+00:00",
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+    },
+    "serve": {
+      "name": "Serve Robotics",
+      "type": "company",
+      "sectors": [
+        "delivery robots"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T12:11:19.550045+00:00",
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+    },
+    "arpah": {
+      "name": "ARPA-H",
+      "type": "institution",
+      "sectors": [
+        "US health research agency"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T12:11:19.550045+00:00",
+      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+    },
+    "unitary foundation": {
+      "name": "Unitary Foundation",
+      "type": "institution",
+      "sectors": [
+        "open-source quantum nonprofit"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-01T12:11:20.582907+00:00",
+      "last_seen": "2026-12-01T12:11:20.582907+00:00"
     }
   },
   "edges": [
@@ -21232,6 +21350,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 15:22:52 +0000",
           "added_at": "2026-11-13T16:11:02.858942+00:00"
+        },
+        {
+          "description": "此前宣布 Superion 256 系统将进入 NVIDIA 加速量子研究中心",
+          "article_title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:29:19 +0000",
+          "added_at": "2026-12-01T12:11:20.582907+00:00"
         }
       ]
     },
@@ -21377,6 +21503,14 @@
           "source_name": "Quantum Machines",
           "published": "2025-10-28",
           "added_at": "2026-08-06T04:45:56.401807+00:00"
+        },
+        {
+          "description": "OPX1000 控制器经 NVQLink 连接 CUDA-Q QEC 解码器实现实时纠错",
+          "article_title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:29:19 +0000",
+          "added_at": "2026-12-01T12:11:20.582907+00:00"
         }
       ]
     },
@@ -24518,6 +24652,14 @@
           "source_name": "SiliconANGLE",
           "published": "Thu, 05 Nov 2026 21:27:09 +0000",
           "added_at": "2026-11-06T07:01:18.386391+00:00"
+        },
+        {
+          "description": "在佐治亚州 SPANX 仓库部署 Digit,称已搬运超过 10 万个周转箱",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
         }
       ]
     },
@@ -37280,6 +37422,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 18 Nov 2026 16:22:59 +0000",
           "added_at": "2026-11-18T17:10:44.547365+00:00"
+        },
+        {
+          "description": "Nokia anyRAN 软件运行在 NVIDIA Aerial RAN Computer 上承载视觉 AI",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
         }
       ]
     },
@@ -38286,6 +38436,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 19 Nov 2026 11:07:00 +0000",
           "added_at": "2026-11-19T12:12:45.225780+00:00"
+        },
+        {
+          "description": "使用 NVIDIA DSX 协调算力与可用电力,早期测试中收到电网信号后 GPU 功耗降低 25%",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
         }
       ]
     },
@@ -46502,6 +46660,291 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 01 Dec 2026 10:55:51 +0000",
           "added_at": "2026-12-01T11:11:23.281228+00:00"
+        }
+      ]
+    },
+    {
+      "source": "constellation energy",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 NVIDIA 合作推进电网灵活性,支持 AI 工厂用电需求(DSX 平台)",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "engie",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "作为电力方与 NVIDIA 合作推进 AI 工厂的电网灵活性",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ge vernova",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "完成模拟测试,其能源系统与 NVIDIA DSX 交换信号按电网状况调整用电",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eaton",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "为 DSX AI 工厂平台贡献电力系统与控制专长",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hitachi energy",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "为 DSX AI 工厂平台贡献电力系统与控制专长",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nebius",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "与 NVIDIA DSX 合作协调算力需求与可用电力",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "pacific fusion",
+      "target": "nvidia",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "参与开发 NVIDIA cuPlasma 聚变等离子体模拟库",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lawrence livermore national laboratory",
+      "target": "nvidia",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "参与开发 cuPlasma,支持国家点火装置聚变实验研究",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "commonwealth fusion systems",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "通过 DOE Genesis Mission 支持 CFS 构建 SPARC 聚变装置数字孪生",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "agility",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "将 NVIDIA Halos 与通过 IEC 61508 认证的 IGX Thor 集成进 Digit 人员检测安全系统",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "boston dynamics",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "将 NVIDIA Halos 安全栈集成进仓库作业机器人",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "skild ai",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "用 Isaac Lab、Cosmos 和 Newton 训练机器人基础模型,目标任务含 GPU 机柜组装",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "schaeffler",
+      "target": "agility",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Digit 人形机器人在 Schaeffler 南卡州工厂作业",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tmobile us",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 Nokia、NVIDIA、AEG 在 LA Galaxy 主场部署 5G AI-RAN 上的物理 AI",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "serve",
+      "target": "tmobile us",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Serve 机器人通过 5G AI-RAN 网络在体育场为球迷提供服务",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "arpah",
+      "target": "nvidia",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "自主介入与机器人项目团队获得 NVIDIA Isaac for Healthcare 及专家支持",
+          "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+          "added_at": "2026-12-01T12:11:19.550045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infleqtion",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Sqale 中性原子量子计算机将进驻 NVAQC,经 NVQLink 连接 GB200 NVL72 研究量子纠错",
+          "article_title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:29:19 +0000",
+          "added_at": "2026-12-01T12:11:20.582907+00:00"
+        }
+      ]
+    },
+    {
+      "source": "atom computing",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "用基于 NVIDIA Ising 开放模型的代理自动化量子处理器校准,称性能提升 15 倍",
+          "article_title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:29:19 +0000",
+          "added_at": "2026-12-01T12:11:20.582907+00:00"
+        }
+      ]
+    },
+    {
+      "source": "unitary foundation",
+      "target": "nvidia",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "用代理式 AI 结合 CUDA-Q QEC 验证社区提交的量子纠错码",
+          "article_title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+          "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 01 Dec 2026 10:29:19 +0000",
+          "added_at": "2026-12-01T12:11:20.582907+00:00"
         }
       ]
     }
@@ -55470,6 +55913,51 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 01 Dec 2026 10:55:51 +0000",
       "added_at": "2026-12-01T11:11:23.796765+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "NVIDIA DSX 让 AI 工厂按电网信号降载(Nscale 早期测试降功耗 25%,公司自述),数据中心从刚性负载变为可调度负载,有望缓解电网接入瓶颈,利好电力设备与电网侧软件",
+      "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+      "added_at": "2026-12-01T12:11:19.802293+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "IGX Thor 通过 IEC 61508 功能安全认证,Agility Digit 和 Boston Dynamics 集成 Halos,降低人形机器人与人共处的合规门槛(NVIDIA 新闻稿,利益相关)",
+      "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+      "added_at": "2026-12-01T12:11:20.065298+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "通过安全认证的端侧计算平台 IGX Thor/Jetson 成为机器人合规底座,5G AI-RAN 承载边缘视觉 AI,端侧推理需求增加",
+      "article_title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-us-technology-energy-robotics-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 11:13:08 +0000",
+      "added_at": "2026-12-01T12:11:20.325553+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "NVIDIA 称 Groq 3 LPX 量子纠错解码提速近 14 倍、准确率最高 5 倍、可省 20% 以上物理比特(公司自述,基线未披露),纠错开销下降有望缩短容错时间表",
+      "article_title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+      "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 10:29:19 +0000",
+      "added_at": "2026-12-01T12:11:20.840775+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "为 LLM 推理设计的低延迟 Groq 3 LPX 被用于量子纠错解码,推理加速硬件找到新的高价值场景,算力层再添增量(NVIDIA 新闻稿,利益相关)",
+      "article_title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+      "article_url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 01 Dec 2026 10:29:19 +0000",
+      "added_at": "2026-12-01T12:11:21.099346+00:00"
     }
   ]
 }
