@@ -263,9 +263,9 @@
         "AI accelerated computing",
         "GPU / AI accelerators"
       ],
-      "mentions": 140,
+      "mentions": 142,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-02T13:10:58.314973+00:00",
+      "last_seen": "2026-12-02T16:11:52.762577+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -442,9 +442,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 50,
+      "mentions": 51,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T19:11:30.486545+00:00"
+      "last_seen": "2026-12-02T16:11:52.762577+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -470,7 +470,8 @@
         "e-commerce",
         "cloud / Amazon Leo satellites",
         "cloud computing / e-commerce",
-        "cloud computing and AI infrastructure"
+        "cloud computing and AI infrastructure",
+        "cloud computing (AWS)"
       ],
       "sector_tags": [
         "AI板块",
@@ -481,9 +482,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 48,
+      "mentions": 50,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T13:10:59.373785+00:00"
+      "last_seen": "2026-12-02T16:11:53.547262+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -528,9 +529,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 72,
+      "mentions": 73,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T21:11:01.224495+00:00"
+      "last_seen": "2026-12-02T16:11:53.547262+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1279,9 +1280,9 @@
       ],
       "hot": "hot",
       "ticker": "QNT",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-25T09:11:15.662318+00:00"
+      "last_seen": "2026-12-02T16:11:49.126896+00:00"
     },
     "psiquantum": {
       "name": "PsiQuantum",
@@ -7820,16 +7821,18 @@
         "networking",
         "networking / observability",
         "networking / security infrastructure",
-        "networking equipment"
+        "networking equipment",
+        "networking / security"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "CSCO",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-13T06:17:15.584969+00:00",
-      "last_seen": "2026-11-25T13:12:04.820549+00:00"
+      "last_seen": "2026-12-02T16:11:51.267285+00:00"
     },
     "hitachi": {
       "name": "Hitachi",
@@ -8058,9 +8061,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-13T10:11:33.875226+00:00",
-      "last_seen": "2026-11-30T23:06:03.995113+00:00"
+      "last_seen": "2026-12-02T16:11:51.267285+00:00"
     },
     "edge aerospace": {
       "name": "Edge Aerospace",
@@ -8666,7 +8669,8 @@
       "type": "company",
       "sectors": [
         "orbital AI data centers",
-        "orbital AI data center startup"
+        "orbital AI data center startup",
+        "orbital data centers"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -8674,9 +8678,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T17:11:09.897564+00:00",
-      "last_seen": "2026-11-26T02:37:36.421572+00:00"
+      "last_seen": "2026-12-02T16:11:51.267285+00:00"
     },
     "california institute of caltech": {
       "name": "California Institute of Technology (Caltech)",
@@ -13408,13 +13412,14 @@
         "banking"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T00:11:07.421041+00:00",
-      "last_seen": "2026-11-19T00:11:07.421041+00:00"
+      "last_seen": "2026-12-02T16:11:52.762577+00:00"
     },
     "global data quantum": {
       "name": "Global Data Quantum",
@@ -16289,16 +16294,17 @@
       "type": "product",
       "sectors": [
         "AWS custom AI accelerator",
-        "AI accelerator (AWS)"
+        "AI accelerator (AWS)",
+        "AWS custom AI chip"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-23T18:11:08.654605+00:00",
-      "last_seen": "2026-12-01T19:11:29.217931+00:00"
+      "last_seen": "2026-12-02T16:11:52.762577+00:00"
     },
     "cornell university": {
       "name": "Cornell University",
@@ -20950,6 +20956,36 @@
       "mentions": 1,
       "first_seen": "2026-12-02T14:11:30.480704+00:00",
       "last_seen": "2026-12-02T14:11:30.480704+00:00"
+    },
+    "subquadratic": {
+      "name": "Subquadratic",
+      "type": "company",
+      "sectors": [
+        "sparse-attention long-context LLMs"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T16:11:53.547262+00:00",
+      "last_seen": "2026-12-02T16:11:53.547262+00:00"
+    },
+    "baseten": {
+      "name": "Baseten",
+      "type": "company",
+      "sectors": [
+        "AI inference platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T16:11:53.547262+00:00",
+      "last_seen": "2026-12-02T16:11:53.547262+00:00"
     }
   },
   "edges": [
@@ -43175,6 +43211,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 01 Dec 2026 18:56:08 +0000",
           "added_at": "2026-12-01T19:11:29.217931+00:00"
+        },
+        {
+          "description": "Bedrock 大部分客户用量已运行在 AWS 自研 Trainium 芯片上",
+          "article_title": "Proof beats promises: Five takeaways from Matt Garman’s AWS re:Invent keynote",
+          "article_url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 15:43:42 +0000",
+          "added_at": "2026-12-02T16:11:52.762577+00:00"
         }
       ]
     },
@@ -48570,6 +48614,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 01 Dec 2026 18:56:08 +0000",
           "added_at": "2026-12-01T19:11:29.217931+00:00"
+        },
+        {
+          "description": "AWS 计划未来两年新增 200 万块 NVIDIA GPU,每 14 秒在数据中心部署一颗 AI 芯片",
+          "article_title": "Proof beats promises: Five takeaways from Matt Garman’s AWS re:Invent keynote",
+          "article_url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 15:43:42 +0000",
+          "added_at": "2026-12-02T16:11:52.762577+00:00"
         }
       ]
     },
@@ -49193,6 +49245,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 01 Dec 2026 18:15:33 +0000",
           "added_at": "2026-12-01T19:11:30.486545+00:00"
+        },
+        {
+          "description": "OpenAI 安全专用模型 GPT-6 Cyber 在 re:Invent 上宣布向符合条件的 Bedrock 客户开放",
+          "article_title": "Proof beats promises: Five takeaways from Matt Garman’s AWS re:Invent keynote",
+          "article_url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 15:43:42 +0000",
+          "added_at": "2026-12-02T16:11:52.762577+00:00"
         }
       ]
     },
@@ -50363,6 +50423,111 @@
           "source_name": "The Quantum Insider",
           "published": "Wed, 02 Dec 2026 13:11:25 +0000",
           "added_at": "2026-12-02T14:11:30.480704+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "quantinuum",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Quantinuum 在 Helios 上通过 NVQLink 连接 NVIDIA Grace Hopper 架构做实时 GPU 解码,完成由 GPU 解码引导的通用容错逻辑计算",
+          "article_title": "Quantinuum Demonstrates Real-Time GPU Decoding During Quantum Computation",
+          "article_url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 13:30:26 +0000",
+          "added_at": "2026-12-02T16:11:49.126896+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cisco systems",
+      "target": "thales alenia space",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方签署 MoU,共同开发可接入现有企业网络的在轨计算基础设施,Cisco 提供网络、安全与遥测能力,目标 2030 年代初完整运行",
+          "article_title": "Cisco to bring networking and security to orbital infra with Thales Alenia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/cisco-to-bring-networking-and-security-to-orbital-infra-with-thales-alenia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 14:53:51 +0000",
+          "added_at": "2026-12-02T16:11:51.267285+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cisco systems",
+      "target": "starcloud",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Cisco 投资部门是轨道数据中心公司 Starcloud 的投资方之一",
+          "article_title": "Cisco to bring networking and security to orbital infra with Thales Alenia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/cisco-to-bring-networking-and-security-to-orbital-infra-with-thales-alenia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 14:53:51 +0000",
+          "added_at": "2026-12-02T16:11:51.267285+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "bbva",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "BBVA 使用 AWS Context 后,贷款风险评估 agent 准确率从 54% 提升到 89%(AWS 台上案例)",
+          "article_title": "Proof beats promises: Five takeaways from Matt Garman’s AWS re:Invent keynote",
+          "article_url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 15:43:42 +0000",
+          "added_at": "2026-12-02T16:11:52.762577+00:00"
+        }
+      ]
+    },
+    {
+      "source": "subquadratic",
+      "target": "amazoncom",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Savant 模型通过 AWS SageMaker JumpStart 分发",
+          "article_title": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents",
+          "article_url": "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 15:30:36 +0000",
+          "added_at": "2026-12-02T16:11:53.547262+00:00"
+        }
+      ]
+    },
+    {
+      "source": "subquadratic",
+      "target": "baseten",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Savant 模型通过 Baseten 平台提供",
+          "article_title": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents",
+          "article_url": "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 15:30:36 +0000",
+          "added_at": "2026-12-02T16:11:53.547262+00:00"
+        }
+      ]
+    },
+    {
+      "source": "subquadratic",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Subquadratic 称 Savant 在大输入规模下比 Anthropic Sonnet 便宜 20 倍(公司自述)",
+          "article_title": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents",
+          "article_url": "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 15:30:36 +0000",
+          "added_at": "2026-12-02T16:11:53.547262+00:00"
         }
       ]
     }
@@ -60114,6 +60279,78 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 02 Dec 2026 14:00:38 +0000",
       "added_at": "2026-12-02T14:11:34.717042+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quantinuum 新闻稿(利益相关,arXiv 论文未经评审)在 Helios 上用 NVQLink+Grace Hopper 实时 GPU 解码完成 128 路径容错逻辑计算,逻辑错误率 10.79%→0.719%;瓶颈是高效纠错码带来的解码负担,受益层是低延迟经典加速与纠错码/逻辑架构领先的硬件商",
+      "article_title": "Quantinuum Demonstrates Real-Time GPU Decoding During Quantum Computation",
+      "article_url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 02 Dec 2026 13:30:26 +0000",
+      "added_at": "2026-12-02T16:11:49.378273+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "量子纠错实时解码在真机上跑在 NVIDIA GPU 与 NVQLink 上,GPU 加速计算的应用边界扩展到量子-经典混合计算,短期规模小但标准化速度快",
+      "article_title": "Quantinuum Demonstrates Real-Time GPU Decoding During Quantum Computation",
+      "article_url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 02 Dec 2026 13:30:26 +0000",
+      "added_at": "2026-12-02T16:11:49.652609+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Cisco 与 Thales Alenia Space 签 MoU 开发可接入地面企业网络的在轨计算设施(无金额,目标 2030 年代初);地面 IT 巨头把轨道算力纳入路线图,但当下瓶颈仍是发射、散热供电与维护,网络安全层属提前卡位",
+      "article_title": "Cisco to bring networking and security to orbital infra with Thales Alenia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/cisco-to-bring-networking-and-security-to-orbital-infra-with-thales-alenia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 14:53:51 +0000",
+      "added_at": "2026-12-02T16:11:51.526119+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Thales Alenia Space 强调在轨边缘计算,与 Kepler 中继卫星搭载 Jetson Orin 同方向,属 edge AI 弱信号",
+      "article_title": "Cisco to bring networking and security to orbital infra with Thales Alenia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/cisco-to-bring-networking-and-security-to-orbital-infra-with-thales-alenia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 14:53:51 +0000",
+      "added_at": "2026-12-02T16:11:51.785829+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Cisco 把'安全 AI fabric'延伸到轨道,对 AI板块是间接关系,目前分量很小",
+      "article_title": "Cisco to bring networking and security to orbital infra with Thales Alenia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/cisco-to-bring-networking-and-security-to-orbital-infra-with-thales-alenia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 14:53:51 +0000",
+      "added_at": "2026-12-02T16:11:52.040465+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "re:Invent 主题演讲:0.1% 错误率经 1000 次循环成功率仅约 35%,信任成 agent 落地瓶颈;本地服务器成本近三倍、AWS 两年新增 200 万块 NVIDIA GPU、Bedrock 主要跑在 Trainium,利好 GPU/HBM 上游与自研芯片云厂商,独立安全厂商面临 AWS 挤压(数据为 AWS 自述)",
+      "article_title": "Proof beats promises: Five takeaways from Matt Garman’s AWS re:Invent keynote",
+      "article_url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 15:43:42 +0000",
+      "added_at": "2026-12-02T16:11:53.019605+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "AWS 每 14 秒部署一颗 AI 芯片、两年新增 200 万块 GPU,最终转化为数据中心电力需求,对电力与电网设备是间接利好",
+      "article_title": "Proof beats promises: Five takeaways from Matt Garman’s AWS re:Invent keynote",
+      "article_url": "https://siliconangle.com/2026/12/02/proof-beats-promises-five-takeaways-from-matt-garmans-aws-reinvent-keynote/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 15:43:42 +0000",
+      "added_at": "2026-12-02T16:11:53.283736+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Subquadratic 发布 400 万 token 稀疏注意力模型 Savant(性能与 20 倍成本优势为公司自述),长上下文成本下降可能刺激 context maxing、放大推理 token 总消耗,利好推理算力与模型分发平台,对 RAG/向量数据库是潜在利空",
+      "article_title": "Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents",
+      "article_url": "https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 15:30:36 +0000",
+      "added_at": "2026-12-02T16:11:53.811805+00:00"
     }
   ]
 }
