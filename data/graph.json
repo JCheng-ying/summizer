@@ -20474,16 +20474,17 @@
       "name": "Amazon Bedrock",
       "type": "product",
       "sectors": [
-        "managed model access / inference platform"
+        "managed model access / inference platform",
+        "managed foundation model platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T00:11:15.454254+00:00",
-      "last_seen": "2026-12-02T00:11:15.454254+00:00"
+      "last_seen": "2026-12-02T20:09:24.891926+00:00"
     },
     "swish ventures": {
       "name": "Swish Ventures",
@@ -21065,6 +21066,36 @@
       "mentions": 1,
       "first_seen": "2026-12-02T18:10:52.868709+00:00",
       "last_seen": "2026-12-02T18:10:52.868709+00:00"
+    },
+    "perplexity": {
+      "name": "Perplexity",
+      "type": "company",
+      "sectors": [
+        "AI search"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T20:09:24.891926+00:00",
+      "last_seen": "2026-12-02T20:09:24.891926+00:00"
+    },
+    "cairn": {
+      "name": "Cairn",
+      "type": "technology",
+      "sectors": [
+        "open-source autonomous pentest harness"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T20:09:24.891926+00:00",
+      "last_seen": "2026-12-02T20:09:24.891926+00:00"
     }
   },
   "edges": [
@@ -50759,6 +50790,21 @@
           "added_at": "2026-12-02T18:10:52.868709+00:00"
         }
       ]
+    },
+    {
+      "source": "perplexity",
+      "target": "amazon bedrock",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "攻击者试图通过权限提升劫持 Perplexity 的 Amazon Bedrock 账户以盗用前沿模型访问权",
+          "article_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "article_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 19:29:16 +0000",
+          "added_at": "2026-12-02T20:09:24.891926+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -60643,6 +60689,15 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 02 Dec 2026 17:18:07 +0000",
       "added_at": "2026-12-02T18:10:53.133922+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Perplexity 复盘显示开源 AI 渗透框架 Cairn 被用来劫持 Bedrock 账户偷前沿模型 token:侧面说明推理算力稀缺、需求旺盛,但云身份权限管理成为新瓶颈,模型调用方安全成本上升,对应用层不是单纯利好",
+      "article_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "article_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 02 Dec 2026 19:29:16 +0000",
+      "added_at": "2026-12-02T20:09:25.142466+00:00"
     }
   ]
 }
