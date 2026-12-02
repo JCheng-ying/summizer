@@ -413,7 +413,8 @@
         "cloud / hyperscaler (Azure)",
         "cloud / enterprise software / security",
         "cloud / enterprise software",
-        "hyperscaler / cloud / AI"
+        "hyperscaler / cloud / AI",
+        "cloud and software"
       ],
       "sector_tags": [
         "AI板块",
@@ -421,9 +422,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 37,
+      "mentions": 38,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T12:09:48.256283+00:00"
+      "last_seen": "2026-12-02T21:10:03.051017+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -3344,16 +3345,17 @@
       "name": "SES",
       "type": "company",
       "sectors": [
-        "satellite communications"
+        "satellite communications",
+        "satellite operator"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-15T05:55:30.844988+00:00",
-      "last_seen": "2026-11-19T16:10:58.803451+00:00"
+      "last_seen": "2026-12-02T21:10:03.051017+00:00"
     },
     "lanteris space systems": {
       "name": "Lanteris Space Systems",
@@ -3385,16 +3387,17 @@
       "name": "Telesat",
       "type": "company",
       "sectors": [
-        "satellite communications (GEO/LEO)"
+        "satellite communications (GEO/LEO)",
+        "satellite operator"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-15T06:02:52.416096+00:00",
-      "last_seen": "2026-11-19T16:10:58.803451+00:00"
+      "last_seen": "2026-12-02T21:10:03.051017+00:00"
     },
     "endurosat": {
       "name": "EnduroSat",
@@ -21096,6 +21099,81 @@
       "mentions": 1,
       "first_seen": "2026-12-02T20:09:24.891926+00:00",
       "last_seen": "2026-12-02T20:09:24.891926+00:00"
+    },
+    "satport": {
+      "name": "SatPort",
+      "type": "company",
+      "sectors": [
+        "satellite ground station infrastructure"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T21:10:03.051017+00:00",
+      "last_seen": "2026-12-02T21:10:03.051017+00:00"
+    },
+    "eqt infrastructure": {
+      "name": "EQT Infrastructure",
+      "type": "institution",
+      "sectors": [
+        "infrastructure private equity"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T21:10:03.051017+00:00",
+      "last_seen": "2026-12-02T21:10:03.051017+00:00"
+    },
+    "pivotel": {
+      "name": "Pivotel",
+      "type": "company",
+      "sectors": [
+        "regional and remote communications"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T21:10:03.051017+00:00",
+      "last_seen": "2026-12-02T21:10:03.051017+00:00"
+    },
+    "speedcast": {
+      "name": "Speedcast",
+      "type": "company",
+      "sectors": [
+        "satellite communications services"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T21:10:03.051017+00:00",
+      "last_seen": "2026-12-02T21:10:03.051017+00:00"
+    },
+    "space leasing international": {
+      "name": "Space Leasing International",
+      "type": "company",
+      "sectors": [
+        "ground station infrastructure"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T21:10:03.051017+00:00",
+      "last_seen": "2026-12-02T21:10:03.051017+00:00"
     }
   },
   "edges": [
@@ -50805,6 +50883,96 @@
           "added_at": "2026-12-02T20:09:24.891926+00:00"
         }
       ]
+    },
+    {
+      "source": "eqt infrastructure",
+      "target": "satport",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "SatPort 由 EQT Infrastructure 组建,为卫星星座提供地面基础设施",
+          "article_title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+          "article_url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 21:00:46 +0000",
+          "added_at": "2026-12-02T21:10:03.051017+00:00"
+        }
+      ]
+    },
+    {
+      "source": "satport",
+      "target": "pivotel",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "SatPort 签约收购 Pivotel 位于澳大利亚 Dubbo 的信关站(仅该站点),预计 2027 年二季度完成",
+          "article_title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+          "article_url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 21:00:46 +0000",
+          "added_at": "2026-12-02T21:10:03.051017+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ses",
+      "target": "pivotel",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "SES 在 Pivotel 的 Dubbo 信关站部署 O3b 和 O3b mPower 天线",
+          "article_title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+          "article_url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 21:00:46 +0000",
+          "added_at": "2026-12-02T21:10:03.051017+00:00"
+        }
+      ]
+    },
+    {
+      "source": "satport",
+      "target": "telesat",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SatPort 与 Telesat 签订按需建造协议,为 Lightspeed 低轨星座开发、建设并托管落地站",
+          "article_title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+          "article_url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 21:00:46 +0000",
+          "added_at": "2026-12-02T21:10:03.051017+00:00"
+        }
+      ]
+    },
+    {
+      "source": "satport",
+      "target": "speedcast",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "SatPort 以售后回租方式从 Speedcast 收购 11 个国家的十几个信关站",
+          "article_title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+          "article_url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 21:00:46 +0000",
+          "added_at": "2026-12-02T21:10:03.051017+00:00"
+        }
+      ]
+    },
+    {
+      "source": "space leasing international",
+      "target": "microsoft",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Microsoft 结束 Azure Orbital 地面站服务后将地面站基础设施出售给 Space Leasing International",
+          "article_title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+          "article_url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 21:00:46 +0000",
+          "added_at": "2026-12-02T21:10:03.051017+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -60698,6 +60866,33 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 02 Dec 2026 19:29:16 +0000",
       "added_at": "2026-12-02T20:09:25.142466+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "EQT 旗下 SatPort 收购 Pivotel 的 Dubbo 信关站并为 Telesat Lightspeed 按需建站:地面站正被基础设施基金整合收租,运营商可用租金替代资本开支缓解资本结构压力,对转型中的卫星运营商和地面设备/接入层是边际利好,但跨境收购有国家安全审查风险",
+      "article_title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+      "article_url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 21:00:46 +0000",
+      "added_at": "2026-12-02T21:10:03.307318+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Sanders 在参议院宣布 AI 为国家紧急状态并推动暂停先进 AI、禁止超级智能的立法:短期成法概率低,但叠加实验室自我限速和 Nvidia 听证,前沿实验室政策不确定性折价上升,偏利空情绪与节奏",
+      "article_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "article_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 02 Dec 2026 20:46:53 +0000",
+      "added_at": "2026-12-02T21:10:03.821037+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Sanders 指出今年 47 项地方数据中心投票只有一项支持开发的获通过:数据中心落地的社会许可成为瓶颈,电力需求兑现节奏可能放慢,但自带发电、承担电网升级成本的方案会成为获批前提",
+      "article_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "article_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 02 Dec 2026 20:46:53 +0000",
+      "added_at": "2026-12-02T21:10:04.092735+00:00"
     }
   ]
 }
