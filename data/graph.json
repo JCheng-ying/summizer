@@ -813,7 +813,8 @@
         "launch / satellites / AI data centers",
         "launch vehicles / Starship",
         "launch & satellites",
-        "launch / satellites / AI compute"
+        "launch / satellites / AI compute",
+        "launch and spacecraft"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -821,9 +822,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 30,
+      "mentions": 31,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-01T22:10:49.873371+00:00"
+      "last_seen": "2026-12-02T22:10:24.978688+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -889,9 +890,9 @@
       ],
       "hot": "hot",
       "ticker": "LMT",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-01T11:11:21.462610+00:00"
+      "last_seen": "2026-12-02T22:10:24.978688+00:00"
     },
     "northrop grumman": {
       "name": "Northrop Grumman",
@@ -908,9 +909,9 @@
       ],
       "hot": "hot",
       "ticker": "NOC",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-24T02:26:57.490067+00:00"
+      "last_seen": "2026-12-02T22:10:24.978688+00:00"
     },
     "l3harris": {
       "name": "L3Harris Technologies",
@@ -1086,16 +1087,17 @@
       "name": "Voyager Technologies",
       "type": "company",
       "sectors": [
-        "space infrastructure"
+        "space infrastructure",
+        "commercial space infrastructure"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "cold",
       "ticker": "VOYG",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-09T06:06:01.385594+00:00"
+      "last_seen": "2026-12-02T22:10:24.978688+00:00"
     },
     "karman space defense": {
       "name": "Karman Space & Defense",
@@ -2850,9 +2852,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 17,
+      "mentions": 18,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-01T16:12:36.827995+00:00"
+      "last_seen": "2026-12-02T22:10:24.978688+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -21174,6 +21176,52 @@
       "mentions": 1,
       "first_seen": "2026-12-02T21:10:03.051017+00:00",
       "last_seen": "2026-12-02T21:10:03.051017+00:00"
+    },
+    "joins": {
+      "name": "JOINS",
+      "type": "product",
+      "sectors": [
+        "in-space robotic welding demonstration"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T22:10:24.978688+00:00",
+      "last_seen": "2026-12-02T22:10:24.978688+00:00"
+    },
+    "latitude": {
+      "name": "Latitude",
+      "type": "company",
+      "sectors": [
+        "small launch vehicle (France)"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T22:10:25.735274+00:00",
+      "last_seen": "2026-12-02T22:10:25.735274+00:00"
+    },
+    "atmos space cargo": {
+      "name": "ATMOS Space Cargo",
+      "type": "company",
+      "sectors": [
+        "reentry vehicles"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T22:10:25.735274+00:00",
+      "last_seen": "2026-12-02T22:10:25.735274+00:00"
     }
   },
   "edges": [
@@ -43798,6 +43846,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Mon, 23 Nov 2026 23:28:00 +0000",
           "added_at": "2026-11-24T02:26:57.490067+00:00"
+        },
+        {
+          "description": "Northrop Grumman 的 NG-25 Cygnus XL 货运飞船由 SpaceX Falcon 9 发射",
+          "article_title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 02 Dec 2026 22:06:02 +0000",
+          "added_at": "2026-12-02T22:10:24.978688+00:00"
         }
       ]
     },
@@ -50971,6 +51027,81 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 02 Dec 2026 21:00:46 +0000",
           "added_at": "2026-12-02T21:10:03.051017+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "lockheed martin",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "NASA 以 910 万美元 Tipping Point 资助 Lockheed Martin 开发 JOINS 在轨机器人焊接演示载荷",
+          "article_title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 02 Dec 2026 22:06:02 +0000",
+          "added_at": "2026-12-02T22:10:24.978688+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lockheed martin",
+      "target": "joins",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "JOINS 是 Lockheed Martin 开发的首个在轨机器人金属焊接演示载荷,将进行 24 次激光焊与低压力搅拌摩擦焊试验",
+          "article_title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 02 Dec 2026 22:06:02 +0000",
+          "added_at": "2026-12-02T22:10:24.978688+00:00"
+        }
+      ]
+    },
+    {
+      "source": "joins",
+      "target": "voyager",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "JOINS 通过 Voyager 的 Bishop 气闸舱部署到空间站外进行焊接演示",
+          "article_title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 02 Dec 2026 22:06:02 +0000",
+          "added_at": "2026-12-02T22:10:24.978688+00:00"
+        }
+      ]
+    },
+    {
+      "source": "northrop grumman",
+      "target": "nasa",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Northrop Grumman 执行 CRS NG-25 补给任务,为空间站运送 5,000 公斤物资和实验(含 JOINS)",
+          "article_title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 02 Dec 2026 22:06:02 +0000",
+          "added_at": "2026-12-02T22:10:24.978688+00:00"
+        }
+      ]
+    },
+    {
+      "source": "atmos space cargo",
+      "target": "latitude",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ATMOS Space Cargo 签约 2028-2032 年每年至少五次 Zephyr 专用发射,用于其 Phoenix 返回舱",
+          "article_title": "Latitude advances Zephyr second stage from factory to test stand",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 02 Dec 2026 21:48:23 +0000",
+          "added_at": "2026-12-02T22:10:25.735274+00:00"
         }
       ]
     }
@@ -60893,6 +61024,33 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 02 Dec 2026 20:46:53 +0000",
       "added_at": "2026-12-02T21:10:04.092735+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Lockheed Martin 的 JOINS 载荷将在空间站外进行首次在轨机器人金属焊接演示:若接头强度验证通过,大型轨道平台和月面设施可在轨连接成形、绕开整流罩尺寸限制,利好在轨制造/服务与站上商业接口(如 Voyager Bishop 气闸),但目前仅 24 次演示,需等试样返回测试",
+      "article_title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Wed, 02 Dec 2026 22:06:02 +0000",
+      "added_at": "2026-12-02T22:10:25.225154+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "在轨焊接与装配最终由空间机器人执行,JOINS 是机器人在真空中'先能造再能修'的基础一步,对空间机械臂/在轨制造公司是间接利好,与地面工业焊接机器人共享力控与工艺技术,但短期订单传导有限",
+      "article_title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Wed, 02 Dec 2026 22:06:02 +0000",
+      "added_at": "2026-12-02T22:10:25.480377+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "法国 Latitude 的 Zephyr 二级上试车台、首飞推迟至 2027 且预计大概率不入轨,但 ATMOS 签下 2028-2032 年每年五次发射长约:专用小发射需求正从卫星部署扩展到返回舱,欧洲发射多元化推进;瓶颈是飞行记录,短期更利好已有记录的发射商",
+      "article_title": "Latitude advances Zephyr second stage from factory to test stand",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Wed, 02 Dec 2026 21:48:23 +0000",
+      "added_at": "2026-12-02T22:10:25.995336+00:00"
     }
   ]
 }
