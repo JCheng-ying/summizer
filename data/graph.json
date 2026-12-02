@@ -16045,7 +16045,8 @@
       "name": "Mousterian",
       "type": "company",
       "sectors": [
-        "floating barge data centers"
+        "floating barge data centers",
+        "floating data center developer"
       ],
       "sector_tags": [
         "AI板块",
@@ -16053,24 +16054,26 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T17:11:37.911444+00:00",
-      "last_seen": "2026-11-23T17:11:37.911444+00:00"
+      "last_seen": "2026-12-02T11:10:09.000988+00:00"
     },
     "samsung heavy industries": {
       "name": "Samsung Heavy Industries",
       "type": "company",
       "sectors": [
-        "shipbuilding / offshore platforms"
+        "shipbuilding / offshore platforms",
+        "shipbuilding / floating data centers"
       ],
       "sector_tags": [
-        "能源板块"
+        "能源板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T17:11:37.911444+00:00",
-      "last_seen": "2026-11-23T17:11:37.911444+00:00"
+      "last_seen": "2026-12-02T11:10:09.000988+00:00"
     },
     "panthalassa": {
       "name": "Panthalassa",
@@ -18305,16 +18308,17 @@
       "type": "company",
       "sectors": [
         "photonic quantum / single-photon sources",
-        "deterministic photonic quantum computing"
+        "deterministic photonic quantum computing",
+        "photonic quantum computing / deterministic photon sources"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-26T15:43:05.242255+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-02T11:10:08.263480+00:00"
     },
     "equal1": {
       "name": "Equal1",
@@ -20621,6 +20625,36 @@
       "mentions": 1,
       "first_seen": "2026-12-02T10:09:53.464767+00:00",
       "last_seen": "2026-12-02T10:09:53.464767+00:00"
+    },
+    "niels bohr institute": {
+      "name": "Niels Bohr Institute",
+      "type": "institution",
+      "sectors": [
+        "university / quantum physics research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T11:10:08.263480+00:00",
+      "last_seen": "2026-12-02T11:10:08.263480+00:00"
+    },
+    "ruhr university bochum": {
+      "name": "Ruhr University Bochum",
+      "type": "institution",
+      "sectors": [
+        "university / semiconductor quantum emitters"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T11:10:08.263480+00:00",
+      "last_seen": "2026-12-02T11:10:08.263480+00:00"
     }
   },
   "edges": [
@@ -42566,6 +42600,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 23 Nov 2026 17:00:41 +0000",
           "added_at": "2026-11-23T17:11:37.911444+00:00"
+        },
+        {
+          "description": "三星重工与 M3 合作建造两座 50MW 漂浮数据中心,停泊在得州河上,设计已完成,待与一家美国超大规模云厂商签约后开建",
+          "article_title": "Hyperscaler could lease floating data center being built by Samsung Heavy Industries and Mousterian",
+          "article_url": "https://www.datacenterdynamics.com/en/news/hyperscaler-could-lease-floating-data-center-being-built-by-samsung-heavy-industries-and-mousterian/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 11:00:18 +0000",
+          "added_at": "2026-12-02T11:10:09.000988+00:00"
         }
       ]
     },
@@ -49576,6 +49618,36 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 02 Dec 2026 09:00:06 +0000",
           "added_at": "2026-12-02T10:09:53.464767+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sparrow quantum",
+      "target": "niels bohr institute",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Sparrow 与哥本哈根大学尼尔斯·玻尔研究所合作展示确定性自旋-光子纠缠接口,所有关键指标达 90% 以上(预印本,公司新闻稿)",
+          "article_title": "Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand",
+          "article_url": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 09:37:42 +0000",
+          "added_at": "2026-12-02T11:10:08.263480+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sparrow quantum",
+      "target": "ruhr university bochum",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "鲁尔大学波鸿参与 Sparrow 的按需纠缠光源研究,论文以 arXiv 预印本发布",
+          "article_title": "Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand",
+          "article_url": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 09:37:42 +0000",
+          "added_at": "2026-12-02T11:10:08.263480+00:00"
         }
       ]
     }
@@ -59156,6 +59228,33 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 02 Dec 2026 09:00:06 +0000",
       "added_at": "2026-12-02T10:09:53.999412+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Sparrow Quantum(公司新闻稿,arXiv 预印本未经评审)展示确定性自旋-光子纠缠光源,称单器件可替代 100-1000 个复用光源;若独立验证,光量子瓶颈从硬件数量转向发射器保真度,利好确定性光源、光子代工与量子光互联层,目前仍需观望",
+      "article_title": "Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand",
+      "article_url": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 02 Dec 2026 09:37:42 +0000",
+      "added_at": "2026-12-02T11:10:08.510047+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "三星重工/M3 两座 50MW 漂浮数据中心拟停泊得州电厂旁、正与美国云厂商洽谈租约;用驳船绕过并网时间瓶颈,利好拥有临水电厂场址的发电资产提前变现并网容量,合同尚未签署",
+      "article_title": "Hyperscaler could lease floating data center being built by Samsung Heavy Industries and Mousterian",
+      "article_url": "https://www.datacenterdynamics.com/en/news/hyperscaler-could-lease-floating-data-center-being-built-by-samsung-heavy-industries-and-mousterian/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 11:00:18 +0000",
+      "added_at": "2026-12-02T11:10:09.261279+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "超大规模云厂商考虑租用漂浮数据中心,三星重工已拜访 OpenAI/Anthropic/Nvidia/Google,说明头部 AI 公司对快速拿电需求急迫;GPU、网络、液冷等基础设施无论陆上还是船上都确定性受益",
+      "article_title": "Hyperscaler could lease floating data center being built by Samsung Heavy Industries and Mousterian",
+      "article_url": "https://www.datacenterdynamics.com/en/news/hyperscaler-could-lease-floating-data-center-being-built-by-samsung-heavy-industries-and-mousterian/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 11:00:18 +0000",
+      "added_at": "2026-12-02T11:10:09.515497+00:00"
     }
   ]
 }
