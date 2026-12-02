@@ -262,9 +262,9 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing"
       ],
-      "mentions": 136,
+      "mentions": 138,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-01T22:10:49.873371+00:00",
+      "last_seen": "2026-12-02T00:11:16.502510+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -419,9 +419,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 35,
+      "mentions": 36,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-26T20:35:37.007406+00:00"
+      "last_seen": "2026-12-02T00:11:15.454254+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -479,9 +479,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 46,
+      "mentions": 47,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T23:10:58.364276+00:00"
+      "last_seen": "2026-12-02T00:11:15.454254+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -776,16 +776,17 @@
       "name": "LangChain",
       "type": "company",
       "sectors": [
-        "AI agent management (LangSmith)"
+        "AI agent management (LangSmith)",
+        "agent framework"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-13T21:09:37.045387+00:00"
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
     },
     "spacex": {
       "name": "SpaceX",
@@ -6914,9 +6915,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-10T05:12:47.804011+00:00",
-      "last_seen": "2026-11-23T15:12:31.554681+00:00"
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
     },
     "anduril": {
       "name": "Anduril",
@@ -7276,9 +7277,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-11T06:19:49.688854+00:00",
-      "last_seen": "2026-12-01T02:13:36.704962+00:00"
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
     },
     "yamaha motor": {
       "name": "Yamaha Motor",
@@ -7401,16 +7402,18 @@
       "name": "E.ON",
       "type": "company",
       "sectors": [
-        "energy utility"
+        "energy utility",
+        "cloud data protection / AI data layer"
       ],
       "sector_tags": [
-        "能源板块"
+        "能源板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-12T04:06:39.295430+00:00",
-      "last_seen": "2026-11-12T04:06:39.295430+00:00"
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
     },
     "algorithmiq": {
       "name": "Algorithmiq",
@@ -10489,9 +10492,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-11-30T23:06:10.549510+00:00"
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
     },
     "noeri": {
       "name": "Noeri",
@@ -11534,9 +11537,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T15:11:14.452924+00:00",
-      "last_seen": "2026-11-23T15:12:31.554681+00:00"
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
     },
     "gv": {
       "name": "GV",
@@ -13316,14 +13319,15 @@
       "name": "Elad Gil",
       "type": "person",
       "sectors": [
-        "investor"
+        "investor",
+        "angel investor"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T23:11:05.265418+00:00",
-      "last_seen": "2026-11-18T23:11:05.265418+00:00"
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
     },
     "shopify ventures": {
       "name": "Shopify Ventures",
@@ -18220,16 +18224,17 @@
       "name": "Cognition AI",
       "type": "company",
       "sectors": [
-        "AI software engineering agent (Devin)"
+        "AI software engineering agent (Devin)",
+        "AI coding agents"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-26T02:37:38.588989+00:00",
-      "last_seen": "2026-11-26T02:37:38.588989+00:00"
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
     },
     "vast data": {
       "name": "Vast Data",
@@ -20268,14 +20273,17 @@
       "name": "Box",
       "type": "company",
       "sectors": [
-        "enterprise content management"
+        "enterprise content management",
+        "intelligent content management"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": "BOX",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T19:11:30.486545+00:00",
-      "last_seen": "2026-12-01T19:11:30.486545+00:00"
+      "last_seen": "2026-12-02T00:11:15.975559+00:00"
     },
     "nxp semiconductors": {
       "name": "NXP Semiconductors",
@@ -20413,9 +20421,9 @@
       ],
       "hot": null,
       "ticker": "OKTA",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T23:10:58.364276+00:00",
-      "last_seen": "2026-12-01T23:10:58.364276+00:00"
+      "last_seen": "2026-12-02T00:11:15.454254+00:00"
     },
     "permiso security": {
       "name": "Permiso Security",
@@ -20431,6 +20439,47 @@
       "mentions": 1,
       "first_seen": "2026-12-01T23:10:58.364276+00:00",
       "last_seen": "2026-12-01T23:10:58.364276+00:00"
+    },
+    "amazon bedrock": {
+      "name": "Amazon Bedrock",
+      "type": "product",
+      "sectors": [
+        "managed model access / inference platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T00:11:15.454254+00:00",
+      "last_seen": "2026-12-02T00:11:15.454254+00:00"
+    },
+    "swish ventures": {
+      "name": "Swish Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T00:11:16.502510+00:00",
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
+    },
+    "sofi": {
+      "name": "SoFi Technologies",
+      "type": "company",
+      "sectors": [
+        "fintech"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "SOFI",
+      "mentions": 1,
+      "first_seen": "2026-12-02T00:11:16.502510+00:00",
+      "last_seen": "2026-12-02T00:11:16.502510+00:00"
     }
   },
   "edges": [
@@ -49020,6 +49069,216 @@
           "added_at": "2026-12-01T23:10:58.364276+00:00"
         }
       ]
+    },
+    {
+      "source": "amazon bedrock",
+      "target": "amazoncom",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Bedrock 是 AWS 的模型托管服务,re:Invent 上新增 Bedrock Gateway(按身份分配模型访问与推理预算)和智能路由(称比全部走最强模型便宜最多 50%),均为预览",
+          "article_title": "AWS debuts new Amazon Bedrock tools for reducing inference costs",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-debuts-new-amazon-bedrock-tools-for-reducing-inference-costs/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:49:40 +0000",
+          "added_at": "2026-12-02T00:11:15.454254+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazon bedrock",
+      "target": "okta",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Bedrock Gateway 可接入 Okta 等现有身份提供商,按用户和用户组配置模型访问与预算",
+          "article_title": "AWS debuts new Amazon Bedrock tools for reducing inference costs",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-debuts-new-amazon-bedrock-tools-for-reducing-inference-costs/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:49:40 +0000",
+          "added_at": "2026-12-02T00:11:15.454254+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazon bedrock",
+      "target": "microsoft",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Bedrock Gateway 可接入 Microsoft Entra ID 进行身份识别与推理预算管控",
+          "article_title": "AWS debuts new Amazon Bedrock tools for reducing inference costs",
+          "article_url": "https://siliconangle.com/2026/12/01/aws-debuts-new-amazon-bedrock-tools-for-reducing-inference-costs/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:49:40 +0000",
+          "added_at": "2026-12-02T00:11:15.454254+00:00"
+        }
+      ]
+    },
+    {
+      "source": "box",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Box 在 BoxWorks 2026 宣布与 Nvidia 合作开发新的数据检索引擎,为 AI agent 提供业务上下文",
+          "article_title": "Momentum in agentic AI powers Box to a comfortable earnings and revenue beat",
+          "article_url": "https://siliconangle.com/2026/12/01/momentum-in-agentic-ai-powers-box-to-a-comfortable-earnings-and-revenue-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:39:01 +0000",
+          "added_at": "2026-12-02T00:11:15.975559+00:00"
+        }
+      ]
+    },
+    {
+      "source": "georgian",
+      "target": "eon",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Georgian 领投 Eon 2.5 亿美元新一轮融资,估值 70 亿美元(去年 12 月 D 轮估值 40 亿)",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "swish ventures",
+      "target": "eon",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东 Swish Ventures 在 Eon 2.5 亿美元融资中大幅追加投资",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sequoia capital",
+      "target": "eon",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Sequoia 作为老股东参与 Eon 70 亿美元估值融资",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lightspeed venture partners",
+      "target": "eon",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Lightspeed 作为老股东参与 Eon 70 亿美元估值融资",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "greenoaks",
+      "target": "eon",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Greenoaks 作为老股东参与 Eon 70 亿美元估值融资",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "elad gil",
+      "target": "eon",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Elad Gil 领投 Eon 去年 3 亿美元 D 轮,并参与本轮 2.5 亿美元融资",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eon",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Eon 称与 Nvidia 等 AI 开发方合作,其 Era 合成'模拟公司'用于测试 agent 和后训练小模型",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eon",
+      "target": "cognition ai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Eon 称与 Cognition AI 合作,Era 合成环境用于 agent 测试",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eon",
+      "target": "langchain",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Eon 称与 LangChain 合作,Era 合成环境用于 agent 测试",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sofi",
+      "target": "eon",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "SoFi 使用 Eon Data Protection,把原本一整天的数据恢复流程缩短到五分钟以内(公司自述)",
+          "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+          "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+          "added_at": "2026-12-02T00:11:16.502510+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -58517,6 +58776,33 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 01 Dec 2026 22:26:22 +0000",
       "added_at": "2026-12-01T23:10:58.626983+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 在 Bedrock 推出推理预算网关和智能模型路由(自称最多省 50%,预览阶段未经验证),企业 agent 的瓶颈从模型能力转向 token 成本可控性;利好云平台把 Bedrock 升级为推理控制平面并为 Trainium 等定制芯片导流,对独立模型网关创业公司和'默认走最强模型'的前沿实验室偏负面,推理总调用量仍利好算力层",
+      "article_title": "AWS debuts new Amazon Bedrock tools for reducing inference costs",
+      "article_url": "https://siliconangle.com/2026/12/01/aws-debuts-new-amazon-bedrock-tools-for-reducing-inference-costs/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 23:49:40 +0000",
+      "added_at": "2026-12-02T00:11:15.716681+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Box 三财季营收 3.33 亿美元增 11%、EPS 44 美分双超预期,营业利润率 30.2%、RPO 增 15% 至 17 亿美元并上调指引,CEO 称增长由企业 agent 驱动;说明 agent 落地瓶颈在上下文数据,企业内容/数据层受益于 agent 调用,对 SaaSpocalypse 担忧是小幅反例,但增速温和且未单独披露 AI 收入",
+      "article_title": "Momentum in agentic AI powers Box to a comfortable earnings and revenue beat",
+      "article_url": "https://siliconangle.com/2026/12/01/momentum-in-agentic-ai-powers-box-to-a-comfortable-earnings-and-revenue-beat/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 23:39:01 +0000",
+      "added_at": "2026-12-02T00:11:16.240003+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "成立两年的 Eon 以 70 亿美元估值融资 2.5 亿美元(一年内估值近翻倍,ARR 称增十倍但未披露),产品覆盖 agent 发现/备份/Agent Rollback 回滚与合成'模拟公司'测试;agent 获得写权限的瓶颈是出错可恢复性,利好数据保护、实时数据管道与湖仓等企业数据层,但估值更多反映一级市场热情,产品指标为公司自述",
+      "article_title": "Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI",
+      "article_url": "https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 01 Dec 2026 23:22:50 +0000",
+      "added_at": "2026-12-02T00:11:16.759624+00:00"
     }
   ]
 }
