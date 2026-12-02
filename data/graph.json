@@ -412,7 +412,8 @@
         "hyperscaler / cloud",
         "cloud / hyperscaler (Azure)",
         "cloud / enterprise software / security",
-        "cloud / enterprise software"
+        "cloud / enterprise software",
+        "hyperscaler / cloud / AI"
       ],
       "sector_tags": [
         "AI板块",
@@ -420,9 +421,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 36,
+      "mentions": 37,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T00:11:15.454254+00:00"
+      "last_seen": "2026-12-02T12:09:48.256283+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -1960,7 +1961,8 @@
         "big tech",
         "hyperscaler / cloud",
         "Google parent",
-        "AI & cloud"
+        "AI & cloud",
+        "hyperscaler / cloud / AI"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1972,9 +1974,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 62,
+      "mentions": 63,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-30T23:06:08.621643+00:00"
+      "last_seen": "2026-12-02T12:09:47.475580+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -20655,6 +20657,66 @@
       "mentions": 1,
       "first_seen": "2026-12-02T11:10:08.263480+00:00",
       "last_seen": "2026-12-02T11:10:08.263480+00:00"
+    },
+    "tenaga nasional bhd": {
+      "name": "Tenaga Nasional Bhd",
+      "type": "company",
+      "sectors": [
+        "Malaysian state utility / power generation and grid"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T12:09:47.475580+00:00",
+      "last_seen": "2026-12-02T12:09:47.475580+00:00"
+    },
+    "totalenergies": {
+      "name": "TotalEnergies",
+      "type": "company",
+      "sectors": [
+        "energy major / solar PPAs"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T12:09:47.475580+00:00",
+      "last_seen": "2026-12-02T12:09:47.475580+00:00"
+    },
+    "shizen energy": {
+      "name": "Shizen Energy",
+      "type": "company",
+      "sectors": [
+        "renewable energy developer / solar"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T12:09:47.475580+00:00",
+      "last_seen": "2026-12-02T12:09:47.475580+00:00"
+    },
+    "pemex": {
+      "name": "Pemex",
+      "type": "company",
+      "sectors": [
+        "Mexican state oil and gas company"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T12:09:48.256283+00:00",
+      "last_seen": "2026-12-02T12:09:48.256283+00:00"
     }
   },
   "edges": [
@@ -49650,6 +49712,66 @@
           "added_at": "2026-12-02T11:10:08.263480+00:00"
         }
       ]
+    },
+    {
+      "source": "tenaga nasional bhd",
+      "target": "alphabet",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "TNB 与 Google 签署不具约束力的 MoU,在 CRESS 框架下为 Google 马来西亚园区扩大清洁能源发电并评估逐小时 24/7 清洁能源,同时使用 Google Cloud AI 提升电网可靠性",
+          "article_title": "TNB signs MoU with Google to develop renewable energy in Malaysia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tnb-signs-mou-with-google-to-develop-renewable-energy-in-malaysia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 11:36:49 +0000",
+          "added_at": "2026-12-02T12:09:47.475580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "totalenergies",
+      "target": "alphabet",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "TotalEnergies 与 Google 签 21 年期 PPA,由吉打州 Citra Energies 电站供应 20MW 光伏电力",
+          "article_title": "TNB signs MoU with Google to develop renewable energy in Malaysia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tnb-signs-mou-with-google-to-develop-renewable-energy-in-malaysia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 11:36:49 +0000",
+          "added_at": "2026-12-02T12:09:47.475580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shizen energy",
+      "target": "alphabet",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Shizen Energy 与 Google 签 PPA,对应吉打州 Gurun 在建 29.99MW 光伏项目",
+          "article_title": "TNB signs MoU with Google to develop renewable energy in Malaysia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tnb-signs-mou-with-google-to-develop-renewable-energy-in-malaysia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 11:36:49 +0000",
+          "added_at": "2026-12-02T12:09:47.475580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "pemex",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Microsoft 能源副总裁 Darryl Willis 赴墨西哥城与 Pemex 及当地国家研究中心探讨合作,Microsoft 正评估墨西哥油气投资机会为当地数据中心供电(仍处评估阶段)",
+          "article_title": "Microsoft evaluating oil and gas opportunities in Mexico to power data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/microsoft-evaluating-oil-and-gas-opportunities-in-mexico-to-power-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 11:32:25 +0000",
+          "added_at": "2026-12-02T12:09:48.256283+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -59255,6 +59377,42 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 02 Dec 2026 11:00:18 +0000",
       "added_at": "2026-12-02T11:10:09.515497+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "TNB 与 Google 签不具约束力 MoU,为 Google 马来西亚园区(150 亿美元投资计划)扩大清洁发电并评估 24/7 清洁能源;瓶颈是国有电网主导市场里按小时拿到清洁电力,利好本地电网与光伏、储能、电力电子供应商,MoU 尚无装机与金额",
+      "article_title": "TNB signs MoU with Google to develop renewable energy in Malaysia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/tnb-signs-mou-with-google-to-develop-renewable-energy-in-malaysia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 11:36:49 +0000",
+      "added_at": "2026-12-02T12:09:47.727958+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 在马来西亚 2027-2028 年投资 150 亿美元建数据中心园区,与阿里云扩张一起强化马来西亚区域算力枢纽地位,利好 GPU/TPU、网络与液冷基础设施,但东南亚出口管制风险仍在",
+      "article_title": "TNB signs MoU with Google to develop renewable energy in Malaysia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/tnb-signs-mou-with-google-to-develop-renewable-energy-in-malaysia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 11:36:49 +0000",
+      "added_at": "2026-12-02T12:09:47.995728+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Microsoft 因墨西哥电网接入延迟已转用天然气,现评估墨西哥湾沿岸与北部边境油气投资并接触 Pemex;瓶颈是电网接入时间,利好燃气轮机/发电机组与美墨天然气中游,目前仅为评估阶段",
+      "article_title": "Microsoft evaluating oil and gas opportunities in Mexico to power data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/microsoft-evaluating-oil-and-gas-opportunities-in-mexico-to-power-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 11:32:25 +0000",
+      "added_at": "2026-12-02T12:09:48.523977+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Microsoft 为墨西哥数据中心扩张向上游能源延伸,说明拉美 AI 云区域建设持续推进,但这条信息本身不改变 GPU 与基础设施层格局,属中性偏正面",
+      "article_title": "Microsoft evaluating oil and gas opportunities in Mexico to power data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/microsoft-evaluating-oil-and-gas-opportunities-in-mexico-to-power-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 11:32:25 +0000",
+      "added_at": "2026-12-02T12:09:48.783617+00:00"
     }
   ]
 }
