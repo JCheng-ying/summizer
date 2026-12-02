@@ -1283,9 +1283,9 @@
       ],
       "hot": "hot",
       "ticker": "QNT",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-02T16:11:49.126896+00:00"
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
     },
     "psiquantum": {
       "name": "PsiQuantum",
@@ -1969,7 +1969,8 @@
         "hyperscaler / cloud",
         "Google parent",
         "AI & cloud",
-        "hyperscaler / cloud / AI"
+        "hyperscaler / cloud / AI",
+        "internet / AI / quantum (Google Quantum AI)"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1981,9 +1982,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 64,
+      "mentions": 65,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T13:10:58.314973+00:00"
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -11162,16 +11163,17 @@
       "name": "Quantonation",
       "type": "company",
       "sectors": [
-        "quantum/deep-physics venture fund"
+        "quantum/deep-physics venture fund",
+        "quantum technology VC fund"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T14:12:03.245205+00:00",
-      "last_seen": "2026-11-17T14:12:03.245205+00:00"
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
     },
     "bpifrance": {
       "name": "Bpifrance",
@@ -14866,9 +14868,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-20T10:10:31.739098+00:00",
-      "last_seen": "2026-11-20T10:10:31.739098+00:00"
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
     },
     "quside": {
       "name": "Quside",
@@ -20282,14 +20284,15 @@
       "name": "Amgen",
       "type": "company",
       "sectors": [
-        "biotech"
+        "biotech",
+        "biotechnology"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": "AMGN",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T19:11:30.486545+00:00",
-      "last_seen": "2026-12-01T19:11:30.486545+00:00"
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
     },
     "autodesk": {
       "name": "Autodesk",
@@ -21222,6 +21225,145 @@
       "mentions": 1,
       "first_seen": "2026-12-02T22:10:25.735274+00:00",
       "last_seen": "2026-12-02T22:10:25.735274+00:00"
+    },
+    "qubit pharmaceuticals": {
+      "name": "Qubit Pharmaceuticals",
+      "type": "company",
+      "sectors": [
+        "quantum/HPC drug discovery (closed)"
+      ],
+      "sector_tags": [
+        "量子计算板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "sorbonne university": {
+      "name": "Sorbonne University",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "cnrs": {
+      "name": "CNRS",
+      "type": "institution",
+      "sectors": [
+        "French national research agency"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "boehringer ingelheim": {
+      "name": "Boehringer Ingelheim",
+      "type": "company",
+      "sectors": [
+        "pharmaceuticals"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "pfizer": {
+      "name": "Pfizer",
+      "type": "company",
+      "sectors": [
+        "pharmaceuticals"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "PFE",
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "xtalpi": {
+      "name": "XtalPi",
+      "type": "company",
+      "sectors": [
+        "AI + physics-based drug discovery"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "merck kgaa": {
+      "name": "Merck KGaA",
+      "type": "company",
+      "sectors": [
+        "pharmaceuticals / materials"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "hqs quantum simulations": {
+      "name": "HQS Quantum Simulations",
+      "type": "company",
+      "sectors": [
+        "quantum chemistry software"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "rahko": {
+      "name": "Rahko",
+      "type": "company",
+      "sectors": [
+        "quantum machine learning"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "novo": {
+      "name": "Novo Holdings",
+      "type": "company",
+      "sectors": [
+        "life sciences investment holding"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T23:09:43.471777+00:00",
+      "last_seen": "2026-12-02T23:09:43.471777+00:00"
     }
   },
   "edges": [
@@ -51104,6 +51246,141 @@
           "added_at": "2026-12-02T22:10:25.735274+00:00"
         }
       ]
+    },
+    {
+      "source": "sorbonne university",
+      "target": "qubit pharmaceuticals",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Qubit Pharmaceuticals 由索邦大学等机构的科学家创立,并于 2025 年 5 月与索邦大学联合发布量子方法 + AI 的药物发现模型",
+          "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+          "added_at": "2026-12-02T23:09:43.471777+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cnrs",
+      "target": "qubit pharmaceuticals",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Qubit Pharmaceuticals 的创始科学家部分来自法国国家科学研究中心(CNRS)",
+          "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+          "added_at": "2026-12-02T23:09:43.471777+00:00"
+        }
+      ]
+    },
+    {
+      "source": "boehringer ingelheim",
+      "target": "alphabet",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Boehringer Ingelheim 自 2021 年起与 Google Quantum AI 合作探索量子计算药物研发",
+          "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+          "added_at": "2026-12-02T23:09:43.471777+00:00"
+        }
+      ]
+    },
+    {
+      "source": "pfizer",
+      "target": "xtalpi",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Pfizer 与由量子物理学家起家的药物技术公司 XtalPi 合作",
+          "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+          "added_at": "2026-12-02T23:09:43.471777+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amgen",
+      "target": "quantinuum",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Amgen 参与了 Quantinuum 一轮 3 亿美元的股权融资",
+          "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+          "added_at": "2026-12-02T23:09:43.471777+00:00"
+        }
+      ]
+    },
+    {
+      "source": "merck kgaa",
+      "target": "hqs quantum simulations",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Merck KGaA 自 2019 年起与德国初创公司 HQS Quantum Simulations 合作",
+          "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+          "added_at": "2026-12-02T23:09:43.471777+00:00"
+        }
+      ]
+    },
+    {
+      "source": "merck kgaa",
+      "target": "rahko",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Merck KGaA 2020 年与伦敦 Rahko 达成协议,探索量子机器学习用于药物和分子开发",
+          "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+          "added_at": "2026-12-02T23:09:43.471777+00:00"
+        }
+      ]
+    },
+    {
+      "source": "novo",
+      "target": "novo nordisk",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Novo Holdings 是 Novo Nordisk 的控股股东",
+          "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+          "added_at": "2026-12-02T23:09:43.471777+00:00"
+        }
+      ]
+    },
+    {
+      "source": "novo",
+      "target": "quantonation",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Novo Holdings 量子团队的首笔承诺投给巴黎量子科技基金 Quantonation II",
+          "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+          "added_at": "2026-12-02T23:09:43.471777+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -61051,6 +61328,24 @@
       "source_name": "NASASpaceFlight.com",
       "published": "Wed, 02 Dec 2026 21:48:23 +0000",
       "added_at": "2026-12-02T22:10:25.995336+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利空:专注量子方法药物发现的 Qubit Pharmaceuticals 六年后关闭(约 60 人、7 个自有管线,仅融资 450 万欧元且主要在超算上运行),显示在容错量子优势到来前,纯量子应用层初创公司难以持续融资;硬件头部(如有药企股东的 Quantinuum)受影响较小",
+      "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+      "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+      "added_at": "2026-12-02T23:09:43.728229+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "计算驱动的药物发现资本向经典 AI + HPC 已验证路径集中(对照 Isomorphic Labs 50 亿美元融资),Qubit 本身也依赖超算,GPU 算力与已有临床前结果的 AI 药物平台仍是确定性受益层",
+      "article_title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
+      "article_url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 02 Dec 2026 22:04:44 +0000",
+      "added_at": "2026-12-02T23:09:43.980404+00:00"
     }
   ]
 }
