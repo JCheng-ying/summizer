@@ -263,9 +263,9 @@
         "AI accelerated computing",
         "GPU / AI accelerators"
       ],
-      "mentions": 143,
+      "mentions": 144,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-02T17:10:11.061149+00:00",
+      "last_seen": "2026-12-02T18:10:52.868709+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -2220,16 +2220,17 @@
       "name": "Vistra Corp",
       "type": "company",
       "sectors": [
-        "power generation / nuclear"
+        "power generation / nuclear",
+        "independent power producer / Texas utility"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "VST",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-20T11:11:37.215462+00:00"
+      "last_seen": "2026-12-02T18:10:51.148100+00:00"
     },
     "talen energy": {
       "name": "Talen Energy",
@@ -8324,7 +8325,8 @@
       "sectors": [
         "private equity",
         "private equity / infrastructure investor",
-        "private equity / private credit"
+        "private equity / private credit",
+        "alternative asset manager"
       ],
       "sector_tags": [
         "AI板块",
@@ -8332,9 +8334,9 @@
       ],
       "hot": null,
       "ticker": "KKR",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-13T11:09:40.396868+00:00",
-      "last_seen": "2026-11-23T18:11:07.129257+00:00"
+      "last_seen": "2026-12-02T18:10:51.148100+00:00"
     },
     "singtel": {
       "name": "Singtel",
@@ -15463,7 +15465,8 @@
       "name": "Helix Digital Infrastructure",
       "type": "company",
       "sectors": [
-        "AI data center platform"
+        "AI data center platform",
+        "hyperscale data center developer with integrated power"
       ],
       "sector_tags": [
         "AI板块",
@@ -15471,9 +15474,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T12:11:00.263592+00:00",
-      "last_seen": "2026-11-23T12:11:00.263592+00:00"
+      "last_seen": "2026-12-02T18:10:51.148100+00:00"
     },
     "edgecore digital infrastructure": {
       "name": "EdgeCore Digital Infrastructure",
@@ -21032,6 +21035,36 @@
       "mentions": 1,
       "first_seen": "2026-12-02T17:10:11.807322+00:00",
       "last_seen": "2026-12-02T17:10:11.807322+00:00"
+    },
+    "diamondback energy": {
+      "name": "Diamondback Energy",
+      "type": "company",
+      "sectors": [
+        "Permian oil & gas producer"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "FANG",
+      "mentions": 1,
+      "first_seen": "2026-12-02T18:10:51.148100+00:00",
+      "last_seen": "2026-12-02T18:10:51.148100+00:00"
+    },
+    "starburst data": {
+      "name": "Starburst Data",
+      "type": "company",
+      "sectors": [
+        "Trino-based data lakehouse query engine"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T18:10:52.868709+00:00",
+      "last_seen": "2026-12-02T18:10:52.868709+00:00"
     }
   },
   "edges": [
@@ -50636,6 +50669,96 @@
           "added_at": "2026-12-02T17:10:11.807322+00:00"
         }
       ]
+    },
+    {
+      "source": "vistra",
+      "target": "diamondback energy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 Diamondback、Helix 成立合资公司,投资最多 23 亿美元在德州 Bryant Ranch 建 486MW 模块化燃气发电+储能设施,Vistra 负责开发运营发电",
+          "article_title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 17:44:47 +0000",
+          "added_at": "2026-12-02T18:10:51.148100+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vistra",
+      "target": "helix digital infrastructure",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "合资建设 bridge-to-grid 电力方案,为未具名前沿 AI 实验室数据中心供电(15 年 PPA)",
+          "article_title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 17:44:47 +0000",
+          "added_at": "2026-12-02T18:10:51.148100+00:00"
+        }
+      ]
+    },
+    {
+      "source": "diamondback energy",
+      "target": "helix digital infrastructure",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Diamondback 为合资项目提供 2000 英亩土地、天然气和循环水,Helix 提供数据中心基础设施与资金",
+          "article_title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 17:44:47 +0000",
+          "added_at": "2026-12-02T18:10:51.148100+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vistra",
+      "target": "helix digital infrastructure",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Vistra 是 Helix 的创始投资方之一",
+          "article_title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 17:44:47 +0000",
+          "added_at": "2026-12-02T18:10:51.148100+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kkr",
+      "target": "helix digital infrastructure",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "KKR 于 2026 年 6 月发起 Helix,承诺资本约 100 亿美元",
+          "article_title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 17:44:47 +0000",
+          "added_at": "2026-12-02T18:10:51.148100+00:00"
+        }
+      ]
+    },
+    {
+      "source": "starburst data",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Starburst 与 Nvidia 合作为 Vera CPU 优化 Nitro 引擎(公司自测 TPC-H 耗时少 54%、CPU 时间少 68%),并评估集成 Nvidia Kumo 模型;此前 GPU 引擎 Torin 针对 RTX Pro 6000 Blackwell",
+          "article_title": "Starburst targets AI agent query bottlenecks with vectorized execution engine",
+          "article_url": "https://siliconangle.com/2026/12/02/starburst-targets-ai-agent-query-bottlenecks-with-vectorized-execution-engine/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 17:18:07 +0000",
+          "added_at": "2026-12-02T18:10:52.868709+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -60475,6 +60598,51 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 02 Dec 2026 17:00:18 +0000",
       "added_at": "2026-12-02T17:10:12.064361+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "NSA 要求国家安全系统立即加速 PQC 迁移,优先 CNSA 2.0、盘点密码依赖、在采购中要求抗量子固件签名和硬件信任根;量子威胁被官方当作既成事实写进采购规则,利好密码盘点/敏捷性工具、HSM 与安全芯片以及量子安全细分方向的真实预算",
+      "article_title": "NSA Urges National Security Systems to Accelerate Post-Quantum Cryptography Migration",
+      "article_url": "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 02 Dec 2026 17:09:20 +0000",
+      "added_at": "2026-12-02T18:10:50.184579+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "NSA 称有公司向政府负责任披露了影响现役密码系统的近期发现(原文未点名,推测与前沿 AI 实验室的密码分析有关);AI 正成为推动密码迁移的另一驱动力,影响偏间接、中性偏正",
+      "article_title": "NSA Urges National Security Systems to Accelerate Post-Quantum Cryptography Migration",
+      "article_url": "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 02 Dec 2026 17:09:20 +0000",
+      "added_at": "2026-12-02T18:10:50.434858+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Vistra、Diamondback、Helix 合资最多 23 亿美元建 486MW 模块化燃气+储能 bridge-to-grid 电站,前沿 AI 实验室签 15 年 PPA,2027Q4 先供电、2029 年并网再加 800MW;瓶颈是电网接入时间差,利好独立发电商、模块化燃气/储能设备与就地气源上游",
+      "article_title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 17:44:47 +0000",
+      "added_at": "2026-12-02T18:10:51.407111+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "未具名前沿 AI 实验室愿签 15 年 PPA 锁定德州电力,说明头部实验室对长期算力需求判断未变;Helix(KKR 发起、Nvidia 参投)以电力一体化交付数据中心,温和利好 AI 基础设施",
+      "article_title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 17:44:47 +0000",
+      "added_at": "2026-12-02T18:10:51.667750+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Starburst 推出向量化查询引擎 Nitro(公司自称 Iceberg 查询最快 3 倍、CPU 减半,未经独立验证,2027 年初预览),瞄准 Agent 连续查询带来的 CPU/数据检索瓶颈,并与 Nvidia 合作优化 Vera CPU;利好 Agent 时代的 CPU 与开放数据湖查询层",
+      "article_title": "Starburst targets AI agent query bottlenecks with vectorized execution engine",
+      "article_url": "https://siliconangle.com/2026/12/02/starburst-targets-ai-agent-query-bottlenecks-with-vectorized-execution-engine/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 17:18:07 +0000",
+      "added_at": "2026-12-02T18:10:53.133922+00:00"
     }
   ]
 }
