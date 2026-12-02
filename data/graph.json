@@ -1108,15 +1108,17 @@
     "terran orbital": {
       "name": "Terran Orbital",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "smallsat manufacturer"
+      ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-08-06T04:44:48.296846+00:00"
+      "last_seen": "2026-12-02T05:09:26.355722+00:00"
     },
     "iceye": {
       "name": "ICEYE",
@@ -5164,9 +5166,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-06T06:49:28.119096+00:00",
-      "last_seen": "2026-11-30T23:06:03.995113+00:00"
+      "last_seen": "2026-12-02T05:09:26.355722+00:00"
     },
     "draco": {
       "name": "DRACO",
@@ -20510,6 +20512,66 @@
       "mentions": 1,
       "first_seen": "2026-12-02T02:10:04.217031+00:00",
       "last_seen": "2026-12-02T02:10:04.217031+00:00"
+    },
+    "tyvak international": {
+      "name": "Tyvak International",
+      "type": "company",
+      "sectors": [
+        "nanosatellite / smallsat manufacturer"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T05:09:26.355722+00:00",
+      "last_seen": "2026-12-02T05:09:26.355722+00:00"
+    },
+    "italian space agency": {
+      "name": "Italian Space Agency",
+      "type": "institution",
+      "sectors": [
+        "space agency"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T05:09:26.355722+00:00",
+      "last_seen": "2026-12-02T05:09:26.355722+00:00"
+    },
+    "picosats": {
+      "name": "Picosats",
+      "type": "company",
+      "sectors": [
+        "satellite communications payload"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T05:09:26.355722+00:00",
+      "last_seen": "2026-12-02T05:09:26.355722+00:00"
+    },
+    "celeste": {
+      "name": "Celeste Technologies",
+      "type": "company",
+      "sectors": [
+        "5G NTN base station software"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T05:09:26.355722+00:00",
+      "last_seen": "2026-12-02T05:09:26.355722+00:00"
     }
   },
   "edges": [
@@ -49324,6 +49386,81 @@
           "added_at": "2026-12-02T02:10:04.217031+00:00"
         }
       ]
+    },
+    {
+      "source": "tyvak international",
+      "target": "terran orbital",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Tyvak International 是 Terran Orbital(Lockheed Martin 旗下)在欧洲的子公司",
+          "article_title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+          "article_url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+          "source_name": "SpaceNews",
+          "published": "Wed, 02 Dec 2026 04:08:48 +0000",
+          "added_at": "2026-12-02T05:09:26.355722+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european space agency",
+      "target": "tyvak international",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ESA 出资 LIDE 5G NTN 在轨演示任务,并选定 Tyvak International 牵头后续 TIDE 任务",
+          "article_title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+          "article_url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+          "source_name": "SpaceNews",
+          "published": "Wed, 02 Dec 2026 04:08:48 +0000",
+          "added_at": "2026-12-02T05:09:26.355722+00:00"
+        }
+      ]
+    },
+    {
+      "source": "italian space agency",
+      "target": "tyvak international",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "LIDE 任务属于 ASI 支持的 ESA 项目",
+          "article_title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+          "article_url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+          "source_name": "SpaceNews",
+          "published": "Wed, 02 Dec 2026 04:08:48 +0000",
+          "added_at": "2026-12-02T05:09:26.355722+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tyvak international",
+      "target": "picosats",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Picosats 为 LIDE 立方星制造通信载荷,并参与后续 TIDE 任务",
+          "article_title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+          "article_url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+          "source_name": "SpaceNews",
+          "published": "Wed, 02 Dec 2026 04:08:48 +0000",
+          "added_at": "2026-12-02T05:09:26.355722+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tyvak international",
+      "target": "celeste",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Celeste Technologies 用 SmartgNB 基站软件经 LIDE 卫星建立 3GPP Rel-17 端到端链路,并参与 TIDE 任务",
+          "article_title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+          "article_url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+          "source_name": "SpaceNews",
+          "published": "Wed, 02 Dec 2026 04:08:48 +0000",
+          "added_at": "2026-12-02T05:09:26.355722+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -58866,6 +59003,15 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 02 Dec 2026 01:11:36 +0000",
       "added_at": "2026-12-02T02:10:05.403207+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Tyvak International(Lockheed Martin/Terran Orbital 子公司)新闻稿(利益相关,测试结果未经独立验证):立方星完成 3GPP Rel-17 5G NTN 在轨多供应商互通演示,ESA 选其牵头 2027 年实施的 TDD 测试任务 TIDE;开放标准路线利好 NTN 基带/协议栈层,但仅为技术验证、无合同金额,短期无业绩影响",
+      "article_title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+      "article_url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+      "source_name": "SpaceNews",
+      "published": "Wed, 02 Dec 2026 04:08:48 +0000",
+      "added_at": "2026-12-02T05:09:26.608887+00:00"
     }
   ]
 }
