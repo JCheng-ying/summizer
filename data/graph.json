@@ -260,11 +260,12 @@
         "AI GPUs / data center",
         "AI accelerators / GPU",
         "GPUs / CUDA-Q",
-        "AI accelerated computing"
+        "AI accelerated computing",
+        "GPU / AI accelerators"
       ],
-      "mentions": 138,
+      "mentions": 139,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-02T00:11:16.502510+00:00",
+      "last_seen": "2026-12-02T10:09:53.464767+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -3477,15 +3478,17 @@
     "university of innsbruck": {
       "name": "University of Innsbruck",
       "type": "institution",
-      "sectors": [],
+      "sectors": [
+        "university / quantum physics research"
+      ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-15T06:02:53.142819+00:00",
-      "last_seen": "2026-08-15T06:02:53.142819+00:00"
+      "last_seen": "2026-12-02T10:09:52.487912+00:00"
     },
     "treble": {
       "name": "Treble Technologies",
@@ -11318,16 +11321,17 @@
         "servers / networking",
         "enterprise IT / networking",
         "AI servers & networking",
-        "AI servers / networking"
+        "AI servers / networking",
+        "enterprise servers / private cloud / AI infrastructure"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "HPE",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-17T15:11:12.258072+00:00",
-      "last_seen": "2026-11-24T21:10:30.194544+00:00"
+      "last_seen": "2026-12-02T10:09:53.464767+00:00"
     },
     "lux": {
       "name": "Lux",
@@ -16232,9 +16236,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-23T18:11:07.905197+00:00",
-      "last_seen": "2026-11-30T23:06:05.641528+00:00"
+      "last_seen": "2026-12-02T10:09:53.464767+00:00"
     },
     "mext": {
       "name": "Mext",
@@ -20572,6 +20576,51 @@
       "mentions": 1,
       "first_seen": "2026-12-02T05:09:26.355722+00:00",
       "last_seen": "2026-12-02T05:09:26.355722+00:00"
+    },
+    "alpine quantum": {
+      "name": "Alpine Quantum Technologies",
+      "type": "company",
+      "sectors": [
+        "trapped-ion quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T10:09:52.487912+00:00",
+      "last_seen": "2026-12-02T10:09:52.487912+00:00"
+    },
+    "austrian research promotion agency": {
+      "name": "Austrian Research Promotion Agency",
+      "type": "institution",
+      "sectors": [
+        "public research funding"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T10:09:52.487912+00:00",
+      "last_seen": "2026-12-02T10:09:52.487912+00:00"
+    },
+    "wipro": {
+      "name": "Wipro",
+      "type": "company",
+      "sectors": [
+        "IT services / systems integration"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "WIT",
+      "mentions": 1,
+      "first_seen": "2026-12-02T10:09:53.464767+00:00",
+      "last_seen": "2026-12-02T10:09:53.464767+00:00"
     }
   },
   "edges": [
@@ -37147,6 +37196,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 17 Nov 2026 20:27:24 +0000",
           "added_at": "2026-11-17T21:11:21.777206+00:00"
+        },
+        {
+          "description": "HPE AI Factory with Nvidia 加入基于 NeMo Switchyard 的混合模型路由、Vera CPU 执行层和 8 块 B300 的 Private Cloud AI XL 配置",
+          "article_title": "HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost",
+          "article_url": "https://siliconangle.com/2026/12/02/hpe-expands-sovereign-and-ai-cloud-infrastructure-with-emphasis-on-control-and-cost/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 09:00:06 +0000",
+          "added_at": "2026-12-02T10:09:53.464767+00:00"
         }
       ]
     },
@@ -49461,6 +49518,66 @@
           "added_at": "2026-12-02T05:09:26.355722+00:00"
         }
       ]
+    },
+    {
+      "source": "alpine quantum",
+      "target": "university of innsbruck",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "因斯布鲁克大学衍生公司 AQT 提供 20 量子比特离子阱量子计算机 OTTER,接入 LEO5 和全国超算网络 MUSICA 供奥地利各大学使用",
+          "article_title": "Austri­a’s Univer­si­ties Get Access to a Trapped-Ion Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/02/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 09:16:07 +0000",
+          "added_at": "2026-12-02T10:09:52.487912+00:00"
+        }
+      ]
+    },
+    {
+      "source": "austrian research promotion agency",
+      "target": "university of innsbruck",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "FFG 资助 QACI 项目采购这台量子计算机,资金来自欧盟 NextGenerationEU",
+          "article_title": "Austri­a’s Univer­si­ties Get Access to a Trapped-Ion Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/02/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 09:16:07 +0000",
+          "added_at": "2026-12-02T10:09:52.487912+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hewlett packard enterprise",
+      "target": "amd",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "HPE 与 AMD 围绕开放 Helios 机架架构扩大合作,提供验证过的以太网设计和 agentic 网络运维软件,并推出搭载 EPYC 9006 的 ProLiant Gen13",
+          "article_title": "HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost",
+          "article_url": "https://siliconangle.com/2026/12/02/hpe-expands-sovereign-and-ai-cloud-infrastructure-with-emphasis-on-control-and-cost/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 09:00:06 +0000",
+          "added_at": "2026-12-02T10:09:53.464767+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hewlett packard enterprise",
+      "target": "wipro",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "HPE 与 Wipro 推出 Sovereign Fabric,结合 HPE 私有云/AI 基础设施与 Wipro 咨询集成和托管服务,先面向欧洲企业和政府",
+          "article_title": "HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost",
+          "article_url": "https://siliconangle.com/2026/12/02/hpe-expands-sovereign-and-ai-cloud-infrastructure-with-emphasis-on-control-and-cost/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 09:00:06 +0000",
+          "added_at": "2026-12-02T10:09:53.464767+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -59012,6 +59129,33 @@
       "source_name": "SpaceNews",
       "published": "Wed, 02 Dec 2026 04:08:48 +0000",
       "added_at": "2026-12-02T05:09:26.608887+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "因斯布鲁克大学启用 AQT 的 20 量子比特离子阱机并接入奥地利全国超算网络 MUSICA,由 FFG/欧盟资金采购;说明欧洲以公共采购建设'HPC+量子'混合基础设施、扩大开发者基数,属弱正面的生态信号,非商业化加速信号",
+      "article_title": "Austri­a’s Univer­si­ties Get Access to a Trapped-Ion Quantum Computer",
+      "article_url": "https://thequantuminsider.com/2026/12/02/austrias-universities-get-access-to-a-trapped-ion-quantum-computer/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 02 Dec 2026 09:16:07 +0000",
+      "added_at": "2026-12-02T10:09:52.737806+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "HPE Discover 巴塞罗那发布(厂商自述,指标未经独立验证):主权云框架、Vera CPU 执行层卸载 agent 编排、上下文图检索称省 75% token、AMD Helios 以太网机架与跨 AMD/Nvidia 编排软件;瓶颈从 GPU 数量转向 GPU/token 利用效率,利好 CPU、存储、网络和运维计费软件层及 AMD 的替代供应商位置",
+      "article_title": "HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost",
+      "article_url": "https://siliconangle.com/2026/12/02/hpe-expands-sovereign-and-ai-cloud-infrastructure-with-emphasis-on-control-and-cost/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 09:00:06 +0000",
+      "added_at": "2026-12-02T10:09:53.735579+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "HPE 推出物理隔离私有云 AI、本地版 OpsRamp 和混合模型路由,推理负载向企业本地下沉;但针对的是企业机房而非终端/边缘设备,只是弱关联",
+      "article_title": "HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost",
+      "article_url": "https://siliconangle.com/2026/12/02/hpe-expands-sovereign-and-ai-cloud-infrastructure-with-emphasis-on-control-and-cost/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 09:00:06 +0000",
+      "added_at": "2026-12-02T10:09:53.999412+00:00"
     }
   ]
 }
