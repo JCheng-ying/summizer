@@ -3240,7 +3240,8 @@
       "type": "company",
       "sectors": [
         "electronics / satellites",
-        "industrial electronics"
+        "industrial electronics",
+        "industrial electronics / quantum control systems"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -3248,9 +3249,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-15T05:55:30.112336+00:00",
-      "last_seen": "2026-11-16T11:12:02.486642+00:00"
+      "last_seen": "2026-12-02T14:11:30.480704+00:00"
     },
     "us space force": {
       "name": "U.S. Space Force",
@@ -7492,14 +7493,17 @@
       "type": "institution",
       "sectors": [
         "Japanese government R&D funding",
-        "Japanese R&D funding agency"
+        "Japanese R&D funding agency",
+        "Japanese government R&D funding agency"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "量子计算板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-12T04:06:40.629138+00:00",
-      "last_seen": "2026-11-16T11:12:02.486642+00:00"
+      "last_seen": "2026-12-02T14:11:30.480704+00:00"
     },
     "iren": {
       "name": "IREN",
@@ -20916,6 +20920,36 @@
       "mentions": 1,
       "first_seen": "2026-12-02T13:10:59.373785+00:00",
       "last_seen": "2026-12-02T13:10:59.373785+00:00"
+    },
+    "hamamatsu photonics": {
+      "name": "Hamamatsu Photonics",
+      "type": "company",
+      "sectors": [
+        "photonics / scientific cameras (qCMOS)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T14:11:30.480704+00:00",
+      "last_seen": "2026-12-02T14:11:30.480704+00:00"
+    },
+    "nanofiber quantum": {
+      "name": "Nanofiber Quantum Technologies",
+      "type": "company",
+      "sectors": [
+        "neutral-atom quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T14:11:30.480704+00:00",
+      "last_seen": "2026-12-02T14:11:30.480704+00:00"
     }
   },
   "edges": [
@@ -50286,6 +50320,51 @@
           "added_at": "2026-12-02T13:10:59.373785+00:00"
         }
       ]
+    },
+    {
+      "source": "hamamatsu photonics",
+      "target": "mitsubishi electric",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "滨松光子提供技术支持和超高灵敏度 qCMOS 相机,用于验证三菱电机中性原子量子计算机 FPGA 测控系统",
+          "article_title": "Mitsubishi Electric Develops FPGA System for Neutral-Atom Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/02/mitsubishi-electric-fpga-system-neutral-atom-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 13:11:25 +0000",
+          "added_at": "2026-12-02T14:11:30.480704+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mitsubishi electric",
+      "target": "nanofiber quantum",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方联合完成光镊原子捕获与搬运演示,将在 Quantum Innovation 2026 展出",
+          "article_title": "Mitsubishi Electric Develops FPGA System for Neutral-Atom Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/02/mitsubishi-electric-fpga-system-neutral-atom-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 13:11:25 +0000",
+          "added_at": "2026-12-02T14:11:30.480704+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nedo",
+      "target": "mitsubishi electric",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "NEDO 将三菱电机的中性原子测控项目选入后 5G 信息通信系统基础强化研发项目(量子产业化)",
+          "article_title": "Mitsubishi Electric Develops FPGA System for Neutral-Atom Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/02/mitsubishi-electric-fpga-system-neutral-atom-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 02 Dec 2026 13:11:25 +0000",
+          "added_at": "2026-12-02T14:11:30.480704+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -59972,6 +60051,69 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 02 Dec 2026 13:00:00 +0000",
       "added_at": "2026-12-02T13:10:59.896277+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Basalt 自署名宣传文(利益相关,数据未经独立验证)提出星座即服务,称单星月费 2.167 万美元起、2028 年底产能 100 颗/年;瓶颈是单位成本、发射排期与运营人力,利好小卫星发射与 COTS 零部件供应链,但首发 Lux-1 要到 2027 年 Q4",
+      "article_title": "Basalt Space: Why we’re here.",
+      "article_url": "https://spacenews.com/basalt-space-why-were-here/",
+      "source_name": "SpaceNews",
+      "published": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "added_at": "2026-12-02T14:11:30.238649+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "三菱电机新闻稿(利益相关,规划时间缩短 72-97% 未经独立验证)用 FPGA 把中性原子成像-规划-搬运全流程硬件化;瓶颈是原子规模扩大后的经典控制延迟,受益层是 FPGA/量子控制电子学与光学成像器件(如滨松 qCMOS),整机厂其次",
+      "article_title": "Mitsubishi Electric Develops FPGA System for Neutral-Atom Quantum Computers",
+      "article_url": "https://thequantuminsider.com/2026/12/02/mitsubishi-electric-fpga-system-neutral-atom-quantum-computers/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 02 Dec 2026 13:11:25 +0000",
+      "added_at": "2026-12-02T14:11:30.737026+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Facility Talent 报告显示美国数据中心技术员岗位 39% 挂出超 100 天、薪资高于平均;人力成为 AI 基础设施建设与运维的新瓶颈,对运营商是工期和成本轻度利空,对预制化模块与 DCIM/自动诊断软件是边际利好",
+      "article_title": "US data center companies struggling to fill technician vacancies - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-data-center-companies-struggling-to-fill-technician-vacancies-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 13:50:35 +0000",
+      "added_at": "2026-12-02T14:11:31.933595+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "数据中心技术员长期短缺,巡检与硬件更换机器人有了具体落地场景,但文章未提及自动化方案,仍属早期观察方向",
+      "article_title": "US data center companies struggling to fill technician vacancies - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-data-center-companies-struggling-to-fill-technician-vacancies-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 13:50:35 +0000",
+      "added_at": "2026-12-02T14:11:32.194240+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "众议院 249:176 通过 BAAJA,待总统签署:FERC 获州际输电许可权、发电与输电审批提速;瓶颈是输电与并网审批,利好变压器/高压设备/输电工程(Quanta、GE Vernova、Hitachi Energy、Eaton)及表后电源",
+      "article_title": "US House passes bill to overhaul federal permitting and make data centers cover generation and transmission costs",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-house-passes-bill-to-overhaul-federal-permitting-and-make-data-centers-cover-generation-and-transmission-costs/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 13:33:13 +0000",
+      "added_at": "2026-12-02T14:11:32.983865+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "BAAJA 要求数据中心承担输电、发电、储能、配电增量成本且删去 20MW 门槛,州可加码收费;对数据中心运营商和云厂商是中性偏利空的电力成本项,中小型和边缘设施受影响更明显",
+      "article_title": "US House passes bill to overhaul federal permitting and make data centers cover generation and transmission costs",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-house-passes-bill-to-overhaul-federal-permitting-and-make-data-centers-cover-generation-and-transmission-costs/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 13:33:13 +0000",
+      "added_at": "2026-12-02T14:11:33.256205+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Cisco 发布 Sec-ACE 安全 Agent 基准,28 个模型无一全面领先,修复与防御已达七成以上且低价模型接近最优;瓶颈是安全运营人力,利好把 Agent 嵌入 SOC 的平台型安全公司与前沿模型的企业安全场景,以及推理算力",
+      "article_title": "Exclusive: New Cisco benchmark tests whether AI agents can do real cybersecurity work",
+      "article_url": "https://siliconangle.com/2026/12/02/exclusive-new-cisco-benchmark-tests-whether-ai-agents-can-do-real-cybersecurity-work/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 14:00:38 +0000",
+      "added_at": "2026-12-02T14:11:34.717042+00:00"
     }
   ]
 }
