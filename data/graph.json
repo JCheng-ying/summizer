@@ -263,9 +263,9 @@
         "AI accelerated computing",
         "GPU / AI accelerators"
       ],
-      "mentions": 142,
+      "mentions": 143,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-02T16:11:52.762577+00:00",
+      "last_seen": "2026-12-02T17:10:11.061149+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -6320,9 +6320,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-01T16:12:38.116165+00:00"
+      "last_seen": "2026-12-02T17:10:11.061149+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -20986,6 +20986,52 @@
       "mentions": 1,
       "first_seen": "2026-12-02T16:11:53.547262+00:00",
       "last_seen": "2026-12-02T16:11:53.547262+00:00"
+    },
+    "realsenseid": {
+      "name": "RealSenseID",
+      "type": "company",
+      "sectors": [
+        "on-device facial authentication / access control"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T17:10:11.807322+00:00",
+      "last_seen": "2026-12-02T17:10:11.807322+00:00"
+    },
+    "realsense": {
+      "name": "RealSense",
+      "type": "company",
+      "sectors": [
+        "depth cameras / 3D sensing"
+      ],
+      "sector_tags": [
+        "edge AI板块",
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T17:10:11.807322+00:00",
+      "last_seen": "2026-12-02T17:10:11.807322+00:00"
+    },
+    "dormakaba": {
+      "name": "Dormakaba",
+      "type": "company",
+      "sectors": [
+        "access control / door security"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T17:10:11.807322+00:00",
+      "last_seen": "2026-12-02T17:10:11.807322+00:00"
     }
   },
   "edges": [
@@ -50530,6 +50576,66 @@
           "added_at": "2026-12-02T16:11:53.547262+00:00"
         }
       ]
+    },
+    {
+      "source": "nvidia",
+      "target": "megaspeed",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Huang 在国会宣誓承认部分 Nvidia 芯片被转运到中国,但说不出卖给 Megaspeed 多少芯片;Reuters 称 Megaspeed 记录了 133 亿美元受对华出口管制的 Nvidia 硬件合同",
+          "article_title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "article_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 16:55:23 +0000",
+          "added_at": "2026-12-02T17:10:11.061149+00:00"
+        }
+      ]
+    },
+    {
+      "source": "realsense",
+      "target": "realsenseid",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "RealSenseID 从 RealSense Inc. 分拆独立,专注设备端人脸认证门禁",
+          "article_title": "RealSenseID launches with $19M to develop intelligent facial authentication access solutions",
+          "article_url": "https://siliconangle.com/2026/12/02/realsenseid-launches-with-19m-to-develop-intelligent-facial-authentication-access-solutions/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 17:00:18 +0000",
+          "added_at": "2026-12-02T17:10:11.807322+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dormakaba",
+      "target": "realsenseid",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Dormakaba 领投 RealSenseID 最高 1900 万美元的启动资金",
+          "article_title": "RealSenseID launches with $19M to develop intelligent facial authentication access solutions",
+          "article_url": "https://siliconangle.com/2026/12/02/realsenseid-launches-with-19m-to-develop-intelligent-facial-authentication-access-solutions/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 17:00:18 +0000",
+          "added_at": "2026-12-02T17:10:11.807322+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dormakaba",
+      "target": "realsense",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Dormakaba 于 2025 年 11 月少数股权投资 RealSense Inc.",
+          "article_title": "RealSenseID launches with $19M to develop intelligent facial authentication access solutions",
+          "article_url": "https://siliconangle.com/2026/12/02/realsenseid-launches-with-19m-to-develop-intelligent-facial-authentication-access-solutions/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 17:00:18 +0000",
+          "added_at": "2026-12-02T17:10:11.807322+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -60351,6 +60457,24 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 02 Dec 2026 15:30:36 +0000",
       "added_at": "2026-12-02T16:11:53.811805+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Huang 闭门听证宣誓承认部分芯片被转运到中国,却说不出卖给 Megaspeed 多少芯片(Reuters 称相关受管制合同 133 亿美元),并把合规责任推给总法律顾问;治理折价延续,若国会推动芯片位置追踪立法,Nvidia 海外销售合规成本上升,短期偏利空,行业需求基本面未变",
+      "article_title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "article_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 02 Dec 2026 16:55:23 +0000",
+      "added_at": "2026-12-02T17:10:11.312656+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "RealSenseID 从 RealSense 分拆、获 Dormakaba 领投最高 1900 万美元,做设备端深度+多光谱人脸认证(性能指标为公司自述);门禁场景瓶颈是防冒充、隐私合规与渠道,行业龙头入股解决渠道,温和利好边缘视觉芯片与 3D 深度感知供应链",
+      "article_title": "RealSenseID launches with $19M to develop intelligent facial authentication access solutions",
+      "article_url": "https://siliconangle.com/2026/12/02/realsenseid-launches-with-19m-to-develop-intelligent-facial-authentication-access-solutions/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 17:00:18 +0000",
+      "added_at": "2026-12-02T17:10:12.064361+00:00"
     }
   ]
 }
