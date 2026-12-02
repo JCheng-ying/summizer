@@ -263,9 +263,9 @@
         "AI accelerated computing",
         "GPU / AI accelerators"
       ],
-      "mentions": 139,
+      "mentions": 140,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-02T10:09:53.464767+00:00",
+      "last_seen": "2026-12-02T13:10:58.314973+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -481,9 +481,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 47,
+      "mentions": 48,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T00:11:15.454254+00:00"
+      "last_seen": "2026-12-02T13:10:59.373785+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -499,7 +499,8 @@
         "social media & AI",
         "hyperscaler / social media",
         "personal AI agent Muse",
-        "social media / open-weight models"
+        "social media / open-weight models",
+        "social media / AI models"
       ],
       "sector_tags": [
         "AI板块",
@@ -507,9 +508,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 21,
+      "mentions": 22,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T20:10:11.413540+00:00"
+      "last_seen": "2026-12-02T13:10:58.314973+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -770,9 +771,9 @@
       ],
       "hot": "cold",
       "ticker": "NBIS",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T17:11:40.472139+00:00"
+      "last_seen": "2026-12-02T13:10:58.856105+00:00"
     },
     "langchain": {
       "name": "LangChain",
@@ -1502,7 +1503,8 @@
         "EV / robotics / AI",
         "EV / energy storage",
         "EVs / energy storage",
-        "EVs / robotics / AI"
+        "EVs / robotics / AI",
+        "EVs / autonomy / robotics"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1511,9 +1513,9 @@
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-01T22:10:49.873371+00:00"
+      "last_seen": "2026-12-02T13:10:59.373785+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -1553,16 +1555,17 @@
       "name": "Hyundai Motor Group",
       "type": "company",
       "sectors": [
-        "automotive manufacturing"
+        "automotive manufacturing",
+        "automaker"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": "hot",
       "ticker": "005380.KS",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-10-20T06:47:37.377572+00:00"
+      "last_seen": "2026-12-02T13:10:59.373785+00:00"
     },
     "abb": {
       "name": "ABB Ltd",
@@ -1974,9 +1977,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 63,
+      "mentions": 64,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T12:09:47.475580+00:00"
+      "last_seen": "2026-12-02T13:10:58.314973+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -4851,16 +4854,17 @@
       "name": "Uber",
       "type": "company",
       "sectors": [
-        "mobility / delivery platform"
+        "mobility / delivery platform",
+        "ride-hailing / mobility platform"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": "hot",
       "ticker": "UBER",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-06T06:49:27.270363+00:00",
-      "last_seen": "2026-11-06T06:49:27.270363+00:00"
+      "last_seen": "2026-12-02T13:10:59.373785+00:00"
     },
     "meituan": {
       "name": "Meituan",
@@ -9041,9 +9045,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-14T00:09:37.686440+00:00",
-      "last_seen": "2026-11-24T13:11:32.578952+00:00"
+      "last_seen": "2026-12-02T13:10:58.856105+00:00"
     },
     "ucla": {
       "name": "UCLA",
@@ -10499,9 +10503,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-12-02T00:11:16.502510+00:00"
+      "last_seen": "2026-12-02T13:10:58.856105+00:00"
     },
     "noeri": {
       "name": "Noeri",
@@ -12016,16 +12020,17 @@
       "name": "Vercel",
       "type": "company",
       "sectors": [
-        "developer platform / AI model router"
+        "developer platform / AI model router",
+        "frontend cloud / developer platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-11-17T19:10:21.770682+00:00"
+      "last_seen": "2026-12-02T13:10:58.856105+00:00"
     },
     "openrouter": {
       "name": "OpenRouter",
@@ -20497,16 +20502,17 @@
       "name": "MongoDB",
       "type": "company",
       "sectors": [
-        "database / data platform"
+        "database / data platform",
+        "database software"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "MDB",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T02:10:04.217031+00:00",
-      "last_seen": "2026-12-02T02:10:04.217031+00:00"
+      "last_seen": "2026-12-02T13:10:58.856105+00:00"
     },
     "firebolt": {
       "name": "Firebolt",
@@ -20717,6 +20723,199 @@
       "mentions": 1,
       "first_seen": "2026-12-02T12:09:48.256283+00:00",
       "last_seen": "2026-12-02T12:09:48.256283+00:00"
+    },
+    "gridai": {
+      "name": "GridAI Technologies",
+      "type": "company",
+      "sectors": [
+        "integrated power and natural gas for data centers"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:57.802727+00:00",
+      "last_seen": "2026-12-02T13:10:57.802727+00:00"
+    },
+    "pronghorn resources": {
+      "name": "Pronghorn Resources",
+      "type": "company",
+      "sectors": [
+        "Wyoming natural gas production"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:57.802727+00:00",
+      "last_seen": "2026-12-02T13:10:57.802727+00:00"
+    },
+    "jio platforms": {
+      "name": "Jio Platforms",
+      "type": "company",
+      "sectors": [
+        "telecom / digital platforms / enterprise AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:58.314973+00:00",
+      "last_seen": "2026-12-02T13:10:58.314973+00:00"
+    },
+    "reliance industries": {
+      "name": "Reliance Industries",
+      "type": "company",
+      "sectors": [
+        "Indian conglomerate: telecom, retail, energy"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:58.314973+00:00",
+      "last_seen": "2026-12-02T13:10:58.314973+00:00"
+    },
+    "accenture": {
+      "name": "Accenture",
+      "type": "company",
+      "sectors": [
+        "IT services / consulting"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": "hot",
+      "ticker": "ACN",
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:58.314973+00:00",
+      "last_seen": "2026-12-02T13:10:58.314973+00:00"
+    },
+    "ora": {
+      "name": "Ora",
+      "type": "company",
+      "sectors": [
+        "agent-ready web / agentic web optimization"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:58.856105+00:00",
+      "last_seen": "2026-12-02T13:10:58.856105+00:00"
+    },
+    "index ventures": {
+      "name": "Index Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:58.856105+00:00",
+      "last_seen": "2026-12-02T13:10:58.856105+00:00"
+    },
+    "tavily": {
+      "name": "Tavily",
+      "type": "company",
+      "sectors": [
+        "search engine for AI agents"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:58.856105+00:00",
+      "last_seen": "2026-12-02T13:10:58.856105+00:00"
+    },
+    "cloudflare": {
+      "name": "Cloudflare",
+      "type": "company",
+      "sectors": [
+        "edge network / bot management"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "NET",
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:58.856105+00:00",
+      "last_seen": "2026-12-02T13:10:58.856105+00:00"
+    },
+    "motional": {
+      "name": "Motional",
+      "type": "company",
+      "sectors": [
+        "autonomous driving / robotaxi"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:59.373785+00:00",
+      "last_seen": "2026-12-02T13:10:59.373785+00:00"
+    },
+    "zoox": {
+      "name": "Zoox",
+      "type": "company",
+      "sectors": [
+        "autonomous driving / robotaxi"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:59.373785+00:00",
+      "last_seen": "2026-12-02T13:10:59.373785+00:00"
+    },
+    "waymo": {
+      "name": "Waymo",
+      "type": "company",
+      "sectors": [
+        "autonomous driving / robotaxi"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:59.373785+00:00",
+      "last_seen": "2026-12-02T13:10:59.373785+00:00"
+    },
+    "aptiv": {
+      "name": "Aptiv",
+      "type": "company",
+      "sectors": [
+        "automotive supplier"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "APTV",
+      "mentions": 1,
+      "first_seen": "2026-12-02T13:10:59.373785+00:00",
+      "last_seen": "2026-12-02T13:10:59.373785+00:00"
     }
   },
   "edges": [
@@ -49772,6 +49971,321 @@
           "added_at": "2026-12-02T12:09:48.256283+00:00"
         }
       ]
+    },
+    {
+      "source": "gridai",
+      "target": "pronghorn resources",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "GridAI 以约 1.4 亿美元全股票交易收购怀俄明天然气生产商 Pronghorn,目标 2027 年交付 300MW 数据中心电力",
+          "article_title": "GridAI Technologies acquires Wyoming natural gas firm Pronghorn",
+          "article_url": "https://www.datacenterdynamics.com/en/news/gridai-technologies-acquires-wyoming-natural-gas-firm-pronghorn/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 02 Dec 2026 12:24:23 +0000",
+          "added_at": "2026-12-02T13:10:57.802727+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jio platforms",
+      "target": "accenture",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方各出资 2.4 亿美元成立 4.8 亿美元合资公司,开发面向美欧企业的运营自动化 AI 产品",
+          "article_title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "article_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:01:50 +0000",
+          "added_at": "2026-12-02T13:10:58.314973+00:00"
+        }
+      ]
+    },
+    {
+      "source": "reliance industries",
+      "target": "jio platforms",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Jio Platforms 是 Reliance Industries 旗下子公司",
+          "article_title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "article_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:01:50 +0000",
+          "added_at": "2026-12-02T13:10:58.314973+00:00"
+        }
+      ]
+    },
+    {
+      "source": "reliance industries",
+      "target": "meta platforms",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Reliance 与 Meta 成立 1 亿美元合资公司开发基于 Llama 的企业 AI,并合作在 Jamnagar 建 168MW 数据中心",
+          "article_title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "article_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:01:50 +0000",
+          "added_at": "2026-12-02T13:10:58.314973+00:00"
+        }
+      ]
+    },
+    {
+      "source": "reliance industries",
+      "target": "alphabet",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Reliance 与 Google 合作在 Jamnagar 建立云区域;Google 自 2020 年起投资 Jio Platforms",
+          "article_title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "article_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:01:50 +0000",
+          "added_at": "2026-12-02T13:10:58.314973+00:00"
+        }
+      ]
+    },
+    {
+      "source": "reliance industries",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Reliance 使用 Nvidia 芯片自建 AI 算力基础设施",
+          "article_title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "article_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:01:50 +0000",
+          "added_at": "2026-12-02T13:10:58.314973+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sequoia capital",
+      "target": "ora",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Sequoia 与 Index 共同领投 Ora 种子轮,并跟投 A 轮(合计 7,500 万美元,投后估值 4.35 亿美元)",
+          "article_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "article_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:58.856105+00:00"
+        }
+      ]
+    },
+    {
+      "source": "index ventures",
+      "target": "ora",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Index 与 Sequoia 共同领投 Ora 种子轮,并跟投 A 轮",
+          "article_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "article_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:58.856105+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bessemer venture partners",
+      "target": "ora",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Bessemer 领投 Ora 的 A 轮",
+          "article_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "article_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:58.856105+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nebius",
+      "target": "tavily",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Nebius 今年 2 月收购 Ora CEO Assaf Elovic 联合创办的 agent 搜索引擎 Tavily",
+          "article_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "article_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:58.856105+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mongodb",
+      "target": "ora",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "MongoDB 是 Ora 付费客户,公司称合作后 agent 推荐量增 25%、agent 转化增 270%",
+          "article_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "article_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:58.856105+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vercel",
+      "target": "ora",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Vercel 是 Ora 的付费客户",
+          "article_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "article_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:58.856105+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ora",
+      "target": "cloudflare",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Ora 与 Cloudflare 合作:Cloudflare 管 agent 准入,Ora 管准入后的 agent 体验",
+          "article_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "article_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:58.856105+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hyundai motor",
+      "target": "motional",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Hyundai 控股 Motional,2024 年 Aptiv 撤资后追加 10 亿美元投资",
+          "article_title": "Motional goes driverless in Las Vegas",
+          "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:59.373785+00:00"
+        }
+      ]
+    },
+    {
+      "source": "motional",
+      "target": "uber",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Motional 依据 2022 年十年协议在拉斯维加斯通过 Uber App 上线完全无人驾驶 robotaxi",
+          "article_title": "Motional goes driverless in Las Vegas",
+          "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:59.373785+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zoox",
+      "target": "uber",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Zoox 上月把拉斯维加斯 robotaxi 接入 Uber App",
+          "article_title": "Motional goes driverless in Las Vegas",
+          "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:59.373785+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "zoox",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Zoox 为 Amazon 所有",
+          "article_title": "Motional goes driverless in Las Vegas",
+          "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:59.373785+00:00"
+        }
+      ]
+    },
+    {
+      "source": "motional",
+      "target": "zoox",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家在拉斯维加斯 Uber 平台上同时提供无人驾驶 robotaxi",
+          "article_title": "Motional goes driverless in Las Vegas",
+          "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:59.373785+00:00"
+        }
+      ]
+    },
+    {
+      "source": "motional",
+      "target": "waymo",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Waymo 获内华达许可,计划以自有 App 在拉斯维加斯商业运营 robotaxi",
+          "article_title": "Motional goes driverless in Las Vegas",
+          "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:59.373785+00:00"
+        }
+      ]
+    },
+    {
+      "source": "motional",
+      "target": "tesla",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Tesla 获内华达许可,计划以自有 App 在拉斯维加斯商业运营 robotaxi",
+          "article_title": "Motional goes driverless in Las Vegas",
+          "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:59.373785+00:00"
+        }
+      ]
+    },
+    {
+      "source": "aptiv",
+      "target": "motional",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Motional 由 Hyundai 与 Aptiv 以 40 亿美元合资成立,Aptiv 于 2024 年初撤出资金支持",
+          "article_title": "Motional goes driverless in Las Vegas",
+          "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-02T13:10:59.373785+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -59413,6 +59927,51 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 02 Dec 2026 11:32:25 +0000",
       "added_at": "2026-12-02T12:09:48.783617+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "GridAI 以 1.4 亿美元全股票收购怀俄明天然气商 Pronghorn,目标 2027 年交付 300MW 自备燃气电力;瓶颈是电网接入,利好燃气轮机/发电机组、天然气上中游与配电设备,但交易规模小且尚无签约客户",
+      "article_title": "GridAI Technologies acquires Wyoming natural gas firm Pronghorn",
+      "article_url": "https://www.datacenterdynamics.com/en/news/gridai-technologies-acquires-wyoming-natural-gas-firm-pronghorn/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 02 Dec 2026 12:24:23 +0000",
+      "added_at": "2026-12-02T13:10:58.051946+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Jio 与 Accenture 成立 4.8 亿美元合资公司,把在 Reliance 内部验证的运营自动化 AI 卖给美欧企业;瓶颈是企业 AI 落地的集成最后一公里,利好应用落地叙事与印度算力扩张,但 2027 年中后期才运营、尚无外部客户、未披露模型",
+      "article_title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "article_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 02 Dec 2026 13:01:50 +0000",
+      "added_at": "2026-12-02T13:10:58.587348+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Ora 获 7,500 万美元融资改造网站以适配 AI agent,公司称 agent 在人类网站上 token 消耗高 45 倍(未经独立验证);瓶颈是 agent 执行成本与失败率,利好 Cloudflare、Stripe/Okta 等 agent 准入与交易层,标准主导权仍未定",
+      "article_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "article_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+      "added_at": "2026-12-02T13:10:59.112858+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Motional 转向端到端基础模型架构后在拉斯维加斯通过 Uber 上线完全无人 robotaxi,与 Zoox 同城竞争,Tesla/Waymo 获许可;基础模型路线在车上的验证会外溢到其他 physical AI 形态,但车队规模仍小",
+      "article_title": "Motional goes driverless in Las Vegas",
+      "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+      "added_at": "2026-12-02T13:10:59.638204+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "端到端自动驾驶模型需在车端低时延推理,Motional/Zoox/Tesla/Waymo 在拉斯维加斯扩张 robotaxi 车队,利好车载推理芯片(Nvidia DRIVE、Qualcomm、Mobileye)与传感器",
+      "article_title": "Motional goes driverless in Las Vegas",
+      "article_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 02 Dec 2026 13:00:00 +0000",
+      "added_at": "2026-12-02T13:10:59.896277+00:00"
     }
   ]
 }
