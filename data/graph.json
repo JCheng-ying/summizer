@@ -20480,6 +20480,36 @@
       "mentions": 1,
       "first_seen": "2026-12-02T00:11:16.502510+00:00",
       "last_seen": "2026-12-02T00:11:16.502510+00:00"
+    },
+    "mongodb": {
+      "name": "MongoDB",
+      "type": "company",
+      "sectors": [
+        "database / data platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "MDB",
+      "mentions": 1,
+      "first_seen": "2026-12-02T02:10:04.217031+00:00",
+      "last_seen": "2026-12-02T02:10:04.217031+00:00"
+    },
+    "firebolt": {
+      "name": "Firebolt",
+      "type": "company",
+      "sectors": [
+        "real-time analytics"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-02T02:10:04.217031+00:00",
+      "last_seen": "2026-12-02T02:10:04.217031+00:00"
     }
   },
   "edges": [
@@ -49279,6 +49309,21 @@
           "added_at": "2026-12-02T00:11:16.502510+00:00"
         }
       ]
+    },
+    {
+      "source": "mongodb",
+      "target": "firebolt",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "MongoDB 上个月以 1.64 亿美元收购实时分析初创公司 Firebolt，把实时分析直接带到线上业务数据上",
+          "article_title": "MongoDB beats expectations but its stock tanks on slower growth rate",
+          "article_url": "https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 02 Dec 2026 02:06:28 +0000",
+          "added_at": "2026-12-02T02:10:04.217031+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -58803,6 +58848,24 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 01 Dec 2026 23:22:50 +0000",
       "added_at": "2026-12-02T00:11:16.759624+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "MongoDB 本季超预期并再次上调全年指引，但营收增速从 30% 降到 24%、盘后跌超 9%；Atlas 增速 29% 持平，说明 agent 对数据层的拉动还未体现为加速，市场已按增速是否加速而非是否沾 agent 定价",
+      "article_title": "MongoDB beats expectations but its stock tanks on slower growth rate",
+      "article_url": "https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 02:06:28 +0000",
+      "added_at": "2026-12-02T02:10:04.465022+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "CloudBees CEO（利益相关，观点未经独立验证）认为 agent 编程让代码量暴增，瓶颈转移到 CI/测试算力、逐行审查合规规则和发布；利好云算力与 DevOps/测试工具链，但独立工具公司面临云厂商竞争",
+      "article_title": "Agentic coding puts enterprise software delivery to the test",
+      "article_url": "https://siliconangle.com/2026/12/01/agentic-coding-puts-enterprise-software-delivery-to-the-test-awsreinvent/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 02 Dec 2026 01:11:36 +0000",
+      "added_at": "2026-12-02T02:10:05.403207+00:00"
     }
   ]
 }
