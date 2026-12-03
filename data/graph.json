@@ -415,7 +415,8 @@
         "cloud / enterprise software",
         "hyperscaler / cloud / AI",
         "cloud and software",
-        "cloud / software / AI"
+        "cloud / software / AI",
+        "software / cloud"
       ],
       "sector_tags": [
         "AI板块",
@@ -423,9 +424,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 40,
+      "mentions": 41,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T02:09:39.872305+00:00"
+      "last_seen": "2026-12-03T11:10:19.180394+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -444,9 +445,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 53,
+      "mentions": 54,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T03:09:28.844253+00:00"
+      "last_seen": "2026-12-03T11:10:19.180394+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -484,9 +485,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 50,
+      "mentions": 51,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T16:11:53.547262+00:00"
+      "last_seen": "2026-12-03T11:10:19.180394+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -531,9 +532,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 75,
+      "mentions": 76,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T03:09:28.844253+00:00"
+      "last_seen": "2026-12-03T11:10:19.180394+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -563,16 +564,17 @@
         "cloud / database",
         "cloud",
         "cloud infrastructure",
-        "cloud / AI data centers"
+        "cloud / AI data centers",
+        "database / cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T02:09:39.872305+00:00"
+      "last_seen": "2026-12-03T11:10:19.180394+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -1212,9 +1214,9 @@
       ],
       "hot": "hot",
       "ticker": "RGTI",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-30T23:06:03.162474+00:00"
+      "last_seen": "2026-12-03T11:10:18.662987+00:00"
     },
     "dwave quantum": {
       "name": "D-Wave Quantum",
@@ -1857,9 +1859,9 @@
       ],
       "hot": "hot",
       "ticker": "AAPL",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-11-20T01:11:32.501298+00:00"
+      "last_seen": "2026-12-03T11:10:19.180394+00:00"
     },
     "arm plc": {
       "name": "Arm Holdings plc",
@@ -1984,9 +1986,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 67,
+      "mentions": 68,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T04:09:36.183091+00:00"
+      "last_seen": "2026-12-03T11:10:19.180394+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -11196,9 +11198,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T14:12:03.245205+00:00",
-      "last_seen": "2026-12-01T09:10:53.591226+00:00"
+      "last_seen": "2026-12-03T11:10:18.662987+00:00"
     },
     "quantum launchpad": {
       "name": "Quantum Launchpad",
@@ -13717,14 +13719,15 @@
       "name": "BNP Paribas",
       "type": "company",
       "sectors": [
-        "bank"
+        "bank",
+        "banking"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T11:10:42.907541+00:00",
-      "last_seen": "2026-11-19T11:10:42.907541+00:00"
+      "last_seen": "2026-12-03T11:10:18.662987+00:00"
     },
     "ing": {
       "name": "ING",
@@ -20882,16 +20885,17 @@
       "name": "Cloudflare",
       "type": "company",
       "sectors": [
-        "edge network / bot management"
+        "edge network / bot management",
+        "CDN / network security"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "NET",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T13:10:58.856105+00:00",
-      "last_seen": "2026-12-02T13:10:58.856105+00:00"
+      "last_seen": "2026-12-03T11:10:19.180394+00:00"
     },
     "motional": {
       "name": "Motional",
@@ -21272,14 +21276,15 @@
       "name": "CNRS",
       "type": "institution",
       "sectors": [
-        "French national research agency"
+        "French national research agency",
+        "national research lab"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T23:09:43.471777+00:00",
-      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+      "last_seen": "2026-12-03T11:10:18.662987+00:00"
     },
     "boehringer ingelheim": {
       "name": "Boehringer Ingelheim",
@@ -21613,6 +21618,49 @@
       "mentions": 1,
       "first_seen": "2026-12-03T10:09:32.214573+00:00",
       "last_seen": "2026-12-03T10:09:32.214573+00:00"
+    },
+    "silent waves": {
+      "name": "Silent Waves",
+      "type": "company",
+      "sectors": [
+        "cryogenic qubit readout / TWPA amplifiers"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T11:10:18.662987+00:00",
+      "last_seen": "2026-12-03T11:10:18.662987+00:00"
+    },
+    "pléiade venture": {
+      "name": "Pléiade Venture",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T11:10:18.662987+00:00",
+      "last_seen": "2026-12-03T11:10:18.662987+00:00"
+    },
+    "cealeti": {
+      "name": "CEA-Leti",
+      "type": "institution",
+      "sectors": [
+        "microelectronics research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T11:10:18.662987+00:00",
+      "last_seen": "2026-12-03T11:10:18.662987+00:00"
     }
   },
   "edges": [
@@ -25083,6 +25131,14 @@
           "source_name": "Import AI (Substack)",
           "published": "Mon, 03 Aug 2026 13:31:22 GMT",
           "added_at": "2026-08-06T06:04:43.700727+00:00"
+        },
+        {
+          "description": "Anthropic、OpenAI 等八家公司联合声明支持尽快迁移至 NIST 后量子密码标准,声明由 Anthropic 发布",
+          "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+          "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+          "added_at": "2026-12-03T11:10:19.180394+00:00"
         }
       ]
     },
@@ -31164,6 +31220,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 01 Dec 2026 14:00:00 +0000",
           "added_at": "2026-12-01T14:12:23.490531+00:00"
+        },
+        {
+          "description": "Amazon 参与 Anthropic 发布的八家公司 PQC 迁移联合声明",
+          "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+          "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+          "added_at": "2026-12-03T11:10:19.180394+00:00"
         }
       ]
     },
@@ -37999,6 +38063,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 17 Nov 2026 20:05:36 +0000",
           "added_at": "2026-11-17T20:10:43.635133+00:00"
+        },
+        {
+          "description": "Microsoft 参与 Anthropic 发布的八家公司 PQC 迁移联合声明",
+          "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+          "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+          "added_at": "2026-12-03T11:10:19.180394+00:00"
         }
       ]
     },
@@ -52119,6 +52191,156 @@
           "added_at": "2026-12-03T10:09:32.214573+00:00"
         }
       ]
+    },
+    {
+      "source": "pléiade venture",
+      "target": "silent waves",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Pléiade Venture 联合领投 Silent Waves 800 万欧元融资,用于建设低温读出硬件洁净室",
+          "article_title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+          "article_url": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:08:31 +0000",
+          "added_at": "2026-12-03T11:10:18.662987+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bpifrance",
+      "target": "silent waves",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Bpifrance 管理的 French Tech Seed 基金(France 2030)联合领投 Silent Waves 800 万欧元融资",
+          "article_title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+          "article_url": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:08:31 +0000",
+          "added_at": "2026-12-03T11:10:18.662987+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bnp paribas",
+      "target": "silent waves",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "BNP Paribas Développement 参与 Silent Waves 800 万欧元融资",
+          "article_title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+          "article_url": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:08:31 +0000",
+          "added_at": "2026-12-03T11:10:18.662987+00:00"
+        }
+      ]
+    },
+    {
+      "source": "silent waves",
+      "target": "cnrs",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Silent Waves 从 CNRS 实验室分拆而来,CNRS Institut Néel 是其合作方",
+          "article_title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+          "article_url": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:08:31 +0000",
+          "added_at": "2026-12-03T11:10:18.662987+00:00"
+        }
+      ]
+    },
+    {
+      "source": "silent waves",
+      "target": "cealeti",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "CEA-Leti 是 Silent Waves 在微电子与低温领域的合作方",
+          "article_title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+          "article_url": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:08:31 +0000",
+          "added_at": "2026-12-03T11:10:18.662987+00:00"
+        }
+      ]
+    },
+    {
+      "source": "silent waves",
+      "target": "rigetti computing",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Rigetti CEO 表态支持 Silent Waves 扩产,称其提前布局满足 QPU 厂商的读出需求(公司新闻稿表述)",
+          "article_title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+          "article_url": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:08:31 +0000",
+          "added_at": "2026-12-03T11:10:18.662987+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "alphabet",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Google 参与 Anthropic 发布的八家公司 PQC 迁移联合声明",
+          "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+          "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+          "added_at": "2026-12-03T11:10:19.180394+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "apple",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Apple 参与 Anthropic 发布的八家公司 PQC 迁移联合声明",
+          "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+          "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+          "added_at": "2026-12-03T11:10:19.180394+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "cloudflare",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Cloudflare 参与 Anthropic 发布的八家公司 PQC 迁移联合声明",
+          "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+          "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+          "added_at": "2026-12-03T11:10:19.180394+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "oracle",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Oracle 参与 Anthropic 发布的八家公司 PQC 迁移联合声明",
+          "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+          "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+          "added_at": "2026-12-03T11:10:19.180394+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -62201,6 +62423,42 @@
       "source_name": "The Quantum Insider",
       "published": "Thu, 03 Dec 2026 09:09:25 +0000",
       "added_at": "2026-12-03T10:09:32.476122+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Silent Waves 获 800 万欧元建洁净室、TWPA 读出放大器产能提升 5 倍,超导路线扩产开始下沉到低温读出供应链,利好超导处理器厂商与制冷/测量设备层;公司新闻稿,产能与需求说法未经独立验证,洁净室 2027 年才完工",
+      "article_title": "Silent Waves Secures €8 Million to Expand Production Capacity",
+      "article_url": "https://thequantuminsider.com/2026/12/03/silent-waves-secures-e8-million-to-expand-production-capacity/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 10:08:31 +0000",
+      "added_at": "2026-12-03T11:10:18.920903+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "八家科技公司与 ONCD/NSA/CISA 同日呼吁加速迁移至 NIST 后量子标准,量子安全细分方向持续获得真实预算;但并不意味着量子硬件离破解 RSA 更近",
+      "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+      "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+      "added_at": "2026-12-03T11:10:19.448647+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AI 实验室披露影响现役密码的发现,促使政府和八家科技公司联合加速 PQC 迁移,前沿 AI 能力叙事加分,同时披露与监管要求上升",
+      "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+      "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+      "added_at": "2026-12-03T11:10:19.708436+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "NSA 要求新设备预留算力内存支持密码敏捷性、固件信任根需抗量子,边缘与物联网芯片将把 PQC 加速作为标配,属较弱的间接利好",
+      "article_title": "Leading Tech Companies Back Faster Shift to Post-Quantum Cryptography",
+      "article_url": "https://thequantuminsider.com/2026/12/03/leading-tech-companies-back-faster-shift-to-post-quantum-cryptography/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 09:49:50 +0000",
+      "added_at": "2026-12-03T11:10:19.964123+00:00"
     }
   ]
 }
