@@ -583,16 +583,17 @@
       "name": "Palantir Technologies",
       "type": "company",
       "sectors": [
-        "data analytics / AI platform"
+        "data analytics / AI platform",
+        "data analytics / government software"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "PLTR",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-10T05:12:47.511744+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "taiwan semiconductor manufacturing tsmc": {
       "name": "Taiwan Semiconductor Manufacturing Company (TSMC)",
@@ -1983,7 +1984,8 @@
         "hyperscaler / cloud / AI",
         "internet / AI / quantum (Google Quantum AI)",
         "cloud / TPU / AI",
-        "internet / cloud / AI"
+        "internet / cloud / AI",
+        "search / advertising / cloud"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1995,9 +1997,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 71,
+      "mentions": 72,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T20:10:15.396558+00:00"
+      "last_seen": "2026-12-03T23:10:07.485697+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2724,9 +2726,9 @@
       ],
       "hot": "hot",
       "ticker": "TM",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T05:07:36.963318+00:00",
-      "last_seen": "2026-11-13T21:09:37.045387+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "persona": {
       "name": "Persona",
@@ -3288,9 +3290,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-15T05:55:30.112336+00:00",
-      "last_seen": "2026-11-26T20:35:37.007406+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "kratos defense and security": {
       "name": "Kratos Defense and Security",
@@ -4676,7 +4678,8 @@
         "investment holding",
         "telecom / AI investment",
         "investment / AI infrastructure",
-        "tech investor"
+        "tech investor",
+        "investment"
       ],
       "sector_tags": [
         "AI板块",
@@ -4686,9 +4689,9 @@
       ],
       "hot": "hot",
       "ticker": "9434.T",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-11-02T01:41:22.570043+00:00",
-      "last_seen": "2026-12-03T13:11:12.495224+00:00"
+      "last_seen": "2026-12-03T23:10:07.485697+00:00"
     },
     "nscale": {
       "name": "Nscale",
@@ -5622,7 +5625,8 @@
         "alternative asset management",
         "private equity / infrastructure",
         "alternative asset manager",
-        "alternative asset manager / digital infrastructure investor"
+        "alternative asset manager / digital infrastructure investor",
+        "asset management"
       ],
       "sector_tags": [
         "AI板块",
@@ -5630,9 +5634,9 @@
       ],
       "hot": "hot",
       "ticker": "BX",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-11-06T07:01:18.116586+00:00",
-      "last_seen": "2026-12-03T13:11:11.253982+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "martin uav": {
       "name": "Martin UAV",
@@ -6805,9 +6809,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-10T05:12:46.233917+00:00",
-      "last_seen": "2026-11-19T22:11:34.786118+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "metr": {
       "name": "METR",
@@ -6961,9 +6965,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-10T05:12:47.804011+00:00",
-      "last_seen": "2026-12-02T00:11:16.502510+00:00"
+      "last_seen": "2026-12-03T23:10:07.485697+00:00"
     },
     "anduril": {
       "name": "Anduril",
@@ -7578,12 +7582,14 @@
       "sectors": [
         "venture capital"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-11-17T15:11:14.452924+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "founders fund": {
       "name": "Founders Fund",
@@ -10012,16 +10018,17 @@
         "infrastructure finance",
         "asset management / infrastructure",
         "asset management / infrastructure investment",
-        "investment bank / infrastructure investor"
+        "investment bank / infrastructure investor",
+        "financial services / investment"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-16T14:12:41.691201+00:00",
-      "last_seen": "2026-12-03T17:10:19.537684+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "swi stoneweg icona": {
       "name": "SWI Stoneweg Icona Group",
@@ -10517,12 +10524,14 @@
       "sectors": [
         "venture capital"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-12-03T01:09:51.171425+00:00"
+      "last_seen": "2026-12-03T23:10:07.485697+00:00"
     },
     "coatue": {
       "name": "Coatue",
@@ -11910,9 +11919,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T17:11:17.535512+00:00",
-      "last_seen": "2026-11-23T17:11:37.911444+00:00"
+      "last_seen": "2026-12-03T23:10:07.485697+00:00"
     },
     "netflix": {
       "name": "Netflix",
@@ -13386,14 +13395,17 @@
       "type": "person",
       "sectors": [
         "investor",
-        "angel investor"
+        "angel investor",
+        "angel / venture investor"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-18T23:11:05.265418+00:00",
-      "last_seen": "2026-12-02T00:11:16.502510+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "shopify ventures": {
       "name": "Shopify Ventures",
@@ -15437,13 +15449,14 @@
         "venture capital"
       ],
       "sector_tags": [
-        "机器人板块"
+        "机器人板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T09:11:15.897312+00:00",
-      "last_seen": "2026-11-23T09:11:15.897312+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "eth club": {
       "name": "ETH Robotics Club",
@@ -18937,9 +18950,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-30T02:03:15.841679+00:00",
-      "last_seen": "2026-11-30T02:03:15.841679+00:00"
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     },
     "replit": {
       "name": "Replit",
@@ -18952,9 +18965,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-30T02:03:15.841679+00:00",
-      "last_seen": "2026-11-30T02:03:15.841679+00:00"
+      "last_seen": "2026-12-03T23:10:07.485697+00:00"
     },
     "yangtze river delta project": {
       "name": "Yangtze River Delta Project",
@@ -22176,6 +22189,82 @@
       "mentions": 1,
       "first_seen": "2026-12-03T22:10:16.432857+00:00",
       "last_seen": "2026-12-03T22:10:16.432857+00:00"
+    },
+    "emergent": {
+      "name": "Emergent",
+      "type": "company",
+      "sectors": [
+        "vibe-coding platform / AI agents for small business"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T23:10:07.485697+00:00",
+      "last_seen": "2026-12-03T23:10:07.485697+00:00"
+    },
+    "aikido security": {
+      "name": "Aikido Security",
+      "type": "company",
+      "sectors": [
+        "AI-native application / cloud security"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T23:10:07.995000+00:00",
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+    },
+    "method security": {
+      "name": "Method Security",
+      "type": "company",
+      "sectors": [
+        "AI cyber operations / offensive security testing"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T23:10:07.995000+00:00",
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+    },
+    "psg equity": {
+      "name": "PSG Equity",
+      "type": "company",
+      "sectors": [
+        "growth equity"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T23:10:07.995000+00:00",
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+    },
+    "us cyber command": {
+      "name": "U.S. Cyber Command",
+      "type": "institution",
+      "sectors": [
+        "military cyber operations"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T23:10:07.995000+00:00",
+      "last_seen": "2026-12-03T23:10:07.995000+00:00"
     }
   },
   "edges": [
@@ -53533,6 +53622,306 @@
           "added_at": "2026-12-03T22:10:16.432857+00:00"
         }
       ]
+    },
+    {
+      "source": "emergent",
+      "target": "alphabet",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Emergent 上线可自动创建、运行并优化 Google Ads 投放的 AI agent,初期不与 Google 分成",
+          "article_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "article_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+          "added_at": "2026-12-03T23:10:07.485697+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "emergent",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Google 是 Emergent 的早期投资方之一",
+          "article_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "article_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+          "added_at": "2026-12-03T23:10:07.485697+00:00"
+        }
+      ]
+    },
+    {
+      "source": "softbank",
+      "target": "emergent",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "SoftBank 是 Emergent 投资方;Emergent 7 月以 15 亿美元估值融资 1.3 亿美元",
+          "article_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "article_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+          "added_at": "2026-12-03T23:10:07.485697+00:00"
+        }
+      ]
+    },
+    {
+      "source": "khosla ventures",
+      "target": "emergent",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Khosla Ventures 是 Emergent 投资方",
+          "article_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "article_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+          "added_at": "2026-12-03T23:10:07.485697+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lightspeed venture partners",
+      "target": "emergent",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Lightspeed 是 Emergent 投资方",
+          "article_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "article_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+          "added_at": "2026-12-03T23:10:07.485697+00:00"
+        }
+      ]
+    },
+    {
+      "source": "y combinator",
+      "target": "emergent",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Emergent 是 Y Combinator 2024 夏季批次公司",
+          "article_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "article_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+          "added_at": "2026-12-03T23:10:07.485697+00:00"
+        }
+      ]
+    },
+    {
+      "source": "emergent",
+      "target": "replit",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家 vibe-coding 平台都推出了在平台内直接投放 Google Ads 的功能",
+          "article_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "article_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+          "added_at": "2026-12-03T23:10:07.485697+00:00"
+        }
+      ]
+    },
+    {
+      "source": "replit",
+      "target": "alphabet",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Replit 上个月开始允许用户直接在平台内投放 Google Ads 广告",
+          "article_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "article_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+          "added_at": "2026-12-03T23:10:07.485697+00:00"
+        }
+      ]
+    },
+    {
+      "source": "psg equity",
+      "target": "aikido security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "PSG Equity 领投 Aikido 3.7 亿美元 C 轮,估值 40 亿美元",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "macquarie",
+      "target": "aikido security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Macquarie Capital Venture Capital 参投 Aikido C 轮",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lovable",
+      "target": "aikido security",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Lovable 是 Aikido 的点名客户",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "toyota motor",
+      "target": "aikido security",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "丰田是 Aikido 的点名客户",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thrive capital",
+      "target": "method security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Thrive Capital 联合领投 Method 1.4 亿美元 B 轮,估值 14 亿美元",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "elad gil",
+      "target": "method security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Elad Gil 联合领投 Method B 轮",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "andreessen horowitz",
+      "target": "method security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "a16z 作为老股东参投 Method B 轮",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "general catalyst",
+      "target": "method security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "General Catalyst 作为老股东参投 Method B 轮",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us space force",
+      "target": "method security",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "美国太空军 9 月向 Method 授予 3000 万美元 Strategic Funding Increase,用于太空任务网络防御与韧性",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us cyber command",
+      "target": "method security",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "美国网络司令部是 Method 点名客户",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "blackstone",
+      "target": "method security",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Blackstone 是 Method 点名客户",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "method security",
+      "target": "palantir",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Method 平台 10 月通过 Palantir FedStart 项目达到 FedRAMP High 级别",
+          "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+          "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+          "added_at": "2026-12-03T23:10:07.995000+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -63948,6 +64337,33 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 03 Dec 2026 21:51:53 +0000",
       "added_at": "2026-12-03T22:10:16.937350+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "vibe-coding 平台单位经济承压(Emergent 仍在烧钱、run rate 口径受质疑,Rocket.new 关停),转向自动化广告与 token 收费求增长;确定性受益的是底层模型/推理算力和 Google 广告入口,应用层处于夹心位置且面临垃圾站点与广告欺诈风险。",
+      "article_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "article_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 03 Dec 2026 22:22:38 +0000",
+      "added_at": "2026-12-03T23:10:07.735501+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AI 把漏洞利用窗口压到小时级、检测被商品化,资本涌向自动修复(Aikido 40 亿估值)和 agent 攻防演练(Method 14 亿估值);瓶颈在修复速度与政企对自主 agent 的信任/合规准入,受益层是推理算力、Palantir FedStart 这类合规分发渠道以及应用层安全公司(收入增长为公司自报,未经独立验证)。",
+      "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+      "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+      "added_at": "2026-12-03T23:10:08.258113+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "美国太空军向 Method 拨款 3000 万美元专门提升太空任务网络韧性,呼应 Cisco/Thales Alenia 轨道网络安全布局,太空资产网络安全正成为有预算的独立需求,但规模仍小。",
+      "article_title": "Cyber bonanza: Application security firm Aikido raises $370M at $4B as Method raises $140M at $1.4B",
+      "article_url": "https://siliconangle.com/2026/12/03/application-security-firm-aikido-raises-370m-at-4b-as-method-raises-140m-at-1-4b/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 22:43:40 +0000",
+      "added_at": "2026-12-03T23:10:08.533101+00:00"
     }
   ]
 }
