@@ -829,9 +829,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 32,
+      "mentions": 33,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-03T03:09:28.844253+00:00"
+      "last_seen": "2026-12-03T16:11:30.518112+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -1325,9 +1325,9 @@
       ],
       "hot": "hot",
       "ticker": "INTC",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-01T22:10:49.873371+00:00"
+      "last_seen": "2026-12-03T16:11:30.518112+00:00"
     },
     "arqit quantum": {
       "name": "Arqit Quantum",
@@ -1516,7 +1516,8 @@
         "EV / energy storage",
         "EVs / energy storage",
         "EVs / robotics / AI",
-        "EVs / autonomy / robotics"
+        "EVs / autonomy / robotics",
+        "EV / humanoid robotics / AI chips"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1525,9 +1526,9 @@
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-02T13:10:59.373785+00:00"
+      "last_seen": "2026-12-03T16:11:30.518112+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -1947,9 +1948,9 @@
       ],
       "hot": "hot",
       "ticker": "005930.KS",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-11-20T12:10:35.723580+00:00"
+      "last_seen": "2026-12-03T16:11:31.529089+00:00"
     },
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -2930,16 +2931,17 @@
       "type": "institution",
       "sectors": [
         "standards agency",
-        "standards / quantum research"
+        "standards / quantum research",
+        "standards body"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-09T05:41:43.641813+00:00",
-      "last_seen": "2026-12-01T02:13:35.844474+00:00"
+      "last_seen": "2026-12-03T16:11:29.991105+00:00"
     },
     "deepseek": {
       "name": "DeepSeek",
@@ -3257,17 +3259,19 @@
       "sectors": [
         "electronics / satellites",
         "industrial electronics",
-        "industrial electronics / quantum control systems"
+        "industrial electronics / quantum control systems",
+        "electrical equipment"
       ],
       "sector_tags": [
         "太空经济板块",
-        "量子计算板块"
+        "量子计算板块",
+        "能源板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-15T05:55:30.112336+00:00",
-      "last_seen": "2026-12-02T14:11:30.480704+00:00"
+      "last_seen": "2026-12-03T16:11:31.529089+00:00"
     },
     "us space force": {
       "name": "U.S. Space Force",
@@ -5377,9 +5381,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-06T07:01:16.658721+00:00",
-      "last_seen": "2026-11-16T14:12:39.694759+00:00"
+      "last_seen": "2026-12-03T16:11:31.529089+00:00"
     },
     "accelsius": {
       "name": "Accelsius",
@@ -6207,9 +6211,9 @@
       ],
       "hot": "hot",
       "ticker": "ASML",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-09T06:06:07.837516+00:00",
-      "last_seen": "2026-11-16T15:11:59.119998+00:00"
+      "last_seen": "2026-12-03T16:11:30.518112+00:00"
     },
     "powerchip semiconductor manufacturing": {
       "name": "Powerchip Semiconductor Manufacturing Corporation",
@@ -17485,16 +17489,17 @@
       "name": "Monetary Authority of Singapore",
       "type": "institution",
       "sectors": [
-        "financial regulator / FSTI quantum scheme"
+        "financial regulator / FSTI quantum scheme",
+        "financial regulator"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T09:11:15.662318+00:00",
-      "last_seen": "2026-11-25T09:11:15.662318+00:00"
+      "last_seen": "2026-12-03T16:11:29.991105+00:00"
     },
     "motivair": {
       "name": "Motivair",
@@ -21830,6 +21835,170 @@
       "mentions": 1,
       "first_seen": "2026-12-03T14:10:01.192062+00:00",
       "last_seen": "2026-12-03T14:10:01.192062+00:00"
+    },
+    "bank for international settlements": {
+      "name": "Bank for International Settlements",
+      "type": "institution",
+      "sectors": [
+        "central bank cooperation / payments"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:29.991105+00:00",
+      "last_seen": "2026-12-03T16:11:29.991105+00:00"
+    },
+    "swift": {
+      "name": "Swift",
+      "type": "institution",
+      "sectors": [
+        "interbank messaging"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:29.991105+00:00",
+      "last_seen": "2026-12-03T16:11:29.991105+00:00"
+    },
+    "terafab": {
+      "name": "TeraFab",
+      "type": "product",
+      "sectors": [
+        "semiconductor fab project (Texas)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:30.518112+00:00",
+      "last_seen": "2026-12-03T16:11:30.518112+00:00"
+    },
+    "mitsubishi chemical": {
+      "name": "Mitsubishi Chemical",
+      "type": "company",
+      "sectors": [
+        "chemicals / materials"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:31.529089+00:00",
+      "last_seen": "2026-12-03T16:11:31.529089+00:00"
+    },
+    "diamond edge ventures": {
+      "name": "Diamond Edge Ventures",
+      "type": "company",
+      "sectors": [
+        "corporate venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:31.529089+00:00",
+      "last_seen": "2026-12-03T16:11:31.529089+00:00"
+    },
+    "wiwynn": {
+      "name": "Wiwynn",
+      "type": "company",
+      "sectors": [
+        "server ODM"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:31.529089+00:00",
+      "last_seen": "2026-12-03T16:11:31.529089+00:00"
+    },
+    "carrier": {
+      "name": "Carrier",
+      "type": "company",
+      "sectors": [
+        "HVAC"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "CARR",
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:31.529089+00:00",
+      "last_seen": "2026-12-03T16:11:31.529089+00:00"
+    },
+    "liteon": {
+      "name": "Liteon",
+      "type": "company",
+      "sectors": [
+        "power / micro data center (Server-in-a-Box)"
+      ],
+      "sector_tags": [
+        "edge AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:32.557360+00:00",
+      "last_seen": "2026-12-03T16:11:32.557360+00:00"
+    },
+    "maiaedge": {
+      "name": "MaiaEdge",
+      "type": "company",
+      "sectors": [
+        "SD-Ethernet edge connectivity"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:32.557360+00:00",
+      "last_seen": "2026-12-03T16:11:32.557360+00:00"
+    },
+    "hdco": {
+      "name": "HDCO Group",
+      "type": "company",
+      "sectors": [
+        "telecom services"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:32.557360+00:00",
+      "last_seen": "2026-12-03T16:11:32.557360+00:00"
+    },
+    "g20 ventures": {
+      "name": "G20 Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T16:11:32.557360+00:00",
+      "last_seen": "2026-12-03T16:11:32.557360+00:00"
     }
   },
   "edges": [
@@ -52774,6 +52943,246 @@
           "added_at": "2026-12-03T14:10:01.192062+00:00"
         }
       ]
+    },
+    {
+      "source": "bank for international settlements",
+      "target": "swift",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "BIS 创新中心在 Project Leap 第二阶段与多家央行、Swift 合作,在运行中的支付系统里用后量子签名测试流动性转账",
+          "article_title": "Guest Post: Banks Are Already Deciding Which Customer Data Will Remain Private in the Quantum Era",
+          "article_url": "https://thequantuminsider.com/2026/12/03/banks-prepare-customer-data-quantum-computing-risks/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 14:35:12 +0000",
+          "added_at": "2026-12-03T16:11:29.991105+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tesla",
+      "target": "terafab",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "TeraFab 位于德州 Grimes County,由 Tesla 与 SpaceX 合资运营",
+          "article_title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 16:00:34 +0000",
+          "added_at": "2026-12-03T16:11:30.518112+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "terafab",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "SpaceX 与 Tesla 合资运营 TeraFab 晶圆厂项目",
+          "article_title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 16:00:34 +0000",
+          "added_at": "2026-12-03T16:11:30.518112+00:00"
+        }
+      ]
+    },
+    {
+      "source": "intel",
+      "target": "terafab",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Intel 加入 TeraFab 项目,Musk 称工厂将使用 Intel 14A 工艺",
+          "article_title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 16:00:34 +0000",
+          "added_at": "2026-12-03T16:11:30.518112+00:00"
+        }
+      ]
+    },
+    {
+      "source": "asml",
+      "target": "terafab",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Musk 与 ASML 洽谈在本十年末前为 TeraFab 采购 100 台 EUV 光刻机(约 400 亿美元),ASML 尚未计入内部预测",
+          "article_title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 16:00:34 +0000",
+          "added_at": "2026-12-03T16:11:30.518112+00:00"
+        }
+      ]
+    },
+    {
+      "source": "intel",
+      "target": "tesla",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Tesla 与 Intel Foundry 合作生产 AI5 定制芯片,作为 TeraFab 延期时的备选",
+          "article_title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 16:00:34 +0000",
+          "added_at": "2026-12-03T16:11:30.518112+00:00"
+        }
+      ]
+    },
+    {
+      "source": "diamond edge ventures",
+      "target": "mitsubishi chemical",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Diamond Edge Ventures 是三菱化学的企业风投部门",
+          "article_title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:50:32 +0000",
+          "added_at": "2026-12-03T16:11:31.529089+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mitsubishi chemical",
+      "target": "zutacore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "三菱化学通过 Diamond Edge Ventures 参与 ZutaCore C 轮第二次交割,探索材料技术与两相液冷结合",
+          "article_title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:50:32 +0000",
+          "added_at": "2026-12-03T16:11:31.529089+00:00"
+        }
+      ]
+    },
+    {
+      "source": "wiwynn",
+      "target": "zutacore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Wiwynn 是 ZutaCore 的投资方",
+          "article_title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:50:32 +0000",
+          "added_at": "2026-12-03T16:11:31.529089+00:00"
+        }
+      ]
+    },
+    {
+      "source": "carrier",
+      "target": "zutacore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Carrier 及 Carrier Ventures 投资 ZutaCore,包括今年 1 亿美元 C 轮",
+          "article_title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:50:32 +0000",
+          "added_at": "2026-12-03T16:11:31.529089+00:00"
+        }
+      ]
+    },
+    {
+      "source": "samsung electronics",
+      "target": "zutacore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "三星电子参与 ZutaCore 今年 1 亿美元 C 轮",
+          "article_title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:50:32 +0000",
+          "added_at": "2026-12-03T16:11:31.529089+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mitsubishi electric",
+      "target": "zutacore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "三菱电机参与 ZutaCore 今年 1 亿美元 C 轮",
+          "article_title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:50:32 +0000",
+          "added_at": "2026-12-03T16:11:31.529089+00:00"
+        }
+      ]
+    },
+    {
+      "source": "liteon",
+      "target": "maiaedge",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Liteon 的 Server-in-a-Box 与 MaiaEdge 的 Path Border Controller 组成联合推理方案",
+          "article_title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+          "article_url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:12:54 +0000",
+          "added_at": "2026-12-03T16:11:32.557360+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hdco",
+      "target": "liteon",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "HDCO 在 Liteon 德州 Plano 太阳能站点托管的 GPU 上搭建推理服务",
+          "article_title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+          "article_url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:12:54 +0000",
+          "added_at": "2026-12-03T16:11:32.557360+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hdco",
+      "target": "maiaedge",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "HDCO 用 MaiaEdge PBC 把自身数据中心与 GPU 站点相连",
+          "article_title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+          "article_url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:12:54 +0000",
+          "added_at": "2026-12-03T16:11:32.557360+00:00"
+        }
+      ]
+    },
+    {
+      "source": "g20 ventures",
+      "target": "maiaedge",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "G20 Ventures 领投 MaiaEdge 2 月的 2000 万美元 A 轮",
+          "article_title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+          "article_url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 15:12:54 +0000",
+          "added_at": "2026-12-03T16:11:32.557360+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -63000,6 +63409,87 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 03 Dec 2026 14:00:58 +0000",
       "added_at": "2026-12-03T14:10:01.477646+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利益相关客座文章(作者为 0G Foundation 董事):新加坡金管局拟要求系统重要性银行 2027-06-30 前提交量子安全迁移计划,BIS Project Leap 测试显示存量组件需改造,PQC 迁移变成有时间表的合规支出",
+      "article_title": "Guest Post: Banks Are Already Deciding Which Customer Data Will Remain Private in the Quantum Era",
+      "article_url": "https://thequantuminsider.com/2026/12/03/banks-prepare-customer-data-quantum-computing-risks/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 14:35:12 +0000",
+      "added_at": "2026-12-03T16:11:30.253813+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Musk 为 TeraFab 洽购 100 台 EUV(约 400 亿美元)但 ASML 未计入预测,算力需求方自建晶圆厂凸显 EUV 光刻机是先进芯片制造的硬瓶颈,利好 ASML 及半导体设备链",
+      "article_title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 16:00:34 +0000",
+      "added_at": "2026-12-03T16:11:30.785102+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Tesla 放弃 AI4.5、考虑为 Optimus 用的 AI5/AI6 做低功耗版本并由 Intel 代工兜底,人形机器人主控芯片供应仍是 Tesla 机器人计划的现实约束",
+      "article_title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 16:00:34 +0000",
+      "added_at": "2026-12-03T16:11:31.042988+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "三菱化学投资两相液冷公司 ZutaCore,散热瓶颈正从设备延伸到冷却介质和材料层,高功耗 GPU 满载运行依赖相变冷却",
+      "article_title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+      "article_url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 15:50:32 +0000",
+      "added_at": "2026-12-03T16:11:31.793716+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "两相液冷主打降低冷却能耗,在电力是数据中心头号约束时,省下的冷却功耗等于多出的算力功耗",
+      "article_title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+      "article_url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 15:50:32 +0000",
+      "added_at": "2026-12-03T16:11:32.047870+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "厂商联合方案(未经独立验证):Liteon 自供电散热机柜 + MaiaEdge SD-Ethernet 让电信站点变成推理节点,HDCO 不拥有硬件即可提供推理服务",
+      "article_title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+      "article_url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 15:12:54 +0000",
+      "added_at": "2026-12-03T16:11:32.871842+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "推理算力向已有电力和网络的电信站点扩散,扩大了推理可部署位置",
+      "article_title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+      "article_url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 15:12:54 +0000",
+      "added_at": "2026-12-03T16:11:33.155835+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "方案核心卖点是用现场可得电力(含太阳能、电池)解决推理下沉的电力约束,首个 GPU 站点为太阳能供电",
+      "article_title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+      "article_url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 15:12:54 +0000",
+      "added_at": "2026-12-03T16:11:33.419467+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "参议院听证上 Warren 指控 Huang 在对华芯片问题上说谎并与政治献金挂钩,并表示将推动约束 AI 发展,对华出口限制立法和 AI 监管风险上升,偏利空头部芯片公司估值情绪",
+      "article_title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "article_url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 03 Dec 2026 15:48:02 +0000",
+      "added_at": "2026-12-03T16:11:34.158849+00:00"
     }
   ]
 }
