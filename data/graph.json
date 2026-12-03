@@ -1984,9 +1984,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 66,
+      "mentions": 67,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T01:09:51.171425+00:00"
+      "last_seen": "2026-12-03T04:09:36.183091+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -3794,7 +3794,8 @@
         "cloud / internet",
         "cloud / AI chips (Zhenwu)",
         "cloud / e-commerce / AI chips",
-        "cloud"
+        "cloud",
+        "AI models / cloud"
       ],
       "sector_tags": [
         "AI板块",
@@ -3802,9 +3803,9 @@
       ],
       "hot": "hot",
       "ticker": "BABA",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-12-01T18:12:50.794316+00:00"
+      "last_seen": "2026-12-03T04:09:36.183091+00:00"
     },
     "moonshot ai": {
       "name": "Moonshot AI",
@@ -21442,6 +21443,38 @@
       "mentions": 1,
       "first_seen": "2026-12-03T01:09:51.171425+00:00",
       "last_seen": "2026-12-03T01:09:51.171425+00:00"
+    },
+    "gemini 4 live": {
+      "name": "Gemini 4 Live",
+      "type": "product",
+      "sectors": [
+        "real-time voice AI model"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T04:09:36.183091+00:00",
+      "last_seen": "2026-12-03T04:09:36.183091+00:00"
+    },
+    "gemini 4 live translate": {
+      "name": "Gemini 4 Live Translate",
+      "type": "product",
+      "sectors": [
+        "real-time speech translation model"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T04:09:36.183091+00:00",
+      "last_seen": "2026-12-03T04:09:36.183091+00:00"
     }
   },
   "edges": [
@@ -51678,6 +51711,51 @@
           "added_at": "2026-12-03T03:09:28.844253+00:00"
         }
       ]
+    },
+    {
+      "source": "alphabet",
+      "target": "gemini 4 live",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google 发布实时语音模型 Gemini 4 Live,首次回复延迟 0.39 秒,将随 12 月 10 日上市的 Google 智能眼镜提供",
+          "article_title": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
+          "article_url": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 03:16:16 +0000",
+          "added_at": "2026-12-03T04:09:36.183091+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "gemini 4 live translate",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google 发布支持 70 多种语言的实时翻译模型 Gemini 4 Live Translate,首句延迟 1.83 秒,同时进入 Google Meet 和智能眼镜",
+          "article_title": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
+          "article_url": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 03:16:16 +0000",
+          "added_at": "2026-12-03T04:09:36.183091+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "alibaba",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "S2S AutoMQM 翻译基准上 Gemini 4 Live Translate 得 0.64,低于阿里 Qwen 3.8 的 0.66,但 Google 称延迟不到其一半",
+          "article_title": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
+          "article_url": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 03:16:16 +0000",
+          "added_at": "2026-12-03T04:09:36.183091+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -61679,6 +61757,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 03 Dec 2026 02:10:36 +0000",
       "added_at": "2026-12-03T03:09:29.135412+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好推理算力层:Gemini 4 Live 把语音交互延迟压到 0.39 秒并支持场景变化时主动发言,推理从按次调用转向持续运行,低延迟推理节点(TPU/GPU)需求被抬高;对 ElevenLabs 等纯音频模型公司构成价格压力(指标为 Google 自测,未经独立验证)",
+      "article_title": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
+      "article_url": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 03:16:16 +0000",
+      "added_at": "2026-12-03T04:09:36.443942+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "利好端侧 AI 硬件:Google 明确把 Gemini 4 Live / Live Translate 作为 12 月 10 日上市智能眼镜的核心能力,持续视觉感知和低延迟约束会把唤醒、降噪等部分计算推向设备端 NPU/SoC;需观察上市后续航和本地计算比例",
+      "article_title": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
+      "article_url": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 03:16:16 +0000",
+      "added_at": "2026-12-03T04:09:36.693684+00:00"
     }
   ]
 }
