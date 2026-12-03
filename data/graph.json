@@ -3146,16 +3146,17 @@
       "name": "University of Cambridge",
       "type": "institution",
       "sectors": [
-        "university"
+        "university",
+        "university research"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-15T05:50:16.566183+00:00",
-      "last_seen": "2026-11-23T13:11:51.320621+00:00"
+      "last_seen": "2026-12-03T09:09:53.541498+00:00"
     },
     "franka": {
       "name": "Franka Robotics",
@@ -11353,16 +11354,18 @@
         "enterprise IT / networking",
         "AI servers & networking",
         "AI servers / networking",
-        "enterprise servers / private cloud / AI infrastructure"
+        "enterprise servers / private cloud / AI infrastructure",
+        "HPC / AI infrastructure"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": "hot",
       "ticker": "HPE",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-17T15:11:12.258072+00:00",
-      "last_seen": "2026-12-02T10:09:53.464767+00:00"
+      "last_seen": "2026-12-03T09:09:52.534557+00:00"
     },
     "lux": {
       "name": "Lux",
@@ -12350,9 +12353,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T21:11:21.777206+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-03T09:09:52.534557+00:00"
     },
     "motiv space systems": {
       "name": "Motiv Space Systems",
@@ -15557,16 +15560,17 @@
       "name": "National Science Foundation",
       "type": "institution",
       "sectors": [
-        "US research funding agency"
+        "US research funding agency",
+        "US science funding agency"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T12:11:01.757369+00:00",
-      "last_seen": "2026-11-23T12:11:01.757369+00:00"
+      "last_seen": "2026-12-03T09:09:53.541498+00:00"
     },
     "qsecurity": {
       "name": "Q.security",
@@ -21537,6 +21541,36 @@
       "mentions": 1,
       "first_seen": "2026-12-03T07:09:30.012442+00:00",
       "last_seen": "2026-12-03T07:09:30.012442+00:00"
+    },
+    "quantum scaling alliance": {
+      "name": "Quantum Scaling Alliance",
+      "type": "institution",
+      "sectors": [
+        "quantum computing industry coalition"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T09:09:52.534557+00:00",
+      "last_seen": "2026-12-03T09:09:52.534557+00:00"
+    },
+    "cdimension": {
+      "name": "CDimension",
+      "type": "company",
+      "sectors": [
+        "2D semiconductors / materials and deposition tools"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T09:09:53.541498+00:00",
+      "last_seen": "2026-12-03T09:09:53.541498+00:00"
     }
   },
   "edges": [
@@ -51893,6 +51927,66 @@
           "added_at": "2026-12-03T07:09:30.012442+00:00"
         }
       ]
+    },
+    {
+      "source": "hewlett packard enterprise",
+      "target": "quantum scaling alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "HPE 于 2025 年发起并牵头 Quantum Scaling Alliance,把量子创新与半导体和 HPC 生态对齐",
+          "article_title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
+          "article_url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 08:01:59 +0000",
+          "added_at": "2026-12-03T09:09:52.534557+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alice bob",
+      "target": "quantum scaling alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Alice & Bob 加入 QSA,贡献猫比特容错量子计算经验",
+          "article_title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
+          "article_url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 08:01:59 +0000",
+          "added_at": "2026-12-03T09:09:52.534557+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alice bob",
+      "target": "hewlett packard enterprise",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方探索把猫比特系统接入 HPE 的 HPC、AI、网络和存储,定义编译、纠错解码、校准和运行时控制接口及混合量子-经典参考架构",
+          "article_title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
+          "article_url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 08:01:59 +0000",
+          "added_at": "2026-12-03T09:09:52.534557+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university of cambridge",
+      "target": "cdimension",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "剑桥大学是 CDimension Venus MOCVD 系统的早期评估客户和研究伙伴之一",
+          "article_title": "CDimension Launches CHub and Venus MOCVD System for 2D Materials",
+          "article_url": "https://thequantuminsider.com/2026/12/03/cdimension-chub-venus-mocvd-system-2d-materials/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 07:32:00 +0000",
+          "added_at": "2026-12-03T09:09:53.541498+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -61939,6 +62033,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Thu, 03 Dec 2026 08:00:00 +0000",
       "added_at": "2026-12-03T08:09:21.328993+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Alice & Bob 新闻稿(利益相关)称加入 HPE 牵头的 Quantum Scaling Alliance,并与 HPE 探索猫比特系统接入超算,定义编译、纠错解码、校准和运行时控制接口;量子正被当作挂进超算的加速器来设计,量子-经典接口层和系统集成商受益,但目前只是探索、无订单和时间表。",
+      "article_title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
+      "article_url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 08:01:59 +0000",
+      "added_at": "2026-12-03T09:09:52.788006+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Alice & Bob 与 HPE 的混合量子-经典集成说明纠错解码和校准需要微秒级实时经典算力,量子越接近容错对 GPU/HPC 基础设施和低延迟互联的需求反而越多,对 AI 算力基础设施是间接利好。",
+      "article_title": "Alice & Bob Joins HPE-Led Quantum Scaling Alliance",
+      "article_url": "https://thequantuminsider.com/2026/12/03/alice-and-bob-joins-hpe-quantum-scaling-alliance/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 08:01:59 +0000",
+      "added_at": "2026-12-03T09:09:53.045237+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "CDimension 新闻稿(利益相关,指标未经独立验证)推出可在 400°C 以下生长 MoS₂/WSe₂ 的 Venus MOCVD 中试设备,瞄准 2nm 以下 CFET 沟道和单片三维集成的 BEOL 热预算瓶颈;后硅时代的材料合成设备层先受益,长期利好 AI 加速器所依赖的先进制程和近存计算,但仍处中试阶段。",
+      "article_title": "CDimension Launches CHub and Venus MOCVD System for 2D Materials",
+      "article_url": "https://thequantuminsider.com/2026/12/03/cdimension-chub-venus-mocvd-system-2d-materials/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 07:32:00 +0000",
+      "added_at": "2026-12-03T09:09:53.803758+00:00"
     }
   ]
 }
