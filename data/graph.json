@@ -444,9 +444,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 52,
+      "mentions": 53,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T01:09:50.648509+00:00"
+      "last_seen": "2026-12-03T03:09:28.844253+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -531,9 +531,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 74,
+      "mentions": 75,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T01:09:50.648509+00:00"
+      "last_seen": "2026-12-03T03:09:28.844253+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -815,7 +815,8 @@
         "launch vehicles / Starship",
         "launch & satellites",
         "launch / satellites / AI compute",
-        "launch and spacecraft"
+        "launch and spacecraft",
+        "space / AI compute"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -823,9 +824,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 31,
+      "mentions": 32,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-02T22:10:24.978688+00:00"
+      "last_seen": "2026-12-03T03:09:28.844253+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -3757,16 +3758,17 @@
       "type": "company",
       "sectors": [
         "AI coding agent / code hosting",
-        "AI coding tool"
+        "AI coding tool",
+        "AI coding (now Grok Build)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-01T04:10:25.534964+00:00"
+      "last_seen": "2026-12-03T03:09:28.844253+00:00"
     },
     "xiaoice": {
       "name": "Xiaoice",
@@ -25783,6 +25785,14 @@
           "source_name": "DeepLearning.AI - The Batch (Research)",
           "published": "2026-08-21T08:00:35.000-07:00",
           "added_at": "2026-08-23T05:51:54.682460+00:00"
+        },
+        {
+          "description": "SpaceX 以 600 亿美元收购 AI 编程产品 Cursor,更名为 Grok Build",
+          "article_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "article_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 02:10:36 +0000",
+          "added_at": "2026-12-03T03:09:28.844253+00:00"
         }
       ]
     },
@@ -26688,6 +26698,14 @@
           "source_name": "SiliconANGLE",
           "published": "Fri, 30 Oct 2026 15:30:08 +0000",
           "added_at": "2026-11-02T01:41:24.882798+00:00"
+        },
+        {
+          "description": "文章称 Anthropic 作为 neocloud 客户每月向 SpaceX 支付 12.5 亿美元",
+          "article_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "article_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 02:10:36 +0000",
+          "added_at": "2026-12-03T03:09:28.844253+00:00"
         }
       ]
     },
@@ -51630,6 +51648,36 @@
           "added_at": "2026-12-03T02:09:39.872305+00:00"
         }
       ]
+    },
+    {
+      "source": "openai",
+      "target": "cursor",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "OpenAI 撤回 8 月宣布的断供,模型继续在 Grok Build(原 Cursor)中可用,并扩大 Astra 模型开放范围",
+          "article_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "article_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 02:10:36 +0000",
+          "added_at": "2026-12-03T03:09:28.844253+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "spacex",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "OpenAI 与 SpaceX 达成新协议,对模型及输出的使用方式加更严格保护,此前双方在法庭上对立",
+          "article_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "article_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 02:10:36 +0000",
+          "added_at": "2026-12-03T03:09:28.844253+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -61622,6 +61670,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 03 Dec 2026 01:31:48 +0000",
       "added_at": "2026-12-03T02:09:40.129946+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好算力基础设施层与握有入口的垂直整合厂商:OpenAI 在 IPO 前增长压力下撤回对 Grok Build(原 Cursor)的断供,说明头部 AI 编程入口已成为模型厂商离不开的分发渠道,推理调用无论选哪家模型都落到 GPU 与云;纯模型 API 厂商议价力取决于模型领先程度",
+      "article_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "article_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 03 Dec 2026 02:10:36 +0000",
+      "added_at": "2026-12-03T03:09:29.135412+00:00"
     }
   ]
 }
