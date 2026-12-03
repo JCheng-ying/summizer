@@ -4648,9 +4648,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-02T01:01:20.100622+00:00",
-      "last_seen": "2026-11-02T01:01:20.100622+00:00"
+      "last_seen": "2026-12-03T07:09:30.012442+00:00"
     },
     "softbank": {
       "name": "SoftBank Group",
@@ -10861,16 +10861,18 @@
         "telecom equipment / AI chips (Ascend)",
         "AI chips (Ascend) / telecom equipment",
         "Ascend NPUs",
-        "telecom equipment / AI chips"
+        "telecom equipment / AI chips",
+        "telecom / devices / AI chips"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-17T13:11:15.970027+00:00",
-      "last_seen": "2026-12-01T16:12:38.116165+00:00"
+      "last_seen": "2026-12-03T07:09:30.012442+00:00"
     },
     "pure dc": {
       "name": "Pure DC",
@@ -21475,6 +21477,66 @@
       "mentions": 1,
       "first_seen": "2026-12-03T04:09:36.183091+00:00",
       "last_seen": "2026-12-03T04:09:36.183091+00:00"
+    },
+    "harmonyos": {
+      "name": "HarmonyOS",
+      "type": "product",
+      "sectors": [
+        "mobile + IoT operating system"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T07:09:30.012442+00:00",
+      "last_seen": "2026-12-03T07:09:30.012442+00:00"
+    },
+    "openharmony": {
+      "name": "OpenHarmony",
+      "type": "technology",
+      "sectors": [
+        "open-source IoT OS"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T07:09:30.012442+00:00",
+      "last_seen": "2026-12-03T07:09:30.012442+00:00"
+    },
+    "china southern power grid": {
+      "name": "China Southern Power Grid",
+      "type": "company",
+      "sectors": [
+        "power grid operator"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T07:09:30.012442+00:00",
+      "last_seen": "2026-12-03T07:09:30.012442+00:00"
+    },
+    "chn energy investment": {
+      "name": "CHN Energy Investment Group",
+      "type": "company",
+      "sectors": [
+        "coal / power generation"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T07:09:30.012442+00:00",
+      "last_seen": "2026-12-03T07:09:30.012442+00:00"
     }
   },
   "edges": [
@@ -51756,6 +51818,81 @@
           "added_at": "2026-12-03T04:09:36.183091+00:00"
         }
       ]
+    },
+    {
+      "source": "huawei",
+      "target": "harmonyos",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "华为自研操作系统鸿蒙,华为称已运行在超过 1 亿台设备上,累计投入超 1000 亿元人民币(赞助稿,未经独立验证)",
+          "article_title": "Sponsored: Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100 million device milestone",
+          "article_url": "https://www.datacenterdynamics.com/en/product-news/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 07:00:00 +0000",
+          "added_at": "2026-12-03T07:09:30.012442+00:00"
+        }
+      ]
+    },
+    {
+      "source": "huawei",
+      "target": "openatom foundation",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "2020 年 9 月华为把鸿蒙基础能力代码捐给开放原子开源基金会,支持 OpenHarmony 项目",
+          "article_title": "Sponsored: Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100 million device milestone",
+          "article_url": "https://www.datacenterdynamics.com/en/product-news/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 07:00:00 +0000",
+          "added_at": "2026-12-03T07:09:30.012442+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openatom foundation",
+      "target": "openharmony",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "开放原子开源基金会托管 OpenHarmony 开源项目,已有 1.4 万多名贡献者",
+          "article_title": "Sponsored: Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100 million device milestone",
+          "article_url": "https://www.datacenterdynamics.com/en/product-news/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 07:00:00 +0000",
+          "added_at": "2026-12-03T07:09:30.012442+00:00"
+        }
+      ]
+    },
+    {
+      "source": "china southern power grid",
+      "target": "openharmony",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "南方电网基于 OpenHarmony 打造电力物联网操作系统 PowerHarmony,提升电力设施运维效率",
+          "article_title": "Sponsored: Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100 million device milestone",
+          "article_url": "https://www.datacenterdynamics.com/en/product-news/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 07:00:00 +0000",
+          "added_at": "2026-12-03T07:09:30.012442+00:00"
+        }
+      ]
+    },
+    {
+      "source": "chn energy investment",
+      "target": "openharmony",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "国家能源集团基于 OpenHarmony 推出 MineHarmony,实现井下多厂商采煤设备跨协议通信与协同",
+          "article_title": "Sponsored: Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100 million device milestone",
+          "article_url": "https://www.datacenterdynamics.com/en/product-news/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 07:00:00 +0000",
+          "added_at": "2026-12-03T07:09:30.012442+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -61775,6 +61912,24 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 03 Dec 2026 03:16:16 +0000",
       "added_at": "2026-12-03T04:09:36.693684+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "中性偏利好(国内生态):华为赞助稿称鸿蒙超 1 亿台设备、IoT 设备超 14.8 亿台,Celia 助手做进 OS 层可调用 2100 多项系统能力,端侧 Agent 入口向操作系统集中;受益主要在华为自身与国内供应链,对 Qualcomm/Android 在华份额是长期压力(数据未经独立验证)",
+      "article_title": "Sponsored: Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100 million device milestone",
+      "article_url": "https://www.datacenterdynamics.com/en/product-news/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 07:00:00 +0000",
+      "added_at": "2026-12-03T07:09:30.271424+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "小幅利好国内电网/能源数字化:南方电网 PowerHarmony、国家能源集团 MineHarmony 把开源 OS 用于电力设施运维和井下设备协同,说明电力与矿山设备智能化在推进,但海外投资者可参与的标的有限(赞助稿,利益相关)",
+      "article_title": "Sponsored: Huawei honours over 70,000 internal and partner employees as HarmonyOS crosses 100 million device milestone",
+      "article_url": "https://www.datacenterdynamics.com/en/product-news/huawei-honours-over-70000-internal-and-partner-employees-as-harmonyos-crosses-100-million-device-milestone/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 07:00:00 +0000",
+      "added_at": "2026-12-03T07:09:30.537331+00:00"
     }
   ]
 }
