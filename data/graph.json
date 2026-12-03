@@ -423,9 +423,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 39,
+      "mentions": 40,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T01:09:50.648509+00:00"
+      "last_seen": "2026-12-03T02:09:39.872305+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -570,9 +570,9 @@
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T11:11:23.281228+00:00"
+      "last_seen": "2026-12-03T02:09:39.872305+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -6898,16 +6898,17 @@
       "type": "company",
       "sectors": [
         "data cloud",
-        "cloud data platform"
+        "cloud data platform",
+        "cloud data platform / AI data"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "SNOW",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-10T05:12:47.511744+00:00",
-      "last_seen": "2026-11-20T01:11:34.801951+00:00"
+      "last_seen": "2026-12-03T02:09:39.872305+00:00"
     },
     "nominal": {
       "name": "Nominal",
@@ -51584,6 +51585,51 @@
           "added_at": "2026-12-03T01:09:51.171425+00:00"
         }
       ]
+    },
+    {
+      "source": "snowflake",
+      "target": "oracle",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Snowflake 与 Oracle 合作,把其云数据仓库带到 Oracle 云基础设施上",
+          "article_title": "Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss",
+          "article_url": "https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 01:31:48 +0000",
+          "added_at": "2026-12-03T02:09:39.872305+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "snowflake",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Snowflake 承诺约五年内在 Microsoft Azure 云基础设施上支出数十亿美元",
+          "article_title": "Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss",
+          "article_url": "https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 01:31:48 +0000",
+          "added_at": "2026-12-03T02:09:39.872305+00:00"
+        }
+      ]
+    },
+    {
+      "source": "snowflake",
+      "target": "microsoft",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Snowflake 将 Cortex AI 数据套件集成进 Microsoft Foundry 平台,供客户调用模型和构建 Agent",
+          "article_title": "Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss",
+          "article_url": "https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 01:31:48 +0000",
+          "added_at": "2026-12-03T02:09:39.872305+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -61567,6 +61613,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 03 Dec 2026 00:10:51 +0000",
       "added_at": "2026-12-03T01:09:51.437371+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好数据平台层与云基础设施:Snowflake 三季度营收增长 43% 且增速较上季 37% 加快,上调全年产品收入指引,说明企业 AI 落地的瓶颈在数据就绪,按用量计费的数据平台能把 Agent 负载直接变成收入,并通过数十亿美元 Azure 承诺传导到云算力层;但 RPO 增长 21% 低于预期,增长更依赖消耗而非长期合同",
+      "article_title": "Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss",
+      "article_url": "https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 01:31:48 +0000",
+      "added_at": "2026-12-03T02:09:40.129946+00:00"
     }
   ]
 }
