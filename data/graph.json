@@ -414,7 +414,8 @@
         "cloud / enterprise software / security",
         "cloud / enterprise software",
         "hyperscaler / cloud / AI",
-        "cloud and software"
+        "cloud and software",
+        "cloud / software / AI"
       ],
       "sector_tags": [
         "AI板块",
@@ -422,9 +423,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 38,
+      "mentions": 39,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T21:10:03.051017+00:00"
+      "last_seen": "2026-12-03T01:09:50.648509+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -443,9 +444,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 51,
+      "mentions": 52,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T16:11:52.762577+00:00"
+      "last_seen": "2026-12-03T01:09:50.648509+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -530,9 +531,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 73,
+      "mentions": 74,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T16:11:53.547262+00:00"
+      "last_seen": "2026-12-03T01:09:50.648509+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1982,9 +1983,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 65,
+      "mentions": 66,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+      "last_seen": "2026-12-03T01:09:51.171425+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -8952,16 +8953,17 @@
       "sectors": [
         "enterprise software",
         "CRM / enterprise AI agents",
-        "CRM software"
+        "CRM software",
+        "CRM / enterprise SaaS / agentic applications"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRM",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-13T21:09:37.045387+00:00",
-      "last_seen": "2026-11-20T01:11:34.801951+00:00"
+      "last_seen": "2026-12-03T01:09:50.648509+00:00"
     },
     "mirendil": {
       "name": "Mirendil",
@@ -10488,9 +10490,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-11-18T02:10:31.786956+00:00"
+      "last_seen": "2026-12-03T01:09:51.171425+00:00"
     },
     "coatue": {
       "name": "Coatue",
@@ -21364,6 +21366,79 @@
       "mentions": 1,
       "first_seen": "2026-12-02T23:09:43.471777+00:00",
       "last_seen": "2026-12-02T23:09:43.471777+00:00"
+    },
+    "fin": {
+      "name": "Fin",
+      "type": "company",
+      "sectors": [
+        "AI customer service"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T01:09:50.648509+00:00",
+      "last_seen": "2026-12-03T01:09:50.648509+00:00"
+    },
+    "braze": {
+      "name": "Braze",
+      "type": "company",
+      "sectors": [
+        "marketing technology"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T01:09:50.648509+00:00",
+      "last_seen": "2026-12-03T01:09:50.648509+00:00"
+    },
+    "cresta intelligence": {
+      "name": "Cresta Intelligence",
+      "type": "company",
+      "sectors": [
+        "AI customer service automation"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T01:09:50.648509+00:00",
+      "last_seen": "2026-12-03T01:09:50.648509+00:00"
+    },
+    "discovery loop": {
+      "name": "Discovery Loop",
+      "type": "company",
+      "sectors": [
+        "AI for science / automated AI research"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T01:09:51.171425+00:00",
+      "last_seen": "2026-12-03T01:09:51.171425+00:00"
+    },
+    "radical ventures": {
+      "name": "Radical Ventures",
+      "type": "company",
+      "sectors": [
+        "AI venture capital"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T01:09:51.171425+00:00",
+      "last_seen": "2026-12-03T01:09:51.171425+00:00"
     }
   },
   "edges": [
@@ -38330,6 +38405,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 18 Nov 2026 05:13:06 +0000",
           "added_at": "2026-11-18T06:09:54.956706+00:00"
+        },
+        {
+          "description": "Salesforce 此前已推出与 Microsoft Copilot 的原生集成",
+          "article_title": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
+          "article_url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 00:56:39 +0000",
+          "added_at": "2026-12-03T01:09:50.648509+00:00"
         }
       ]
     },
@@ -51381,6 +51464,126 @@
           "added_at": "2026-12-02T23:09:43.471777+00:00"
         }
       ]
+    },
+    {
+      "source": "salesforce",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Salesforce 发布 ChatGPTforce 插件,让 ChatGPT 接入其 CRM 数据并连接 OpenAI 的自主 Agent 和语音模式",
+          "article_title": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
+          "article_url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 00:56:39 +0000",
+          "added_at": "2026-12-03T01:09:50.648509+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce",
+      "target": "anthropic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Salesforce 此前已推出与 Anthropic Claude 的原生集成",
+          "article_title": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
+          "article_url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 00:56:39 +0000",
+          "added_at": "2026-12-03T01:09:50.648509+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce",
+      "target": "fin",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Salesforce 本季度完成以 36 亿美元收购客服初创公司 Fin",
+          "article_title": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
+          "article_url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 00:56:39 +0000",
+          "added_at": "2026-12-03T01:09:50.648509+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce",
+      "target": "braze",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Salesforce 宣布以约 56 亿美元收购营销技术公司 Braze",
+          "article_title": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
+          "article_url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 00:56:39 +0000",
+          "added_at": "2026-12-03T01:09:50.648509+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce",
+      "target": "cresta intelligence",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Salesforce 宣布以 27 亿美元收购客服自动化公司 Cresta Intelligence",
+          "article_title": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
+          "article_url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 00:56:39 +0000",
+          "added_at": "2026-12-03T01:09:50.648509+00:00"
+        }
+      ]
+    },
+    {
+      "source": "radical ventures",
+      "target": "discovery loop",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Radical Ventures 联合领投 Discovery Loop 12 亿美元种子轮",
+          "article_title": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+          "article_url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 00:10:51 +0000",
+          "added_at": "2026-12-03T01:09:51.171425+00:00"
+        }
+      ]
+    },
+    {
+      "source": "khosla ventures",
+      "target": "discovery loop",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Khosla Ventures 联合领投 Discovery Loop 12 亿美元种子轮",
+          "article_title": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+          "article_url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 00:10:51 +0000",
+          "added_at": "2026-12-03T01:09:51.171425+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "discovery loop",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Alphabet 参投由前 Google 首席科学家 Jeff Dean 创办的 Discovery Loop 种子轮",
+          "article_title": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+          "article_url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 00:10:51 +0000",
+          "added_at": "2026-12-03T01:09:51.171425+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -61346,6 +61549,24 @@
       "source_name": "The Quantum Insider",
       "published": "Wed, 02 Dec 2026 22:04:44 +0000",
       "added_at": "2026-12-02T23:09:43.980404+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利空应用层/中性偏好基础层:Salesforce 三季度业绩超预期但四季度营收增速指引仅 8%-10%、cRPO 指引 9% 低于预期,盘后跌超 10%,说明按席位收费的 SaaS 尚未靠 Agent 重新加速;用户入口向 OpenAI/Microsoft/Anthropic 迁移,模型方议价权上升,算力层不受影响",
+      "article_title": "Salesforce’s stock nosedives as soft guidance undermines a stellar quarter",
+      "article_url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 00:56:39 +0000",
+      "added_at": "2026-12-03T01:09:50.903467+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好:Jeff Dean 创办的 Discovery Loop 获 12 亿美元种子轮,押注自动开发 AI 模型并并行运行成千上万实验的 AI for Science 路线;其先自研 Agent 文件系统、版本控制和集群调度器,说明瓶颈在实验基础设施,GPU/云算力与调度编排软件是确定性受益层(10 倍效率为公司自述,未经独立验证)",
+      "article_title": "Jeff Dean’s Discovery Loop raises $1.2B seed round to accelerate scientific research",
+      "article_url": "https://siliconangle.com/2026/12/02/jeff-deans-discovery-loop-raises-1-2b-seed-round-to-accelerate-scientific-research/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 00:10:51 +0000",
+      "added_at": "2026-12-03T01:09:51.437371+00:00"
     }
   ]
 }
