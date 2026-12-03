@@ -261,11 +261,12 @@
         "AI accelerators / GPU",
         "GPUs / CUDA-Q",
         "AI accelerated computing",
-        "GPU / AI accelerators"
+        "GPU / AI accelerators",
+        "GPUs / AI systems"
       ],
-      "mentions": 144,
+      "mentions": 145,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-02T18:10:52.868709+00:00",
+      "last_seen": "2026-12-03T13:11:10.263022+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -445,9 +446,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 54,
+      "mentions": 55,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T11:10:19.180394+00:00"
+      "last_seen": "2026-12-03T13:11:12.495224+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -512,9 +513,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 22,
+      "mentions": 23,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T13:10:58.314973+00:00"
+      "last_seen": "2026-12-03T13:11:11.253982+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -546,16 +547,17 @@
         "custom ASIC / networking silicon",
         "networking silicon",
         "networking / custom silicon",
-        "networking & custom AI chips"
+        "networking & custom AI chips",
+        "custom ASIC / networking chips"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "AVGO",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-24T13:11:32.578952+00:00"
+      "last_seen": "2026-12-03T13:11:12.495224+00:00"
     },
     "oracle": {
       "name": "Oracle Corporation",
@@ -689,7 +691,8 @@
       "name": "Groq",
       "type": "company",
       "sectors": [
-        "AI inference chips"
+        "AI inference chips",
+        "LPU inference / AI cloud"
       ],
       "sector_tags": [
         "AI板块",
@@ -697,9 +700,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-10T05:12:45.723814+00:00"
+      "last_seen": "2026-12-03T13:11:10.263022+00:00"
     },
     "together ai": {
       "name": "Together AI",
@@ -1975,7 +1978,8 @@
         "Google parent",
         "AI & cloud",
         "hyperscaler / cloud / AI",
-        "internet / AI / quantum (Google Quantum AI)"
+        "internet / AI / quantum (Google Quantum AI)",
+        "cloud / TPU / AI"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1987,9 +1991,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 68,
+      "mentions": 70,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T11:10:19.180394+00:00"
+      "last_seen": "2026-12-03T13:11:11.253982+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -4674,9 +4678,9 @@
       ],
       "hot": "hot",
       "ticker": "9434.T",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-11-02T01:41:22.570043+00:00",
-      "last_seen": "2026-11-25T14:11:31.943819+00:00"
+      "last_seen": "2026-12-03T13:11:12.495224+00:00"
     },
     "nscale": {
       "name": "Nscale",
@@ -5616,9 +5620,9 @@
       ],
       "hot": "hot",
       "ticker": "BX",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-06T07:01:18.116586+00:00",
-      "last_seen": "2026-12-03T12:10:01.461873+00:00"
+      "last_seen": "2026-12-03T13:11:11.253982+00:00"
     },
     "martin uav": {
       "name": "Martin UAV",
@@ -7870,16 +7874,18 @@
       "name": "SB Energy",
       "type": "company",
       "sectors": [
-        "power generation"
+        "power generation",
+        "solar / storage / data center developer"
       ],
       "sector_tags": [
-        "能源板块"
+        "能源板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T06:17:17.374808+00:00",
-      "last_seen": "2026-11-13T06:17:17.374808+00:00"
+      "last_seen": "2026-12-03T13:11:12.495224+00:00"
     },
     "luminal": {
       "name": "Luminal",
@@ -14179,16 +14185,17 @@
       "name": "Jalapeño",
       "type": "product",
       "sectors": [
-        "custom AI inference chip"
+        "custom AI inference chip",
+        "custom AI accelerator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T16:10:58.064182+00:00",
-      "last_seen": "2026-11-19T16:10:58.064182+00:00"
+      "last_seen": "2026-12-03T13:11:12.495224+00:00"
     },
     "slurm": {
       "name": "Slurm",
@@ -21717,6 +21724,96 @@
       "mentions": 1,
       "first_seen": "2026-12-03T12:10:01.461873+00:00",
       "last_seen": "2026-12-03T12:10:01.461873+00:00"
+    },
+    "crux ai": {
+      "name": "Crux AI",
+      "type": "company",
+      "sectors": [
+        "TPU-based neocloud"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T13:11:11.253982+00:00",
+      "last_seen": "2026-12-03T13:11:11.253982+00:00"
+    },
+    "national grid": {
+      "name": "National Grid",
+      "type": "company",
+      "sectors": [
+        "electricity transmission / distribution"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T13:11:13.258983+00:00",
+      "last_seen": "2026-12-03T13:11:13.258983+00:00"
+    },
+    "sp energy networks": {
+      "name": "SP Energy Networks",
+      "type": "company",
+      "sectors": [
+        "electricity distribution"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T13:11:13.258983+00:00",
+      "last_seen": "2026-12-03T13:11:13.258983+00:00"
+    },
+    "ofgem": {
+      "name": "Ofgem",
+      "type": "institution",
+      "sectors": [
+        "UK energy regulator"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T13:11:13.258983+00:00",
+      "last_seen": "2026-12-03T13:11:13.258983+00:00"
+    },
+    "0g labs": {
+      "name": "0G Labs",
+      "type": "company",
+      "sectors": [
+        "AI models / blockchain"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T13:11:14.498893+00:00",
+      "last_seen": "2026-12-03T13:11:14.498893+00:00"
+    },
+    "evermind ai": {
+      "name": "EverMind AI",
+      "type": "company",
+      "sectors": [
+        "AI research (memory sparse attention)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T13:11:14.498893+00:00",
+      "last_seen": "2026-12-03T13:11:14.498893+00:00"
     }
   },
   "edges": [
@@ -30043,6 +30140,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 09 Nov 2026 13:42:13 +0000",
           "added_at": "2026-11-10T05:12:45.723814+00:00"
+        },
+        {
+          "description": "Nvidia 去年 12 月与 Groq 签非独占授权协议,创始人 Jonathan Ross 及约 150-200 名工程师随之加入 Nvidia,交易正受 DOJ 与 FTC 调查",
+          "article_title": "Former Google Cloud networking lead named Groq CEO amid post-Nvidia rebuilding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/former-google-cloud-networking-lead-named-groq-ceo-amid-post-nvidia-rebuilding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:54:16 +0000",
+          "added_at": "2026-12-03T13:11:10.263022+00:00"
         }
       ]
     },
@@ -32475,6 +32580,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 12 Nov 2026 17:00:52 +0000",
           "added_at": "2026-11-13T06:17:17.374808+00:00"
+        },
+        {
+          "description": "SB Energy 是软银 2011 年成立的子公司,主要开发光伏和储能项目",
+          "article_title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:26:12 +0000",
+          "added_at": "2026-12-03T13:11:12.495224+00:00"
         }
       ]
     },
@@ -40813,6 +40926,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 19 Nov 2026 15:25:40 +0000",
           "added_at": "2026-11-19T16:10:58.064182+00:00"
+        },
+        {
+          "description": "Jalapeño 是 OpenAI 自研 AI 加速器,700W,128 芯片机架提供 1.7 exaflops 4-bit 算力",
+          "article_title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:26:12 +0000",
+          "added_at": "2026-12-03T13:11:12.495224+00:00"
         }
       ]
     },
@@ -52472,6 +52593,141 @@
           "added_at": "2026-12-03T12:10:01.461873+00:00"
         }
       ]
+    },
+    {
+      "source": "groq",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Groq 计划 2027 年用 Nvidia Vera Rubin 与基于 LPU 技术的 LPX 平台扩展算力",
+          "article_title": "Former Google Cloud networking lead named Groq CEO amid post-Nvidia rebuilding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/former-google-cloud-networking-lead-named-groq-ceo-amid-post-nvidia-rebuilding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:54:16 +0000",
+          "added_at": "2026-12-03T13:11:10.263022+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "crux ai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据 Bloomberg,Meta 正接近与 Crux AI 达成五年期租赁约 375MW Google TPU 产能的协议,价值据称数百亿美元,仍在谈判",
+          "article_title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:38:57 +0000",
+          "added_at": "2026-12-03T13:11:11.253982+00:00"
+        }
+      ]
+    },
+    {
+      "source": "blackstone",
+      "target": "crux ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Blackstone 以 50 亿美元支持 Crux AI,后者计划 2027 年上线 500MW 并扩展到 2GW",
+          "article_title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:38:57 +0000",
+          "added_at": "2026-12-03T13:11:11.253982+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "crux ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Crux AI 是基于 Google TPU 芯片的 neocloud,由前 Google 工程副总裁 Benjamin Treynor Sloss 运营",
+          "article_title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:38:57 +0000",
+          "added_at": "2026-12-03T13:11:11.253982+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "alphabet",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据报道 Meta 另有一笔规模相近的 Google Cloud 产能协议在谈判中",
+          "article_title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:38:57 +0000",
+          "added_at": "2026-12-03T13:11:11.253982+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "sb energy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "据 The Information,OpenAI 与 SB Energy 洽谈在德州 1.2GW Stargate 园区 Freebird 部署约 300MW 的 Jalapeño 芯片,SB Energy 负责园区建设运营",
+          "article_title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:26:12 +0000",
+          "added_at": "2026-12-03T13:11:12.495224+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "sb energy",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "2026 年 1 月 OpenAI 与软银各向 SB Energy 投入 5 亿美元",
+          "article_title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:26:12 +0000",
+          "added_at": "2026-12-03T13:11:12.495224+00:00"
+        }
+      ]
+    },
+    {
+      "source": "broadcom",
+      "target": "jalapeño",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Jalapeño 由 OpenAI 与 Broadcom 合作设计",
+          "article_title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 12:26:12 +0000",
+          "added_at": "2026-12-03T13:11:12.495224+00:00"
+        }
+      ]
+    },
+    {
+      "source": "0g labs",
+      "target": "evermind ai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "0G Labs 的 CMSA 架构基于 EverMind AI 3 月发表的 Memory Sparse Attention 方法,并在 350 亿参数规模上重建(引用其研究,非正式合作)",
+          "article_title": "Exclusive: 0G Labs unveils 0GM-2.0 AI model with 120 times the memory of leading AI models",
+          "article_url": "https://siliconangle.com/2026/12/03/exclusive-0g-labs-unveils-0gm-2-0-ai-model-with-120-times-the-memory-of-leading-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 13:00:46 +0000",
+          "added_at": "2026-12-03T13:11:14.498893+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -62608,6 +62864,78 @@
       "source_name": "The Quantum Insider",
       "published": "Thu, 03 Dec 2026 10:51:51 +0000",
       "added_at": "2026-12-03T12:10:01.727977+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Groq 核心团队被 Nvidia 以授权+挖人方式吸收后,聘前 Google Cloud 基础设施负责人任 CEO 转型推理云(约 54MW、13 个数据中心),并计划采购 Nvidia Vera Rubin/LPX,强化 Nvidia 平台地位而非独立推理芯片;DOJ/FTC 调查是变数",
+      "article_title": "Former Google Cloud networking lead named Groq CEO amid post-Nvidia rebuilding",
+      "article_url": "https://www.datacenterdynamics.com/en/news/former-google-cloud-networking-lead-named-groq-ceo-amid-post-nvidia-rebuilding/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 12:54:16 +0000",
+      "added_at": "2026-12-03T13:11:10.517872+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Meta 据报将以五年期租赁 Crux AI 约 375MW 的 Google TPU 产能,另有相近规模 Google Cloud 协议在谈,TPU 通过 neocloud 外部化、非 Nvidia 加速器生态获超大客户验证;交易仍在谈判,Crux 贷款由 220 亿扩至 290 亿美元,杠杆风险需留意",
+      "article_title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 12:38:57 +0000",
+      "added_at": "2026-12-03T13:11:11.508751+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Crux AI 计划 2027 年上线 500MW、再扩至 2GW,大客户租赁需求最终落到并网、变压器和液冷等电力配套上",
+      "article_title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 12:38:57 +0000",
+      "added_at": "2026-12-03T13:11:11.763541+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "OpenAI 自研加速器 Jalapeño 据报将在 Freebird 园区部署约 300MW,定制 ASIC 首次有百兆瓦级落地点,利好 Broadcom 等 ASIC 设计/代工链与 HBM4 需求;仍处洽谈阶段、一期完工未官宣",
+      "article_title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 12:26:12 +0000",
+      "added_at": "2026-12-03T13:11:12.753301+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "SB Energy 以光伏储能开发商身份承建运营 1.2GW Stargate 园区并寻求数十亿美元高息贷款,'先有电再放芯片'的一体化开发模式受益;融资利率在高十几,风险溢价高",
+      "article_title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 12:26:12 +0000",
+      "added_at": "2026-12-03T13:11:13.007793+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "National Grid 与 SP Energy Networks 合计提交约 224 亿英镑电网投资方案,英国并网排队 125GW 中数据中心占 73GW、大负荷接入最长十年,输配电设备、电网灵活性与表后电源需求受益;方案待 Ofgem 2028 年底最终批复",
+      "article_title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
+      "article_url": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 12:20:44 +0000",
+      "added_at": "2026-12-03T13:11:13.520307+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "英国大负荷数据中心并网周期最长十年、多数项目要等到 2030 年代,英国本土 AI 算力扩张受电网约束,已获并网许可的存量站点更稀缺(约束信号)",
+      "article_title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
+      "article_url": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 12:20:44 +0000",
+      "added_at": "2026-12-03T13:11:13.774513+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "0G Labs 发布 350 亿参数 0GM-2.0,称可调用 1.2 亿 token 内置记忆并在多跳长记忆基准上领先前沿模型,agent 长记忆方向与底层内存需求受关注;公司独家发布,基准均为内部测试、未经独立验证",
+      "article_title": "Exclusive: 0G Labs unveils 0GM-2.0 AI model with 120 times the memory of leading AI models",
+      "article_url": "https://siliconangle.com/2026/12/03/exclusive-0g-labs-unveils-0gm-2-0-ai-model-with-120-times-the-memory-of-leading-ai-models/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 13:00:46 +0000",
+      "added_at": "2026-12-03T13:11:14.760707+00:00"
     }
   ]
 }

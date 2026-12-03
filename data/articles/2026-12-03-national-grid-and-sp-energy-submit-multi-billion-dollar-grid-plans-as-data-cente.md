@@ -1,0 +1,10 @@
+# National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue
+https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue/
+
+这篇文章讲的是英国电网的五年投资计划,但背后真正的命题是:AI 数据中心的扩张速度已经被"电网接入排队"卡住,而电网扩容是以监管周期计算的——提交方案、监管审批、执行都按五年一期走,和 AI 行业以季度计算的需求节奏完全不在一个时间尺度上。
+
+文章指出,National Grid 提出了一项 120 亿英镑(约 155 亿美元)的配电网投资计划,覆盖英格兰中部、西南部和南威尔士,执行期为 2028 年 4 月到 2033 年 3 月,目标是把网络容量最多提升 25%,其中一半新增容量用于新接入,另一半用于维护和更新现有网络;同时计划从最多一百万个用户侧资产中释放 6GW 的灵活性,在不新建发电的前提下腾出容量。方案已提交给英国能源监管机构 Ofgem,初步意见预计 2027 年夏天公布,最终决定要到 2028 年底。另一家运营商 SP Energy Networks(覆盖英格兰西北、苏格兰和北威尔士、中威尔士)提交了 104 亿英镑的五年方案,目标增加 40% 以上的电网容量,到 2033 年支持 350 万台低碳设备、4.5GW 新增负荷和 8.7GW 分布式发电。文章最关键的数据是:英国目前排队等待并网的 125GW 项目中,数据中心占 73GW,占比 58%;不过其中很多是投机性项目,DC Byte 统计的可行项目只有 14.7GW;即便如此,很多项目也要等到 2030 年代才能接入,大负荷项目的接入周期最长可达十年。
+
+把这组数字拆开,有三层信息。第一是需求虚高:73GW 排队对比 14.7GW 可行,说明接入队列里有大量"先占位"的项目,真正的约束不是需求不够,而是队列被占满导致真项目也排不上。第二是时间错配:监管最终决定在 2028 年底,执行到 2033 年,而 AI 数据中心的规划周期通常是 18 到 36 个月。第三是"灵活性"成为新增容量的一部分:6GW 来自用户侧资产调度,说明电网公司也在用需求响应、储能和智能调度来替代一部分物理扩容。这和之前 [PJM 计划把并网时间缩短到 12 个月](2026-11-20-pjm-plan-could-cut-data-center-and-power-plant-grid-connection-times-to-12-month.md)、[美国参议院要求数据中心承担更多电网成本](2026-11-20-us-senate-passes-bill-requiring-data-centers-to-pay-more-for-grid-infrastructure.md)、以及 [西班牙 Merlin 因电网问题暂停两个数据中心](2026-11-19-merlin-pauses-development-on-two-data-centers-near-bilbao-spain-due-to-grid-issu.md) 是同一条线索:不管在美国、英国还是欧洲大陆,数据中心的真实瓶颈都已经从芯片转移到并网。
+
+个人看法:如果瓶颈是"并网排队",那真正受益的不是在排队的数据中心开发商,而是解决排队问题的那一层。受益的层次会是:第一层是输配电设备,变压器、开关设备、电缆,Siemens Energy、Schneider Electric、Hitachi Energy、Prysmian 这类公司在英国和欧洲的订单会被这种 RIIO-ED3 周期的资本开支直接拉动;第二层是电网灵活性,储能、需求响应和电网调度软件,对应文章里 6GW 的"不建发电也能腾出容量";第三层是"绕开电网"的现场供电方案,燃料电池、燃气轮机、小型电站,因为十年的接入周期会逼着开发商寻找表后电源,这和 [Quanta 与 Bloom Energy 的微电网订单](2026-11-26-quanta-inks-367m-deal-with-bloom-energy-for-two-fuel-cell-anchored-microgrid-sys.md) 是同一个逻辑。因此这篇主要利好能源板块,对 AI板块则是一个约束信号:英国本土 AI 算力扩张在 2030 年前会明显受限,已经拿到并网许可的存量站点会更有稀缺价值。现在方案还在等 Ofgem 审批,值得关注的是 2027 年夏天 Ofgem 的初步意见会不会砍掉投资额,以及英国是否会像 PJM 那样出台针对大负荷的快速接入通道。

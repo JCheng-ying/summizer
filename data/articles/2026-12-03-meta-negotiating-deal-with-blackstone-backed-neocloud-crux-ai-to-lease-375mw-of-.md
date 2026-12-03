@@ -1,0 +1,10 @@
+# Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report
+https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/
+
+这篇报道背后的命题是:AI 加速器市场正在从"只有 Nvidia 一个卖家"变成"谁能把非 Nvidia 芯片包装成可租用的产能,谁就能拿到超大客户"。Meta 作为全球最大的 GPU 买家之一,如果开始以租赁方式大规模使用 Google TPU,说明 TPU 已经不只是 Google 自用的内部芯片,而是在通过第三方 neocloud 变成一种可交易的算力商品。
+
+文章指出,据 Bloomberg 报道,Meta 正在接近与 Blackstone 支持的 neocloud Crux AI 达成协议,以五年期租赁约 375MW 的 Google TPU 产能;另一笔规模相近的 Google Cloud 产能协议也在谈判中,两笔交易据称价值都在数百亿美元量级,但条款仍在谈判、可能变化,Meta、Google、Blackstone 均拒绝置评。文章介绍,Crux AI 2026 年 9 月才成立,由前 Google 工程副总裁 Benjamin Treynor Sloss 掌舵,成立当月就挖来了 Meta 前数据中心工程与建设负责人 Alan Duong 出任首席开发官,随后 Google 的全球基础设施与产能副总裁也离职加入并出任 CTO。Crux 有 Blackstone 的 50 亿美元支持,计划 2027 年上线 500MW,并迅速扩展到 2GW,建设方式混合了 powered shell、定制建设、托管机房块、交钥匙合作以及自有绿地开发。文章还提到,由于需求高于预期,Crux 已要求银行把 220 亿美元的贷款提高到 290 亿美元。
+
+把这件事拆开看,其实有三层含义。第一是芯片层的多元化:Meta 一边继续买 Nvidia,一边通过租赁接入 TPU,这是大买家在压低对单一供应商依赖、争取议价权。第二是商业模式层:Google 没有直接把 TPU 卖给 Meta,而是通过一个由前 Google 和前 Meta 高管组成的 neocloud 去做中间层,这让 TPU 可以在不进入竞争对手机房的情况下"出租",也让 Blackstone 这样的资本方承担了重资产和杠杆。第三是融资层:一家成立不到三个月的公司就能把贷款额度谈到近 300 亿美元,说明资本市场目前愿意为"有大客户合同背书的算力"提供高杠杆,这和 [Nebius 的 400 亿美元扩张计划](2026-11-12-nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending.md)、[neocloud 建设越来越难](2026-11-25-ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it.md)讨论的是同一条资金链。
+
+个人看法:先找瓶颈。对 Meta 来说,卡住的不是"买不起芯片",而是"短时间内拿不到足够的、已经通电的产能",所以它愿意用租赁换时间;对 TPU 来说,卡住的是"Google 以外的客户用不上",Crux 这种中间层正好在解决这个瓶颈。受益的层次会是:第一层是 Alphabet 自身,TPU 外部化意味着它的定制芯片投入有了第二条变现路径,这和之前 [Google 扩展 TPU 家族](2026-11-09-google-advances-agentic-ai-custom-silicon-expanding-tpu-family-with-8tx-and-8i-m.md) 的那篇可以连起来看;第二层是 TPU 背后的定制芯片设计与互联供应链,Broadcom 这类 ASIC 合作方、光模块和高速互联厂商,不管芯片挂谁的牌子都在出货;第三层是电力与机房,500MW 到 2GW 的规划最终都要落到电网接入、变压器和液冷上,这一点又回到能源板块。因此这篇主要利好 AI板块(非 Nvidia 加速器生态和 neocloud 模式成立),间接利好能源板块(GW 级产能需要匹配的电力)。需要警惕的是,高杠杆 neocloud 的风险在于合同还没签死、贷款却已经在扩大,一旦大客户需求放缓,压力会首先落在这一层。现在交易仍处于"据报道、在谈判"阶段,值得关注的是最终合同是否落地,以及 Meta 是否会把 TPU 用在训练而不仅仅是推理上。
