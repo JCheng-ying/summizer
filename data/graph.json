@@ -1391,16 +1391,17 @@
       "type": "company",
       "sectors": [
         "dilution refrigerators",
-        "cryogenic systems / dilution refrigerators"
+        "cryogenic systems / dilution refrigerators",
+        "dilution refrigerators / cryogenics"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-23T09:11:15.089884+00:00"
+      "last_seen": "2026-12-03T12:10:01.461873+00:00"
     },
     "oxford instruments": {
       "name": "Oxford Instruments",
@@ -5615,9 +5616,9 @@
       ],
       "hot": "hot",
       "ticker": "BX",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-06T07:01:18.116586+00:00",
-      "last_seen": "2026-11-26T02:37:34.827755+00:00"
+      "last_seen": "2026-12-03T12:10:01.461873+00:00"
     },
     "martin uav": {
       "name": "Martin UAV",
@@ -19677,16 +19678,17 @@
       "name": "Merqury Cybersecurity",
       "type": "company",
       "sectors": [
-        "quantum key management systems"
+        "quantum key management systems",
+        "quantum key management / network orchestration"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T11:11:22.003152+00:00",
-      "last_seen": "2026-12-01T11:11:22.003152+00:00"
+      "last_seen": "2026-12-03T12:10:00.710254+00:00"
     },
     "hitachi energy": {
       "name": "Hitachi Energy",
@@ -21661,6 +21663,60 @@
       "mentions": 1,
       "first_seen": "2026-12-03T11:10:18.662987+00:00",
       "last_seen": "2026-12-03T11:10:18.662987+00:00"
+    },
+    "creotech quantum": {
+      "name": "Creotech Quantum",
+      "type": "company",
+      "sectors": [
+        "quantum key distribution (QKD) systems"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T12:10:00.710254+00:00",
+      "last_seen": "2026-12-03T12:10:00.710254+00:00"
+    },
+    "devco partners": {
+      "name": "DevCo Partners",
+      "type": "company",
+      "sectors": [
+        "Nordic private investment company"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T12:10:01.461873+00:00",
+      "last_seen": "2026-12-03T12:10:01.461873+00:00"
+    },
+    "coller eqt": {
+      "name": "Coller EQT",
+      "type": "company",
+      "sectors": [
+        "private equity secondaries"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T12:10:01.461873+00:00",
+      "last_seen": "2026-12-03T12:10:01.461873+00:00"
+    },
+    "keva": {
+      "name": "Keva",
+      "type": "institution",
+      "sectors": [
+        "Finnish pension provider"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T12:10:01.461873+00:00",
+      "last_seen": "2026-12-03T12:10:01.461873+00:00"
     }
   },
   "edges": [
@@ -52341,6 +52397,81 @@
           "added_at": "2026-12-03T11:10:19.180394+00:00"
         }
       ]
+    },
+    {
+      "source": "creotech quantum",
+      "target": "merqury cybersecurity",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方签署 MoU,把 Creotech Quantum 的 QKD 系统与 Merqury 的 Vulcan 密钥管理、Janus 网络控制和 Athena 监控平台整合,使量子密钥可被现有 ICT 设备调用",
+          "article_title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
+          "article_url": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 11:13:38 +0000",
+          "added_at": "2026-12-03T12:10:00.710254+00:00"
+        }
+      ]
+    },
+    {
+      "source": "devco partners",
+      "target": "bluefors",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DevCo 募集 11 亿欧元单一资产延续基金,继续作为 Bluefors 控股股东并支持其扩张和并购",
+          "article_title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
+          "article_url": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:51:51 +0000",
+          "added_at": "2026-12-03T12:10:01.461873+00:00"
+        }
+      ]
+    },
+    {
+      "source": "blackstone",
+      "target": "devco partners",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Blackstone Strategic Partners 联合领投 DevCo 为 Bluefors 设立的 11 亿欧元延续基金",
+          "article_title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
+          "article_url": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:51:51 +0000",
+          "added_at": "2026-12-03T12:10:01.461873+00:00"
+        }
+      ]
+    },
+    {
+      "source": "coller eqt",
+      "target": "devco partners",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Coller EQT 联合领投 DevCo 为 Bluefors 设立的 11 亿欧元延续基金",
+          "article_title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
+          "article_url": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:51:51 +0000",
+          "added_at": "2026-12-03T12:10:01.461873+00:00"
+        }
+      ]
+    },
+    {
+      "source": "keva",
+      "target": "devco partners",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "芬兰养老金机构 Keva 作为 DevCo 老投资人继续参与 Bluefors 延续基金",
+          "article_title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
+          "article_url": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 10:51:51 +0000",
+          "added_at": "2026-12-03T12:10:01.461873+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -62459,6 +62590,24 @@
       "source_name": "The Quantum Insider",
       "published": "Thu, 03 Dec 2026 09:49:50 +0000",
       "added_at": "2026-12-03T11:10:19.964123+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Creotech Quantum 与 Merqury 签 MoU 整合 QKD 硬件与密钥管理/网络编排软件,QKD 瓶颈从物理层转向多厂商互通与网管,中间层软件开始成形;仅为 MoU、无订单金额,公司新闻稿,信号较弱",
+      "article_title": "Creotech Quantum and Merqury Cybersecurity Sign QKD Integration Agreement",
+      "article_url": "https://thequantuminsider.com/2026/12/03/creotech-quantum-merqury-cybersecurity-qkd-integration-agreement/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 11:13:38 +0000",
+      "added_at": "2026-12-03T12:10:00.959314+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Bluefors 年收入约 2.4 亿欧元、装机近 2,000 套,DevCo 获 Blackstone、Coller EQT 领投 11 亿欧元延续基金继续持有,低温基础设施层的收入与估值获机构资本确认;数据为公司自述,且非超导路线不依赖稀释制冷机",
+      "article_title": "DevCo Raises €1.1 Billion to Support Bluefors’ Next Phase of Growth",
+      "article_url": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 10:51:51 +0000",
+      "added_at": "2026-12-03T12:10:01.727977+00:00"
     }
   ]
 }
