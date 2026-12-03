@@ -487,9 +487,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 51,
+      "mentions": 52,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T11:10:19.180394+00:00"
+      "last_seen": "2026-12-03T22:10:15.909930+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -1252,7 +1252,8 @@
         "IT / quantum",
         "quantum computing / hybrid quantum-classical",
         "IT / quantum computing",
-        "enterprise IT / AI"
+        "enterprise IT / AI",
+        "enterprise software / quantum computing"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1260,9 +1261,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 20,
+      "mentions": 21,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-01T11:11:22.517839+00:00"
+      "last_seen": "2026-12-03T22:10:16.432857+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -22145,6 +22146,36 @@
       "mentions": 1,
       "first_seen": "2026-12-03T20:10:15.396558+00:00",
       "last_seen": "2026-12-03T20:10:15.396558+00:00"
+    },
+    "miggo security": {
+      "name": "Miggo Security",
+      "type": "company",
+      "sectors": [
+        "runtime vulnerability mitigation / application security"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T22:10:15.909930+00:00",
+      "last_seen": "2026-12-03T22:10:15.909930+00:00"
+    },
+    "ibm concert": {
+      "name": "IBM Concert",
+      "type": "product",
+      "sectors": [
+        "AI-powered application operations / patch management"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T22:10:16.432857+00:00",
+      "last_seen": "2026-12-03T22:10:16.432857+00:00"
     }
   },
   "edges": [
@@ -53472,6 +53503,36 @@
           "added_at": "2026-12-03T20:10:15.396558+00:00"
         }
       ]
+    },
+    {
+      "source": "miggo security",
+      "target": "amazoncom",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Miggo 的纵深防御缓解方案与 AWS WAF 紧密配合,先在防火墙/IPS/运行时层面推送缓解规则、之后再打补丁;AWS 称 Miggo 这类伙伴帮客户过滤噪音并共享 MadPot 威胁情报",
+          "article_title": "AI-accelerated attacks shrink a company takeover to four hours",
+          "article_url": "https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 21:59:36 +0000",
+          "added_at": "2026-12-03T22:10:15.909930+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibm concert",
+      "target": "ibm",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "IBM Concert 是 IBM 的 AI 应用运维平台,7 月为 Concert Protect 增加了可利用性证明功能,用于在 AI 速度下安全打补丁",
+          "article_title": "AI attackers now strike in minutes, making safe patching at speed critical",
+          "article_url": "https://siliconangle.com/2026/12/03/ai-attackers-strike-minutes-safe-patching-awsreinvent/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 21:51:53 +0000",
+          "added_at": "2026-12-03T22:10:16.432857+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -63860,6 +63921,33 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 03 Dec 2026 20:19:07 +0000",
       "added_at": "2026-12-03T21:09:38.826132+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AI 自动化攻击把从侦察到接管一家公司的时间压到约 4 小时(Miggo CEO 在 theCUBE 赞助报道中的说法,未经独立验证),补丁周期跟不上,防守重心转向运行时缓解与 WAF;利好能把威胁情报转成自动防护规则的云平台安全层和运行时防护厂商,也意味着安全侧推理算力需求上升。",
+      "article_title": "AI-accelerated attacks shrink a company takeover to four hours",
+      "article_url": "https://siliconangle.com/2026/12/03/ai-accelerated-attacks-shrink-company-takeover-four-hours-awsreinvent/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 21:59:36 +0000",
+      "added_at": "2026-12-03T22:10:16.172653+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "IBM 称 AI 渗透工具让泄露凭证 4 分钟内上暗网、数月的横向移动被压到自动化链条,网络保险开始要求'证明能打补丁'才续保(theCUBE 赞助报道,案例未经独立验证);瓶颈从'发现漏洞'转到'安全地快速修复',利好自动化修复/运维平台与云原生检测服务。",
+      "article_title": "AI attackers now strike in minutes, making safe patching at speed critical",
+      "article_url": "https://siliconangle.com/2026/12/03/ai-attackers-strike-minutes-safe-patching-awsreinvent/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 21:51:53 +0000",
+      "added_at": "2026-12-03T22:10:16.690432+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "IBM 研究团队正在验证某前沿实验室关于后量子算法可被量子计算机破解的说法,并为 RSA 无预警失效做预案、推出自动轮换大型机证书的软件;强化了密码敏捷性与 PQC 迁移需求,但破解说法尚在验证、不宜解读为已被攻破。",
+      "article_title": "AI attackers now strike in minutes, making safe patching at speed critical",
+      "article_url": "https://siliconangle.com/2026/12/03/ai-attackers-strike-minutes-safe-patching-awsreinvent/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 21:51:53 +0000",
+      "added_at": "2026-12-03T22:10:16.937350+00:00"
     }
   ]
 }
