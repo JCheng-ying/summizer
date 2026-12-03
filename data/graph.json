@@ -6556,7 +6556,8 @@
       "type": "institution",
       "sectors": [
         "HPC center",
-        "supercomputing center"
+        "supercomputing center",
+        "supercomputing"
       ],
       "sector_tags": [
         "AI板块",
@@ -6564,9 +6565,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-10T05:12:44.450063+00:00",
-      "last_seen": "2026-11-23T13:11:51.320621+00:00"
+      "last_seen": "2026-12-03T10:09:32.214573+00:00"
     },
     "trumpf": {
       "name": "TRUMPF",
@@ -14797,9 +14798,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-20T10:10:31.739098+00:00",
-      "last_seen": "2026-12-01T09:10:53.591226+00:00"
+      "last_seen": "2026-12-03T10:09:32.214573+00:00"
     },
     "silicon quantum computing": {
       "name": "Silicon Quantum Computing",
@@ -15654,9 +15655,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T13:11:51.320621+00:00",
-      "last_seen": "2026-11-29T15:55:54.143166+00:00"
+      "last_seen": "2026-12-03T10:09:32.214573+00:00"
     },
     "german aerospace center dlr": {
       "name": "German Aerospace Center (DLR)",
@@ -15669,9 +15670,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T13:11:51.320621+00:00",
-      "last_seen": "2026-11-23T13:11:51.320621+00:00"
+      "last_seen": "2026-12-03T10:09:32.214573+00:00"
     },
     "airbus": {
       "name": "Airbus",
@@ -18680,9 +18681,9 @@
       ],
       "hot": null,
       "ticker": "SAP",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-29T15:55:54.143166+00:00",
-      "last_seen": "2026-11-29T15:55:54.143166+00:00"
+      "last_seen": "2026-12-03T10:09:32.214573+00:00"
     },
     "altair semiconductor": {
       "name": "Altair Semiconductor",
@@ -21571,6 +21572,47 @@
       "mentions": 1,
       "first_seen": "2026-12-03T09:09:53.541498+00:00",
       "last_seen": "2026-12-03T09:09:53.541498+00:00"
+    },
+    "eqt": {
+      "name": "EQT",
+      "type": "company",
+      "sectors": [
+        "private equity / venture capital"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T10:09:32.214573+00:00",
+      "last_seen": "2026-12-03T10:09:32.214573+00:00"
+    },
+    "artal": {
+      "name": "Artal Group",
+      "type": "company",
+      "sectors": [
+        "investment holding"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T10:09:32.214573+00:00",
+      "last_seen": "2026-12-03T10:09:32.214573+00:00"
+    },
+    "invus": {
+      "name": "Invus",
+      "type": "company",
+      "sectors": [
+        "investment advisor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T10:09:32.214573+00:00",
+      "last_seen": "2026-12-03T10:09:32.214573+00:00"
     }
   },
   "edges": [
@@ -51987,6 +52029,96 @@
           "added_at": "2026-12-03T09:09:53.541498+00:00"
         }
       ]
+    },
+    {
+      "source": "eqt",
+      "target": "planqc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "EQT 管理的 Scaleup Europe Fund 联合领投 planqc B 轮,预计 2027 年上半年交割,金额未披露",
+          "article_title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
+          "article_url": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:09:25 +0000",
+          "added_at": "2026-12-03T10:09:32.214573+00:00"
+        }
+      ]
+    },
+    {
+      "source": "artal",
+      "target": "planqc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Artal Group 联合领投 planqc B 轮",
+          "article_title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
+          "article_url": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:09:25 +0000",
+          "added_at": "2026-12-03T10:09:32.214573+00:00"
+        }
+      ]
+    },
+    {
+      "source": "invus",
+      "target": "artal",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Invus 担任 Artal Group 的顾问",
+          "article_title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
+          "article_url": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:09:25 +0000",
+          "added_at": "2026-12-03T10:09:32.214573+00:00"
+        }
+      ]
+    },
+    {
+      "source": "firgun ventures",
+      "target": "planqc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Firgun Ventures 联合领投 planqc B 轮",
+          "article_title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
+          "article_url": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:09:25 +0000",
+          "added_at": "2026-12-03T10:09:32.214573+00:00"
+        }
+      ]
+    },
+    {
+      "source": "german aerospace center dlr",
+      "target": "planqc",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "DLR 2023 年向 planqc 授出 2900 万欧元合同建造中性原子量子计算机",
+          "article_title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
+          "article_url": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:09:25 +0000",
+          "added_at": "2026-12-03T10:09:32.214573+00:00"
+        }
+      ]
+    },
+    {
+      "source": "planqc",
+      "target": "leibniz supercomputing centre",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "planqc 与 LRZ 合作,将量子计算机与超算系统集成",
+          "article_title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
+          "article_url": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 03 Dec 2026 09:09:25 +0000",
+          "added_at": "2026-12-03T10:09:32.214573+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -62060,6 +62192,15 @@
       "source_name": "The Quantum Insider",
       "published": "Thu, 03 Dec 2026 07:32:00 +0000",
       "added_at": "2026-12-03T09:09:53.803758+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "EQT Scaleup Europe Fund 等联合领投 planqc B 轮用于建制造产能,成长期资本开始进入欧洲中性原子硬件制造环节,利好硬件厂商及激光/光学/控制电子上游;但金额未披露、2027 年上半年才交割(投资方表述,未经独立验证)",
+      "article_title": "EQT-Managed Fund Co-Leads planqc’s Series B as it Pushes Toward Industrial Scale",
+      "article_url": "https://thequantuminsider.com/2026/12/03/eqt-managed-fund-co-leads-planqcs-series-b-as-it-pushes-toward-industrial-scale/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 03 Dec 2026 09:09:25 +0000",
+      "added_at": "2026-12-03T10:09:32.476122+00:00"
     }
   ]
 }
