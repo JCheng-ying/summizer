@@ -264,9 +264,9 @@
         "GPU / AI accelerators",
         "GPUs / AI systems"
       ],
-      "mentions": 145,
+      "mentions": 146,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-03T13:11:10.263022+00:00",
+      "last_seen": "2026-12-03T17:10:21.112897+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -533,9 +533,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 76,
+      "mentions": 77,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T11:10:19.180394+00:00"
+      "last_seen": "2026-12-03T17:10:19.537684+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -5406,16 +5406,18 @@
       "type": "company",
       "sectors": [
         "climate / cooling equipment",
-        "data center heat rejection / cooling"
+        "data center heat rejection / cooling",
+        "data center cooling / HVAC"
       ],
       "sector_tags": [
-        "能源板块"
+        "能源板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-06T07:01:16.658721+00:00",
-      "last_seen": "2026-11-16T14:12:39.694759+00:00"
+      "last_seen": "2026-12-03T17:10:20.320468+00:00"
     },
     "terawulf": {
       "name": "TeraWulf",
@@ -6336,16 +6338,17 @@
         "GPU cloud / chip reseller",
         "Singapore IT / cloud",
         "Singapore cloud provider",
-        "Southeast Asia GPU cloud / reseller"
+        "Southeast Asia GPU cloud / reseller",
+        "data center operator (Southeast Asia)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-02T17:10:11.061149+00:00"
+      "last_seen": "2026-12-03T17:10:21.112897+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -10002,16 +10005,17 @@
       "sectors": [
         "infrastructure finance",
         "asset management / infrastructure",
-        "asset management / infrastructure investment"
+        "asset management / infrastructure investment",
+        "investment bank / infrastructure investor"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-16T14:12:41.691201+00:00",
-      "last_seen": "2026-11-24T15:10:31.840626+00:00"
+      "last_seen": "2026-12-03T17:10:19.537684+00:00"
     },
     "swi stoneweg icona": {
       "name": "SWI Stoneweg Icona Group",
@@ -21999,6 +22003,53 @@
       "mentions": 1,
       "first_seen": "2026-12-03T16:11:32.557360+00:00",
       "last_seen": "2026-12-03T16:11:32.557360+00:00"
+    },
+    "zerra dc": {
+      "name": "Zerra DC",
+      "type": "company",
+      "sectors": [
+        "data center developer / operator"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T17:10:19.537684+00:00",
+      "last_seen": "2026-12-03T17:10:19.537684+00:00"
+    },
+    "australian data centres": {
+      "name": "Australian Data Centres",
+      "type": "company",
+      "sectors": [
+        "data center operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T17:10:19.537684+00:00",
+      "last_seen": "2026-12-03T17:10:19.537684+00:00"
+    },
+    "exergenics": {
+      "name": "Exergenics",
+      "type": "company",
+      "sectors": [
+        "AI chiller plant optimization software"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T17:10:20.320468+00:00",
+      "last_seen": "2026-12-03T17:10:20.320468+00:00"
     }
   },
   "edges": [
@@ -51636,6 +51687,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 02 Dec 2026 16:55:23 +0000",
           "added_at": "2026-12-02T17:10:11.061149+00:00"
+        },
+        {
+          "description": "Huang 在参议院听证称 Megaspeed 拒绝 Nvidia 检查设备,总法律顾问 Tim Teter 于 2025 年 6 月将其列入禁止发货名单",
+          "article_title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+          "article_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 16:40:08 +0000",
+          "added_at": "2026-12-03T17:10:21.112897+00:00"
         }
       ]
     },
@@ -53181,6 +53240,66 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 03 Dec 2026 15:12:54 +0000",
           "added_at": "2026-12-03T16:11:32.557360+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zerra dc",
+      "target": "anthropic",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Zerra DC 开发运营的 1.44GW Western Downs Digital Park 预定为 Anthropic 提供算力",
+          "article_title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+          "article_url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 16:20:21 +0000",
+          "added_at": "2026-12-03T17:10:19.537684+00:00"
+        }
+      ]
+    },
+    {
+      "source": "australian data centres",
+      "target": "zerra dc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Australian Data Centres 是 Zerra DC 的支持方",
+          "article_title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+          "article_url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 16:20:21 +0000",
+          "added_at": "2026-12-03T17:10:19.537684+00:00"
+        }
+      ]
+    },
+    {
+      "source": "macquarie",
+      "target": "zerra dc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Macquarie Capital 是 Zerra DC 的支持方",
+          "article_title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+          "article_url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 16:20:21 +0000",
+          "added_at": "2026-12-03T17:10:19.537684+00:00"
+        }
+      ]
+    },
+    {
+      "source": "munters",
+      "target": "exergenics",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Munters 收购澳大利亚冷冻水机房 AI 优化软件公司 Exergenics,并入数据中心技术(DCT)部门,条款未披露",
+          "article_title": "Munters acquires chiller optimization software provider Exergenics",
+          "article_url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 03 Dec 2026 16:17:59 +0000",
+          "added_at": "2026-12-03T17:10:20.320468+00:00"
         }
       ]
     }
@@ -63490,6 +63609,51 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 03 Dec 2026 15:48:02 +0000",
       "added_at": "2026-12-03T16:11:34.158849+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "昆士兰因近 600 份反对意见推迟评估为 Anthropic 规划的 1.44GW Western Downs 数据中心,并将审批权收归州政府,许可周期成为海外算力扩张的瓶颈,偏利空新增算力上线节奏、利好已获批存量容量",
+      "article_title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+      "article_url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 16:20:21 +0000",
+      "added_at": "2026-12-03T17:10:19.796061+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Western Downs 采用风冷免水并配现场电池电力调节,州政府要求数据中心帮助降低电价,储能、变电和电力电子成为拿到许可的前提条件",
+      "article_title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+      "article_url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 16:20:21 +0000",
+      "added_at": "2026-12-03T17:10:20.054273+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Munters 收购冷水机房 AI 优化软件 Exergenics(节能效果未经独立验证),散热厂商从卖设备延伸到软件控制,冷却节能等于释放更多电力给 GPU",
+      "article_title": "Munters acquires chiller optimization software provider Exergenics",
+      "article_url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 16:17:59 +0000",
+      "added_at": "2026-12-03T17:10:20.588086+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "冷却软件优化提升存量数据中心在固定电网容量下的有效算力,利好数据中心运营商",
+      "article_title": "Munters acquires chiller optimization software provider Exergenics",
+      "article_url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 03 Dec 2026 16:17:59 +0000",
+      "added_at": "2026-12-03T17:10:20.849239+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Huang 证词称 Nvidia 2025 年 6 月因 Megaspeed 拒绝开箱检查而停止供货,但说不清是否通知商务部,芯片去向可验证性成为出口管制瓶颈,监管不确定性上升,偏利空 Nvidia 估值情绪,利好芯片追踪与合规能力",
+      "article_title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "article_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 03 Dec 2026 16:40:08 +0000",
+      "added_at": "2026-12-03T17:10:21.380396+00:00"
     }
   ]
 }
