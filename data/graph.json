@@ -262,11 +262,12 @@
         "GPUs / CUDA-Q",
         "AI accelerated computing",
         "GPU / AI accelerators",
-        "GPUs / AI systems"
+        "GPUs / AI systems",
+        "AI chips / GPU"
       ],
-      "mentions": 146,
+      "mentions": 147,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-03T17:10:21.112897+00:00",
+      "last_seen": "2026-12-03T20:10:13.256443+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -1980,7 +1981,8 @@
         "AI & cloud",
         "hyperscaler / cloud / AI",
         "internet / AI / quantum (Google Quantum AI)",
-        "cloud / TPU / AI"
+        "cloud / TPU / AI",
+        "internet / cloud / AI"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1992,9 +1994,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 70,
+      "mentions": 71,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T13:11:11.253982+00:00"
+      "last_seen": "2026-12-03T20:10:15.396558+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2900,16 +2902,17 @@
         "open model hub",
         "open-source AI platform",
         "open-source AI model platform",
-        "model hub / open-source AI"
+        "model hub / open-source AI",
+        "model hub"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-11-29T15:55:33.781850+00:00"
+      "last_seen": "2026-12-03T20:10:15.396558+00:00"
     },
     "servicenow": {
       "name": "ServiceNow",
@@ -6339,16 +6342,17 @@
         "Singapore IT / cloud",
         "Singapore cloud provider",
         "Southeast Asia GPU cloud / reseller",
-        "data center operator (Southeast Asia)"
+        "data center operator (Southeast Asia)",
+        "neocloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-03T17:10:21.112897+00:00"
+      "last_seen": "2026-12-03T20:10:13.256443+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -8977,16 +8981,17 @@
         "enterprise software",
         "CRM / enterprise AI agents",
         "CRM software",
-        "CRM / enterprise SaaS / agentic applications"
+        "CRM / enterprise SaaS / agentic applications",
+        "enterprise software / CRM"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRM",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-13T21:09:37.045387+00:00",
-      "last_seen": "2026-12-03T01:09:50.648509+00:00"
+      "last_seen": "2026-12-03T20:10:15.396558+00:00"
     },
     "mirendil": {
       "name": "Mirendil",
@@ -22050,6 +22055,96 @@
       "mentions": 1,
       "first_seen": "2026-12-03T17:10:20.320468+00:00",
       "last_seen": "2026-12-03T17:10:20.320468+00:00"
+    },
+    "ornn": {
+      "name": "Ornn",
+      "type": "company",
+      "sectors": [
+        "GPU compute price index"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T20:10:13.256443+00:00",
+      "last_seen": "2026-12-03T20:10:13.256443+00:00"
+    },
+    "silicondata": {
+      "name": "SiliconData",
+      "type": "company",
+      "sectors": [
+        "GPU compute price index"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T20:10:13.256443+00:00",
+      "last_seen": "2026-12-03T20:10:13.256443+00:00"
+    },
+    "compute exchange": {
+      "name": "Compute Exchange",
+      "type": "company",
+      "sectors": [
+        "compute brokerage"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T20:10:13.256443+00:00",
+      "last_seen": "2026-12-03T20:10:13.256443+00:00"
+    },
+    "general compute": {
+      "name": "General Compute",
+      "type": "company",
+      "sectors": [
+        "neocloud"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T20:10:13.256443+00:00",
+      "last_seen": "2026-12-03T20:10:13.256443+00:00"
+    },
+    "sovomni1mini": {
+      "name": "SOV-Omni-1-Mini",
+      "type": "product",
+      "sectors": [
+        "open-weight speech-to-action model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T20:10:15.396558+00:00",
+      "last_seen": "2026-12-03T20:10:15.396558+00:00"
+    },
+    "gemma 4": {
+      "name": "Gemma 4",
+      "type": "product",
+      "sectors": [
+        "open-weight language model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-03T20:10:15.396558+00:00",
+      "last_seen": "2026-12-03T20:10:15.396558+00:00"
     }
   },
   "edges": [
@@ -53302,6 +53397,81 @@
           "added_at": "2026-12-03T17:10:20.320468+00:00"
         }
       ]
+    },
+    {
+      "source": "silicondata",
+      "target": "compute exchange",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "文章称 Compute Exchange 是 SiliconData 的姊妹公司,为其算力价格判断提供行业交易信息",
+          "article_title": "The most important indicator in AI hasn’t turned red yet",
+          "article_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 03 Dec 2026 19:59:55 +0000",
+          "added_at": "2026-12-03T20:10:13.256443+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce",
+      "target": "sovomni1mini",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Salesforce 以 Apache 2.0 许可发布开放权重语音转行动模型 SOV-Omni-1-Mini",
+          "article_title": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+          "article_url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 18:19:24 +0000",
+          "added_at": "2026-12-03T20:10:15.396558+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sovomni1mini",
+      "target": "gemma 4",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SOV-Omni-1-Mini 由语音编码器加 Google 的 310 亿参数 Gemma 4 语言模型组成",
+          "article_title": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+          "article_url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 18:19:24 +0000",
+          "added_at": "2026-12-03T20:10:15.396558+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "gemma 4",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Gemma 4 是 Google 的开放权重语言模型",
+          "article_title": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+          "article_url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 18:19:24 +0000",
+          "added_at": "2026-12-03T20:10:15.396558+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce",
+      "target": "hugging face",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "SOV-Omni-1-Mini 通过 Hugging Face 发布",
+          "article_title": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+          "article_url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 18:19:24 +0000",
+          "added_at": "2026-12-03T20:10:15.396558+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -63663,6 +63833,24 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 03 Dec 2026 17:15:18 +0000",
       "added_at": "2026-12-03T18:09:24.608505+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "多家指数显示 B200 租赁价格三个月内不跌反涨(Ornn 从 6.38 升至 8.92 美元/小时),中国远程访问禁令只带来一次性下滑,算力需求这一领先指标尚未转红;但 token 价格下降与租金上升的剪刀差、Ramp/OpenRouter 显示的支出放缓、以及 Nvidia 1180 亿美元租约担保的回本压力,意味着需继续跟踪租金指数是否拐头。",
+      "article_title": "The most important indicator in AI hasn’t turned red yet",
+      "article_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 03 Dec 2026 19:59:55 +0000",
+      "added_at": "2026-12-03T20:10:13.509364+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Salesforce 发布开放权重语音转行动模型 SOV-Omni-1-Mini(基准成绩为公司自报、未经独立验证),说明语音 Agent 的瓶颈在“级联管线丢信息”和“数据主权”,企业自托管开放权重模型的趋势利好推理算力与私有化部署基础设施,对闭源语音 API 厂商是定价压力。",
+      "article_title": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+      "article_url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 18:19:24 +0000",
+      "added_at": "2026-12-03T20:10:15.665257+00:00"
     }
   ]
 }
