@@ -12848,9 +12848,9 @@
       ],
       "hot": null,
       "ticker": "LAES",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-18T14:10:55.683267+00:00",
-      "last_seen": "2026-11-24T16:12:35.059256+00:00"
+      "last_seen": "2026-12-04T10:09:37.859342+00:00"
     },
     "quintessencelabs": {
       "name": "QuintessenceLabs",
@@ -12863,9 +12863,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T14:10:55.683267+00:00",
-      "last_seen": "2026-11-18T14:10:55.683267+00:00"
+      "last_seen": "2026-12-04T10:09:37.859342+00:00"
     },
     "luxquanta": {
       "name": "Luxquanta",
@@ -39788,6 +39788,14 @@
           "source_name": "The Quantum Insider",
           "published": "Wed, 18 Nov 2026 12:54:07 +0000",
           "added_at": "2026-11-18T14:10:55.683267+00:00"
+        },
+        {
+          "description": "SEALSQ 更新收购 QuintessenceLabs 100% 股权的意向书谈判:前期对价预计约 1.00-1.05 亿美元(约 5500 万美元现金 + 4500-5000 万美元股票),另有最多约 4000 万美元股票 earn-out,目标 2027 年上半年完成",
+          "article_title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
+          "article_url": "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 08:59:15 +0000",
+          "added_at": "2026-12-04T10:09:37.859342+00:00"
         }
       ]
     },
@@ -64759,6 +64767,15 @@
       "source_name": "The Quantum Insider",
       "published": "Thu, 03 Dec 2026 15:30:00 +0000",
       "added_at": "2026-12-04T09:10:09.523905+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "SEALSQ 披露收购 QuintessenceLabs 前期对价约 1.00-1.05 亿美元(约一半现金)外加最多 4000 万美元股票 earn-out,叠加 NSA 加速 PQC 迁移,后量子安全迁移需求获资本定价;公司新闻稿、仍为不具约束力意向书,股票对价带来稀释风险",
+      "article_title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
+      "article_url": "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 08:59:15 +0000",
+      "added_at": "2026-12-04T10:09:38.133725+00:00"
     }
   ]
 }
