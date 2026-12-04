@@ -265,9 +265,9 @@
         "GPUs / AI systems",
         "AI chips / GPU"
       ],
-      "mentions": 148,
+      "mentions": 149,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-04T01:09:56.087432+00:00",
+      "last_seen": "2026-12-04T02:09:33.794545+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -1997,9 +1997,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 72,
+      "mentions": 73,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T23:10:07.485697+00:00"
+      "last_seen": "2026-12-04T02:09:33.794545+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -7633,9 +7633,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-11-17T15:11:14.452924+00:00"
+      "last_seen": "2026-12-04T02:09:33.794545+00:00"
     },
     "uk sovereign ai fund": {
       "name": "UK Sovereign AI Fund",
@@ -13384,14 +13384,15 @@
       "name": "Altimeter Capital Management",
       "type": "company",
       "sectors": [
-        "investment firm"
+        "investment firm",
+        "growth equity investor"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-18T23:11:04.752589+00:00",
-      "last_seen": "2026-11-24T13:11:32.578952+00:00"
+      "last_seen": "2026-12-04T02:09:33.794545+00:00"
     },
     "elad gil": {
       "name": "Elad Gil",
@@ -21047,16 +21048,17 @@
       "name": "Baseten",
       "type": "company",
       "sectors": [
-        "AI inference platform"
+        "AI inference platform",
+        "multi-cloud AI inference & training platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T16:11:53.547262+00:00",
-      "last_seen": "2026-12-02T16:11:53.547262+00:00"
+      "last_seen": "2026-12-04T02:09:33.794545+00:00"
     },
     "realsenseid": {
       "name": "RealSenseID",
@@ -22299,6 +22301,19 @@
       "mentions": 1,
       "first_seen": "2026-12-04T00:09:40.472848+00:00",
       "last_seen": "2026-12-04T00:09:40.472848+00:00"
+    },
+    "sands capital": {
+      "name": "Sands Capital",
+      "type": "institution",
+      "sectors": [
+        "growth equity investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T02:09:33.794545+00:00",
+      "last_seen": "2026-12-04T02:09:33.794545+00:00"
     }
   },
   "edges": [
@@ -54069,6 +54084,81 @@
           "added_at": "2026-12-04T00:09:40.472848+00:00"
         }
       ]
+    },
+    {
+      "source": "sands capital",
+      "target": "baseten",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Sands Capital 领投 Baseten 30 亿美元 G 轮融资,两批估值分别为 260 亿和 300 亿美元",
+          "article_title": "AI cloud provider Baseten raises $3B more in funding",
+          "article_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 01:32:07 +0000",
+          "added_at": "2026-12-04T02:09:33.794545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "altimeter capital management",
+      "target": "baseten",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Altimeter Capital 与 Sands Capital 共同领投 Baseten 30 亿美元 G 轮融资",
+          "article_title": "AI cloud provider Baseten raises $3B more in funding",
+          "article_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 01:32:07 +0000",
+          "added_at": "2026-12-04T02:09:33.794545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "baseten",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Nvidia 参投 Baseten 30 亿美元 G 轮融资",
+          "article_title": "AI cloud provider Baseten raises $3B more in funding",
+          "article_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 01:32:07 +0000",
+          "added_at": "2026-12-04T02:09:33.794545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "capitalg",
+      "target": "baseten",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Alphabet 旗下 CapitalG 参投 Baseten 30 亿美元 G 轮融资",
+          "article_title": "AI cloud provider Baseten raises $3B more in funding",
+          "article_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 01:32:07 +0000",
+          "added_at": "2026-12-04T02:09:33.794545+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "capitalg",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "CapitalG 是 Alphabet 旗下的创投基金",
+          "article_title": "AI cloud provider Baseten raises $3B more in funding",
+          "article_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 01:32:07 +0000",
+          "added_at": "2026-12-04T02:09:33.794545+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -64529,6 +64619,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Fri, 04 Dec 2026 00:35:52 +0000",
       "added_at": "2026-12-04T01:09:56.349516+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Baseten 六个月后再融 30 亿美元、估值至 300 亿美元,资本为不自持 GPU 的跨云调度与推理优化层(MCM 多云 Kubernetes、batching/缓存、agent microVM 沙箱)买单;瓶颈是单一云可用性与推理单位成本,利好 AI 基础设施与推理软件层,资金最终流向被租用的 GPU 云;需警惕 Nvidia/CapitalG 上游投资下游的循环与轻资产中间层被压价风险。",
+      "article_title": "AI cloud provider Baseten raises $3B more in funding",
+      "article_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 04 Dec 2026 01:32:07 +0000",
+      "added_at": "2026-12-04T02:09:34.050491+00:00"
     }
   ]
 }
