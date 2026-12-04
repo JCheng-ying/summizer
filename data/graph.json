@@ -3833,16 +3833,17 @@
         "open-weight LLM lab (Kimi)",
         "open-weight LLM (Kimi)",
         "open-source LLMs (Kimi)",
-        "open-weight LLM developer"
+        "open-weight LLM developer",
+        "open-weight LLMs (Kimi)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-12-01T19:11:29.973787+00:00"
+      "last_seen": "2026-12-04T00:09:40.472848+00:00"
     },
     "zai": {
       "name": "Z.ai",
@@ -6965,9 +6966,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-10T05:12:47.804011+00:00",
-      "last_seen": "2026-12-03T23:10:07.485697+00:00"
+      "last_seen": "2026-12-04T00:09:40.472848+00:00"
     },
     "anduril": {
       "name": "Anduril",
@@ -7597,12 +7598,14 @@
       "sectors": [
         "venture capital"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-11-12T04:06:43.553496+00:00"
+      "last_seen": "2026-12-04T00:09:40.472848+00:00"
     },
     "redpoint ventures": {
       "name": "Redpoint Ventures",
@@ -10529,9 +10532,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-12-03T23:10:07.485697+00:00"
+      "last_seen": "2026-12-04T00:09:40.472848+00:00"
     },
     "coatue": {
       "name": "Coatue",
@@ -15454,9 +15457,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T09:11:15.897312+00:00",
-      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+      "last_seen": "2026-12-04T00:09:40.472848+00:00"
     },
     "eth club": {
       "name": "ETH Robotics Club",
@@ -18314,16 +18317,17 @@
       "type": "company",
       "sectors": [
         "AI software engineering agent (Devin)",
-        "AI coding agents"
+        "AI coding agents",
+        "AI coding agents (Devin)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-26T02:37:38.588989+00:00",
-      "last_seen": "2026-12-02T00:11:16.502510+00:00"
+      "last_seen": "2026-12-04T00:09:40.472848+00:00"
     },
     "vast data": {
       "name": "Vast Data",
@@ -22265,6 +22269,36 @@
       "mentions": 1,
       "first_seen": "2026-12-03T23:10:07.995000+00:00",
       "last_seen": "2026-12-03T23:10:07.995000+00:00"
+    },
+    "avenir growth capital": {
+      "name": "Avenir Growth Capital",
+      "type": "company",
+      "sectors": [
+        "growth equity"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T00:09:40.472848+00:00",
+      "last_seen": "2026-12-04T00:09:40.472848+00:00"
+    },
+    "corridor": {
+      "name": "Corridor",
+      "type": "company",
+      "sectors": [
+        "AI code vulnerability remediation"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T00:09:40.472848+00:00",
+      "last_seen": "2026-12-04T00:09:40.472848+00:00"
     }
   },
   "edges": [
@@ -53922,6 +53956,111 @@
           "added_at": "2026-12-03T23:10:07.995000+00:00"
         }
       ]
+    },
+    {
+      "source": "founders fund",
+      "target": "cognition ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Founders Fund 联合领投 Cognition 超 30 亿美元融资,估值 780 亿美元",
+          "article_title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+          "article_url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 23:46:33 +0000",
+          "added_at": "2026-12-04T00:09:40.472848+00:00"
+        }
+      ]
+    },
+    {
+      "source": "general catalyst",
+      "target": "cognition ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "General Catalyst 联合领投 Cognition 超 30 亿美元融资",
+          "article_title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+          "article_url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 23:46:33 +0000",
+          "added_at": "2026-12-04T00:09:40.472848+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lightspeed venture partners",
+      "target": "cognition ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Lightspeed 联合领投 Cognition 超 30 亿美元融资",
+          "article_title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+          "article_url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 23:46:33 +0000",
+          "added_at": "2026-12-04T00:09:40.472848+00:00"
+        }
+      ]
+    },
+    {
+      "source": "khosla ventures",
+      "target": "cognition ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Khosla Ventures 联合领投 Cognition 超 30 亿美元融资",
+          "article_title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+          "article_url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 23:46:33 +0000",
+          "added_at": "2026-12-04T00:09:40.472848+00:00"
+        }
+      ]
+    },
+    {
+      "source": "avenir growth capital",
+      "target": "cognition ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Avenir 联合领投 Cognition 超 30 亿美元融资",
+          "article_title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+          "article_url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 23:46:33 +0000",
+          "added_at": "2026-12-04T00:09:40.472848+00:00"
+        }
+      ]
+    },
+    {
+      "source": "moonshot ai",
+      "target": "cognition ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Cognition 自研编程模型 SWE-2.1 基于 Moonshot 开源模型 Kimi K3 升级而来",
+          "article_title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+          "article_url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 23:46:33 +0000",
+          "added_at": "2026-12-04T00:09:40.472848+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cognition ai",
+      "target": "corridor",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Cognition 近期收购了帮软件团队修复代码漏洞的 AI 工具开发商 Corridor",
+          "article_title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+          "article_url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 03 Dec 2026 23:46:33 +0000",
+          "added_at": "2026-12-04T00:09:40.472848+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -64364,6 +64503,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 03 Dec 2026 22:43:40 +0000",
       "added_at": "2026-12-03T23:10:08.533101+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Cognition 以 780 亿美元估值融资超 30 亿美元、ARR 三个月增 5 亿至 14 亿(公司自述),用开源底座自研模型+Fusion 分层推理解决 agent 推理成本瓶颈、用 Devin Bots 和安全投入解决企业复杂项目可靠性瓶颈;确定性受益是训练/推理算力,开源权重模型成为应用层上游,AI 编程与 AI 安全合流;估值倍数激进需警惕资金情绪。",
+      "article_title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
+      "article_url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 03 Dec 2026 23:46:33 +0000",
+      "added_at": "2026-12-04T00:09:40.736770+00:00"
     }
   ]
 }
