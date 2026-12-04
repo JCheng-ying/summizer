@@ -447,9 +447,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 55,
+      "mentions": 56,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T13:11:12.495224+00:00"
+      "last_seen": "2026-12-04T16:10:44.771807+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -535,9 +535,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 78,
+      "mentions": 79,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T14:11:01.637294+00:00"
+      "last_seen": "2026-12-04T16:10:44.771807+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -4685,7 +4685,8 @@
         "telecom / AI investment",
         "investment / AI infrastructure",
         "tech investor",
-        "investment"
+        "investment",
+        "AI infrastructure investor"
       ],
       "sector_tags": [
         "AI板块",
@@ -4695,9 +4696,9 @@
       ],
       "hot": "hot",
       "ticker": "9434.T",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-11-02T01:41:22.570043+00:00",
-      "last_seen": "2026-12-03T23:10:07.485697+00:00"
+      "last_seen": "2026-12-04T16:10:44.771807+00:00"
     },
     "nscale": {
       "name": "Nscale",
@@ -6684,7 +6685,8 @@
       "type": "company",
       "sectors": [
         "bitcoin mining / AI data centers",
-        "bitcoin mining / data centers"
+        "bitcoin mining / data centers",
+        "bitcoin mining / AI hosting"
       ],
       "sector_tags": [
         "AI板块",
@@ -6692,9 +6694,9 @@
       ],
       "hot": null,
       "ticker": "RIOT",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-10T05:12:45.469692+00:00",
-      "last_seen": "2026-11-20T16:12:07.131582+00:00"
+      "last_seen": "2026-12-04T16:10:44.771807+00:00"
     },
     "brightspeed": {
       "name": "Brightspeed",
@@ -7908,7 +7910,8 @@
       "type": "company",
       "sectors": [
         "power generation",
-        "solar / storage / data center developer"
+        "solar / storage / data center developer",
+        "power & data center developer"
       ],
       "sector_tags": [
         "能源板块",
@@ -7916,9 +7919,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T06:17:17.374808+00:00",
-      "last_seen": "2026-12-03T13:11:12.495224+00:00"
+      "last_seen": "2026-12-04T16:10:44.771807+00:00"
     },
     "luminal": {
       "name": "Luminal",
@@ -22604,6 +22607,36 @@
       "mentions": 1,
       "first_seen": "2026-12-04T14:11:01.637294+00:00",
       "last_seen": "2026-12-04T14:11:01.637294+00:00"
+    },
+    "alcoa": {
+      "name": "Alcoa",
+      "type": "company",
+      "sectors": [
+        "aluminum / former smelter sites"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "AA",
+      "mentions": 1,
+      "first_seen": "2026-12-04T16:10:44.771807+00:00",
+      "last_seen": "2026-12-04T16:10:44.771807+00:00"
+    },
+    "xebec": {
+      "name": "Xebec Holdings",
+      "type": "company",
+      "sectors": [
+        "industrial land redevelopment"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T16:10:44.771807+00:00",
+      "last_seen": "2026-12-04T16:10:44.771807+00:00"
     }
   },
   "edges": [
@@ -54902,6 +54935,81 @@
           "added_at": "2026-12-04T14:11:02.460924+00:00"
         }
       ]
+    },
+    {
+      "source": "alcoa",
+      "target": "xebec",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "2021 年 Xebec 以 2.4 亿美元从 Alcoa 购入德州 Sandow 前铝冶炼厂地块进行再开发",
+          "article_title": "SoftBank looks to develop data center campus outside Rockdale, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 15:38:04 +0000",
+          "added_at": "2026-12-04T16:10:44.771807+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xebec",
+      "target": "softbank",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "软银从 Xebec 再开发的 Sandow Lakes Ranch 中购入约 4,700 英亩,规划 Southridge 数据中心并接手规划中的 1.2GW 燃气电厂",
+          "article_title": "SoftBank looks to develop data center campus outside Rockdale, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 15:38:04 +0000",
+          "added_at": "2026-12-04T16:10:44.771807+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sb energy",
+      "target": "softbank",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "SB Energy 是软银旗下能源公司,在 Milam County 开发 Freebird 数据中心",
+          "article_title": "SoftBank looks to develop data center campus outside Rockdale, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 15:38:04 +0000",
+          "added_at": "2026-12-04T16:10:44.771807+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sb energy",
+      "target": "openai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SB Energy 的 Freebird 数据中心(满建 1.2GW)服务 OpenAI Stargate 计划",
+          "article_title": "SoftBank looks to develop data center campus outside Rockdale, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 15:38:04 +0000",
+          "added_at": "2026-12-04T16:10:44.771807+00:00"
+        }
+      ]
+    },
+    {
+      "source": "riot platforms",
+      "target": "anthropic",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Riot 在 Rockdale 的前挖矿园区正在改造,将供 Anthropic 使用",
+          "article_title": "SoftBank looks to develop data center campus outside Rockdale, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 15:38:04 +0000",
+          "added_at": "2026-12-04T16:10:44.771807+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -65605,6 +65713,33 @@
       "source_name": "The Quantum Insider",
       "published": "Fri, 04 Dec 2026 14:13:45 +0000",
       "added_at": "2026-12-04T15:09:36.263000+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "软银在德州前 Alcoa 冶炼厂/燃煤电厂旧址申请 Southridge 数据中心空气许可并接手规划中的 1.2GW 燃气电厂;瓶颈是\"可快速通电的土地\",受益层依次为带电工业遗址持有者与再开发商、现场燃气发电与储能设备;社区反对燃气电厂是风险,项目仍在许可阶段只能观望",
+      "article_title": "SoftBank looks to develop data center campus outside Rockdale, Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 15:38:04 +0000",
+      "added_at": "2026-12-04T16:10:45.041136+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Stargate 在德州 Milam County 周边形成园区集群(Freebird 服务 OpenAI、Riot 旧矿场供 Anthropic),算力需求仍在向带电场地扩张;软银未公布 Southridge 租户与规模,信号偏弱",
+      "article_title": "SoftBank looks to develop data center campus outside Rockdale, Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/softbank-looks-to-develop-data-center-campus-outside-rockdale-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 15:38:04 +0000",
+      "added_at": "2026-12-04T16:10:45.333179+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "SiliconANGLE 周报:AWS 在 re:Invent 推 agent 基础设施,但同周 OpenAI 四季度收入疲软致 neocloud 与芯片股下跌、Amazon 发 130 亿美元可转债(仅标题未核实);瓶颈从电力芯片上移到终端收入,受益排序为 agent 可靠性/安全软件 > 有自研芯片和终端客户的超大云厂商 > 通用 GPU 与 neocloud,短期偏谨慎,关注 Broadcom、Oracle 财报",
+      "article_title": "AWS reinvents the cloud for its newest customers: AI agents",
+      "article_url": "https://siliconangle.com/2026/12/04/aws-reinvents-the-cloud-for-its-newest-customers-ai-agents/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 04 Dec 2026 15:00:49 +0000",
+      "added_at": "2026-12-04T16:10:46.113567+00:00"
     }
   ]
 }
