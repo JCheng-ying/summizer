@@ -1357,9 +1357,9 @@
       ],
       "hot": "cold",
       "ticker": "IQMX",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-04T11:10:56.950434+00:00"
     },
     "pasqal": {
       "name": "Pasqal",
@@ -1985,7 +1985,8 @@
         "internet / AI / quantum (Google Quantum AI)",
         "cloud / TPU / AI",
         "internet / cloud / AI",
-        "search / advertising / cloud"
+        "search / advertising / cloud",
+        "big tech / AI"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1997,9 +1998,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 73,
+      "mentions": 74,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T02:09:33.794545+00:00"
+      "last_seen": "2026-12-04T11:10:59.596752+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2788,9 +2789,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T05:07:37.450235+00:00",
-      "last_seen": "2026-12-01T19:11:29.973787+00:00"
+      "last_seen": "2026-12-04T11:10:59.596752+00:00"
     },
     "thinking machines": {
       "name": "Thinking Machines",
@@ -7124,16 +7125,17 @@
       "sectors": [
         "EU executive",
         "EU executive / tech policy",
-        "EU executive / policy"
+        "EU executive / policy",
+        "EU executive / Chips Act"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-11T06:19:44.111949+00:00",
-      "last_seen": "2026-11-26T15:43:05.242255+00:00"
+      "last_seen": "2026-12-04T11:10:56.950434+00:00"
     },
     "eurohpc joint undertaking": {
       "name": "EuroHPC Joint Undertaking",
@@ -12258,16 +12260,17 @@
       "name": "VTT",
       "type": "institution",
       "sectors": [
-        "Finnish research center"
+        "Finnish research center",
+        "Finnish state-owned research / quantum chip foundry"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T21:11:20.539427+00:00",
-      "last_seen": "2026-11-17T21:11:20.539427+00:00"
+      "last_seen": "2026-12-04T11:10:56.950434+00:00"
     },
     "hammerspace": {
       "name": "Hammerspace",
@@ -22156,16 +22159,17 @@
       "name": "Gemma 4",
       "type": "product",
       "sectors": [
-        "open-weight language model"
+        "open-weight language model",
+        "open LLM"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-03T20:10:15.396558+00:00",
-      "last_seen": "2026-12-03T20:10:15.396558+00:00"
+      "last_seen": "2026-12-04T11:10:59.596752+00:00"
     },
     "miggo security": {
       "name": "Miggo Security",
@@ -22367,6 +22371,65 @@
       "mentions": 1,
       "first_seen": "2026-12-04T09:10:09.199867+00:00",
       "last_seen": "2026-12-04T09:10:09.199867+00:00"
+    },
+    "vtt kvanttinova hub": {
+      "name": "VTT Kvanttinova Hub",
+      "type": "product",
+      "sectors": [
+        "semiconductor & quantum cleanroom pilot line"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T11:10:56.950434+00:00",
+      "last_seen": "2026-12-04T11:10:56.950434+00:00"
+    },
+    "skanska": {
+      "name": "Skanska",
+      "type": "company",
+      "sectors": [
+        "construction / development"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T11:10:56.950434+00:00",
+      "last_seen": "2026-12-04T11:10:56.950434+00:00"
+    },
+    "medgemma 2": {
+      "name": "MedGemma 2",
+      "type": "product",
+      "sectors": [
+        "open medical AI agent model"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T11:10:59.596752+00:00",
+      "last_seen": "2026-12-04T11:10:59.596752+00:00"
+    },
+    "cellgemma": {
+      "name": "CellGemma",
+      "type": "product",
+      "sectors": [
+        "cell-response model for cancer drug research"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T11:10:59.596752+00:00",
+      "last_seen": "2026-12-04T11:10:59.596752+00:00"
     }
   },
   "edges": [
@@ -54280,6 +54343,111 @@
           "added_at": "2026-12-04T09:10:09.199867+00:00"
         }
       ]
+    },
+    {
+      "source": "vtt",
+      "target": "vtt kvanttinova hub",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "VTT 在 Espoo 建设约 5 亿欧元的 Kvanttinova Hub 芯片与量子中试洁净室,5000 平方米,计划 2029 年完工",
+          "article_title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
+          "article_url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 10:30:36 +0000",
+          "added_at": "2026-12-04T11:10:56.950434+00:00"
+        }
+      ]
+    },
+    {
+      "source": "skanska",
+      "target": "vtt kvanttinova hub",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Skanska 是 Kvanttinova Hub 开发、融资和建设阶段的合作方",
+          "article_title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
+          "article_url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 10:30:36 +0000",
+          "added_at": "2026-12-04T11:10:56.950434+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european commission",
+      "target": "vtt kvanttinova hub",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "芬兰政府与欧盟(通过 Chips Act)合计向 Kvanttinova Hub 投入 1 亿欧元",
+          "article_title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
+          "article_url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 10:30:36 +0000",
+          "added_at": "2026-12-04T11:10:56.950434+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vtt",
+      "target": "iqm quantum computers",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "IQM 联合创始人称 VTT 的芯片能力是 IQM 和芬兰量子地位的关键支撑",
+          "article_title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
+          "article_url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 10:30:36 +0000",
+          "added_at": "2026-12-04T11:10:56.950434+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "medgemma 2",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google 发布基于 Gemma 4 的医疗 Agent 模型 MedGemma 2,含 26B MoE(激活 4B)与可离线运行的 E4B 两个版本",
+          "article_title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+          "article_url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 10:49:11 +0000",
+          "added_at": "2026-12-04T11:10:59.596752+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gemma 4",
+      "target": "medgemma 2",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "MedGemma 2 以 Gemma 4 为基座,在病历、文献和诊断影像上后训练",
+          "article_title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+          "article_url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 10:49:11 +0000",
+          "added_at": "2026-12-04T11:10:59.596752+00:00"
+        }
+      ]
+    },
+    {
+      "source": "google deepmind",
+      "target": "cellgemma",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google DeepMind 发布本地运行的 CellGemma,用于测试候选药物对人类细胞的反应以加速癌症研究",
+          "article_title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+          "article_url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 10:49:11 +0000",
+          "added_at": "2026-12-04T11:10:59.596752+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -64776,6 +64944,69 @@
       "source_name": "The Quantum Insider",
       "published": "Fri, 04 Dec 2026 08:59:15 +0000",
       "added_at": "2026-12-04T10:09:38.133725+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "VTT 建设约 5 亿欧元 Kvanttinova Hub 芯片与量子中试线(政府+欧盟出资 1 亿欧元),补量子芯片制造/中试瓶颈,中长期利好欧洲量子硬件供应链;项目方新闻稿,2029 年才完工,短期无收入影响",
+      "article_title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
+      "article_url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 10:30:36 +0000",
+      "added_at": "2026-12-04T11:10:57.218541+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "西班牙最高法院受理 Merlin、阿拉贡政府和 SpainDC 对数据中心法令的上诉,法令仍有效;并网与合规不确定性抬高项目风险溢价,利好能提供新增可再生电力、储能和需求灵活性的一层",
+      "article_title": "Spain's Supreme Court accepts SpainDC's appeals against nation's new 'Data Center Decree'",
+      "article_url": "https://www.datacenterdynamics.com/en/news/the-supreme-court-grants-appeals-against-the-data-center-decree/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 10:40:14 +0000",
+      "added_at": "2026-12-04T11:10:57.978648+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "西班牙数据中心法令诉讼期间三到六个月合规倒计时仍有效,南欧算力落地节奏放慢,偏利空当地数据中心开发商",
+      "article_title": "Spain's Supreme Court accepts SpainDC's appeals against nation's new 'Data Center Decree'",
+      "article_url": "https://www.datacenterdynamics.com/en/news/the-supreme-court-grants-appeals-against-the-data-center-decree/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 10:40:14 +0000",
+      "added_at": "2026-12-04T11:10:58.252435+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "瑞典 Svenska kraftnät 暂停 50MW 以上大负荷新并网至 2027 年 6 月,约 2.75GW 直接受影响,并研究让大负荷承担新增发电成本;继挪威、丹麦之后北欧电力约束系统化,利好自带电源、电网设备与已获容量资产",
+      "article_title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+      "article_url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 10:38:03 +0000",
+      "added_at": "2026-12-04T11:10:58.778984+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "瑞典暂停大负荷并网、数据中心占 26GW 队列中约 8GW,欧洲算力供给扩张放慢,属供给约束而非需求转弱",
+      "article_title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+      "article_url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 10:38:03 +0000",
+      "added_at": "2026-12-04T11:10:59.058143+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 发布基于 Gemma 4 的开放医疗 Agent 模型 MedGemma 2,支持函数调用、FHIR/SQL 查询和引用出处,推动医疗 Agent 落地并利好 EHR/数据互操作层;性能说法来自 Google 自述,临床效果未经独立验证",
+      "article_title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+      "article_url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 04 Dec 2026 10:49:11 +0000",
+      "added_at": "2026-12-04T11:10:59.875452+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "MedGemma 2 26B MoE 仅激活 4B 参数可在本地工作站运行,E4B 可在手机离线运行,为端侧推理芯片提供隐私敏感的高价值医疗场景",
+      "article_title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+      "article_url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 04 Dec 2026 10:49:11 +0000",
+      "added_at": "2026-12-04T11:11:00.159459+00:00"
     }
   ]
 }
