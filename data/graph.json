@@ -22687,6 +22687,75 @@
       "mentions": 1,
       "first_seen": "2026-12-04T18:10:09.504442+00:00",
       "last_seen": "2026-12-04T18:10:09.504442+00:00"
+    },
+    "quantumgate": {
+      "name": "QuantumGate",
+      "type": "company",
+      "sectors": [
+        "post-quantum cryptography services (Abu Dhabi)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T19:09:46.981640+00:00",
+      "last_seen": "2026-12-04T19:09:46.981640+00:00"
+    },
+    "advanced research council": {
+      "name": "Advanced Technology Research Council",
+      "type": "institution",
+      "sectors": [
+        "government R&D (Abu Dhabi)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T19:09:46.981640+00:00",
+      "last_seen": "2026-12-04T19:09:46.981640+00:00"
+    },
+    "abu dhabi department of government enablement": {
+      "name": "Abu Dhabi Department of Government Enablement",
+      "type": "institution",
+      "sectors": [
+        "government"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T19:09:46.981640+00:00",
+      "last_seen": "2026-12-04T19:09:46.981640+00:00"
+    },
+    "innovation institute": {
+      "name": "Technology Innovation Institute",
+      "type": "institution",
+      "sectors": [
+        "applied research (Abu Dhabi)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T19:09:46.981640+00:00",
+      "last_seen": "2026-12-04T19:09:46.981640+00:00"
+    },
+    "opaque": {
+      "name": "OPAQUE",
+      "type": "company",
+      "sectors": [
+        "confidential AI computing"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T19:09:46.981640+00:00",
+      "last_seen": "2026-12-04T19:09:46.981640+00:00"
     }
   },
   "edges": [
@@ -55173,6 +55242,66 @@
           "added_at": "2026-12-04T18:10:09.504442+00:00"
         }
       ]
+    },
+    {
+      "source": "quantumgate",
+      "target": "advanced research council",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "QuantumGate 隶属于阿布扎比先进技术研究委员会(ATRC)",
+          "article_title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
+          "article_url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 18:29:09 +0000",
+          "added_at": "2026-12-04T19:09:46.981640+00:00"
+        }
+      ]
+    },
+    {
+      "source": "innovation institute",
+      "target": "advanced research council",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "TII 同属 ATRC",
+          "article_title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
+          "article_url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 18:29:09 +0000",
+          "added_at": "2026-12-04T19:09:46.981640+00:00"
+        }
+      ]
+    },
+    {
+      "source": "abu dhabi department of government enablement",
+      "target": "quantumgate",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "DGE 与 QuantumGate 发起政府后量子安全准备项目,QuantumGate 在加密盘点评估与迁移规划阶段提供技术支持",
+          "article_title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
+          "article_url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 18:29:09 +0000",
+          "added_at": "2026-12-04T19:09:46.981640+00:00"
+        }
+      ]
+    },
+    {
+      "source": "opaque",
+      "target": "innovation institute",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "OPAQUE 今年早些时候收购 TII 研发的后量子与密码学 AI 技术,用于全球部署",
+          "article_title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
+          "article_url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 18:29:09 +0000",
+          "added_at": "2026-12-04T19:09:46.981640+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -65975,6 +66104,15 @@
       "source_name": "DataCenterDynamics",
       "published": "Fri, 04 Dec 2026 18:00:46 +0000",
       "added_at": "2026-12-04T18:10:10.043467+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "阿布扎比 DGE 与 ATRC 旗下 QuantumGate 启动政府后量子安全准备项目(官方新闻稿,未披露预算与时间表),第一阶段做加密资产盘点;PQC 迁移从美国政策扩展为多国主权采购,利好量子安全细分(密码盘点服务、HSM 与 PQC 硬件替换),属防御性预算而非量子硬件商业化",
+      "article_title": "Abu Dhabi Launches Government Post-Quantum Security Readiness Programme",
+      "article_url": "https://thequantuminsider.com/2026/12/04/abu-dhabi-government-post-quantum-security-readiness-programme/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 18:29:09 +0000",
+      "added_at": "2026-12-04T19:09:47.256514+00:00"
     }
   ]
 }
