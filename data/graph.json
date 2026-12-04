@@ -265,9 +265,9 @@
         "GPUs / AI systems",
         "AI chips / GPU"
       ],
-      "mentions": 147,
+      "mentions": 148,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-03T20:10:13.256443+00:00",
+      "last_seen": "2026-12-04T01:09:56.087432+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -6356,9 +6356,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 17,
+      "mentions": 18,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-03T20:10:13.256443+00:00"
+      "last_seen": "2026-12-04T01:09:56.087432+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -51944,6 +51944,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 03 Dec 2026 16:40:08 +0000",
           "added_at": "2026-12-03T17:10:21.112897+00:00"
+        },
+        {
+          "description": "Nvidia 曾向 Megaspeed 供应芯片,2025 年 6 月因其拒绝开箱检查列入禁止发货名单;参议院听证质疑 Nvidia 在停供后修改地区营收口径(此前新加坡占总营收 22%)淡化了 Megaspeed 的影响",
+          "article_title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "article_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 04 Dec 2026 00:35:52 +0000",
+          "added_at": "2026-12-04T01:09:56.087432+00:00"
         }
       ]
     },
@@ -64512,6 +64520,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 03 Dec 2026 23:46:33 +0000",
       "added_at": "2026-12-04T00:09:40.736770+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "参议院听证把 Nvidia 风波从出口合规扩展到财务披露(新加坡营收口径变更)和政治保护伞松动(Trump 表态放手调查、Warren 拟移交司法部),瓶颈是芯片去向可验证性与 Nvidia 数据可信度;偏利空的监管折价与情绪信号,不改变算力需求,芯片追踪合规与美国本土买家优先立法、国产替代链相对受益。",
+      "article_title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "article_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 04 Dec 2026 00:35:52 +0000",
+      "added_at": "2026-12-04T01:09:56.349516+00:00"
     }
   ]
 }
