@@ -487,9 +487,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 53,
+      "mentions": 54,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T12:11:28.833742+00:00"
+      "last_seen": "2026-12-04T18:10:09.504442+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -824,7 +824,8 @@
         "launch & satellites",
         "launch / satellites / AI compute",
         "launch and spacecraft",
-        "space / AI compute"
+        "space / AI compute",
+        "launch / satellite communications"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -832,9 +833,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 33,
+      "mentions": 34,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-03T16:11:30.518112+00:00"
+      "last_seen": "2026-12-04T18:10:08.978704+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -6172,9 +6173,9 @@
       ],
       "hot": null,
       "ticker": "TMUS",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-09T06:06:06.638896+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-04T18:10:08.978704+00:00"
     },
     "grain management": {
       "name": "Grain Management",
@@ -6185,9 +6186,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-09T06:06:06.638896+00:00",
-      "last_seen": "2026-11-09T06:06:06.638896+00:00"
+      "last_seen": "2026-12-04T18:10:08.978704+00:00"
     },
     "dte energy": {
       "name": "DTE Energy",
@@ -9950,9 +9951,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-16T14:12:40.415551+00:00",
-      "last_seen": "2026-11-26T20:35:53.053817+00:00"
+      "last_seen": "2026-12-04T18:10:09.504442+00:00"
     },
     "cyrusone": {
       "name": "CyrusOne",
@@ -18219,16 +18220,17 @@
       "name": "AT&T",
       "type": "company",
       "sectors": [
-        "telecom; enterprise AI adopter"
+        "telecom; enterprise AI adopter",
+        "telecom"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "T",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T16:11:19.738108+00:00",
-      "last_seen": "2026-11-25T16:11:19.738108+00:00"
+      "last_seen": "2026-12-04T18:10:08.978704+00:00"
     },
     "university of maryland": {
       "name": "University of Maryland",
@@ -22670,6 +22672,21 @@
       "mentions": 1,
       "first_seen": "2026-12-04T17:10:31.644320+00:00",
       "last_seen": "2026-12-04T17:10:31.644320+00:00"
+    },
+    "solarvest": {
+      "name": "Solarvest",
+      "type": "company",
+      "sectors": [
+        "solar & storage developer (Malaysia)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T18:10:09.504442+00:00",
+      "last_seen": "2026-12-04T18:10:09.504442+00:00"
     }
   },
   "edges": [
@@ -30234,6 +30251,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 06 Nov 2026 14:55:11 +0000",
           "added_at": "2026-11-09T06:06:06.638896+00:00"
+        },
+        {
+          "description": "SpaceX 拟以约 80 亿美元(报道数字)收购 Grain 的 14MHz 成对 800MHz 频谱,FCC 已受理并征求意见",
+          "article_title": "AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 18:01:58 +0000",
+          "added_at": "2026-12-04T18:10:08.978704+00:00"
         }
       ]
     },
@@ -55073,6 +55098,81 @@
           "added_at": "2026-12-04T17:10:31.644320+00:00"
         }
       ]
+    },
+    {
+      "source": "grain management",
+      "target": "tmobile us",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "8 月 29 亿美元频谱置换:Grain 拿到 800MHz,T-Mobile 拿走 Grain 的 600MHz",
+          "article_title": "AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 18:01:58 +0000",
+          "added_at": "2026-12-04T18:10:08.978704+00:00"
+        }
+      ]
+    },
+    {
+      "source": "att",
+      "target": "spacex",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Starlink Mobile 计划挑战美国地面运营商;AT&T 向 FCC 要求对 Grain 频谱交易做更彻底审查,质疑囤积频谱和缺少部署计划",
+          "article_title": "AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 18:01:58 +0000",
+          "added_at": "2026-12-04T18:10:08.978704+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "solarvest",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Amazon Data Services 与 Solarvest/Brookfield 合资方签 20 年 PPA,购买森美兰 114MWac 光伏+储能项目电力,预计 2029 年底开始",
+          "article_title": "Amazon inks 20-year Malaysian solar and storage PPA with Solarvest and Brookfield",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 18:00:46 +0000",
+          "added_at": "2026-12-04T18:10:09.504442+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "brookfield",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "同一份 20 年期马来西亚光储 PPA 的另一合资方(Brookfield 持股 49%)",
+          "article_title": "Amazon inks 20-year Malaysian solar and storage PPA with Solarvest and Brookfield",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 18:00:46 +0000",
+          "added_at": "2026-12-04T18:10:09.504442+00:00"
+        }
+      ]
+    },
+    {
+      "source": "solarvest",
+      "target": "brookfield",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "合资公司 Vesfiel Angelim(Solarvest 51%、Brookfield 49%),三到五年内在马来西亚开发至少 1.5GW 光伏和储能",
+          "article_title": "Amazon inks 20-year Malaysian solar and storage PPA with Solarvest and Brookfield",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 18:00:46 +0000",
+          "added_at": "2026-12-04T18:10:09.504442+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -65848,6 +65948,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Fri, 04 Dec 2026 16:47:12 +0000",
       "added_at": "2026-12-04T17:10:31.931854+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "偏利空/不确定:AT&T 质疑 SpaceX 约 80 亿美元 Grain 800MHz 频谱交易可能囤积频谱、缺少部署计划,乌克兰裔团体以 Starlink 在乌克兰限速为由质疑马斯克的许可证资质;Starlink Mobile 的瓶颈从钱转到监管许可和时间表,短期相对利好已持有频谱方与传统运营商",
+      "article_title": "AT&T, Ukrainian-American groups seek to halt SpaceX's Grain spectrum deal",
+      "article_url": "https://www.datacenterdynamics.com/en/news/att-ukrainian-american-groups-seek-to-halt-spacexs-grain-spectrum-deal/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 18:01:58 +0000",
+      "added_at": "2026-12-04T18:10:09.238989+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Amazon 在马来西亚 CRESS 框架下签 20 年 114MWac 光伏+储能 PPA(Solarvest/Brookfield 合资),东南亚云厂商拿电默认配储能,受益层是储能系统/电芯与能提供长期资本的基础设施投资方及本地开发商;金额容量未披露、2029 年底才供电",
+      "article_title": "Amazon inks 20-year Malaysian solar and storage PPA with Solarvest and Brookfield",
+      "article_url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 18:00:46 +0000",
+      "added_at": "2026-12-04T18:10:09.774945+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 在森美兰建两栋楼园区、吉隆坡外新购地,先锁电源再铺数据中心,马来西亚区域算力枢纽地位强化;但东南亚服务器出口管制仍有变数",
+      "article_title": "Amazon inks 20-year Malaysian solar and storage PPA with Solarvest and Brookfield",
+      "article_url": "https://www.datacenterdynamics.com/en/news/amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfield/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 18:00:46 +0000",
+      "added_at": "2026-12-04T18:10:10.043467+00:00"
     }
   ]
 }
