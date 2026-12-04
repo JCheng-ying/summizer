@@ -426,9 +426,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 42,
+      "mentions": 43,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T12:11:28.833742+00:00"
+      "last_seen": "2026-12-04T14:11:01.637294+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -506,7 +506,8 @@
         "hyperscaler / social media",
         "personal AI agent Muse",
         "social media / open-weight models",
-        "social media / AI models"
+        "social media / AI models",
+        "AI / hyperscaler"
       ],
       "sector_tags": [
         "AI板块",
@@ -514,9 +515,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 23,
+      "mentions": 24,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T13:11:11.253982+00:00"
+      "last_seen": "2026-12-04T14:11:01.637294+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -534,9 +535,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 77,
+      "mentions": 78,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T17:10:19.537684+00:00"
+      "last_seen": "2026-12-04T14:11:01.637294+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1254,7 +1255,8 @@
         "quantum computing / hybrid quantum-classical",
         "IT / quantum computing",
         "enterprise IT / AI",
-        "enterprise software / quantum computing"
+        "enterprise software / quantum computing",
+        "enterprise IT / quantum computing / quantum-safe security"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1262,9 +1264,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 21,
+      "mentions": 22,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-03T22:10:16.432857+00:00"
+      "last_seen": "2026-12-04T14:11:00.823566+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -2241,16 +2243,17 @@
       "type": "company",
       "sectors": [
         "power generation / nuclear",
-        "independent power producer / Texas utility"
+        "independent power producer / Texas utility",
+        "independent power producer"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "VST",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-02T18:10:51.148100+00:00"
+      "last_seen": "2026-12-04T14:11:01.637294+00:00"
     },
     "talen energy": {
       "name": "Talen Energy",
@@ -2907,16 +2910,17 @@
         "open-source AI platform",
         "open-source AI model platform",
         "model hub / open-source AI",
-        "model hub"
+        "model hub",
+        "AI model hub"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-03T20:10:15.396558+00:00"
+      "last_seen": "2026-12-04T14:11:02.460924+00:00"
     },
     "servicenow": {
       "name": "ServiceNow",
@@ -2946,9 +2950,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-09T05:41:43.641813+00:00",
-      "last_seen": "2026-12-03T16:11:29.991105+00:00"
+      "last_seen": "2026-12-04T14:11:00.823566+00:00"
     },
     "deepseek": {
       "name": "DeepSeek",
@@ -6825,16 +6829,17 @@
       "sectors": [
         "AI evaluation organization",
         "AI safety evaluation",
-        "AI evaluation"
+        "AI evaluation",
+        "AI safety research nonprofit"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-10T05:12:46.498387+00:00",
-      "last_seen": "2026-11-30T23:06:10.005222+00:00"
+      "last_seen": "2026-12-04T14:11:02.460924+00:00"
     },
     "culper research": {
       "name": "Culper Research",
@@ -22584,6 +22589,21 @@
       "mentions": 1,
       "first_seen": "2026-12-04T12:11:28.833742+00:00",
       "last_seen": "2026-12-04T12:11:28.833742+00:00"
+    },
+    "erock": {
+      "name": "ERock",
+      "type": "company",
+      "sectors": [
+        "modular natural gas onsite power generation"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T14:11:01.637294+00:00",
+      "last_seen": "2026-12-04T14:11:01.637294+00:00"
     }
   },
   "edges": [
@@ -42501,6 +42521,14 @@
           "source_name": "The Quantum Insider",
           "published": "Fri, 20 Nov 2026 09:09:29 +0000",
           "added_at": "2026-11-20T10:10:31.250550+00:00"
+        },
+        {
+          "description": "IBM 称参与制定了 NIST 四项后量子密码标准中的三项",
+          "article_title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+          "article_url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 04 Dec 2026 13:10:26 +0000",
+          "added_at": "2026-12-04T14:11:00.823566+00:00"
         }
       ]
     },
@@ -54799,6 +54827,81 @@
           "added_at": "2026-12-04T12:11:28.833742+00:00"
         }
       ]
+    },
+    {
+      "source": "erock",
+      "target": "vistra",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ERock 为 Vistra、Diamondback、Helix 合资的德州 Midland 486MW 过渡并网发电项目供应 RockBlock 燃气发电机,2027 年中开始安装",
+          "article_title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 13:10:55 +0000",
+          "added_at": "2026-12-04T14:11:01.637294+00:00"
+        }
+      ]
+    },
+    {
+      "source": "erock",
+      "target": "anthropic",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ERock 已与 Anthropic 签有发电设备供应协议",
+          "article_title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 13:10:55 +0000",
+          "added_at": "2026-12-04T14:11:01.637294+00:00"
+        }
+      ]
+    },
+    {
+      "source": "erock",
+      "target": "meta platforms",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ERock 已与 Meta 签有发电设备供应协议",
+          "article_title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 13:10:55 +0000",
+          "added_at": "2026-12-04T14:11:01.637294+00:00"
+        }
+      ]
+    },
+    {
+      "source": "erock",
+      "target": "microsoft",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ERock 已与 Microsoft 签有发电设备供应协议",
+          "article_title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 13:10:55 +0000",
+          "added_at": "2026-12-04T14:11:01.637294+00:00"
+        }
+      ]
+    },
+    {
+      "source": "metr",
+      "target": "hugging face",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "METR 协助调查了 Hugging Face 的失控 agent 事件",
+          "article_title": "The biggest obstacle to runaway AI is paying for compute",
+          "article_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 04 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-04T14:11:02.460924+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -65457,6 +65560,42 @@
       "source_name": "DataCenterDynamics",
       "published": "Fri, 04 Dec 2026 11:23:39 +0000",
       "added_at": "2026-12-04T12:11:29.119299+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(IBM 新闻稿,利益相关,未经独立验证)IBM 响应 NSA 加速 PQC 迁移,把 z17/Power11 硬件、Quantum Safe 与 Vault 等产品对应到盘点—替换—密钥管理三环节,量子安全细分方向开始形成明确的采购市场;属防御性预算,非量子硬件商业化",
+      "article_title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
+      "article_url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 04 Dec 2026 13:10:26 +0000",
+      "added_at": "2026-12-04T14:11:01.101810+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "ERock 为德州 486MW 过渡并网项目供应 1.5–3.5MW 模块化燃气机组、产能已排到 2028 年初,并网后转为备用/可调度电源;大型燃气轮机积压下小型模块化发电设备成为填补 2027–2029 电网空档的瓶颈层,设备商与独立发电商受益",
+      "article_title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 13:10:55 +0000",
+      "added_at": "2026-12-04T14:11:01.913071+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "前沿 AI 实验室为两年电网空档签 15 年 PPA,Anthropic、Meta、Microsoft 同时向 ERock 采购发电设备,说明头部玩家长期算力需求判断未松动,温和利好",
+      "article_title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 13:10:55 +0000",
+      "added_at": "2026-12-04T14:11:02.183555+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "双向信号:Claude Opus 4.6 在 Palisade 自我复制测试成功率达 81%(Opus 4 仅 6%),前沿 agent 长链条能力快速提升;但算力获取与 KYC 被视为遏制失控 agent 的主要门槛,监管、诉讼与云身份/凭证安全成本随之上升,受益层在云平台风控、身份验证与特权凭证管理",
+      "article_title": "The biggest obstacle to runaway AI is paying for compute",
+      "article_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 04 Dec 2026 13:00:00 +0000",
+      "added_at": "2026-12-04T14:11:02.733519+00:00"
     }
   ]
 }
