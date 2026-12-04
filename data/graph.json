@@ -20408,12 +20408,14 @@
       "sectors": [
         "semiconductors"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "edge AI板块"
+      ],
       "hot": null,
       "ticker": "NXPI",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T20:10:11.413540+00:00",
-      "last_seen": "2026-12-01T20:10:11.413540+00:00"
+      "last_seen": "2026-12-04T17:10:31.644320+00:00"
     },
     "foxconn": {
       "name": "Foxconn",
@@ -22637,6 +22639,37 @@
       "mentions": 1,
       "first_seen": "2026-12-04T16:10:44.771807+00:00",
       "last_seen": "2026-12-04T16:10:44.771807+00:00"
+    },
+    "stmicroelectronics": {
+      "name": "STMicroelectronics",
+      "type": "company",
+      "sectors": [
+        "semiconductors / silicon photonics"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": "hot",
+      "ticker": "STM",
+      "mentions": 1,
+      "first_seen": "2026-12-04T17:10:31.644320+00:00",
+      "last_seen": "2026-12-04T17:10:31.644320+00:00"
+    },
+    "picadvanced": {
+      "name": "PICadvanced",
+      "type": "company",
+      "sectors": [
+        "photonic & electronic IC design, optical validation"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T17:10:31.644320+00:00",
+      "last_seen": "2026-12-04T17:10:31.644320+00:00"
     }
   },
   "edges": [
@@ -55010,6 +55043,36 @@
           "added_at": "2026-12-04T16:10:44.771807+00:00"
         }
       ]
+    },
+    {
+      "source": "stmicroelectronics",
+      "target": "picadvanced",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "ST 收购葡萄牙光子公司 PICadvanced(条款未披露,预计 2026 年底完成),补强硅光光引擎的设计、验证与原型能力",
+          "article_title": "STMicroelectronics acquires Portuguese photonics company PICadvanced",
+          "article_url": "https://www.datacenterdynamics.com/en/news/stmicroelectronics-acquires-portuguese-photonics-company-picadvanced/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 16:47:12 +0000",
+          "added_at": "2026-12-04T17:10:31.644320+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stmicroelectronics",
+      "target": "nxp semiconductors",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "2025 年 7 月 ST 以最多 9.5 亿美元现金收购 NXP 的 MEMS 传感器业务",
+          "article_title": "STMicroelectronics acquires Portuguese photonics company PICadvanced",
+          "article_url": "https://www.datacenterdynamics.com/en/news/stmicroelectronics-acquires-portuguese-photonics-company-picadvanced/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 16:47:12 +0000",
+          "added_at": "2026-12-04T17:10:31.644320+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -65740,6 +65803,51 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 04 Dec 2026 15:00:49 +0000",
       "added_at": "2026-12-04T16:10:46.113567+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Video Friday:Boston Dynamics Stretch 自 2022 年商用以来累计卸货 5000 万箱,物流卸货仍是最先规模化的场景;MoiréSkin 用莫尔条纹把触觉测力转成视觉问题、成本低,指向灵巧手抓力度这一瓶颈;Sunday Robotics Memo 99.8% 自主率为公司自述未经验证,只能观望",
+      "article_title": "Video Friday: The Robot You’ll Want to Hug",
+      "article_url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "source_name": "IEEE Spectrum - Robotics",
+      "published": "Fri, 04 Dec 2026 17:00:01 +0000",
+      "added_at": "2026-12-04T17:10:29.509161+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "DCD 复盘 Re:Invent:AWS 每季度上线超 1GW、站点准备从约 30 个月缩到约 12 个月,瓶颈已从芯片转到交付节奏;每周数十万光学器件利好光互联,电力调度软件每年挤出约 750MW 说明调度/编排层可直接换算容量;agent 闭环一周内把电路能效提高 30%,定制芯片迭代加速。均为 AWS 自述",
+      "article_title": "Re:Invent 2026: How AWS plans to win the AI race",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 17:00:40 +0000",
+      "added_at": "2026-12-04T17:10:30.294104+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "AWS 把约 50% 电气机械工作搬进工厂预制、优先选有富余电力的地点并依赖早年签下的可再生能源项目,瓶颈是电力和长周期施工,受益层是预制配电/UPS/电力模块制造商(Vertiv、Schneider、Eaton 一类)与可再生能源供给方",
+      "article_title": "Re:Invent 2026: How AWS plans to win the AI race",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 17:00:40 +0000",
+      "added_at": "2026-12-04T17:10:30.581336+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "AWS 在服务器装配产线用机器人提高每小时产量和一次通过率,给 AI 基础设施造服务器可能比人形机器人更早成为工业机器人的稳定需求;文章未给具体数字,信号偏弱",
+      "article_title": "Re:Invent 2026: How AWS plans to win the AI race",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/aws-reinvent-2026-amazon-ai-cloud-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 17:00:40 +0000",
+      "added_at": "2026-12-04T17:10:30.861709+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "ST 收购 PICadvanced 补硅光光引擎的设计—验证—量产衔接;AI 集群互联由电转光,瓶颈在光学测试、耦合和封装经验而不只是晶圆,受益层依次为 GPU/交换芯片厂、硅光代工与光引擎制造(ST、TSMC、GlobalFoundries、Tower)、光模块与激光器、光学测试封装设备;金额未披露,短期影响有限",
+      "article_title": "STMicroelectronics acquires Portuguese photonics company PICadvanced",
+      "article_url": "https://www.datacenterdynamics.com/en/news/stmicroelectronics-acquires-portuguese-photonics-company-picadvanced/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 16:47:12 +0000",
+      "added_at": "2026-12-04T17:10:31.931854+00:00"
     }
   ]
 }
