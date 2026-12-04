@@ -265,9 +265,9 @@
         "GPUs / AI systems",
         "AI chips / GPU"
       ],
-      "mentions": 149,
+      "mentions": 150,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-04T02:09:33.794545+00:00",
+      "last_seen": "2026-12-04T12:11:25.425420+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -426,9 +426,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 41,
+      "mentions": 42,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T11:10:19.180394+00:00"
+      "last_seen": "2026-12-04T12:11:28.833742+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -487,9 +487,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 52,
+      "mentions": 53,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T22:10:15.909930+00:00"
+      "last_seen": "2026-12-04T12:11:28.833742+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -4719,15 +4719,18 @@
     "krafton": {
       "name": "Krafton",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "Korean game publisher / AI"
+      ],
       "sector_tags": [
-        "机器人板块"
+        "机器人板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-02T01:41:31.012035+00:00",
-      "last_seen": "2026-11-02T01:41:31.012035+00:00"
+      "last_seen": "2026-12-04T12:11:25.425420+00:00"
     },
     "ludo": {
       "name": "Ludo Robotics",
@@ -5628,7 +5631,8 @@
         "private equity / infrastructure",
         "alternative asset manager",
         "alternative asset manager / digital infrastructure investor",
-        "asset management"
+        "asset management",
+        "private equity / infrastructure investor"
       ],
       "sector_tags": [
         "AI板块",
@@ -5636,9 +5640,9 @@
       ],
       "hot": "hot",
       "ticker": "BX",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-11-06T07:01:18.116586+00:00",
-      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+      "last_seen": "2026-12-04T12:11:24.513229+00:00"
     },
     "martin uav": {
       "name": "Martin UAV",
@@ -8280,7 +8284,8 @@
       "type": "company",
       "sectors": [
         "APAC hyperscale data centers",
-        "data center developer"
+        "data center developer",
+        "APAC hyperscale data center operator"
       ],
       "sector_tags": [
         "AI板块",
@@ -8288,9 +8293,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-13T10:11:35.296951+00:00",
-      "last_seen": "2026-11-16T18:11:41.269696+00:00"
+      "last_seen": "2026-12-04T12:11:24.513229+00:00"
     },
     "european energy": {
       "name": "European Energy",
@@ -8311,14 +8316,15 @@
       "name": "Canadian Pension Plan (CPP)",
       "type": "institution",
       "sectors": [
-        "pension fund"
+        "pension fund",
+        "pension fund investor"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-13T10:11:35.296951+00:00",
-      "last_seen": "2026-11-14T11:09:37.684630+00:00"
+      "last_seen": "2026-12-04T12:11:24.513229+00:00"
     },
     "lumina cloudinfra": {
       "name": "Lumina CloudInfra",
@@ -16165,17 +16171,19 @@
       "type": "company",
       "sectors": [
         "wave-powered floating AI compute",
-        "wave-powered floating AI inference nodes"
+        "wave-powered floating AI inference nodes",
+        "wave-powered floating data centers"
       ],
       "sector_tags": [
         "AI板块",
-        "能源板块"
+        "能源板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T17:11:37.911444+00:00",
-      "last_seen": "2026-11-25T17:12:13.946653+00:00"
+      "last_seen": "2026-12-04T12:11:26.853243+00:00"
     },
     "peter thiel": {
       "name": "Peter Thiel",
@@ -16188,9 +16196,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T17:11:37.911444+00:00",
-      "last_seen": "2026-11-25T17:12:13.946653+00:00"
+      "last_seen": "2026-12-04T12:11:26.853243+00:00"
     },
     "naver": {
       "name": "Naver",
@@ -16204,9 +16212,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T17:11:37.911444+00:00",
-      "last_seen": "2026-11-25T17:12:13.946653+00:00"
+      "last_seen": "2026-12-04T12:11:26.853243+00:00"
     },
     "subsea cloud": {
       "name": "Subsea Cloud",
@@ -17595,16 +17603,17 @@
       "name": "Digital Realty",
       "type": "company",
       "sectors": [
-        "colocation data centers"
+        "colocation data centers",
+        "data center REIT"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "DLR",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-25T09:11:19.252647+00:00",
-      "last_seen": "2026-11-25T12:11:43.701842+00:00"
+      "last_seen": "2026-12-04T12:11:26.014877+00:00"
     },
     "global switch": {
       "name": "Global Switch",
@@ -22430,6 +22439,151 @@
       "mentions": 1,
       "first_seen": "2026-12-04T11:10:59.596752+00:00",
       "last_seen": "2026-12-04T11:10:59.596752+00:00"
+    },
+    "japan ministry of economy trade and industry": {
+      "name": "Japan Ministry of Economy, Trade and Industry",
+      "type": "institution",
+      "sectors": [
+        "Japanese government / GX Strategic Regions"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:24.513229+00:00",
+      "last_seen": "2026-12-04T12:11:24.513229+00:00"
+    },
+    "krafton grid": {
+      "name": "Krafton Grid",
+      "type": "company",
+      "sectors": [
+        "AI data center subsidiary"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:25.425420+00:00",
+      "last_seen": "2026-12-04T12:11:25.425420+00:00"
+    },
+    "nhn cloud": {
+      "name": "NHN Cloud",
+      "type": "company",
+      "sectors": [
+        "Korean cloud / GPU provider"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:25.425420+00:00",
+      "last_seen": "2026-12-04T12:11:25.425420+00:00"
+    },
+    "elice": {
+      "name": "Elice Group",
+      "type": "company",
+      "sectors": [
+        "Korean AI / GPU infrastructure"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:25.425420+00:00",
+      "last_seen": "2026-12-04T12:11:25.425420+00:00"
+    },
+    "teraco": {
+      "name": "Teraco",
+      "type": "company",
+      "sectors": [
+        "South African data center operator"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:26.014877+00:00",
+      "last_seen": "2026-12-04T12:11:26.014877+00:00"
+    },
+    "berkshire partners": {
+      "name": "Berkshire Partners",
+      "type": "company",
+      "sectors": [
+        "US private equity"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:26.014877+00:00",
+      "last_seen": "2026-12-04T12:11:26.014877+00:00"
+    },
+    "gigascale capital": {
+      "name": "Gigascale Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:26.853243+00:00",
+      "last_seen": "2026-12-04T12:11:26.853243+00:00"
+    },
+    "lowercarbon capital": {
+      "name": "Lowercarbon Capital",
+      "type": "company",
+      "sectors": [
+        "climate venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:26.853243+00:00",
+      "last_seen": "2026-12-04T12:11:26.853243+00:00"
+    },
+    "uk government": {
+      "name": "UK Government",
+      "type": "institution",
+      "sectors": [
+        "National Cloud Infrastructure Programme"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:28.833742+00:00",
+      "last_seen": "2026-12-04T12:11:28.833742+00:00"
+    },
+    "civo": {
+      "name": "Civo",
+      "type": "company",
+      "sectors": [
+        "UK cloud platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-04T12:11:28.833742+00:00",
+      "last_seen": "2026-12-04T12:11:28.833742+00:00"
     }
   },
   "edges": [
@@ -33678,6 +33832,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 09:58:23 +0000",
           "added_at": "2026-11-13T10:11:35.296951+00:00"
+        },
+        {
+          "description": "Blackstone 与 CPP 于 2024 年以 161 亿美元收购 AirTrunk;AirTrunk 现计划在日本投资约 200 亿美元新增约 900MW",
+          "article_title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:45:21 +0000",
+          "added_at": "2026-12-04T12:11:24.513229+00:00"
         }
       ]
     },
@@ -33693,6 +33855,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 09:58:23 +0000",
           "added_at": "2026-11-13T10:11:35.296951+00:00"
+        },
+        {
+          "description": "CPP 与 Blackstone 于 2024 年共同收购 AirTrunk",
+          "article_title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:45:21 +0000",
+          "added_at": "2026-12-04T12:11:24.513229+00:00"
         }
       ]
     },
@@ -44486,6 +44656,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 25 Nov 2026 17:00:42 +0000",
           "added_at": "2026-11-25T17:12:13.946653+00:00"
+        },
+        {
+          "description": "此前 1.4 亿美元融资的投资方之一",
+          "article_title": "Panthalassa raises $250m to fund wave-powered floating data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:31:31 +0000",
+          "added_at": "2026-12-04T12:11:26.853243+00:00"
         }
       ]
     },
@@ -44509,6 +44687,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 25 Nov 2026 17:00:42 +0000",
           "added_at": "2026-11-25T17:12:13.946653+00:00"
+        },
+        {
+          "description": "此前 1.4 亿美元融资的投资方之一",
+          "article_title": "Panthalassa raises $250m to fund wave-powered floating data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:31:31 +0000",
+          "added_at": "2026-12-04T12:11:26.853243+00:00"
         }
       ]
     },
@@ -54446,6 +54632,171 @@
           "source_name": "SiliconANGLE",
           "published": "Fri, 04 Dec 2026 10:49:11 +0000",
           "added_at": "2026-12-04T11:10:59.596752+00:00"
+        }
+      ]
+    },
+    {
+      "source": "japan ministry of economy trade and industry",
+      "target": "airtrunk",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AirTrunk 计划在 METI 指定的 GX 战略区域与本地合作方建设一期 400MW、约 60 亿美元的区域数据中心集群,响应数据中心靠近发电侧的政策",
+          "article_title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:45:21 +0000",
+          "added_at": "2026-12-04T12:11:24.513229+00:00"
+        }
+      ]
+    },
+    {
+      "source": "krafton",
+      "target": "krafton grid",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Krafton 成立 AI 数据中心子公司 Krafton Grid,计划投 2500 亿韩元建设中长期 AI 基础设施",
+          "article_title": "Korean game publisher behind PUBG and Subnautica targets AI data center development",
+          "article_url": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:42:57 +0000",
+          "added_at": "2026-12-04T12:11:25.425420+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nhn cloud",
+      "target": "krafton",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Krafton 与 NHN Cloud 合作采购 GPU 集群(2770 亿韩元计划),预计 2027 年 7 月完成",
+          "article_title": "Korean game publisher behind PUBG and Subnautica targets AI data center development",
+          "article_url": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:42:57 +0000",
+          "added_at": "2026-12-04T12:11:25.425420+00:00"
+        }
+      ]
+    },
+    {
+      "source": "elice",
+      "target": "krafton",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Krafton 与 Elice Group 合作采购 GPU 集群,预计 2027 年 7 月完成",
+          "article_title": "Korean game publisher behind PUBG and Subnautica targets AI data center development",
+          "article_url": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:42:57 +0000",
+          "added_at": "2026-12-04T12:11:25.425420+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "krafton",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Krafton 2025 年 10 月引入约 1000 亿韩元的 Nvidia B300 集群",
+          "article_title": "Korean game publisher behind PUBG and Subnautica targets AI data center development",
+          "article_url": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:42:57 +0000",
+          "added_at": "2026-12-04T12:11:25.425420+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital realty",
+      "target": "teraco",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Digital Realty 以 6.5 亿美元将 Teraco 持股从 61% 提高到 77%,卖方为 Berkshire Partners",
+          "article_title": "Berkshire Partners sells its stake in South African operator Teraco to Digital Realty",
+          "article_url": "https://www.datacenterdynamics.com/en/news/berkshire-partners-sells-its-stake-in-south-african-operator-teraco-to-digital-realty/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:39:53 +0000",
+          "added_at": "2026-12-04T12:11:26.014877+00:00"
+        }
+      ]
+    },
+    {
+      "source": "berkshire partners",
+      "target": "teraco",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Berkshire 2019 年投资 Teraco,通过两步出售给 Digital Realty 完成退出",
+          "article_title": "Berkshire Partners sells its stake in South African operator Teraco to Digital Realty",
+          "article_url": "https://www.datacenterdynamics.com/en/news/berkshire-partners-sells-its-stake-in-south-african-operator-teraco-to-digital-realty/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:39:53 +0000",
+          "added_at": "2026-12-04T12:11:26.014877+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gigascale capital",
+      "target": "panthalassa",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Panthalassa 2.5 亿美元融资,估值 19.5 亿美元",
+          "article_title": "Panthalassa raises $250m to fund wave-powered floating data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:31:31 +0000",
+          "added_at": "2026-12-04T12:11:26.853243+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lowercarbon capital",
+      "target": "panthalassa",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Panthalassa 2.5 亿美元融资",
+          "article_title": "Panthalassa raises $250m to fund wave-powered floating data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:31:31 +0000",
+          "added_at": "2026-12-04T12:11:26.853243+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "uk government",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "2022.1-2026.10 英国公共部门在 AWS 上支出 12.2 亿英镑,以 36% 的合同数拿下 75% 的金额",
+          "article_title": "UK Gov't launches £1bn public-sector cloud spend program",
+          "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-launches-1bn-public-sector-cloud-spend-program/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:23:39 +0000",
+          "added_at": "2026-12-04T12:11:28.833742+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "uk government",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "同期英国公共部门在 Azure 上支出 3.55 亿英镑",
+          "article_title": "UK Gov't launches £1bn public-sector cloud spend program",
+          "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-launches-1bn-public-sector-cloud-spend-program/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 11:23:39 +0000",
+          "added_at": "2026-12-04T12:11:28.833742+00:00"
         }
       ]
     }
@@ -65007,6 +65358,105 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 04 Dec 2026 10:49:11 +0000",
       "added_at": "2026-12-04T11:11:00.159459+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "AirTrunk 在日本投约 200 亿美元新增 900MW,其中 400MW 落在 METI 的 GX 战略区域,政策引导数据中心向发电侧迁移,利好日本地方电力、就近可调度电源与输变电设备",
+      "article_title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
+      "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:45:21 +0000",
+      "added_at": "2026-12-04T12:11:24.818274+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AirTrunk 日本新增约 900MW 云/AI 容量,在日总规模超 1.4GW,算力需求延续;首批容量 2029 年才上线,属长周期布局",
+      "article_title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
+      "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:45:21 +0000",
+      "added_at": "2026-12-04T12:11:25.122653+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Krafton 成立 Krafton Grid,投约 4 亿美元采购 GPU 并自建 AI 数据中心,非科技巨头的企业级算力需求扩散,利好 Nvidia 与 NHN Cloud 等本土 GPU 云;自研模型商业化尚未验证",
+      "article_title": "Korean game publisher behind PUBG and Subnautica targets AI data center development",
+      "article_url": "https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:42:57 +0000",
+      "added_at": "2026-12-04T12:11:25.734691+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Digital Realty 以 6.5 亿美元把 Teraco 持股增至 77%,Teraco 推进 120MW 自建光伏应对南非电网不稳,新兴市场数据中心价值取决于自带电源能力,利好光伏+储能",
+      "article_title": "Berkshire Partners sells its stake in South African operator Teraco to Digital Realty",
+      "article_url": "https://www.datacenterdynamics.com/en/news/berkshire-partners-sells-its-stake-in-south-african-operator-teraco-to-digital-realty/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:39:53 +0000",
+      "added_at": "2026-12-04T12:11:26.293871+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Digital Realty 加仓非洲最大数据中心运营商 Teraco(收入 30% CAGR),区域龙头容量稀缺;非洲需求以云为主,对 AI 算力拉动偏间接",
+      "article_title": "Berkshire Partners sells its stake in South African operator Teraco to Digital Realty",
+      "article_url": "https://www.datacenterdynamics.com/en/news/berkshire-partners-sells-its-stake-in-south-african-operator-teraco-to-digital-realty/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:39:53 +0000",
+      "added_at": "2026-12-04T12:11:26.571209+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Panthalassa 融资 2.5 亿美元、估值 19.5 亿美元,以波浪能为海上推理节点供电,海洋能首次出现规模化潜在需求方;Ocean 3 仅 30kW,商用 Ocean 4 明年才推出",
+      "article_title": "Panthalassa raises $250m to fund wave-powered floating data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:31:31 +0000",
+      "added_at": "2026-12-04T12:11:27.140261+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Panthalassa 几百 kW、卫星联网、专跑推理/强化学习的海上节点本质上是分布式边缘推理单元,利好高能效推理芯片",
+      "article_title": "Panthalassa raises $250m to fund wave-powered floating data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:31:31 +0000",
+      "added_at": "2026-12-04T12:11:27.429623+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Panthalassa 浮动数据中心完全依赖卫星联网,海上算力扩张为低轨卫星通信带来稳定带宽需求",
+      "article_title": "Panthalassa raises $250m to fund wave-powered floating data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:31:31 +0000",
+      "added_at": "2026-12-04T12:11:27.723473+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Microsoft 赶在 Aurora 数据中心暂停令生效前三天提交四栋楼园区申请,不受暂停令影响但预计仍需公开听证;社区许可成硬约束,早锁定土地的 hyperscaler 储备价值上升",
+      "article_title": "Microsoft proposes data center campus in Aurora, Colorado",
+      "article_url": "https://www.datacenterdynamics.com/en/news/microsoft-proposes-data-center-campus-in-aurora-colorado/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:25:09 +0000",
+      "added_at": "2026-12-04T12:11:28.261908+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Microsoft Aurora 园区配套自建变电站,大型园区自建输变电设施成常态,利好电力设备商",
+      "article_title": "Microsoft proposes data center campus in Aurora, Colorado",
+      "article_url": "https://www.datacenterdynamics.com/en/news/microsoft-proposes-data-center-campus-in-aurora-colorado/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:25:09 +0000",
+      "added_at": "2026-12-04T12:11:28.546684+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "英国推出约 10 亿英镑/年的公共部门云集中采购 NCIP,目标减少对单一供应商依赖,叠加 CMA 对 AWS/Microsoft 的调查,边际利好主权云与份额较小的云厂商、边际利空 AWS;规则 2027 年底才落地",
+      "article_title": "UK Gov't launches £1bn public-sector cloud spend program",
+      "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-launches-1bn-public-sector-cloud-spend-program/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 11:23:39 +0000",
+      "added_at": "2026-12-04T12:11:29.119299+00:00"
     }
   ]
 }
