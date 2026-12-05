@@ -22867,6 +22867,37 @@
       "mentions": 1,
       "first_seen": "2026-12-05T05:24:41.605300+00:00",
       "last_seen": "2026-12-05T05:24:41.605300+00:00"
+    },
+    "legrand": {
+      "name": "Legrand",
+      "type": "company",
+      "sectors": [
+        "electrical & digital building infrastructure / data center power distribution"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T08:09:55.324659+00:00",
+      "last_seen": "2026-12-05T08:09:55.324659+00:00"
+    },
+    "starline": {
+      "name": "Starline",
+      "type": "company",
+      "sectors": [
+        "data center busway / power distribution"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T08:09:55.324659+00:00",
+      "last_seen": "2026-12-05T08:09:55.324659+00:00"
     }
   },
   "edges": [
@@ -55670,6 +55701,21 @@
           "added_at": "2026-12-05T05:24:42.903266+00:00"
         }
       ]
+    },
+    {
+      "source": "starline",
+      "target": "legrand",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Starline 是 Legrand 旗下品牌,推出 T5 双母排母线槽应对 AI 高密度机柜配电(赞助内容)",
+          "article_title": "Sponsored: The progression of power",
+          "article_url": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sat, 05 Dec 2026 08:00:00 +0000",
+          "added_at": "2026-12-05T08:09:55.324659+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -66571,6 +66617,24 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 04 Dec 2026 21:19:50 +0000",
       "added_at": "2026-12-05T05:24:43.181546+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Legrand/Starline 赞助文章:AI 机柜与传统机柜在同一机房并存、800VDC 转型临近,带动母线槽、PDU 等配电设备的存量机房改造需求(利益相关,产品指标未经独立验证)",
+      "article_title": "Sponsored: The progression of power",
+      "article_url": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
+      "source_name": "DataCenterDynamics",
+      "published": "Sat, 05 Dec 2026 08:00:00 +0000",
+      "added_at": "2026-12-05T08:09:55.692875+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Legrand/Starline 赞助文章:Uptime 调查显示约四分之一运营商已有 30kW 以上机柜,配电能否原地扩容是 GB200 等高密度算力落地老机房的物理前提(利益相关)",
+      "article_title": "Sponsored: The progression of power",
+      "article_url": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
+      "source_name": "DataCenterDynamics",
+      "published": "Sat, 05 Dec 2026 08:00:00 +0000",
+      "added_at": "2026-12-05T08:09:56.047091+00:00"
     }
   ]
 }
