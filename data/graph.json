@@ -448,9 +448,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 59,
+      "mentions": 60,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T05:24:42.903266+00:00"
+      "last_seen": "2026-12-05T21:10:12.049224+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -537,9 +537,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 80,
+      "mentions": 81,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T05:24:35.290521+00:00"
+      "last_seen": "2026-12-05T21:10:12.049224+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -26664,6 +26664,14 @@
           "source_name": "The Quantum Insider",
           "published": "Thu, 03 Dec 2026 09:49:50 +0000",
           "added_at": "2026-12-03T11:10:19.180394+00:00"
+        },
+        {
+          "description": "两家联合发表声明,称各自独立发现部分互联网密码的数学弱点但不构成直接威胁,支持加速迁移后量子密码,并限制发现的访问、不公开方法与时间线",
+          "article_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "article_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 05 Dec 2026 20:22:40 +0000",
+          "added_at": "2026-12-05T21:10:12.049224+00:00"
         }
       ]
     },
@@ -67662,6 +67670,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Sat, 05 Dec 2026 18:51:03 +0000",
       "added_at": "2026-12-05T19:09:58.369925+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "OpenAI 与 Anthropic 模型能独立发现影响互联网密码的弱点并推动政府政策,强化能力与国家安全合作方叙事;但限制访问、收紧最强模型安保意味着前沿发布节奏和监管成本上升,对软件层是两面信号",
+      "article_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "article_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "added_at": "2026-12-05T21:10:12.311372+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "两家实验室声明再次为后量子密码迁移背书(新标准基于不同数学、不共享这些弱点),量子安全与 PQC 迁移服务继续获得真实预算;弱点由 AI 发现而非量子硬件突破,利好量子安全而非量子硬件本身",
+      "article_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "article_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "added_at": "2026-12-05T21:10:12.587979+00:00"
     }
   ]
 }
