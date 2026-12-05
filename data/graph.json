@@ -2012,9 +2012,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 74,
+      "mentions": 75,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T11:10:59.596752+00:00"
+      "last_seen": "2026-12-05T19:09:58.086315+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -23142,6 +23142,34 @@
       "mentions": 1,
       "first_seen": "2026-12-05T16:11:59.672461+00:00",
       "last_seen": "2026-12-05T16:11:59.672461+00:00"
+    },
+    "youtube": {
+      "name": "YouTube",
+      "type": "company",
+      "sectors": [
+        "video / music streaming platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T19:09:58.086315+00:00",
+      "last_seen": "2026-12-05T19:09:58.086315+00:00"
+    },
+    "tidal": {
+      "name": "Tidal",
+      "type": "company",
+      "sectors": [
+        "music streaming"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T19:09:58.086315+00:00",
+      "last_seen": "2026-12-05T19:09:58.086315+00:00"
     }
   },
   "edges": [
@@ -56568,6 +56596,36 @@
           "added_at": "2026-12-05T18:10:29.412518+00:00"
         }
       ]
+    },
+    {
+      "source": "alphabet",
+      "target": "youtube",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "YouTube 为 Alphabet 旗下平台,宣布将“完全 AI”生成的音乐排除在订阅收入分成之外",
+          "article_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "article_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+          "added_at": "2026-12-05T19:09:58.086315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "target": "tidal",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两者同为音乐流媒体平台;Tidal 上月禁止“完全 AI”曲目,YouTube 采用相同的“完全 AI”界线但选择不移除、只排除订阅分成",
+          "article_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "article_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+          "added_at": "2026-12-05T19:09:58.086315+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -67595,6 +67653,15 @@
       "source_name": "SiliconANGLE",
       "published": "Sat, 05 Dec 2026 17:49:27 +0000",
       "added_at": "2026-12-05T18:10:29.722420+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "YouTube 将“完全 AI”音乐排除在订阅分成外(广告收入暂不处理)、推出 AI 声音模拟扫描下架工具并在推荐中优先人类音乐,继 Tidal 之后又一平台划线:对靠批量上传 AI 曲目分成的纯 AI 音乐生成应用偏利空;瓶颈在 AI 内容检测与溯源,检测/声纹识别/版权管理层相对受益,对算力层影响很小",
+      "article_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "article_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+      "added_at": "2026-12-05T19:09:58.369925+00:00"
     }
   ]
 }
