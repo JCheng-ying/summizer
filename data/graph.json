@@ -265,9 +265,9 @@
         "GPUs / AI systems",
         "AI chips / GPU"
       ],
-      "mentions": 150,
+      "mentions": 151,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-04T12:11:25.425420+00:00",
+      "last_seen": "2026-12-05T05:24:39.159751+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -447,9 +447,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 56,
+      "mentions": 59,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T16:10:44.771807+00:00"
+      "last_seen": "2026-12-05T05:24:42.903266+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -535,9 +535,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 79,
+      "mentions": 80,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T16:10:44.771807+00:00"
+      "last_seen": "2026-12-05T05:24:35.290521+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -601,16 +601,17 @@
       "type": "company",
       "sectors": [
         "foundry",
-        "semiconductor foundry"
+        "semiconductor foundry",
+        "semiconductor foundry & advanced packaging"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "TSM",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-20T01:11:33.292659+00:00"
+      "last_seen": "2026-12-05T05:24:40.771934+00:00"
     },
     "coreweave": {
       "name": "CoreWeave",
@@ -619,16 +620,17 @@
         "neocloud",
         "AI neocloud",
         "GPU cloud / neocloud",
-        "AI cloud"
+        "AI cloud",
+        "GPU cloud (neocloud)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T18:12:50.794316+00:00"
+      "last_seen": "2026-12-05T05:24:42.903266+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -775,16 +777,17 @@
       "sectors": [
         "neocloud",
         "GPU cloud / neocloud",
-        "AI cloud / neocloud"
+        "AI cloud / neocloud",
+        "GPU cloud (neocloud)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": "NBIS",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-02T13:10:58.856105+00:00"
+      "last_seen": "2026-12-05T05:24:42.903266+00:00"
     },
     "langchain": {
       "name": "LangChain",
@@ -848,16 +851,17 @@
         "launch",
         "launch provider",
         "launch / Project Sunrise orbital data centers",
-        "launch / space infrastructure"
+        "launch / space infrastructure",
+        "launch vehicles (New Glenn)"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-26T20:35:37.007406+00:00"
+      "last_seen": "2026-12-05T05:24:36.299455+00:00"
     },
     "rocket lab": {
       "name": "Rocket Lab",
@@ -962,16 +966,17 @@
         "satellite broadband",
         "direct-to-device satellites",
         "satellite direct-to-device",
-        "direct-to-device LEO satellite constellation"
+        "direct-to-device LEO satellite constellation",
+        "satellite direct-to-cell"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "ASTS",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-24T11:10:00.760480+00:00"
+      "last_seen": "2026-12-05T05:24:36.299455+00:00"
     },
     "iridium communications": {
       "name": "Iridium Communications",
@@ -1870,9 +1875,9 @@
       ],
       "hot": "hot",
       "ticker": "AAPL",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-03T11:10:19.180394+00:00"
+      "last_seen": "2026-12-05T05:24:40.771934+00:00"
     },
     "arm plc": {
       "name": "Arm Holdings plc",
@@ -2873,9 +2878,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 18,
+      "mentions": 19,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-02T22:10:24.978688+00:00"
+      "last_seen": "2026-12-05T05:24:36.299455+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -3053,9 +3058,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-11T04:23:57.515490+00:00",
-      "last_seen": "2026-11-16T17:10:40.450981+00:00"
+      "last_seen": "2026-12-05T05:24:40.213739+00:00"
     },
     "karlsruhe institute of": {
       "name": "Karlsruhe Institute of Technology",
@@ -6840,9 +6845,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-10T05:12:46.498387+00:00",
-      "last_seen": "2026-12-04T14:11:02.460924+00:00"
+      "last_seen": "2026-12-05T05:24:40.213739+00:00"
     },
     "culper research": {
       "name": "Culper Research",
@@ -7564,7 +7569,8 @@
       "type": "company",
       "sectors": [
         "neocloud / bitcoin mining",
-        "neocloud"
+        "neocloud",
+        "GPU cloud (neocloud)"
       ],
       "sector_tags": [
         "AI板块",
@@ -7572,9 +7578,9 @@
       ],
       "hot": null,
       "ticker": "IREN",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-12T04:06:42.206381+00:00",
-      "last_seen": "2026-11-13T06:17:10.573039+00:00"
+      "last_seen": "2026-12-05T05:24:42.903266+00:00"
     },
     "fractile": {
       "name": "Fractile",
@@ -9943,7 +9949,8 @@
         "infrastructure investor / developer",
         "infrastructure asset manager",
         "infrastructure investor",
-        "infrastructure investment"
+        "infrastructure investment",
+        "infrastructure asset management"
       ],
       "sector_tags": [
         "能源板块",
@@ -9951,9 +9958,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-16T14:12:40.415551+00:00",
-      "last_seen": "2026-12-04T18:10:09.504442+00:00"
+      "last_seen": "2026-12-05T05:24:37.094915+00:00"
     },
     "cyrusone": {
       "name": "CyrusOne",
@@ -12056,16 +12063,17 @@
       "name": "Vals",
       "type": "company",
       "sectors": [
-        "AI model evaluation / red-teaming"
+        "AI model evaluation / red-teaming",
+        "AI model evaluation"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T18:11:18.536127+00:00",
-      "last_seen": "2026-11-17T18:11:18.536127+00:00"
+      "last_seen": "2026-12-05T05:24:35.290521+00:00"
     },
     "us department of defense": {
       "name": "U.S. Department of Defense",
@@ -16333,7 +16341,8 @@
       "sectors": [
         "CPUs / GPUs",
         "GPU / CPU",
-        "semiconductors"
+        "semiconductors",
+        "CPUs / AI accelerators"
       ],
       "sector_tags": [
         "AI板块",
@@ -16341,9 +16350,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-23T18:11:07.905197+00:00",
-      "last_seen": "2026-12-02T10:09:53.464767+00:00"
+      "last_seen": "2026-12-05T05:24:40.771934+00:00"
     },
     "mext": {
       "name": "Mext",
@@ -17628,16 +17637,17 @@
       "name": "Global Switch",
       "type": "company",
       "sectors": [
-        "colocation data centers"
+        "colocation data centers",
+        "data center operator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T09:11:19.252647+00:00",
-      "last_seen": "2026-11-25T09:11:19.252647+00:00"
+      "last_seen": "2026-12-05T05:24:37.094915+00:00"
     },
     "nexent capital": {
       "name": "Nexent Capital",
@@ -20445,9 +20455,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T21:11:01.224495+00:00",
-      "last_seen": "2026-12-01T21:11:01.224495+00:00"
+      "last_seen": "2026-12-05T05:24:35.290521+00:00"
     },
     "ibew local 26": {
       "name": "IBEW Local 26",
@@ -22756,6 +22766,107 @@
       "mentions": 1,
       "first_seen": "2026-12-04T19:09:46.981640+00:00",
       "last_seen": "2026-12-04T19:09:46.981640+00:00"
+    },
+    "drax": {
+      "name": "Drax",
+      "type": "company",
+      "sectors": [
+        "UK power generation (biomass)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T05:24:37.094915+00:00",
+      "last_seen": "2026-12-05T05:24:37.094915+00:00"
+    },
+    "radiant": {
+      "name": "Radiant",
+      "type": "company",
+      "sectors": [
+        "AI infrastructure platform (UK)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T05:24:37.094915+00:00",
+      "last_seen": "2026-12-05T05:24:37.094915+00:00"
+    },
+    "pwc": {
+      "name": "PwC",
+      "type": "company",
+      "sectors": [
+        "audit and professional services"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T05:24:39.159751+00:00",
+      "last_seen": "2026-12-05T05:24:39.159751+00:00"
+    },
+    "goodfire": {
+      "name": "Goodfire",
+      "type": "company",
+      "sectors": [
+        "AI interpretability"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T05:24:40.213739+00:00",
+      "last_seen": "2026-12-05T05:24:40.213739+00:00"
+    },
+    "transluce": {
+      "name": "Transluce",
+      "type": "institution",
+      "sectors": [
+        "AI interpretability / evaluation"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T05:24:40.213739+00:00",
+      "last_seen": "2026-12-05T05:24:40.213739+00:00"
+    },
+    "f5": {
+      "name": "F5",
+      "type": "company",
+      "sectors": [
+        "application delivery & security"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "FFIV",
+      "mentions": 1,
+      "first_seen": "2026-12-05T05:24:41.605300+00:00",
+      "last_seen": "2026-12-05T05:24:41.605300+00:00"
+    },
+    "zenity": {
+      "name": "Zenity",
+      "type": "company",
+      "sectors": [
+        "AI agent security"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T05:24:41.605300+00:00",
+      "last_seen": "2026-12-05T05:24:41.605300+00:00"
     }
   },
   "edges": [
@@ -23023,6 +23134,14 @@
           "source_name": "CNBC",
           "published": "2025-09-25",
           "added_at": "2026-08-06T04:43:25.270278+00:00"
+        },
+        {
+          "description": "CoreWeave 以 OpenAI 为客户;OpenAI 收入不及预期的报道当天 CoreWeave 下跌 12%",
+          "article_title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+          "article_url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 21:19:50 +0000",
+          "added_at": "2026-12-05T05:24:42.903266+00:00"
         }
       ]
     },
@@ -23841,6 +23960,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 01 Dec 2026 18:59:25 +0000",
           "added_at": "2026-12-01T19:11:29.973787+00:00"
+        },
+        {
+          "description": "GPT-6.2 Astra 在 Artificial Analysis 指数上与 Claude Fable 5.2 相差 3 分以内、单任务成本约 15%;Fable 在商业工作和 ARC-AGI-3 上领先",
+          "article_title": "Astra Returns After Safety Concerns: OpenAI Releases GPT-6.2 Astra",
+          "article_url": "https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-04T08:00:00.000-08:00",
+          "added_at": "2026-12-05T05:24:35.290521+00:00"
         }
       ]
     },
@@ -31789,6 +31916,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Wed, 11 Nov 2026 04:02:42 +0000",
           "added_at": "2026-11-11T06:19:42.356600+00:00"
+        },
+        {
+          "description": "依据有偿 Space Act Agreement 附件,Blue Origin 改造并使用 NASA 斯坦尼斯 B-2 试车台完成 New Glenn GS2 首次热试车,NASA 提供结构工程支持",
+          "article_title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Sat, 05 Dec 2026 04:50:41 +0000",
+          "added_at": "2026-12-05T05:24:36.299455+00:00"
         }
       ]
     },
@@ -32423,6 +32558,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 11 Nov 2026 19:54:00 +0000",
           "added_at": "2026-11-12T04:06:42.206381+00:00"
+        },
+        {
+          "description": "同为 neocloud 的竞争对手,当天 Nebius 收跌 11%",
+          "article_title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+          "article_url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 21:19:50 +0000",
+          "added_at": "2026-12-05T05:24:42.903266+00:00"
         }
       ]
     },
@@ -55302,6 +55445,231 @@
           "added_at": "2026-12-04T19:09:46.981640+00:00"
         }
       ]
+    },
+    {
+      "source": "artificial analysis",
+      "target": "openai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Artificial Analysis Intelligence Index v5.0.1 独立评测 GPT-6.2 Astra 排第二(62 分)",
+          "article_title": "Astra Returns After Safety Concerns: OpenAI Releases GPT-6.2 Astra",
+          "article_url": "https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-04T08:00:00.000-08:00",
+          "added_at": "2026-12-05T05:24:35.290521+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vals",
+      "target": "openai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Vals AI 的 Vals Science Index 独立评测 GPT-6.2 Astra 排第一(68.44%)",
+          "article_title": "Astra Returns After Safety Concerns: OpenAI Releases GPT-6.2 Astra",
+          "article_url": "https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-04T08:00:00.000-08:00",
+          "added_at": "2026-12-05T05:24:35.290521+00:00"
+        }
+      ]
+    },
+    {
+      "source": "blue origin",
+      "target": "ast spacemobile",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "NG-3 任务为 AST SpaceMobile 发射 BlueBird 7,但 GS2 推力异常导致入轨低于计划",
+          "article_title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Sat, 05 Dec 2026 04:50:41 +0000",
+          "added_at": "2026-12-05T05:24:36.299455+00:00"
+        }
+      ]
+    },
+    {
+      "source": "drax",
+      "target": "brookfield",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Drax 与 Brookfield 及其 Radiant 平台合作,在 Selby 2.6GW 生物质电厂共同开发最多 1GW 数据中心,Brookfield 估计总投资可能超 200 亿英镑",
+          "article_title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 19:39:36 +0000",
+          "added_at": "2026-12-05T05:24:37.094915+00:00"
+        }
+      ]
+    },
+    {
+      "source": "radiant",
+      "target": "brookfield",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Radiant 是 Brookfield 总部位于英国的 AI 基础设施平台",
+          "article_title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 19:39:36 +0000",
+          "added_at": "2026-12-05T05:24:37.094915+00:00"
+        }
+      ]
+    },
+    {
+      "source": "drax",
+      "target": "global switch",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Drax 与 Global Switch 签订十年期企业购电协议,为其英国业务供电",
+          "article_title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 04 Dec 2026 19:39:36 +0000",
+          "added_at": "2026-12-05T05:24:37.094915+00:00"
+        }
+      ]
+    },
+    {
+      "source": "pwc",
+      "target": "nvidia",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "PwC 是 Nvidia 的审计机构;Nvidia 披露财务报告内控存在重大缺陷,称投资者不应再依赖 PwC 此前对内控的意见",
+          "article_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "article_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+          "added_at": "2026-12-05T05:24:39.159751+00:00"
+        }
+      ]
+    },
+    {
+      "source": "apollo research",
+      "target": "openai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Apollo 派六人进驻 OpenAI 做四个月独立评估,其研究负责人公开称 OpenAI 限制了评估访问范围,OpenAI 称这是曲解",
+          "article_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "article_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+          "added_at": "2026-12-05T05:24:40.213739+00:00"
+        }
+      ]
+    },
+    {
+      "source": "metr",
+      "target": "openai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "METR 是进驻 OpenAI 内部做评估的外部机构之一",
+          "article_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "article_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+          "added_at": "2026-12-05T05:24:40.213739+00:00"
+        }
+      ]
+    },
+    {
+      "source": "goodfire",
+      "target": "openai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Goodfire 是进驻 OpenAI 内部做评估的外部机构之一",
+          "article_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "article_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+          "added_at": "2026-12-05T05:24:40.213739+00:00"
+        }
+      ]
+    },
+    {
+      "source": "transluce",
+      "target": "openai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Transluce 进驻 OpenAI 做试点评估,并表示其访问不等同于员工级访问",
+          "article_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "article_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+          "added_at": "2026-12-05T05:24:40.213739+00:00"
+        }
+      ]
+    },
+    {
+      "source": "taiwan semiconductor manufacturing tsmc",
+      "target": "apple",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "台积电凤凰城第二座厂今年为苹果生产的芯片将超过 1 亿颗",
+          "article_title": "TSMC to invest $100B more in US chip infrastructure",
+          "article_url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 05 Dec 2026 01:40:02 +0000",
+          "added_at": "2026-12-05T05:24:40.771934+00:00"
+        }
+      ]
+    },
+    {
+      "source": "taiwan semiconductor manufacturing tsmc",
+      "target": "amd",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "AMD 已出货数百万颗台积电亚利桑那厂制造的处理器",
+          "article_title": "TSMC to invest $100B more in US chip infrastructure",
+          "article_url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 05 Dec 2026 01:40:02 +0000",
+          "added_at": "2026-12-05T05:24:40.771934+00:00"
+        }
+      ]
+    },
+    {
+      "source": "f5",
+      "target": "zenity",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "F5 以约 7 亿美元收购 AI agent 安全公司 Zenity(比上一轮估值高 2 亿美元),预计明年 4 月交割",
+          "article_title": "F5 to acquire AI agent security specialist Zenity for $700M",
+          "article_url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 23:46:31 +0000",
+          "added_at": "2026-12-05T05:24:41.605300+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iren",
+      "target": "coreweave",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "同为 neocloud 的竞争对手,当天 IREN 收跌 11%",
+          "article_title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+          "article_url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 04 Dec 2026 21:19:50 +0000",
+          "added_at": "2026-12-05T05:24:42.903266+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -66113,6 +66481,96 @@
       "source_name": "The Quantum Insider",
       "published": "Fri, 04 Dec 2026 18:29:09 +0000",
       "added_at": "2026-12-04T19:09:47.256514+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "独立评测显示 GPT-6.2 Astra 在 Artificial Analysis 指数上与 Claude Fable 5.2 差 3 分以内、单任务成本约 15%;单价下降不减推理总需求,利好推理算力与 agent 监控/安全工具层,但模型公司陷入价格战、利润率承压",
+      "article_title": "Astra Returns After Safety Concerns: OpenAI Releases GPT-6.2 Astra",
+      "article_url": "https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns/",
+      "source_name": "DeepLearning.AI - The Batch (Research)",
+      "published": "2026-12-04T08:00:00.000-08:00",
+      "added_at": "2026-12-05T05:24:35.562789+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Blue Origin 在 NASA 斯坦尼斯 B-2 试车台完成 New Glenn GS2 首次热试车,11 枚 GS2 在产,复飞 NG-4.1 推至 2027 年初;第二家重型运力恢复有利于 AST SpaceMobile 等卫星运营商的运力议价,但两次事故后可靠性仍待验证",
+      "article_title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Sat, 05 Dec 2026 04:50:41 +0000",
+      "added_at": "2026-12-05T05:24:36.579265+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Drax 与 Brookfield/Radiant 在 2.6GW Selby 生物质电厂规划最多 1GW 数据中心并与超大规模云谈租约;已并网的大型发电资产因电网接入瓶颈被重估,但生物质'负碳'说法争议大、规划审批不确定",
+      "article_title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 19:39:36 +0000",
+      "added_at": "2026-12-05T05:24:37.372563+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Drax 电厂共址数据中心第一期仅 100MW、2028 年 Q1 投运,为欧洲增加算力供给路径,短期贡献有限",
+      "article_title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 04 Dec 2026 19:39:36 +0000",
+      "added_at": "2026-12-05T05:24:37.646576+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利空:Nvidia 延迟提交 10-Q,披露财务内控重大缺陷、管理层'高层基调'失当,并调查 Huang 与 Megaspeed 前高管关系及出口管制违规;算力需求未变,但龙头公司治理与法律风险上升,台积电等供应链层受影响相对小",
+      "article_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "article_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "added_at": "2026-12-05T05:24:39.439057+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Apollo Research 公开称 OpenAI 限制独立评估访问,行业自我监管路径可信度受损,强制监管概率上升意味着合规成本增加;利好可解释性/模型监控与企业 agent 审计层",
+      "article_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "article_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "added_at": "2026-12-05T05:24:40.494388+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "台积电追加 1,000 亿美元美国投资,凤凰城园区规划 12 座厂、至少两座做先进封装并支持 A14;直接针对 CoWoS 等封装瓶颈,利好台积电及晶圆/封装设备供应链,降低美国 AI 芯片地缘风险",
+      "article_title": "TSMC to invest $100B more in US chip infrastructure",
+      "article_url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 05 Dec 2026 01:40:02 +0000",
+      "added_at": "2026-12-05T05:24:41.051100+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "凤凰城 12 座晶圆厂叠加周边 AI 数据中心规划,形成持续高电力负载,推动亚利桑那电网与发电扩容需求",
+      "article_title": "TSMC to invest $100B more in US chip infrastructure",
+      "article_url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 05 Dec 2026 01:40:02 +0000",
+      "added_at": "2026-12-05T05:24:41.327149+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "F5 以约 7 亿美元收购 AI agent 安全公司 Zenity,继 CrowdStrike-Zscaler、Palo Alto-Applied Compute 后安全行业继续整合;企业 agent 部署卡在权限与审计,agent 治理层被平台型安全厂商收编,但该市场收入仍很小",
+      "article_title": "F5 to acquire AI agent security specialist Zenity for $700M",
+      "article_url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 04 Dec 2026 23:46:31 +0000",
+      "added_at": "2026-12-05T05:24:41.891469+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利空:Nvidia 延迟提交财报文件、OpenAI 年化收入约 500 亿美元低于预期近 20% 并下调融资目标,带动芯片股跌 7-8%、CoreWeave 跌 12%、Nebius/IREN 跌 11%;变现速度成为新瓶颈,客户集中的 neocloud 风险最高,Anthropic 逆势涨 4%",
+      "article_title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+      "article_url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 04 Dec 2026 21:19:50 +0000",
+      "added_at": "2026-12-05T05:24:43.181546+00:00"
     }
   ]
 }
