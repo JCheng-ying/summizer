@@ -1227,9 +1227,9 @@
       ],
       "hot": "hot",
       "ticker": "RGTI",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-03T11:10:18.662987+00:00"
+      "last_seen": "2026-12-05T16:11:59.672461+00:00"
     },
     "dwave quantum": {
       "name": "D-Wave Quantum",
@@ -1436,16 +1436,17 @@
       "type": "company",
       "sectors": [
         "quantum control systems",
-        "quantum control electronics"
+        "quantum control electronics",
+        "quantum control hardware"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-01T12:11:20.582907+00:00"
+      "last_seen": "2026-12-05T16:12:00.886107+00:00"
     },
     "seeqc": {
       "name": "SEEQC",
@@ -1480,16 +1481,17 @@
       "type": "company",
       "sectors": [
         "superconducting QPU",
-        "superconducting quantum hardware"
+        "superconducting quantum hardware",
+        "superconducting quantum computing"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-25T09:11:15.662318+00:00"
+      "last_seen": "2026-12-05T16:12:00.288706+00:00"
     },
     "quera computing": {
       "name": "QuEra Computing",
@@ -3177,13 +3179,14 @@
         "university research"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-15T05:50:16.566183+00:00",
-      "last_seen": "2026-12-03T09:09:53.541498+00:00"
+      "last_seen": "2026-12-05T16:12:00.886107+00:00"
     },
     "franka": {
       "name": "Franka Robotics",
@@ -4790,9 +4793,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-01T09:10:53.591226+00:00"
+      "last_seen": "2026-12-05T16:12:00.886107+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -6040,9 +6043,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-09T06:06:04.956544+00:00",
-      "last_seen": "2026-11-09T06:06:04.956544+00:00"
+      "last_seen": "2026-12-05T16:11:59.067188+00:00"
     },
     "imperial college london": {
       "name": "Imperial College London",
@@ -6132,9 +6135,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 5,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-12-05T13:10:12.551435+00:00"
+      "last_seen": "2026-12-05T16:12:00.886107+00:00"
     },
     "arizona electric power cooperative": {
       "name": "Arizona Electric Power Cooperative",
@@ -6556,9 +6559,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-10T05:12:44.190729+00:00",
-      "last_seen": "2026-12-01T14:12:22.921665+00:00"
+      "last_seen": "2026-12-05T16:12:00.886107+00:00"
     },
     "qant": {
       "name": "Q.ANT",
@@ -14937,9 +14940,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-20T10:10:31.739098+00:00",
-      "last_seen": "2026-11-20T10:10:31.739098+00:00"
+      "last_seen": "2026-12-05T16:11:59.067188+00:00"
     },
     "novo nordisk": {
       "name": "Novo Nordisk",
@@ -17271,14 +17274,17 @@
       "name": "National Reconstruction Fund Corporation",
       "type": "institution",
       "sectors": [
-        "Australian government investment fund"
+        "Australian government investment fund",
+        "Australian sovereign investment fund"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "量子计算板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-24T19:10:33.151625+00:00",
-      "last_seen": "2026-11-24T19:10:33.151625+00:00"
+      "last_seen": "2026-12-05T16:12:00.886107+00:00"
     },
     "funds sa": {
       "name": "Funds SA",
@@ -19223,9 +19229,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 4,
       "first_seen": "2026-11-30T23:06:03.162474+00:00",
-      "last_seen": "2026-11-30T23:06:03.162474+00:00"
+      "last_seen": "2026-12-05T16:12:00.886107+00:00"
     },
     "planet first partners": {
       "name": "Planet First Partners",
@@ -22913,25 +22919,26 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-05T11:10:05.371379+00:00"
+      "last_seen": "2026-12-05T16:11:59.067188+00:00"
     },
     "national quantum computing centre": {
       "name": "National Quantum Computing Centre",
       "type": "institution",
       "sectors": [
         "UK national quantum computing testbed",
-        "UK national quantum lab"
+        "UK national quantum lab",
+        "UK national quantum testbed"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 5,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-05T13:10:12.551435+00:00"
+      "last_seen": "2026-12-05T16:12:00.288706+00:00"
     },
     "epcc": {
       "name": "EPCC",
@@ -23038,6 +23045,96 @@
       "mentions": 1,
       "first_seen": "2026-12-05T15:10:07.117050+00:00",
       "last_seen": "2026-12-05T15:10:07.117050+00:00"
+    },
+    "national physical laboratory": {
+      "name": "National Physical Laboratory",
+      "type": "institution",
+      "sectors": [
+        "UK metrology / quantum benchmarking"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 2,
+      "first_seen": "2026-12-05T16:11:59.067188+00:00",
+      "last_seen": "2026-12-05T16:11:59.672461+00:00"
+    },
+    "quantum motion": {
+      "name": "Quantum Motion",
+      "type": "company",
+      "sectors": [
+        "silicon quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T16:11:59.067188+00:00",
+      "last_seen": "2026-12-05T16:11:59.067188+00:00"
+    },
+    "phasecraft": {
+      "name": "Phasecraft",
+      "type": "company",
+      "sectors": [
+        "quantum algorithms / software"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 2,
+      "first_seen": "2026-12-05T16:11:59.672461+00:00",
+      "last_seen": "2026-12-05T16:12:00.288706+00:00"
+    },
+    "quantum design oxford": {
+      "name": "Quantum Design Oxford",
+      "type": "company",
+      "sectors": [
+        "cryogenics"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T16:11:59.672461+00:00",
+      "last_seen": "2026-12-05T16:11:59.672461+00:00"
+    },
+    "university of edinburgh": {
+      "name": "University of Edinburgh",
+      "type": "institution",
+      "sectors": [
+        "university / QEC research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T16:11:59.672461+00:00",
+      "last_seen": "2026-12-05T16:11:59.672461+00:00"
+    },
+    "logos research": {
+      "name": "Logos Research",
+      "type": "company",
+      "sectors": [
+        "AI-assisted calibration"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T16:11:59.672461+00:00",
+      "last_seen": "2026-12-05T16:11:59.672461+00:00"
     }
   },
   "edges": [
@@ -56036,6 +56133,336 @@
           "added_at": "2026-12-05T15:10:07.117050+00:00"
         }
       ]
+    },
+    {
+      "source": "uk research and innovation",
+      "target": "aegiq",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ProQure 第一阶段 1.4 亿英镑资助 11 家公司之一,Aegiq 开发光量子硬件并设计更大规模系统",
+          "article_title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:44:43 +0000",
+          "added_at": "2026-12-05T16:11:59.067188+00:00"
+        }
+      ]
+    },
+    {
+      "source": "uk research and innovation",
+      "target": "quantum motion",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ProQure 第一阶段中标者,Quantum Motion 建造硅基量子计算机并探索新材料、电池等应用",
+          "article_title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:44:43 +0000",
+          "added_at": "2026-12-05T16:11:59.067188+00:00"
+        }
+      ]
+    },
+    {
+      "source": "uk research and innovation",
+      "target": "orca computing",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ProQure 第一阶段中标者,ORCA 项目将接入英国超算网络供研究人员、企业和政府测试",
+          "article_title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:44:43 +0000",
+          "added_at": "2026-12-05T16:11:59.067188+00:00"
+        }
+      ]
+    },
+    {
+      "source": "uk research and innovation",
+      "target": "national quantum computing centre",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "UKRI 执行 ProQure,并与 NQCC 协调建立独立评估测试平台",
+          "article_title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:44:43 +0000",
+          "added_at": "2026-12-05T16:11:59.067188+00:00"
+        }
+      ]
+    },
+    {
+      "source": "uk research and innovation",
+      "target": "national physical laboratory",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "UKRI 执行 ProQure,并与国家物理实验室协调",
+          "article_title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:44:43 +0000",
+          "added_at": "2026-12-05T16:11:59.067188+00:00"
+        }
+      ]
+    },
+    {
+      "source": "innovate uk",
+      "target": "rigetti computing",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ProQure 第一阶段合同,最高 840 万英镑、两年,Rigetti UK 交付 108 比特 chiplet 超导全栈系统作为测试平台,目标验证通往 MegaQuOp 级系统的路径",
+          "article_title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+          "article_url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+          "added_at": "2026-12-05T16:11:59.672461+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rigetti computing",
+      "target": "riverlane",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 项目中 Riverlane 用 Deltaflow 支持实时纠错实验",
+          "article_title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+          "article_url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+          "added_at": "2026-12-05T16:11:59.672461+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rigetti computing",
+      "target": "phasecraft",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 项目中 Phasecraft 开发材料和凝聚态物理量子模拟工作流",
+          "article_title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+          "article_url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+          "added_at": "2026-12-05T16:11:59.672461+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rigetti computing",
+      "target": "quantum design oxford",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 项目中研究更大规模系统的低温扩展问题",
+          "article_title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+          "article_url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+          "added_at": "2026-12-05T16:11:59.672461+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rigetti computing",
+      "target": "university of edinburgh",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "ProQure 项目中研究开销更低的量子纠错方案",
+          "article_title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+          "article_url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+          "added_at": "2026-12-05T16:11:59.672461+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rigetti computing",
+      "target": "national physical laboratory",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "ProQure 项目中 NPL 负责性能分析、基准测试和噪声建模",
+          "article_title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+          "article_url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+          "added_at": "2026-12-05T16:11:59.672461+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rigetti computing",
+      "target": "logos research",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 项目中 Logos Research 用 AI 工具探索校准算法设计",
+          "article_title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+          "article_url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+          "added_at": "2026-12-05T16:11:59.672461+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rigetti computing",
+      "target": "national quantum computing centre",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Rigetti 在 NQCC 部署了第一台可运行量子计算机,近期升级为 36 比特 Cepheus 级系统",
+          "article_title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+          "article_url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+          "added_at": "2026-12-05T16:11:59.672461+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oxford quantum circuits oqc",
+      "target": "riverlane",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 联合体:OQC 超导硬件整合 Riverlane 实时量子纠错技术,建设容错量子计算测试平台",
+          "article_title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+          "article_url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:26:51 +0000",
+          "added_at": "2026-12-05T16:12:00.288706+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oxford quantum circuits oqc",
+      "target": "phasecraft",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 联合体:Phasecraft 在 OQC 硬件上运行材料建模算法,评估实际优势",
+          "article_title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+          "article_url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:26:51 +0000",
+          "added_at": "2026-12-05T16:12:00.288706+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national quantum computing centre",
+      "target": "oxford quantum circuits oqc",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "OQC/Riverlane/Phasecraft 的 ProQure 测试平台由 NQCC 托管",
+          "article_title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+          "article_url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:26:51 +0000",
+          "added_at": "2026-12-05T16:12:00.288706+00:00"
+        }
+      ]
+    },
+    {
+      "source": "innovate uk",
+      "target": "diraq",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ProQure 合同 1,400 万英镑,Diraq 建设部署两台硅自旋量子计算机作为独立评估测试平台",
+          "article_title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+          "article_url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:17:20 +0000",
+          "added_at": "2026-12-05T16:12:00.886107+00:00"
+        }
+      ]
+    },
+    {
+      "source": "diraq",
+      "target": "university of cambridge",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Diraq 在剑桥大学卡文迪许实验室设立实验室",
+          "article_title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+          "article_url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:17:20 +0000",
+          "added_at": "2026-12-05T16:12:00.886107+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantum machines",
+      "target": "diraq",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ProQure 英国系统中提供测控硬件",
+          "article_title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+          "article_url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:17:20 +0000",
+          "added_at": "2026-12-05T16:12:00.886107+00:00"
+        }
+      ]
+    },
+    {
+      "source": "riverlane",
+      "target": "diraq",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ProQure 英国系统中提供量子纠错",
+          "article_title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+          "article_url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:17:20 +0000",
+          "added_at": "2026-12-05T16:12:00.886107+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national reconstruction fund",
+      "target": "diraq",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "今年 2 月对 Diraq 进行 2,000 万澳元战略投资",
+          "article_title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+          "article_url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:17:20 +0000",
+          "added_at": "2026-12-05T16:12:00.886107+00:00"
+        }
+      ]
+    },
+    {
+      "source": "darpa",
+      "target": "diraq",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Diraq 是进入 DARPA 量子基准计划 Stage C 的六家公司之一",
+          "article_title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+          "article_url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 15:17:20 +0000",
+          "added_at": "2026-12-05T16:12:00.886107+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -67000,6 +67427,51 @@
       "source_name": "DataCenterDynamics",
       "published": "Sat, 05 Dec 2026 15:00:49 +0000",
       "added_at": "2026-12-05T15:10:07.737201+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "英国 ProQure 第一阶段 1.4 亿英镑资助 11 家公司、覆盖离子阱/光量子/硅自旋/超导多条路线,2030 年后采购预算最高 10 亿英镑;政府同时充当第一个客户和独立裁判,缓解'无独立验证+无付费客户'瓶颈,纠错/测控等横向供应商和进入第二阶段的整机厂受益(政府新闻稿,经济效益数字未经验证)",
+      "article_title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+      "article_url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+      "source_name": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 15:44:43 +0000",
+      "added_at": "2026-12-05T16:11:59.374444+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Rigetti 获 ProQure 最高 840 万英镑合同交付 108 比特 chiplet 超导测试平台,六家伙伴覆盖低温、纠错、测评、校准、应用;利好纠错与低温测控等横向供应商,对 Rigetti 本身更多是背书而非收入(公司新闻稿)",
+      "article_title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+      "article_url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+      "source_name": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 15:39:11 +0000",
+      "added_at": "2026-12-05T16:11:59.986007+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "OQC 牵头 Riverlane、Phasecraft 获 ProQure 合同,在 NQCC 建'超导硬件+实时纠错+算法'全栈主权测试平台;纠错层 Riverlane 同时进入多个项目,是最分散风险的受益者;合同金额未披露(公司新闻稿)",
+      "article_title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+      "article_url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+      "source_name": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 15:26:51 +0000",
+      "added_at": "2026-12-05T16:12:00.588599+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Diraq 获 ProQure 1,400 万英镑建两台硅自旋系统并入驻卡文迪许实验室,与 Quantum Machines、Riverlane 合作,至此同时拿到美英澳三国政府订单/投资;利好 CMOS 代工、测控电子和纠错层,'单芯片百万比特'为公司自述",
+      "article_title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+      "article_url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+      "source_name": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 15:17:20 +0000",
+      "added_at": "2026-12-05T16:12:01.187388+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "客座文章把量子栈拆成六层:仅供应链为绿,纠错控制与编排为黄,硬件/开发者生态/应用仍为红;对应投资上供应链和纠错层风险最低、整机和应用层确定性最低,是'该押哪一层'的地图而非简单利好",
+      "article_title": "Guest Post — Six Layers, Six Gaps: Where Quantum Computing Stands Today",
+      "article_url": "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
+      "source_name": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 13:10:00 +0000",
+      "added_at": "2026-12-05T16:12:01.751774+00:00"
     }
   ]
 }
