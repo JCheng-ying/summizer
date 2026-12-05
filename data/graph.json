@@ -266,9 +266,9 @@
         "AI chips / GPU",
         "GPUs"
       ],
-      "mentions": 152,
+      "mentions": 153,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-05T15:10:07.117050+00:00",
+      "last_seen": "2026-12-05T18:10:29.412518+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -477,7 +477,8 @@
         "cloud / Amazon Leo satellites",
         "cloud computing / e-commerce",
         "cloud computing and AI infrastructure",
-        "cloud computing (AWS)"
+        "cloud computing (AWS)",
+        "cloud / AI infrastructure"
       ],
       "sector_tags": [
         "AI板块",
@@ -488,9 +489,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 54,
+      "mentions": 55,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T18:10:09.504442+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -622,16 +623,17 @@
         "AI neocloud",
         "GPU cloud / neocloud",
         "AI cloud",
-        "GPU cloud (neocloud)"
+        "GPU cloud (neocloud)",
+        "neocloud / GPU cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 17,
+      "mentions": 18,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T05:24:42.903266+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -666,16 +668,17 @@
         "AI accelerators",
         "wafer-scale AI chips",
         "AI chips",
-        "wafer-scale AI inference chips"
+        "wafer-scale AI inference chips",
+        "AI inference chips"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": "CBRS",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-01T15:10:02.066495+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "sambanova systems": {
       "name": "SambaNova Systems",
@@ -706,9 +709,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T13:11:10.263022+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "together ai": {
       "name": "Together AI",
@@ -6941,9 +6944,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-10T05:12:47.511744+00:00",
-      "last_seen": "2026-11-10T05:12:47.511744+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "snowflake": {
       "name": "Snowflake",
@@ -6958,9 +6961,9 @@
       ],
       "hot": null,
       "ticker": "SNOW",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-10T05:12:47.511744+00:00",
-      "last_seen": "2026-12-03T02:09:39.872305+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "nominal": {
       "name": "Nominal",
@@ -12242,16 +12245,17 @@
         "servers / AI infrastructure",
         "AI servers",
         "AI servers / PCs",
-        "servers / OEM"
+        "servers / OEM",
+        "AI servers / infrastructure"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "DELL",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-11-17T20:10:44.140530+00:00",
-      "last_seen": "2026-11-26T20:35:46.329007+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "lumi ai factory": {
       "name": "LUMI AI Factory",
@@ -16395,16 +16399,17 @@
       "sectors": [
         "AWS custom AI accelerator",
         "AI accelerator (AWS)",
-        "AWS custom AI chip"
+        "AWS custom AI chip",
+        "AI accelerator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-23T18:11:08.654605+00:00",
-      "last_seen": "2026-12-02T16:11:52.762577+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "cornell university": {
       "name": "Cornell University",
@@ -20137,16 +20142,17 @@
       "name": "AWS Greenlight",
       "type": "product",
       "sectors": [
-        "AI agent governance / automated reasoning"
+        "AI agent governance / automated reasoning",
+        "automated-reasoning policy enforcement for agents"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T17:11:41.236359+00:00",
-      "last_seen": "2026-12-01T17:11:41.236359+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "delta air lines": {
       "name": "Delta Air Lines",
@@ -20270,16 +20276,17 @@
       "name": "Trainium3SR",
       "type": "product",
       "sectors": [
-        "SRAM decode accelerator paired with Trainium3"
+        "SRAM decode accelerator paired with Trainium3",
+        "low-latency SRAM inference chip"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T18:12:54.083625+00:00",
-      "last_seen": "2026-12-01T18:12:54.083625+00:00"
+      "last_seen": "2026-12-05T18:10:29.412518+00:00"
     },
     "graviton5": {
       "name": "Graviton5",
@@ -45543,6 +45550,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 23 Nov 2026 17:14:23 +0000",
           "added_at": "2026-11-23T18:11:08.654605+00:00"
+        },
+        {
+          "description": "文章认为 AWS 正把 Graviton 打法用于 AI 加速器,Trainium 对标 Nvidia,成为可行替代",
+          "article_title": "AWS and the economics of expertise",
+          "article_url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 05 Dec 2026 17:49:27 +0000",
+          "added_at": "2026-12-05T18:10:29.412518+00:00"
         }
       ]
     },
@@ -56461,6 +56476,96 @@
           "source_name": "The Quantum Insider",
           "published": "Sat, 05 Dec 2026 15:17:20 +0000",
           "added_at": "2026-12-05T16:12:00.886107+00:00"
+        }
+      ]
+    },
+    {
+      "source": "coreweave",
+      "target": "amazoncom",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Qualitate 调研中 14 位决策者有 9 位提到实时推理场景,认为 CoreWeave 拿到 GPU 只需数周、AWS 需数月,且 AI 基础设施质量更高(小样本、未经独立验证)",
+          "article_title": "AWS and the economics of expertise",
+          "article_url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 05 Dec 2026 17:49:27 +0000",
+          "added_at": "2026-12-05T18:10:29.412518+00:00"
+        }
+      ]
+    },
+    {
+      "source": "trainium3sr",
+      "target": "cerebras systems",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Trainium3SR 为 SRAM 为主的低延迟推理芯片,文章将其与 Cerebras 芯片同列于延迟金字塔顶端",
+          "article_title": "AWS and the economics of expertise",
+          "article_url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 05 Dec 2026 17:49:27 +0000",
+          "added_at": "2026-12-05T18:10:29.412518+00:00"
+        }
+      ]
+    },
+    {
+      "source": "trainium3sr",
+      "target": "groq",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Trainium3SR 与 Groq 芯片同属低延迟推理档位",
+          "article_title": "AWS and the economics of expertise",
+          "article_url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 05 Dec 2026 17:49:27 +0000",
+          "added_at": "2026-12-05T18:10:29.412518+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "snowflake",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AWS Context extensions(预览)宣布接入 Snowflake 平台",
+          "article_title": "AWS and the economics of expertise",
+          "article_url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 05 Dec 2026 17:49:27 +0000",
+          "added_at": "2026-12-05T18:10:29.412518+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "databricks",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AWS Context extensions(预览)宣布接入 Databricks 平台",
+          "article_title": "AWS and the economics of expertise",
+          "article_url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 05 Dec 2026 17:49:27 +0000",
+          "added_at": "2026-12-05T18:10:29.412518+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dell",
+      "target": "amazoncom",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "文章称 AWS 是 Dell 基础设施业务最强劲的对手,Dell 营收规模已超过 AWS 与 Azure、增速是其两倍以上",
+          "article_title": "AWS and the economics of expertise",
+          "article_url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 05 Dec 2026 17:49:27 +0000",
+          "added_at": "2026-12-05T18:10:29.412518+00:00"
         }
       ]
     }
@@ -67481,6 +67586,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Sat, 05 Dec 2026 16:45:11 +0000",
       "added_at": "2026-12-05T17:09:52.007696+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "SiliconANGLE 对 re:Invent 2026 的分析(作者披露所涉公司多为其赞助方/客户):GPU 获取周期仍是硬约束(9/14 受访者称 CoreWeave 数周、AWS 数月),Trainium3SR 与 Cerebras、Groq 形成低延迟推理细分,算力与 OEM 层继续受益;但 25 位受访者中无一证明能从 Agent 事故完整恢复,治理/可恢复性软件层是企业规模化部署 Agent 的新瓶颈,短期利好基础设施,应用层需等待 2027 年复用与成本证据",
+      "article_title": "AWS and the economics of expertise",
+      "article_url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 05 Dec 2026 17:49:27 +0000",
+      "added_at": "2026-12-05T18:10:29.722420+00:00"
     }
   ]
 }
