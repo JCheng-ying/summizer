@@ -263,11 +263,12 @@
         "AI accelerated computing",
         "GPU / AI accelerators",
         "GPUs / AI systems",
-        "AI chips / GPU"
+        "AI chips / GPU",
+        "GPUs"
       ],
-      "mentions": 151,
+      "mentions": 152,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-05T05:24:39.159751+00:00",
+      "last_seen": "2026-12-05T15:10:07.117050+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -16912,7 +16913,8 @@
       "name": "Nocera",
       "type": "company",
       "sectors": [
-        "AI infrastructure holding (Taiwan)"
+        "AI infrastructure holding (Taiwan)",
+        "AI infrastructure investment"
       ],
       "sector_tags": [
         "AI板块",
@@ -16920,9 +16922,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-24T14:10:55.566055+00:00",
-      "last_seen": "2026-11-24T14:10:55.566055+00:00"
+      "last_seen": "2026-12-05T15:10:07.117050+00:00"
     },
     "bitrock": {
       "name": "BitRock",
@@ -22946,6 +22948,96 @@
       "mentions": 1,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
       "last_seen": "2026-12-05T11:10:05.371379+00:00"
+    },
+    "archi home": {
+      "name": "Archi Home",
+      "type": "company",
+      "sectors": [
+        "Japanese development & construction"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T15:10:07.117050+00:00",
+      "last_seen": "2026-12-05T15:10:07.117050+00:00"
+    },
+    "getworks": {
+      "name": "GetWorks",
+      "type": "company",
+      "sectors": [
+        "containerized data centers / GPU cloud"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T15:10:07.117050+00:00",
+      "last_seen": "2026-12-05T15:10:07.117050+00:00"
+    },
+    "marusumi paper": {
+      "name": "Marusumi Paper",
+      "type": "company",
+      "sectors": [
+        "paper manufacturing / on-site power"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T15:10:07.117050+00:00",
+      "last_seen": "2026-12-05T15:10:07.117050+00:00"
+    },
+    "marubeni": {
+      "name": "Marubeni",
+      "type": "company",
+      "sectors": [
+        "Japanese trading conglomerate"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T15:10:07.117050+00:00",
+      "last_seen": "2026-12-05T15:10:07.117050+00:00"
+    },
+    "tohoku electric power": {
+      "name": "Tohoku Electric Power",
+      "type": "company",
+      "sectors": [
+        "Japanese electric utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T15:10:07.117050+00:00",
+      "last_seen": "2026-12-05T15:10:07.117050+00:00"
+    },
+    "nippon paper": {
+      "name": "Nippon Paper",
+      "type": "company",
+      "sectors": [
+        "paper manufacturing / on-site power"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T15:10:07.117050+00:00",
+      "last_seen": "2026-12-05T15:10:07.117050+00:00"
     }
   },
   "edges": [
@@ -55839,6 +55931,111 @@
           "added_at": "2026-12-05T13:10:12.551435+00:00"
         }
       ]
+    },
+    {
+      "source": "nocera",
+      "target": "archi home",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "签署有约束力协议,在爱媛四国中央市和静冈袋井市共同开发建设运营合计 142MW 的集装箱式数据中心;Nocera 出资持有资产,Archi Home 负责审批协调、招租和运营",
+          "article_title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sat, 05 Dec 2026 15:00:49 +0000",
+          "added_at": "2026-12-05T15:10:07.117050+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nocera",
+      "target": "getworks",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "两处日本集装箱数据中心与 Archi Home 关联公司 GetWorks 共同建设",
+          "article_title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sat, 05 Dec 2026 15:00:49 +0000",
+          "added_at": "2026-12-05T15:10:07.117050+00:00"
+        }
+      ]
+    },
+    {
+      "source": "archi home",
+      "target": "getworks",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "GetWorks 是 Archi Home 的关联公司,负责集装箱式数据中心建设",
+          "article_title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sat, 05 Dec 2026 15:00:49 +0000",
+          "added_at": "2026-12-05T15:10:07.117050+00:00"
+        }
+      ]
+    },
+    {
+      "source": "marubeni",
+      "target": "marusumi paper",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "丸红是丸住制纸的母公司,二者共同持有大江工厂 109MW 燃煤加生物质电站,爱媛数据中心场地位于该原工厂",
+          "article_title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sat, 05 Dec 2026 15:00:49 +0000",
+          "added_at": "2026-12-05T15:10:07.117050+00:00"
+        }
+      ]
+    },
+    {
+      "source": "getworks",
+      "target": "tohoku electric power",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "今年夏天合作在宫城县七滨町部署集装箱式数据中心",
+          "article_title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sat, 05 Dec 2026 15:00:49 +0000",
+          "added_at": "2026-12-05T15:10:07.117050+00:00"
+        }
+      ]
+    },
+    {
+      "source": "getworks",
+      "target": "nippon paper",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "在日本制纸北海道钏路原工厂安装集装箱数据中心容量,今年约 6MW,2027 年 9 月扩至 40MW,远期或达 150MW",
+          "article_title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sat, 05 Dec 2026 15:00:49 +0000",
+          "added_at": "2026-12-05T15:10:07.117050+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "getworks",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "GetWorks 在新潟汤泽 GX 数据中心部署液冷 NVIDIA GPU 机柜",
+          "article_title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Sat, 05 Dec 2026 15:00:49 +0000",
+          "added_at": "2026-12-05T15:10:07.117050+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -66785,6 +66982,24 @@
       "source_name": "The Quantum Insider",
       "published": "Sat, 05 Dec 2026 12:05:30 +0000",
       "added_at": "2026-12-05T13:10:12.826582+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Nocera/GetWorks 选址自带燃煤加生物质电站的停产造纸厂建 142MW 集装箱数据中心,存量工业电源和并网容量被 AI 负载重新定价,丸红、日本制纸、东北电力等持有电源的一方受益;是否直接用厂内电站供电原文未说明",
+      "article_title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+      "source_name": "DataCenterDynamics",
+      "published": "Sat, 05 Dec 2026 15:00:49 +0000",
+      "added_at": "2026-12-05T15:10:07.426240+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "日本又一处区域算力供给信号:142MW 分期建设、最早 2027 年 11 月通电,规模不大且依赖 Nocera 融资能力,对 GPU 需求是默认受益而非增量,偏中性",
+      "article_title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+      "source_name": "DataCenterDynamics",
+      "published": "Sat, 05 Dec 2026 15:00:49 +0000",
+      "added_at": "2026-12-05T15:10:07.737201+00:00"
     }
   ]
 }
