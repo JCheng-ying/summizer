@@ -1210,9 +1210,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-03T14:10:00.423336+00:00"
+      "last_seen": "2026-12-05T13:10:12.551435+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -6131,9 +6131,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-12-05T11:10:05.371379+00:00"
+      "last_seen": "2026-12-05T13:10:12.551435+00:00"
     },
     "arizona electric power cooperative": {
       "name": "Arizona Electric Power Cooperative",
@@ -22919,16 +22919,17 @@
       "name": "National Quantum Computing Centre",
       "type": "institution",
       "sectors": [
-        "UK national quantum computing testbed"
+        "UK national quantum computing testbed",
+        "UK national quantum lab"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-05T11:10:05.371379+00:00"
+      "last_seen": "2026-12-05T13:10:12.551435+00:00"
     },
     "epcc": {
       "name": "EPCC",
@@ -55808,6 +55809,36 @@
           "added_at": "2026-12-05T11:10:05.371379+00:00"
         }
       ]
+    },
+    {
+      "source": "ionq",
+      "target": "innovate uk",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "IonQ 获 Innovate UK 执行的 ProQure 第一阶段合同,1,290 万英镑、24 个月,建造 256 量子比特系统 OCTET",
+          "article_title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
+          "article_url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 12:05:30 +0000",
+          "added_at": "2026-12-05T13:10:12.551435+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ionq",
+      "target": "national quantum computing centre",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "OCTET 建成后由 IonQ 部署并运营在哈威尔的 NQCC,向研究人员、企业和公共机构开放;IonQ 的 QuARTET 已在 NQCC",
+          "article_title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
+          "article_url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 12:05:30 +0000",
+          "added_at": "2026-12-05T13:10:12.551435+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -66745,6 +66776,15 @@
       "source_name": "The Quantum Insider",
       "published": "Sat, 05 Dec 2026 10:10:24 +0000",
       "added_at": "2026-12-05T11:10:05.941288+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "IonQ 入选英国 ProQure 第一阶段(1,290 万英镑建 256 比特 OCTET),分阶段、按证据付费的政府采购为量子硬件提供有门槛和预算上限(后续最高 10 亿英镑)的需求曲线;新闻稿口径,保真度指标未经独立验证",
+      "article_title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
+      "article_url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+      "source_name": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 12:05:30 +0000",
+      "added_at": "2026-12-05T13:10:12.826582+00:00"
     }
   ]
 }
