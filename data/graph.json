@@ -6123,16 +6123,17 @@
       "name": "Innovate UK",
       "type": "institution",
       "sectors": [
-        "UK innovation agency"
+        "UK innovation agency",
+        "UK innovation agency / ProQure procurement"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-11-09T06:06:05.430858+00:00"
+      "last_seen": "2026-12-05T11:10:05.371379+00:00"
     },
     "arizona electric power cooperative": {
       "name": "Arizona Electric Power Cooperative",
@@ -22898,6 +22899,52 @@
       "mentions": 1,
       "first_seen": "2026-12-05T08:09:55.324659+00:00",
       "last_seen": "2026-12-05T08:09:55.324659+00:00"
+    },
+    "aegiq": {
+      "name": "Aegiq",
+      "type": "company",
+      "sectors": [
+        "photonic quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T11:10:05.371379+00:00",
+      "last_seen": "2026-12-05T11:10:05.371379+00:00"
+    },
+    "national quantum computing centre": {
+      "name": "National Quantum Computing Centre",
+      "type": "institution",
+      "sectors": [
+        "UK national quantum computing testbed"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T11:10:05.371379+00:00",
+      "last_seen": "2026-12-05T11:10:05.371379+00:00"
+    },
+    "epcc": {
+      "name": "EPCC",
+      "type": "institution",
+      "sectors": [
+        "UK national supercomputing centre (University of Edinburgh)"
+      ],
+      "sector_tags": [
+        "量子计算板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-05T11:10:05.371379+00:00",
+      "last_seen": "2026-12-05T11:10:05.371379+00:00"
     }
   },
   "edges": [
@@ -55716,6 +55763,51 @@
           "added_at": "2026-12-05T08:09:55.324659+00:00"
         }
       ]
+    },
+    {
+      "source": "aegiq",
+      "target": "innovate uk",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Aegiq 通过 Innovate UK 执行的 ProQure 计划获得 1,400 万英镑合同,开发下一代光量子计算机",
+          "article_title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+          "article_url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 10:10:24 +0000",
+          "added_at": "2026-12-05T11:10:05.371379+00:00"
+        }
+      ]
+    },
+    {
+      "source": "aegiq",
+      "target": "national quantum computing centre",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Aegiq 第一代光量子系统于 2025 年安装在英国国家量子计算中心",
+          "article_title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+          "article_url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 10:10:24 +0000",
+          "added_at": "2026-12-05T11:10:05.371379+00:00"
+        }
+      ]
+    },
+    {
+      "source": "epcc",
+      "target": "aegiq",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "EPCC 协助 Aegiq 开发光量子设备软件栈,并研究与高性能计算的集成",
+          "article_title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+          "article_url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 05 Dec 2026 10:10:24 +0000",
+          "added_at": "2026-12-05T11:10:05.371379+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -66635,6 +66727,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Sat, 05 Dec 2026 08:00:00 +0000",
       "added_at": "2026-12-05T08:09:56.047091+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "英国 ProQure 以政府采购向 Aegiq 授予 1,400 万英镑光量子计算机合同(公司新闻稿,未经独立验证),为光量子硬件提供早期付费订单和测试平台;其电信波段路线试图复用光通信与半导体供应链以缓解损耗和量产瓶颈,但仍处开发阶段,只能观望。",
+      "article_title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+      "article_url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+      "source_name": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 10:10:24 +0000",
+      "added_at": "2026-12-05T11:10:05.652191+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Aegiq 光量子路线采用电信波段,复用与 AI 数据中心光互联相同的光器件供应链,且 EPCC 研究其与 HPC 集成;若量子需求起来将为这条光互联供应链增加新需求来源,属间接、远期利好。",
+      "article_title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+      "article_url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+      "source_name": "The Quantum Insider",
+      "published": "Sat, 05 Dec 2026 10:10:24 +0000",
+      "added_at": "2026-12-05T11:10:05.941288+00:00"
     }
   ]
 }
