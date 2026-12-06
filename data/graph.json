@@ -9133,9 +9133,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-14T00:09:37.686440+00:00",
-      "last_seen": "2026-12-02T13:10:58.856105+00:00"
+      "last_seen": "2026-12-06T22:09:56.113720+00:00"
     },
     "ucla": {
       "name": "UCLA",
@@ -18995,31 +18995,33 @@
       "name": "Lovable",
       "type": "company",
       "sectors": [
-        "vibe-coding platform"
+        "vibe-coding platform",
+        "vibe coding platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-30T02:03:15.841679+00:00",
-      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+      "last_seen": "2026-12-06T22:09:56.113720+00:00"
     },
     "replit": {
       "name": "Replit",
       "type": "company",
       "sectors": [
-        "vibe-coding platform"
+        "vibe-coding platform",
+        "vibe coding platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-30T02:03:15.841679+00:00",
-      "last_seen": "2026-12-03T23:10:07.485697+00:00"
+      "last_seen": "2026-12-06T22:09:56.113720+00:00"
     },
     "yangtze river delta project": {
       "name": "Yangtze River Delta Project",
@@ -23189,6 +23191,75 @@
       "mentions": 1,
       "first_seen": "2026-12-06T10:10:01.197053+00:00",
       "last_seen": "2026-12-06T10:10:01.197053+00:00"
+    },
+    "anything": {
+      "name": "Anything",
+      "type": "company",
+      "sectors": [
+        "vibe coding / AI app builder"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-06T22:09:56.113720+00:00",
+      "last_seen": "2026-12-06T22:09:56.113720+00:00"
+    },
+    "skydive": {
+      "name": "Skydive",
+      "type": "product",
+      "sectors": [
+        "AI agent platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-06T22:09:56.113720+00:00",
+      "last_seen": "2026-12-06T22:09:56.113720+00:00"
+    },
+    "uncork capital": {
+      "name": "Uncork Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-06T22:09:56.113720+00:00",
+      "last_seen": "2026-12-06T22:09:56.113720+00:00"
+    },
+    "footwork": {
+      "name": "Footwork",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-06T22:09:56.113720+00:00",
+      "last_seen": "2026-12-06T22:09:56.113720+00:00"
+    },
+    "m13": {
+      "name": "M13",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-06T22:09:56.113720+00:00",
+      "last_seen": "2026-12-06T22:09:56.113720+00:00"
     }
   },
   "edges": [
@@ -56713,6 +56784,111 @@
           "added_at": "2026-12-06T10:10:01.197053+00:00"
         }
       ]
+    },
+    {
+      "source": "footwork",
+      "target": "anything",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Anything 去年以 1 亿美元估值完成的 1100 万美元融资",
+          "article_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "article_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+          "added_at": "2026-12-06T22:09:56.113720+00:00"
+        }
+      ]
+    },
+    {
+      "source": "uncork capital",
+      "target": "anything",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Anything 去年以 1 亿美元估值完成的 1100 万美元融资",
+          "article_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "article_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+          "added_at": "2026-12-06T22:09:56.113720+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bessemer venture partners",
+      "target": "anything",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Anything 去年以 1 亿美元估值完成的 1100 万美元融资",
+          "article_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "article_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+          "added_at": "2026-12-06T22:09:56.113720+00:00"
+        }
+      ]
+    },
+    {
+      "source": "m13",
+      "target": "anything",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Anything 去年以 1 亿美元估值完成的 1100 万美元融资",
+          "article_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "article_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+          "added_at": "2026-12-06T22:09:56.113720+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anything",
+      "target": "replit",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "同属 vibe coding 平台;Anything 关停 AI 应用构建器并建议用户迁移到 Replit",
+          "article_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "article_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+          "added_at": "2026-12-06T22:09:56.113720+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anything",
+      "target": "lovable",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "在 vibe coding 市场与 Lovable 竞争",
+          "article_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "article_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+          "added_at": "2026-12-06T22:09:56.113720+00:00"
+        }
+      ]
+    },
+    {
+      "source": "skydive",
+      "target": "anything",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Anything 8 月推出的 AI agent 构建部署平台,现有平台将于 1 月 4 日关停",
+          "article_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "article_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+          "added_at": "2026-12-06T22:09:56.113720+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -67821,6 +67997,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Sun, 06 Dec 2026 20:29:22 +0000",
       "added_at": "2026-12-06T21:09:56.640179+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anything 以 1 亿美元估值融资一年后关停 AI 应用构建器、Skydive agent 平台同步收缩,继 Rocket 之后 vibe coding 应用层继续出清:瓶颈在同质化、App Store 分发和推理成本挤压的单位经济,应用层估值承压(小幅利空),模型与算力层基本中性,Replit 等头部平台被动承接迁移用户",
+      "article_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "article_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+      "added_at": "2026-12-06T22:09:56.396759+00:00"
     }
   ]
 }
