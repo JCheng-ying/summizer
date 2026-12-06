@@ -1305,9 +1305,9 @@
       ],
       "hot": "hot",
       "ticker": "QNT",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+      "last_seen": "2026-12-06T10:10:01.197053+00:00"
     },
     "psiquantum": {
       "name": "PsiQuantum",
@@ -6131,16 +6131,17 @@
       "type": "institution",
       "sectors": [
         "UK innovation agency",
-        "UK innovation agency / ProQure procurement"
+        "UK innovation agency / ProQure procurement",
+        "government innovation agency"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-12-05T16:12:00.886107+00:00"
+      "last_seen": "2026-12-06T10:10:01.197053+00:00"
     },
     "arizona electric power cooperative": {
       "name": "Arizona Electric Power Cooperative",
@@ -19234,9 +19235,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-30T23:06:03.162474+00:00",
-      "last_seen": "2026-12-05T16:12:00.886107+00:00"
+      "last_seen": "2026-12-06T10:10:01.197053+00:00"
     },
     "planet first partners": {
       "name": "Planet First Partners",
@@ -22597,16 +22598,18 @@
       "name": "UK Government",
       "type": "institution",
       "sectors": [
-        "National Cloud Infrastructure Programme"
+        "National Cloud Infrastructure Programme",
+        "government"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-04T12:11:28.833742+00:00",
-      "last_seen": "2026-12-04T12:11:28.833742+00:00"
+      "last_seen": "2026-12-06T10:10:01.197053+00:00"
     },
     "civo": {
       "name": "Civo",
@@ -22936,16 +22939,17 @@
       "sectors": [
         "UK national quantum computing testbed",
         "UK national quantum lab",
-        "UK national quantum testbed"
+        "UK national quantum testbed",
+        "national quantum testbed"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-05T16:12:00.288706+00:00"
+      "last_seen": "2026-12-06T10:10:01.197053+00:00"
     },
     "epcc": {
       "name": "EPCC",
@@ -23170,6 +23174,21 @@
       "mentions": 1,
       "first_seen": "2026-12-05T19:09:58.086315+00:00",
       "last_seen": "2026-12-05T19:09:58.086315+00:00"
+    },
+    "nu quantum": {
+      "name": "Nu Quantum",
+      "type": "company",
+      "sectors": [
+        "quantum networking / scale-out interconnect"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-06T10:10:01.197053+00:00",
+      "last_seen": "2026-12-06T10:10:01.197053+00:00"
     }
   },
   "edges": [
@@ -56634,6 +56653,66 @@
           "added_at": "2026-12-05T19:09:58.086315+00:00"
         }
       ]
+    },
+    {
+      "source": "uk government",
+      "target": "quantinuum",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "英国政府在 ProQure 计划下授予 Quantinuum 合同,建设基于离子阱架构的容错量子计算测试床(金额未披露)",
+          "article_title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Sun, 06 Dec 2026 09:31:34 +0000",
+          "added_at": "2026-12-06T10:10:01.197053+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantinuum",
+      "target": "nu quantum",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nu Quantum 作为 Quantinuum 的横向扩展(scale-out)技术提供商,共同交付 ProQure 测试床",
+          "article_title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Sun, 06 Dec 2026 09:31:34 +0000",
+          "added_at": "2026-12-06T10:10:01.197053+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantinuum",
+      "target": "riverlane",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Riverlane 在 Quantinuum 离子阱系统上运行量子纠错实验,并将开源 Deltakit 平台接入其工具链",
+          "article_title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Sun, 06 Dec 2026 09:31:34 +0000",
+          "added_at": "2026-12-06T10:10:01.197053+00:00"
+        }
+      ]
+    },
+    {
+      "source": "innovate uk",
+      "target": "national quantum computing centre",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 由 Innovate UK 与国家量子计算中心合作执行",
+          "article_title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Sun, 06 Dec 2026 09:31:34 +0000",
+          "added_at": "2026-12-06T10:10:01.197053+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -67688,6 +67767,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Sat, 05 Dec 2026 20:22:40 +0000",
       "added_at": "2026-12-05T21:10:12.587979+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "英国 ProQure 授予 Quantinuum 联合 Nu Quantum、Riverlane 建设容错测试床,政府采购直接为互联与纠错这两个规模化瓶颈付费;横向供应商(纠错、量子互联)确定性高于单一整机厂;公司新闻稿、金额未披露,背书意义大于收入",
+      "article_title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Sun, 06 Dec 2026 09:31:34 +0000",
+      "added_at": "2026-12-06T10:10:01.495737+00:00"
     }
   ]
 }
