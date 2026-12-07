@@ -11432,9 +11432,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T14:12:05.837864+00:00",
-      "last_seen": "2026-11-19T22:11:34.786118+00:00"
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
     },
     "hewlett packard enterprise": {
       "name": "Hewlett Packard Enterprise",
@@ -20544,9 +20544,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T23:10:57.549427+00:00",
-      "last_seen": "2026-12-01T23:10:57.549427+00:00"
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
     },
     "bain capital ventures": {
       "name": "Bain Capital Ventures",
@@ -20557,9 +20557,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T23:10:57.549427+00:00",
-      "last_seen": "2026-12-01T23:10:57.549427+00:00"
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
     },
     "bedrock": {
       "name": "Bedrock Robotics",
@@ -21571,16 +21571,17 @@
       "name": "Radical Ventures",
       "type": "company",
       "sectors": [
-        "AI venture capital"
+        "AI venture capital",
+        "venture capital"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-03T01:09:51.171425+00:00",
-      "last_seen": "2026-12-03T01:09:51.171425+00:00"
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
     },
     "gemini 4 live": {
       "name": "Gemini 4 Live",
@@ -24029,6 +24030,118 @@
       "mentions": 1,
       "first_seen": "2026-12-07T18:11:02.870128+00:00",
       "last_seen": "2026-12-07T18:11:02.870128+00:00"
+    },
+    "datologyai": {
+      "name": "DatologyAI",
+      "type": "company",
+      "sectors": [
+        "AI training data curation"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T23:10:20.758844+00:00",
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+    },
+    "new enterprise associates": {
+      "name": "New Enterprise Associates",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T23:10:20.758844+00:00",
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+    },
+    "battery ventures": {
+      "name": "Battery Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T23:10:20.758844+00:00",
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+    },
+    "hrt ventures": {
+      "name": "HRT Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T23:10:20.758844+00:00",
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+    },
+    "thomson reuters": {
+      "name": "Thomson Reuters",
+      "type": "company",
+      "sectors": [
+        "legal / news information services"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "TRI",
+      "mentions": 1,
+      "first_seen": "2026-12-07T23:10:20.758844+00:00",
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+    },
+    "hudson river trading": {
+      "name": "Hudson River Trading",
+      "type": "company",
+      "sectors": [
+        "quantitative trading"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T23:10:20.758844+00:00",
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+    },
+    "deepgram": {
+      "name": "Deepgram",
+      "type": "company",
+      "sectors": [
+        "speech AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T23:10:20.758844+00:00",
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+    },
+    "unconventional": {
+      "name": "Unconventional",
+      "type": "company",
+      "sectors": [
+        "AI startup"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T23:10:20.758844+00:00",
+      "last_seen": "2026-12-07T23:10:20.758844+00:00"
     }
   },
   "edges": [
@@ -58979,6 +59092,171 @@
           "added_at": "2026-12-07T18:11:02.870128+00:00"
         }
       ]
+    },
+    {
+      "source": "bain capital ventures",
+      "target": "datologyai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "联合领投 DatologyAI 1 亿美元 B 轮(估值 10 亿美元),合伙人 Slater Stich 任董事",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "new enterprise associates",
+      "target": "datologyai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "联合领投 DatologyAI 1 亿美元 B 轮",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "battery ventures",
+      "target": "datologyai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "作为新投资方参与 DatologyAI B 轮",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hrt ventures",
+      "target": "datologyai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "作为新投资方参与 DatologyAI B 轮",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amplify partners",
+      "target": "datologyai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东,继续参与 DatologyAI B 轮",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "felicis ventures",
+      "target": "datologyai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "2024 年 5 月领投 DatologyAI 4,600 万美元 A 轮,本轮继续跟投",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "radical ventures",
+      "target": "datologyai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东,继续参与 DatologyAI B 轮",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thomson reuters",
+      "target": "datologyai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "DatologyAI 整理其法律和新闻档案,用于训练专有法律模型 Thomson-1,最终训练运行算力成本约 45 万美元(公司自述)",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hudson river trading",
+      "target": "datologyai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "被 DatologyAI 列为客户",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "deepgram",
+      "target": "datologyai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "被 DatologyAI 列为客户",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
+    },
+    {
+      "source": "unconventional",
+      "target": "datologyai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "被 DatologyAI 列为客户",
+          "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+          "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+          "added_at": "2026-12-07T23:10:20.758844+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -70555,6 +70833,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 07 Dec 2026 21:23:35 +0000",
       "added_at": "2026-12-07T22:10:07.664287+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "DatologyAI 以 10 亿美元估值融资 1 亿美元、收入一年增长十倍(公司自述,未经独立验证),说明企业用私有数据+开放权重底座自训模型的路线在升温,瓶颈在数据整理层;利好 AI 基础设施、企业本地 AI 服务器和数据层公司,对纯 API 模式的前沿实验室在高数据壁垒垂直领域是温和利空",
+      "article_title": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models",
+      "article_url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 07 Dec 2026 22:25:51 +0000",
+      "added_at": "2026-12-07T23:10:21.206422+00:00"
     }
   ]
 }
