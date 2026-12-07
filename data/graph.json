@@ -517,9 +517,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 24,
+      "mentions": 25,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T14:11:01.637294+00:00"
+      "last_seen": "2026-12-07T11:10:12.251110+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -13055,9 +13055,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T15:11:09.958945+00:00",
-      "last_seen": "2026-11-18T15:11:09.958945+00:00"
+      "last_seen": "2026-12-07T11:10:12.251110+00:00"
     },
     "penguin solutions": {
       "name": "Penguin Solutions",
@@ -16345,9 +16345,9 @@
       "sector_tags": [],
       "hot": "hot",
       "ticker": "BLK",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T18:11:07.129257+00:00",
-      "last_seen": "2026-11-26T02:39:38.424332+00:00"
+      "last_seen": "2026-12-07T11:10:12.251110+00:00"
     },
     "amd": {
       "name": "AMD",
@@ -22637,16 +22637,17 @@
       "name": "ERock",
       "type": "company",
       "sectors": [
-        "modular natural gas onsite power generation"
+        "modular natural gas onsite power generation",
+        "modular natural gas on-site power"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-04T14:11:01.637294+00:00",
-      "last_seen": "2026-12-04T14:11:01.637294+00:00"
+      "last_seen": "2026-12-07T11:10:12.251110+00:00"
     },
     "alcoa": {
       "name": "Alcoa",
@@ -23465,6 +23466,21 @@
       "mentions": 1,
       "first_seen": "2026-12-07T10:10:13.934466+00:00",
       "last_seen": "2026-12-07T10:10:13.934466+00:00"
+    },
+    "el paso electric": {
+      "name": "El Paso Electric",
+      "type": "company",
+      "sectors": [
+        "Texas electric utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T11:10:12.251110+00:00",
+      "last_seen": "2026-12-07T11:10:12.251110+00:00"
     }
   },
   "edges": [
@@ -55803,6 +55819,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 04 Dec 2026 13:10:55 +0000",
           "added_at": "2026-12-04T14:11:01.637294+00:00"
+        },
+        {
+          "description": "Enchanted Rock 由 Meta 选定,为其埃尔帕索数据中心旁的燃气电厂供应发电机组",
+          "article_title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/texas-puc-approves-366mw-natural-gas-facility-for-up-to-1gw-meta-data-center-in-el-paso-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:03:43 +0000",
+          "added_at": "2026-12-07T11:10:12.251110+00:00"
         }
       ]
     },
@@ -57468,6 +57492,66 @@
           "source_name": "The Quantum Insider",
           "published": "Mon, 07 Dec 2026 08:54:33 +0000",
           "added_at": "2026-12-07T10:10:13.934466+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "blackrock",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "埃尔帕索园区合资:BlackRock 基金持股 80%、出资 49 亿美元现金,Meta 持股 20%、以 23 亿美元土地与在建资产出资,建成后 Meta 回租",
+          "article_title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/texas-puc-approves-366mw-natural-gas-facility-for-up-to-1gw-meta-data-center-in-el-paso-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:03:43 +0000",
+          "added_at": "2026-12-07T11:10:12.251110+00:00"
+        }
+      ]
+    },
+    {
+      "source": "el paso electric",
+      "target": "meta platforms",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "EPE 为 Meta 埃尔帕索数据中心建设约 5 亿美元、366MW 的 McCloud 燃气电厂,建设与并网前运营成本由 Meta 承担",
+          "article_title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/texas-puc-approves-366mw-natural-gas-facility-for-up-to-1gw-meta-data-center-in-el-paso-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:03:43 +0000",
+          "added_at": "2026-12-07T11:10:12.251110+00:00"
+        }
+      ]
+    },
+    {
+      "source": "erock",
+      "target": "el paso electric",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "EPE 委托 Meta 选定的 Enchanted Rock 建设 McCloud 电厂,据报道含 813 台天然气发电机",
+          "article_title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/texas-puc-approves-366mw-natural-gas-facility-for-up-to-1gw-meta-data-center-in-el-paso-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:03:43 +0000",
+          "added_at": "2026-12-07T11:10:12.251110+00:00"
+        }
+      ]
+    },
+    {
+      "source": "public utility commission of texas",
+      "target": "el paso electric",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "德州 PUC 批准 McCloud 366MW 燃气电厂,并附带不得向其他用户转嫁成本的保护条款(监管审批关系)",
+          "article_title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/texas-puc-approves-366mw-natural-gas-facility-for-up-to-1gw-meta-data-center-in-el-paso-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:03:43 +0000",
+          "added_at": "2026-12-07T11:10:12.251110+00:00"
         }
       ]
     }
@@ -68659,6 +68743,24 @@
       "source_name": "The Quantum Insider",
       "published": "Mon, 07 Dec 2026 08:54:33 +0000",
       "added_at": "2026-12-07T10:10:14.204864+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "德州 PUC 批准 Meta 埃尔帕索数据中心旁 366MW 燃气电厂(813 台模块化机组、十个月工期、Meta 自担约 5 亿美元建设成本):瓶颈是 2027-28 年电网给不了的电和电价转嫁的政治阻力,受益层是 Enchanted Rock/Caterpillar/Cummins 等模块化发电设备商、成本被大客户兜底的公用事业公司、二叠纪天然气与变电输配设备",
+      "article_title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/texas-puc-approves-366mw-natural-gas-facility-for-up-to-1gw-meta-data-center-in-el-paso-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 11:03:43 +0000",
+      "added_at": "2026-12-07T11:10:12.509674+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Meta 自掏钱建电厂并承担并网前运营成本、园区目标超 1GW,说明对 2028 年后算力需求判断未动摇,温和利好;但园区 80% 由 BlackRock 持有再回租,显示超大规模云厂商开始用财务结构减轻资本开支压力",
+      "article_title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/texas-puc-approves-366mw-natural-gas-facility-for-up-to-1gw-meta-data-center-in-el-paso-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 11:03:43 +0000",
+      "added_at": "2026-12-07T11:10:12.782435+00:00"
     }
   ]
 }
