@@ -264,11 +264,12 @@
         "GPU / AI accelerators",
         "GPUs / AI systems",
         "AI chips / GPU",
-        "GPUs"
+        "GPUs",
+        "AI chips / data center networking"
       ],
-      "mentions": 155,
+      "mentions": 156,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-07T13:10:13.214497+00:00",
+      "last_seen": "2026-12-07T22:10:07.394303+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -2988,9 +2989,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-09T05:41:43.881750+00:00",
-      "last_seen": "2026-11-29T15:56:19.266669+00:00"
+      "last_seen": "2026-12-07T22:10:07.394303+00:00"
     },
     "stanford university": {
       "name": "Stanford University",
@@ -8491,16 +8492,17 @@
       "type": "company",
       "sectors": [
         "data center networking",
-        "data center networking chips"
+        "data center networking chips",
+        "InfiniBand networking"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T13:10:37.630195+00:00",
-      "last_seen": "2026-11-13T23:09:29.373228+00:00"
+      "last_seen": "2026-12-07T22:10:07.394303+00:00"
     },
     "powerbridge": {
       "name": "PowerBridge",
@@ -35553,6 +35555,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 13 Nov 2026 22:43:00 +0000",
           "added_at": "2026-11-13T23:09:29.373228+00:00"
+        },
+        {
+          "description": "2019 年英伟达以 69 亿美元收购 Mellanox,中国反垄断监管附加非公开条款,要求其关键技术不转移到美国以保证中国企业仍可获得",
+          "article_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "article_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+          "added_at": "2026-12-07T22:10:07.394303+00:00"
         }
       ]
     },
@@ -36048,6 +36058,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 13 Nov 2026 18:40:30 +0000",
           "added_at": "2026-11-13T19:09:50.917587+00:00"
+        },
+        {
+          "description": "DeepSeek 用 H800 训练 V3,并为每节点配置八块 400G InfiniBand CX7 网卡弥补 GPU 间带宽不足",
+          "article_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "article_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+          "added_at": "2026-12-07T22:10:07.394303+00:00"
         }
       ]
     },
@@ -70528,6 +70546,15 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 07 Dec 2026 17:22:57 +0000",
       "added_at": "2026-12-07T18:11:04.281268+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "英伟达与中国监管的 Mellanox 非公开协议被指让 DeepSeek 借 InfiniBand 网络绕过芯片降规,网络互联可能被纳入出口管制,偏利空英伟达中国业务与估值,但不改变全球算力需求;以太网互联厂商与国产互联替代可能相对受益",
+      "article_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "article_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "added_at": "2026-12-07T22:10:07.664287+00:00"
     }
   ]
 }
