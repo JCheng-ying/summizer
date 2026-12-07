@@ -531,16 +531,17 @@
         "frontier AI lab",
         "AI models / agents",
         "frontier models / Claude Code",
-        "frontier models / Claude"
+        "frontier models / Claude",
+        "AI lab"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 83,
+      "mentions": 84,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-07T14:13:16.606022+00:00"
+      "last_seen": "2026-12-07T17:11:16.078108+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -5396,7 +5397,8 @@
       "sectors": [
         "IT services / data centers",
         "data centers / IT services",
-        "data center developer / IT services"
+        "data center developer / IT services",
+        "data center operator"
       ],
       "sector_tags": [
         "AI板块",
@@ -5404,9 +5406,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-06T07:01:16.658721+00:00",
-      "last_seen": "2026-12-01T11:11:23.281228+00:00"
+      "last_seen": "2026-12-07T17:11:15.249240+00:00"
     },
     "zutacore": {
       "name": "ZutaCore",
@@ -5668,9 +5670,9 @@
       ],
       "hot": "hot",
       "ticker": "BX",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-11-06T07:01:18.116586+00:00",
-      "last_seen": "2026-12-04T12:11:24.513229+00:00"
+      "last_seen": "2026-12-07T17:11:15.249240+00:00"
     },
     "martin uav": {
       "name": "Martin UAV",
@@ -6283,16 +6285,17 @@
       "sectors": [
         "memory / HBM",
         "memory chips / HBM",
-        "DRAM / HBM"
+        "DRAM / HBM",
+        "memory chips"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-09T06:06:07.837516+00:00",
-      "last_seen": "2026-11-23T18:11:07.905197+00:00"
+      "last_seen": "2026-12-07T17:11:14.422847+00:00"
     },
     "equinix": {
       "name": "Equinix",
@@ -8323,7 +8326,8 @@
       "sectors": [
         "APAC hyperscale data centers",
         "data center developer",
-        "APAC hyperscale data center operator"
+        "APAC hyperscale data center operator",
+        "APAC data center operator"
       ],
       "sector_tags": [
         "AI板块",
@@ -8331,9 +8335,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-13T10:11:35.296951+00:00",
-      "last_seen": "2026-12-04T12:11:24.513229+00:00"
+      "last_seen": "2026-12-07T17:11:15.249240+00:00"
     },
     "european energy": {
       "name": "European Energy",
@@ -22130,9 +22134,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-03T17:10:19.537684+00:00",
-      "last_seen": "2026-12-03T17:10:19.537684+00:00"
+      "last_seen": "2026-12-07T17:11:16.078108+00:00"
     },
     "exergenics": {
       "name": "Exergenics",
@@ -23901,6 +23905,110 @@
       "mentions": 1,
       "first_seen": "2026-12-07T16:11:22.681905+00:00",
       "last_seen": "2026-12-07T16:11:22.681905+00:00"
+    },
+    "kqc korea": {
+      "name": "KQC Korea",
+      "type": "company",
+      "sectors": [
+        "quantum computing adoption and quantum-safe security"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T17:11:13.364459+00:00",
+      "last_seen": "2026-12-07T17:11:13.364459+00:00"
+    },
+    "kqc quantum": {
+      "name": "KQC Quantum",
+      "type": "company",
+      "sectors": [
+        "quantum computing and quantum-safe security"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T17:11:13.364459+00:00",
+      "last_seen": "2026-12-07T17:11:13.364459+00:00"
+    },
+    "kepco kdn": {
+      "name": "KEPCO KDN",
+      "type": "company",
+      "sectors": [
+        "energy ICT subsidiary of KEPCO"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T17:11:13.364459+00:00",
+      "last_seen": "2026-12-07T17:11:13.364459+00:00"
+    },
+    "korea electric power": {
+      "name": "Korea Electric Power Corporation",
+      "type": "company",
+      "sectors": [
+        "South Korean state electric utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T17:11:13.364459+00:00",
+      "last_seen": "2026-12-07T17:11:13.364459+00:00"
+    },
+    "charlton aria acquisition": {
+      "name": "Charlton Aria Acquisition Corporation",
+      "type": "company",
+      "sectors": [
+        "SPAC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "CHAR",
+      "mentions": 1,
+      "first_seen": "2026-12-07T17:11:13.364459+00:00",
+      "last_seen": "2026-12-07T17:11:13.364459+00:00"
+    },
+    "solidigm": {
+      "name": "Solidigm",
+      "type": "company",
+      "sectors": [
+        "NAND flash / SSD (SK Hynix US subsidiary)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T17:11:14.422847+00:00",
+      "last_seen": "2026-12-07T17:11:14.422847+00:00"
+    },
+    "everwind fuels": {
+      "name": "EverWind Fuels",
+      "type": "company",
+      "sectors": [
+        "green fuels / data center developer (Point Tupper, Nova Scotia)"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T17:11:16.078108+00:00",
+      "last_seen": "2026-12-07T17:11:16.078108+00:00"
     }
   },
   "edges": [
@@ -35350,6 +35458,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Sat, 14 Nov 2026 11:00:55 +0000",
           "added_at": "2026-11-14T11:09:37.684630+00:00"
+        },
+        {
+          "description": "AirTrunk 由 Blackstone 支持",
+          "article_title": "NTT Data turns to debt and equity markets to fund data center projects",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 16:52:54 +0000",
+          "added_at": "2026-12-07T17:11:15.249240+00:00"
         }
       ]
     },
@@ -58646,6 +58762,126 @@
           "added_at": "2026-12-07T16:11:22.681905+00:00"
         }
       ]
+    },
+    {
+      "source": "kqc korea",
+      "target": "kepco kdn",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方签署不具约束力的 MoU,在能源 ICT 系统上联合研究 PQC 与认证技术并探索电网优化等量子计算应用(KQC 新闻稿)",
+          "article_title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 16:02:15 +0000",
+          "added_at": "2026-12-07T17:11:13.364459+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kqc quantum",
+      "target": "kqc korea",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "KQC Korea 是 KQC Quantum 的全资子公司",
+          "article_title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 16:02:15 +0000",
+          "added_at": "2026-12-07T17:11:13.364459+00:00"
+        }
+      ]
+    },
+    {
+      "source": "korea electric power",
+      "target": "kepco kdn",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "KEPCO KDN 是韩国电力公社旗下的能源信息通信子公司",
+          "article_title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 16:02:15 +0000",
+          "added_at": "2026-12-07T17:11:13.364459+00:00"
+        }
+      ]
+    },
+    {
+      "source": "charlton aria acquisition",
+      "target": "kqc quantum",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "KQC 宣布拟与 SPAC 公司 CHAR 进行业务合并",
+          "article_title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 16:02:15 +0000",
+          "added_at": "2026-12-07T17:11:13.364459+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sk hynix",
+      "target": "solidigm",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Solidigm 是 SK Hynix 的美国子公司;因美国未批准向大连工厂出口设备,放弃纽约 Marcy 450 亿美元 NAND 工厂计划,IPO 亦已搁置",
+          "article_title": "Solidigm cancels planned $45bn memory chip fab in Marcy, New York",
+          "article_url": "https://www.datacenterdynamics.com/en/news/solidigm-cancels-planned-45bn-memory-chip-fab-in-marcy-new-york/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 16:58:04 +0000",
+          "added_at": "2026-12-07T17:11:14.422847+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ntt data",
+      "target": "airtrunk",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "NTT Data CEO 称需要新的债务/股权融资安排,才能与 Blackstone 支持的 AirTrunk 竞争",
+          "article_title": "NTT Data turns to debt and equity markets to fund data center projects",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 16:52:54 +0000",
+          "added_at": "2026-12-07T17:11:15.249240+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "australian data centres",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Anthropic 澳洲子公司 2026 年 11 月初与 Australian Data Centres 签署租赁协议",
+          "article_title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 16:45:12 +0000",
+          "added_at": "2026-12-07T17:11:16.078108+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "everwind fuels",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Anthropic 被披露为 EverWind Fuels 在新斯科舍省 Point Tupper 开发的数据中心的最终用户",
+          "article_title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 16:45:12 +0000",
+          "added_at": "2026-12-07T17:11:16.078108+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -70105,6 +70341,78 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 07 Dec 2026 15:15:28 +0000",
       "added_at": "2026-12-07T16:11:23.225258+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "韩国把关键基础设施 PQC 迁移期限从 2035 年提前到 2031 年,监管截止日期推动 PQC 需求,但利好的是安全迁移与集成层而非量子硬件;KQC 新闻稿且为不具约束力 MoU,未经独立验证",
+      "article_title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 16:02:15 +0000",
+      "added_at": "2026-12-07T17:11:13.634316+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "电网终端设备需在合规期限内完成后量子密码改造,电网数字化安全投入被期限推着走,属确定但规模有限的开支;KQC 新闻稿,需谨慎",
+      "article_title": "KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/07/kqc-korea-kepco-kdn-quantum-security-computing-mou/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 16:02:15 +0000",
+      "added_at": "2026-12-07T17:11:13.915678+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Solidigm 因出口管制与融资互锁取消 450 亿美元纽约 NAND 工厂,美国本土存储新增供给再减,存储短缺延长推高 AI 服务器成本,对 AI 基础设施运营方为成本面利空,对在产存储厂商定价权为利好",
+      "article_title": "Solidigm cancels planned $45bn memory chip fab in Marcy, New York",
+      "article_url": "https://www.datacenterdynamics.com/en/news/solidigm-cancels-planned-45bn-memory-chip-fab-in-marcy-new-york/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 16:58:04 +0000",
+      "added_at": "2026-12-07T17:11:14.692556+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "NAND 短缺若延续到消费级产品,端侧 AI 设备存储成本将被抬高,对 edge AI 板块偏利空",
+      "article_title": "Solidigm cancels planned $45bn memory chip fab in Marcy, New York",
+      "article_url": "https://www.datacenterdynamics.com/en/news/solidigm-cancels-planned-45bn-memory-chip-fab-in-marcy-new-york/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 16:58:04 +0000",
+      "added_at": "2026-12-07T17:11:14.976579+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "NTT Data 称数据中心需求'贪得无厌'并转向最高 80% 债务融资以冲刺 2030 年 3GW,需求面正面,但行业杠杆上升、金融玩家主导,利率或 AI 收入预期波动时高杠杆项目先承压",
+      "article_title": "NTT Data turns to debt and equity markets to fund data center projects",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 16:52:54 +0000",
+      "added_at": "2026-12-07T17:11:15.526546+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "NTT Data 2030 年 3GW 目标与年 31 亿美元资本开支最终转化为变压器、现场发电与电网接入订单,对能源设备供应商是持续需求支撑",
+      "article_title": "NTT Data turns to debt and equity markets to fund data center projects",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 16:52:54 +0000",
+      "added_at": "2026-12-07T17:11:15.803538+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic 以 26.5-29.5 万美元年薪在三国招聘数据中心社区关系经理,且地点与暂停令/新规地区高度重合,'社会许可'已成与电力、芯片并列的瓶颈,算力扩张速度更受地方政治制约,属摩擦成本上升信号",
+      "article_title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
+      "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 16:45:12 +0000",
+      "added_at": "2026-12-07T17:11:16.368826+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "社区对电力、水、土地的担忧推动数据中心转向自带电力(燃料电池、燃气机组、储能)和低耗水散热,不与居民抢电网容量的方案受益",
+      "article_title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
+      "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 16:45:12 +0000",
+      "added_at": "2026-12-07T17:11:16.640680+00:00"
     }
   ]
 }
