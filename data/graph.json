@@ -266,9 +266,9 @@
         "AI chips / GPU",
         "GPUs"
       ],
-      "mentions": 154,
+      "mentions": 155,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-07T09:11:08.470671+00:00",
+      "last_seen": "2026-12-07T13:10:13.214497+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -6839,9 +6839,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-10T05:12:46.233917+00:00",
-      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+      "last_seen": "2026-12-07T13:10:13.214497+00:00"
     },
     "metr": {
       "name": "METR",
@@ -23529,6 +23529,47 @@
       "mentions": 1,
       "first_seen": "2026-12-07T12:10:29.119194+00:00",
       "last_seen": "2026-12-07T12:10:29.119194+00:00"
+    },
+    "hoid": {
+      "name": "Hoid",
+      "type": "company",
+      "sectors": [
+        "agentic AI compiler / model optimization for non-Nvidia chips"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T13:10:13.214497+00:00",
+      "last_seen": "2026-12-07T13:10:13.214497+00:00"
+    },
+    "inovovc": {
+      "name": "Inovo.vc",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T13:10:13.214497+00:00",
+      "last_seen": "2026-12-07T13:10:13.214497+00:00"
+    },
+    "triamotic capital": {
+      "name": "Triamotic Capital",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T13:10:13.214497+00:00",
+      "last_seen": "2026-12-07T13:10:13.214497+00:00"
     }
   },
   "edges": [
@@ -57700,6 +57741,66 @@
           "added_at": "2026-12-07T12:10:29.119194+00:00"
         }
       ]
+    },
+    {
+      "source": "inovovc",
+      "target": "hoid",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Inovo.vc 领投 Hoid 780 万美元种子轮",
+          "article_title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+          "article_url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 13:00:24 +0000",
+          "added_at": "2026-12-07T13:10:13.214497+00:00"
+        }
+      ]
+    },
+    {
+      "source": "andreessen horowitz",
+      "target": "hoid",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "a16z Speedrun 参与 Hoid 780 万美元种子轮",
+          "article_title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+          "article_url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 13:00:24 +0000",
+          "added_at": "2026-12-07T13:10:13.214497+00:00"
+        }
+      ]
+    },
+    {
+      "source": "triamotic capital",
+      "target": "hoid",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Triamotic Capital 参与 Hoid 780 万美元种子轮",
+          "article_title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+          "article_url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 13:00:24 +0000",
+          "added_at": "2026-12-07T13:10:13.214497+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hoid",
+      "target": "nvidia",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Hoid 自动把模型优化到非 Nvidia 芯片上,目标是削弱 Nvidia GPU 在模型部署上的事实垄断",
+          "article_title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+          "article_url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 13:00:24 +0000",
+          "added_at": "2026-12-07T13:10:13.214497+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -68925,6 +69026,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 07 Dec 2026 11:07:28 +0000",
       "added_at": "2026-12-07T12:10:29.399090+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Hoid 获 780 万美元种子轮,用 agent 式编译器把新模型适配非 Nvidia 芯片的周期从数周压到数天(公司说法,未经独立验证);瓶颈是软件迁移成本而非芯片数量,受益层依次是 AMD/TPU/Trainium/Cerebras 等替代芯片、多硬件推理云、编译器公司本身,与 Luminal 同一命题,早期小幅利好",
+      "article_title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+      "article_url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 07 Dec 2026 13:00:24 +0000",
+      "added_at": "2026-12-07T13:10:13.474411+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "端侧 NPU/SoC 碎片化更严重,若 agent 式编译器能降低一模型一芯片的适配成本,长尾端侧硬件可能间接受益;属个人延展,Hoid 目前只面向数据中心芯片,信号很弱",
+      "article_title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+      "article_url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 07 Dec 2026 13:00:24 +0000",
+      "added_at": "2026-12-07T13:10:13.734616+00:00"
     }
   ]
 }
