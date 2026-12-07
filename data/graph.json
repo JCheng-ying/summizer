@@ -833,7 +833,8 @@
         "launch / satellites / AI compute",
         "launch and spacecraft",
         "space / AI compute",
-        "launch / satellite communications"
+        "launch / satellite communications",
+        "launch, Starlink, AI, orbital data centers"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -841,9 +842,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 34,
+      "mentions": 35,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-04T18:10:08.978704+00:00"
+      "last_seen": "2026-12-07T15:11:47.822861+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -1536,7 +1537,8 @@
         "EVs / energy storage",
         "EVs / robotics / AI",
         "EVs / autonomy / robotics",
-        "EV / humanoid robotics / AI chips"
+        "EV / humanoid robotics / AI chips",
+        "EVs, robotics, energy"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1545,9 +1547,9 @@
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-03T16:11:30.518112+00:00"
+      "last_seen": "2026-12-07T15:11:47.822861+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -2109,15 +2111,18 @@
     "axelera ai bv": {
       "name": "Axelera AI B.V.",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "edge AI processing units (AIPU)"
+      ],
       "sector_tags": [
-        "edge AI板块"
+        "edge AI板块",
+        "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-08-06T04:58:40.050696+00:00"
+      "last_seen": "2026-12-07T15:11:46.731339+00:00"
     },
     "kneron": {
       "name": "Kneron, Inc.",
@@ -3503,15 +3508,17 @@
     "photonic": {
       "name": "Photonic Inc.",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "distributed / modular quantum computing"
+      ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-15T06:02:53.142819+00:00",
-      "last_seen": "2026-08-15T06:02:53.142819+00:00"
+      "last_seen": "2026-12-07T15:11:44.113279+00:00"
     },
     "telus": {
       "name": "TELUS",
@@ -4799,9 +4806,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-07T09:11:07.608483+00:00"
+      "last_seen": "2026-12-07T15:11:45.039052+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -20343,9 +20350,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T18:12:54.600213+00:00",
-      "last_seen": "2026-12-01T18:12:54.600213+00:00"
+      "last_seen": "2026-12-07T15:11:45.039052+00:00"
     },
     "boss": {
       "name": "BOSS Group",
@@ -21974,9 +21981,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-03T16:11:30.518112+00:00",
-      "last_seen": "2026-12-03T16:11:30.518112+00:00"
+      "last_seen": "2026-12-07T15:11:47.822861+00:00"
     },
     "mitsubishi chemical": {
       "name": "Mitsubishi Chemical",
@@ -23632,6 +23639,153 @@
       "mentions": 1,
       "first_seen": "2026-12-07T14:13:20.523903+00:00",
       "last_seen": "2026-12-07T14:13:20.523903+00:00"
+    },
+    "maybell quantum": {
+      "name": "Maybell Quantum",
+      "type": "company",
+      "sectors": [
+        "quantum cryogenic infrastructure (ColdCloud)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:44.113279+00:00",
+      "last_seen": "2026-12-07T15:11:44.113279+00:00"
+    },
+    "nord quantique": {
+      "name": "Nord Quantique",
+      "type": "company",
+      "sectors": [
+        "fault-tolerant superconducting quantum computing (error correction per qubit)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:45.039052+00:00",
+      "last_seen": "2026-12-07T15:11:45.039052+00:00"
+    },
+    "bell ventures": {
+      "name": "Bell Ventures",
+      "type": "institution",
+      "sectors": [
+        "corporate venture capital (BCE)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:45.039052+00:00",
+      "last_seen": "2026-12-07T15:11:45.039052+00:00"
+    },
+    "core ai": {
+      "name": "Core AI Holdings",
+      "type": "company",
+      "sectors": [
+        "AI infrastructure (part of Core Gaming)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:45.647985+00:00",
+      "last_seen": "2026-12-07T15:11:45.647985+00:00"
+    },
+    "radiant space": {
+      "name": "Radiant Space LLC",
+      "type": "company",
+      "sectors": [
+        "plasma power / propulsion for space (GWU license)"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:45.647985+00:00",
+      "last_seen": "2026-12-07T15:11:45.647985+00:00"
+    },
+    "sapir space": {
+      "name": "Sapir Space",
+      "type": "company",
+      "sectors": [
+        "orbital data centers, laser power transmission JV"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:45.647985+00:00",
+      "last_seen": "2026-12-07T15:11:45.647985+00:00"
+    },
+    "george washington university": {
+      "name": "George Washington University",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:45.647985+00:00",
+      "last_seen": "2026-12-07T15:11:45.647985+00:00"
+    },
+    "star catcher": {
+      "name": "Star Catcher",
+      "type": "company",
+      "sectors": [
+        "in-orbit laser power grid"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:45.647985+00:00",
+      "last_seen": "2026-12-07T15:11:45.647985+00:00"
+    },
+    "cerberus ventures": {
+      "name": "Cerberus Ventures",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:45.647985+00:00",
+      "last_seen": "2026-12-07T15:11:45.647985+00:00"
+    },
+    "sipearl": {
+      "name": "SiPearl",
+      "type": "company",
+      "sectors": [
+        "European Arm-based HPC CPU (Rhea1)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T15:11:46.731339+00:00",
+      "last_seen": "2026-12-07T15:11:46.731339+00:00"
     }
   },
   "edges": [
@@ -44493,6 +44647,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 01 Dec 2026 21:31:12 +0000",
           "added_at": "2026-12-01T22:10:49.873371+00:00"
+        },
+        {
+          "description": "两家公司的合并谈判因估值等条款分歧终止,Tesla 解散特别委员会,但仍在 Terafab 等项目上合作",
+          "article_title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "article_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+          "added_at": "2026-12-07T15:11:47.822861+00:00"
         }
       ]
     },
@@ -58114,6 +58276,186 @@
           "added_at": "2026-12-07T14:13:20.523903+00:00"
         }
       ]
+    },
+    {
+      "source": "maybell quantum",
+      "target": "photonic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Maybell 将 ColdCloud 模块化低温技术适配 Photonic 的分布式量子架构,目标是约 1 K 下的可扩展分布式制冷(公司新闻稿)",
+          "article_title": "Photonic Inc. and Maybell Target Scalable Cooling for Distributed Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/07/photonic-maybell-quantum-modular-quantum-cooling/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 14:49:30 +0000",
+          "added_at": "2026-12-07T15:11:44.113279+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bdc capital",
+      "target": "nord quantique",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "加拿大商业发展银行参与 Nord Quantique 总额 6400 万美元的 A 轮融资,估值 14 亿美元",
+          "article_title": "Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join",
+          "article_url": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 14:05:00 +0000",
+          "added_at": "2026-12-07T15:11:45.039052+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bell ventures",
+      "target": "nord quantique",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Bell Ventures 参与 Nord Quantique A 轮第二次交割",
+          "article_title": "Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join",
+          "article_url": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 14:05:00 +0000",
+          "added_at": "2026-12-07T15:11:45.039052+00:00"
+        }
+      ]
+    },
+    {
+      "source": "darpa",
+      "target": "nord quantique",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Nord Quantique 是仍留在 DARPA 量子基准测试计划(QBI)中的三家加拿大公司之一,并获得非稀释资金",
+          "article_title": "Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join",
+          "article_url": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 14:05:00 +0000",
+          "added_at": "2026-12-07T15:11:45.039052+00:00"
+        }
+      ]
+    },
+    {
+      "source": "core ai",
+      "target": "sapir space",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Core AI 持有合资公司 Sapir Space 51% 股权",
+          "article_title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 15:05:49 +0000",
+          "added_at": "2026-12-07T15:11:45.647985+00:00"
+        }
+      ]
+    },
+    {
+      "source": "radiant space",
+      "target": "sapir space",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Radiant Space 持有 Sapir Space 49% 股权,合作开发等离子体供电轨道数据中心",
+          "article_title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 15:05:49 +0000",
+          "added_at": "2026-12-07T15:11:45.647985+00:00"
+        }
+      ]
+    },
+    {
+      "source": "core ai",
+      "target": "radiant space",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方成立合资公司 Sapir Space 商业化轨道数据中心技术",
+          "article_title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 15:05:49 +0000",
+          "added_at": "2026-12-07T15:11:45.647985+00:00"
+        }
+      ]
+    },
+    {
+      "source": "george washington university",
+      "target": "radiant space",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Radiant Space 称拥有 GWU 等离子体工程、推进和纳米技术的全球独家授权",
+          "article_title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 15:05:49 +0000",
+          "added_at": "2026-12-07T15:11:45.647985+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cerberus ventures",
+      "target": "star catcher",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Cerberus Ventures 联合领投 Star Catcher 6500 万美元融资,用于建设激光连接的在轨电网",
+          "article_title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 15:05:49 +0000",
+          "added_at": "2026-12-07T15:11:45.647985+00:00"
+        }
+      ]
+    },
+    {
+      "source": "axelera ai bv",
+      "target": "sipearl",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "联合推出欧洲首台 AI 专用服务器,组合 SiPearl Rhea1 CPU 与 Axelera Europa 加速器,本周首批交付",
+          "article_title": "Axelera AI and SiPearl co-develop first European-designed AI server",
+          "article_url": "https://www.datacenterdynamics.com/en/news/axelera-ai-and-sipearl-co-develop-first-european-designed-ai-server/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 14:57:49 +0000",
+          "added_at": "2026-12-07T15:11:46.731339+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tesla",
+      "target": "terafab",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Terafab 是 Tesla 与 SpaceX 联合芯片制造项目",
+          "article_title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "article_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+          "added_at": "2026-12-07T15:11:47.822861+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "terafab",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Terafab 是 Tesla 与 SpaceX 联合芯片制造项目",
+          "article_title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "article_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+          "added_at": "2026-12-07T15:11:47.822861+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -69429,6 +69771,87 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 07 Dec 2026 13:00:00 +0000",
       "added_at": "2026-12-07T14:13:20.804399+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Photonic 与 Maybell 合作开发随模块线性扩展的分布式低温制冷,量子计算瓶颈向数据中心级系统工程转移,利好低温与互联等基础设施层(公司新闻稿,未经独立验证)",
+      "article_title": "Photonic Inc. and Maybell Target Scalable Cooling for Distributed Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/07/photonic-maybell-quantum-modular-quantum-cooling/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 14:49:30 +0000",
+      "added_at": "2026-12-07T15:11:44.409215+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Nord Quantique 以每比特内置纠错路线获 6400 万美元 A 轮、14 亿美元估值且九成为加拿大资本,压缩容错物理比特开销的路线和主权资本共同推高量子硬件估值(公司新闻稿)",
+      "article_title": "Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join",
+      "article_url": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 14:05:00 +0000",
+      "added_at": "2026-12-07T15:11:45.349397+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "轨道数据中心叙事开始转向在轨电力与表面积约束,激光输电在轨电网和航天电源/热控成为瓶颈层;Sapir 本身缺乏时间表和技术细节,需谨慎",
+      "article_title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 15:05:49 +0000",
+      "added_at": "2026-12-07T15:11:45.932670+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Star Catcher、Sapir 等提出在轨发电与激光能量传输,太空电力成为能源板块的新细分方向,但仍处于概念阶段",
+      "article_title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 15:05:49 +0000",
+      "added_at": "2026-12-07T15:11:46.215473+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "欧洲首台 CPU 与加速器均为欧洲设计的 AI 服务器开始交付,主权 AI 从云层下沉到硬件层,利好主权推理硬件、主权云和 Arm 授权链;尚无性能数据",
+      "article_title": "Axelera AI and SiPearl co-develop first European-designed AI server",
+      "article_url": "https://www.datacenterdynamics.com/en/news/axelera-ai-and-sipearl-co-develop-first-european-designed-ai-server/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 14:57:49 +0000",
+      "added_at": "2026-12-07T15:11:47.017958+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Axelera 把边缘低功耗 AIPU 架构延伸到服务器形态,电力受限的欧洲优先选择低功耗推理路线,利好 edge AI 推理芯片",
+      "article_title": "Axelera AI and SiPearl co-develop first European-designed AI server",
+      "article_url": "https://www.datacenterdynamics.com/en/news/axelera-ai-and-sipearl-co-develop-first-european-designed-ai-server/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 14:57:49 +0000",
+      "added_at": "2026-12-07T15:11:47.291357+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Tesla 与 SpaceX 合并告吹、Tesla 盘前跌约 9%,Tesla 机器人与自动驾驶失去直接共用 SpaceX 算力与资本的期权,短期偏利空",
+      "article_title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "article_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+      "added_at": "2026-12-07T15:11:48.112994+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "合并取消后 Tesla 能源向 SpaceX 数据中心供应 Megapack 等设备将作为第三方交易持续,数据中心储能与电源仍是两家最确定的合作点,中性偏正",
+      "article_title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "article_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+      "added_at": "2026-12-07T15:11:48.392569+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "SpaceX 无需承担 Tesla 中国业务的地缘风险,盘前小涨,太空与轨道数据中心叙事基本不受影响",
+      "article_title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "article_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+      "added_at": "2026-12-07T15:11:48.671628+00:00"
     }
   ]
 }
