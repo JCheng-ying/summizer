@@ -538,9 +538,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 82,
+      "mentions": 83,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-07T02:10:29.592844+00:00"
+      "last_seen": "2026-12-07T14:13:16.606022+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1231,9 +1231,9 @@
       ],
       "hot": "hot",
       "ticker": "RGTI",
-      "mentions": 8,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-05T16:11:59.672461+00:00"
+      "last_seen": "2026-12-07T14:13:18.751059+00:00"
     },
     "dwave quantum": {
       "name": "D-Wave Quantum",
@@ -1267,7 +1267,8 @@
         "IT / quantum computing",
         "enterprise IT / AI",
         "enterprise software / quantum computing",
-        "enterprise IT / quantum computing / quantum-safe security"
+        "enterprise IT / quantum computing / quantum-safe security",
+        "computing / quantum"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1275,9 +1276,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 22,
+      "mentions": 23,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-04T14:11:00.823566+00:00"
+      "last_seen": "2026-12-07T14:13:17.459784+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -1493,9 +1494,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-05T16:12:00.288706+00:00"
+      "last_seen": "2026-12-07T14:13:18.751059+00:00"
     },
     "quera computing": {
       "name": "QuEra Computing",
@@ -2805,9 +2806,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T05:07:37.450235+00:00",
-      "last_seen": "2026-12-04T11:10:59.596752+00:00"
+      "last_seen": "2026-12-07T14:13:16.606022+00:00"
     },
     "thinking machines": {
       "name": "Thinking Machines",
@@ -6142,9 +6143,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-12-07T09:11:08.470671+00:00"
+      "last_seen": "2026-12-07T14:13:17.992882+00:00"
     },
     "arizona electric power cooperative": {
       "name": "Arizona Electric Power Cooperative",
@@ -9140,9 +9141,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-14T00:09:37.686440+00:00",
-      "last_seen": "2026-12-06T22:09:56.113720+00:00"
+      "last_seen": "2026-12-07T14:13:20.523903+00:00"
     },
     "ucla": {
       "name": "UCLA",
@@ -9762,16 +9763,17 @@
       "name": "JIJ",
       "type": "company",
       "sectors": [
-        "quantum optimization software"
+        "quantum optimization software",
+        "optimisation software"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-16T11:12:02.486642+00:00",
-      "last_seen": "2026-11-16T11:12:02.486642+00:00"
+      "last_seen": "2026-12-07T14:13:17.992882+00:00"
     },
     "moth quantum": {
       "name": "Moth Quantum",
@@ -14954,9 +14956,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 4,
       "first_seen": "2026-11-20T10:10:31.739098+00:00",
-      "last_seen": "2026-12-05T16:11:59.067188+00:00"
+      "last_seen": "2026-12-07T14:13:18.751059+00:00"
     },
     "novo nordisk": {
       "name": "Novo Nordisk",
@@ -15258,16 +15260,17 @@
       "name": "Anderon",
       "type": "company",
       "sectors": [
-        "quantum foundry (IBM subsidiary)"
+        "quantum foundry (IBM subsidiary)",
+        "pure-play quantum foundry (300mm superconducting)"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-22T02:15:56.564982+00:00",
-      "last_seen": "2026-11-22T02:15:56.564982+00:00"
+      "last_seen": "2026-12-07T14:13:17.459784+00:00"
     },
     "infleqtion": {
       "name": "Infleqtion",
@@ -15280,9 +15283,9 @@
       ],
       "hot": null,
       "ticker": "INFQ",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-22T02:15:56.564982+00:00",
-      "last_seen": "2026-12-07T09:11:08.470671+00:00"
+      "last_seen": "2026-12-07T14:13:18.751059+00:00"
     },
     "scaleway": {
       "name": "Scaleway",
@@ -15743,9 +15746,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-23T13:11:51.320621+00:00",
-      "last_seen": "2026-12-03T10:09:32.214573+00:00"
+      "last_seen": "2026-12-07T14:13:18.751059+00:00"
     },
     "german aerospace center dlr": {
       "name": "German Aerospace Center (DLR)",
@@ -19247,9 +19250,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-30T23:06:03.162474+00:00",
-      "last_seen": "2026-12-07T09:11:08.470671+00:00"
+      "last_seen": "2026-12-07T14:13:17.992882+00:00"
     },
     "planet first partners": {
       "name": "Planet First Partners",
@@ -22480,16 +22483,18 @@
       "name": "CellGemma",
       "type": "product",
       "sectors": [
-        "cell-response model for cancer drug research"
+        "cell-response model for cancer drug research",
+        "single-cell perturbation response LLM"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-04T11:10:59.596752+00:00",
-      "last_seen": "2026-12-04T11:10:59.596752+00:00"
+      "last_seen": "2026-12-07T14:13:16.606022+00:00"
     },
     "japan ministry of economy trade and industry": {
       "name": "Japan Ministry of Economy, Trade and Industry",
@@ -22960,16 +22965,17 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 10,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-07T09:11:08.470671+00:00"
+      "last_seen": "2026-12-07T14:13:18.751059+00:00"
     },
     "epcc": {
       "name": "EPCC",
       "type": "institution",
       "sectors": [
         "UK national supercomputing centre (University of Edinburgh)",
-        "supercomputing centre (University of Edinburgh)"
+        "supercomputing centre (University of Edinburgh)",
+        "HPC centre, University of Edinburgh"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -22977,9 +22983,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-07T09:11:08.470671+00:00"
+      "last_seen": "2026-12-07T14:13:17.992882+00:00"
     },
     "archi home": {
       "name": "Archi Home",
@@ -23099,9 +23105,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-05T16:11:59.067188+00:00",
-      "last_seen": "2026-12-07T09:11:07.608483+00:00"
+      "last_seen": "2026-12-07T14:13:18.751059+00:00"
     },
     "phasecraft": {
       "name": "Phasecraft",
@@ -23115,9 +23121,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 6,
       "first_seen": "2026-12-05T16:11:59.672461+00:00",
-      "last_seen": "2026-12-07T09:11:08.470671+00:00"
+      "last_seen": "2026-12-07T14:13:18.751059+00:00"
     },
     "quantum design oxford": {
       "name": "Quantum Design Oxford",
@@ -23570,6 +23576,62 @@
       "mentions": 1,
       "first_seen": "2026-12-07T13:10:13.214497+00:00",
       "last_seen": "2026-12-07T13:10:13.214497+00:00"
+    },
+    "horizon labs": {
+      "name": "Horizon Labs",
+      "type": "institution",
+      "sectors": [
+        "autonomous AI agent research"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T14:13:16.606022+00:00",
+      "last_seen": "2026-12-07T14:13:16.606022+00:00"
+    },
+    "qiz security": {
+      "name": "QIZ Security",
+      "type": "company",
+      "sectors": [
+        "cryptographic posture management / PQC migration"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T14:13:20.523903+00:00",
+      "last_seen": "2026-12-07T14:13:20.523903+00:00"
+    },
+    "team8": {
+      "name": "Team8",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T14:13:20.523903+00:00",
+      "last_seen": "2026-12-07T14:13:20.523903+00:00"
+    },
+    "merlin ventures": {
+      "name": "Merlin Ventures",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T14:13:20.523903+00:00",
+      "last_seen": "2026-12-07T14:13:20.523903+00:00"
     }
   },
   "edges": [
@@ -44242,6 +44304,14 @@
           "source_name": "The Quantum Insider",
           "published": "Fri, 20 Nov 2026 16:05:47 +0000",
           "added_at": "2026-11-22T02:15:56.564982+00:00"
+        },
+        {
+          "description": "Anderon 是 IBM 旗下的量子代工业务,此次签下 Rigetti 为外部客户",
+          "article_title": "Rigetti Taps Anderon Foundry to Make Superconducting Quantum Chips",
+          "article_url": "https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-07T14:13:17.459784+00:00"
         }
       ]
     },
@@ -55706,6 +55776,14 @@
           "source_name": "SiliconANGLE",
           "published": "Fri, 04 Dec 2026 10:49:11 +0000",
           "added_at": "2026-12-04T11:10:59.596752+00:00"
+        },
+        {
+          "description": "Google 发布 CellGemma,在 5.64 亿单细胞图谱上训练,可单张工作站 GPU 运行,用于虚拟药物/基因筛选",
+          "article_title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+          "article_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+          "source_name": "Import AI (Substack)",
+          "published": "Mon, 07 Dec 2026 14:02:45 GMT",
+          "added_at": "2026-12-07T14:13:16.606022+00:00"
         }
       ]
     },
@@ -56734,6 +56812,14 @@
           "source_name": "The Quantum Insider",
           "published": "Sat, 05 Dec 2026 15:39:11 +0000",
           "added_at": "2026-12-05T16:11:59.672461+00:00"
+        },
+        {
+          "description": "Phasecraft 被签为其 ProQure 第一阶段项目的量子算法合作方,聚焦材料模拟与优化",
+          "article_title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+          "article_url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+          "added_at": "2026-12-07T14:13:18.751059+00:00"
         }
       ]
     },
@@ -56839,6 +56925,14 @@
           "source_name": "The Quantum Insider",
           "published": "Sat, 05 Dec 2026 15:26:51 +0000",
           "added_at": "2026-12-05T16:12:00.288706+00:00"
+        },
+        {
+          "description": "Phasecraft 被签为其 ProQure 第一阶段项目的量子算法合作方,聚焦材料模拟与优化",
+          "article_title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+          "article_url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+          "added_at": "2026-12-07T14:13:18.751059+00:00"
         }
       ]
     },
@@ -57274,6 +57368,14 @@
           "source_name": "The Quantum Insider",
           "published": "Mon, 07 Dec 2026 08:45:49 +0000",
           "added_at": "2026-12-07T09:11:07.608483+00:00"
+        },
+        {
+          "description": "Phasecraft 被签为其 ProQure 第一阶段项目的量子算法合作方,聚焦材料模拟与优化",
+          "article_title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+          "article_url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+          "added_at": "2026-12-07T14:13:18.751059+00:00"
         }
       ]
     },
@@ -57394,6 +57496,14 @@
           "source_name": "The Quantum Insider",
           "published": "Mon, 07 Dec 2026 08:40:12 +0000",
           "added_at": "2026-12-07T09:11:08.470671+00:00"
+        },
+        {
+          "description": "Phasecraft 被签为其 ProQure 第一阶段项目的量子算法合作方,聚焦材料模拟与优化",
+          "article_title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+          "article_url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+          "added_at": "2026-12-07T14:13:18.751059+00:00"
         }
       ]
     },
@@ -57799,6 +57909,209 @@
           "source_name": "SiliconANGLE",
           "published": "Mon, 07 Dec 2026 13:00:24 +0000",
           "added_at": "2026-12-07T13:10:13.214497+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "horizon labs",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Horizon Labs 的自主 agent Horizon 基于 Opus 5.5,通过 Claude Code 全天候运行七周,自主发布 38 个开源模型",
+          "article_title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+          "article_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+          "source_name": "Import AI (Substack)",
+          "published": "Mon, 07 Dec 2026 14:02:45 GMT",
+          "added_at": "2026-12-07T14:13:16.606022+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anderon",
+      "target": "rigetti computing",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "制造协议:Rigetti 使用 Anderon 300 毫米量子晶圆平台和 PDK,已完成首款 QPU 流片",
+          "article_title": "Rigetti Taps Anderon Foundry to Make Superconducting Quantum Chips",
+          "article_url": "https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-07T14:13:17.459784+00:00"
+        }
+      ]
+    },
+    {
+      "source": "innovate uk",
+      "target": "orca computing",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ProQure 第一阶段 1,180 万英镑合同,24 个月建造非线性通用光量子计算机 Omura",
+          "article_title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 13:00:45 +0000",
+          "added_at": "2026-12-07T14:13:17.992882+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national quantum computing centre",
+      "target": "orca computing",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "NQCC 在 Harwell 托管 ORCA 的 Omura 系统",
+          "article_title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 13:00:45 +0000",
+          "added_at": "2026-12-07T14:13:17.992882+00:00"
+        }
+      ]
+    },
+    {
+      "source": "orca computing",
+      "target": "epcc",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 联合体:EPCC 负责 HPC 集成",
+          "article_title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 13:00:45 +0000",
+          "added_at": "2026-12-07T14:13:17.992882+00:00"
+        }
+      ]
+    },
+    {
+      "source": "orca computing",
+      "target": "riverlane",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 联合体:Riverlane 负责量子纠错",
+          "article_title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 13:00:45 +0000",
+          "added_at": "2026-12-07T14:13:17.992882+00:00"
+        }
+      ]
+    },
+    {
+      "source": "orca computing",
+      "target": "phasecraft",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 联合体:Phasecraft 负责量子算法",
+          "article_title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 13:00:45 +0000",
+          "added_at": "2026-12-07T14:13:17.992882+00:00"
+        },
+        {
+          "description": "Phasecraft 被签为其 ProQure 第一阶段项目的量子算法合作方,聚焦材料模拟与优化",
+          "article_title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+          "article_url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+          "added_at": "2026-12-07T14:13:18.751059+00:00"
+        }
+      ]
+    },
+    {
+      "source": "orca computing",
+      "target": "jij",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 联合体:JIJ 负责优化软件",
+          "article_title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 13:00:45 +0000",
+          "added_at": "2026-12-07T14:13:17.992882+00:00"
+        }
+      ]
+    },
+    {
+      "source": "planqc",
+      "target": "phasecraft",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Phasecraft 被签为其 ProQure 第一阶段项目的量子算法合作方,聚焦材料模拟与优化",
+          "article_title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+          "article_url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+          "added_at": "2026-12-07T14:13:18.751059+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national quantum computing centre",
+      "target": "phasecraft",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "NQCC 与 Phasecraft 签企业许可协议,通过 SparQ Access 向英国机构提供其专有量子软件",
+          "article_title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+          "article_url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+          "added_at": "2026-12-07T14:13:18.751059+00:00"
+        }
+      ]
+    },
+    {
+      "source": "team8",
+      "target": "qiz security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 QIZ Security 1,900 万美元 A 轮,累计融资 3,600 万美元",
+          "article_title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+          "article_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 07 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-07T14:13:20.523903+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bessemer venture partners",
+      "target": "qiz security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "作为现有投资者参与 A 轮",
+          "article_title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+          "article_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 07 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-07T14:13:20.523903+00:00"
+        }
+      ]
+    },
+    {
+      "source": "merlin ventures",
+      "target": "qiz security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "作为现有投资者参与 A 轮",
+          "article_title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+          "article_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 07 Dec 2026 13:00:00 +0000",
+          "added_at": "2026-12-07T14:13:20.523903+00:00"
         }
       ]
     }
@@ -69044,6 +69357,78 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 07 Dec 2026 13:00:24 +0000",
       "added_at": "2026-12-07T13:10:13.734616+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Import AI 484:基于 Opus 5.5 的自主 agent 七周自主发布 38 个开源模型、下载超 25 万次,CellGemma 用虚拟筛选替代大量湿实验;agent 长时自主工作与 AI for Science 把算力需求转向持续推理,利好模型公司、推理算力与开源分发平台",
+      "article_title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "article_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "source_name": "Import AI (Substack)",
+      "published": "Mon, 07 Dec 2026 14:02:45 GMT",
+      "added_at": "2026-12-07T14:13:16.896212+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "CellGemma 定位单张工作站 GPU 本地运行,与 MedGemma 2 一样把隐私敏感的生物医学计算留在本地;但这里的边缘是实验室工作站,信号偏弱",
+      "article_title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "article_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "source_name": "Import AI (Substack)",
+      "published": "Mon, 07 Dec 2026 14:02:45 GMT",
+      "added_at": "2026-12-07T14:13:17.194023+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Rigetti 与 IBM 旗下量子代工厂 Anderon 签制造协议并完成首款 QPU 流片(新闻稿,无金额/良率数据);量子代工模式有了首个公开外部客户,瓶颈从物理原理转向规模化制造,受益层是代工方(IBM)、沉积/低温测试设备商,其次是轻资产整机公司",
+      "article_title": "Rigetti Taps Anderon Foundry to Make Superconducting Quantum Chips",
+      "article_url": "https://thequantuminsider.com/2026/12/07/rigetti-taps-anderon-foundry-to-make-superconducting-quantum-chips/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 13:05:00 +0000",
+      "added_at": "2026-12-07T14:13:17.733417+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "ORCA 获 ProQure 1,180 万英镑合同建非线性光量子计算机 Omura(公司新闻稿),政府采购直接投向光量子最核心瓶颈——确定性两比特门;第二阶段最高 7,500 万英镑是真正筛选点,利好光量子路线与跨路线的纠错/算法层",
+      "article_title": "ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer",
+      "article_url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 13:00:45 +0000",
+      "added_at": "2026-12-07T14:13:18.254445+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Phasecraft 被六家 ProQure 硬件公司签为算法合作方,覆盖多种路线(公司新闻稿,金额未披露);ProQure 明确要求软件栈与实用算法,'谁赢都要用我'的跨路线算法/纠错层开始拿到真实合同,小幅利好",
+      "article_title": "Phasecraft Selected as Algorithms Partner for Six ProQure Companies",
+      "article_url": "https://thequantuminsider.com/2026/12/07/phasecraft-algorithms-partner-six-proqure-companies/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 12:53:32 +0000",
+      "added_at": "2026-12-07T14:13:19.032886+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Bloomberg Intelligence 将 2027-2030 neocloud 支出预测下调约 40% 至 7,548 亿美元,原因是融资、审批与电力;AI 基础设施里杠杆最高的一层收缩,Nvidia 收紧对 neocloud 的支持,偏利空,但需求本身未减,超大规模云厂商可能低价接手算力",
+      "article_title": "Bloomberg Intelligence revises neocloud spending forecasts down by 40%",
+      "article_url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 13:44:54 +0000",
+      "added_at": "2026-12-07T14:13:19.292010+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "电力与审批被明确列为 neocloud 支出下调的主因,确认电力接入是 AI 算力扩张最稀缺的一环;已拿到并网容量的电力公司、现场发电与储能供应商议价能力上升",
+      "article_title": "Bloomberg Intelligence revises neocloud spending forecasts down by 40%",
+      "article_url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 13:44:54 +0000",
+      "added_at": "2026-12-07T14:13:19.551846+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "QIZ Security 获 1,900 万美元 A 轮,NSA 呼吁加速 PQC 迁移后询单激增(公司说法);'防量子'一侧的支出由监管驱动、时间表比量子硬件确定,利好密码盘点/态势管理、HSM 与 PQC 迁移集成层,而非量子硬件本身",
+      "article_title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "article_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "added_at": "2026-12-07T14:13:20.804399+00:00"
     }
   ]
 }
