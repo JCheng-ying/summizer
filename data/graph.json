@@ -23362,6 +23362,109 @@
       "mentions": 1,
       "first_seen": "2026-12-07T09:11:08.470671+00:00",
       "last_seen": "2026-12-07T09:11:08.470671+00:00"
+    },
+    "luda": {
+      "name": "Luda Technology",
+      "type": "company",
+      "sectors": [
+        "steel flanges / coal trading / computing infrastructure"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": "LUD",
+      "mentions": 1,
+      "first_seen": "2026-12-07T10:10:13.934466+00:00",
+      "last_seen": "2026-12-07T10:10:13.934466+00:00"
+    },
+    "asia ai data centre quantum": {
+      "name": "Asia AI Data Centre & Quantum Technology",
+      "type": "company",
+      "sectors": [
+        "quantum computing agent / AI data centre"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T10:10:13.934466+00:00",
+      "last_seen": "2026-12-07T10:10:13.934466+00:00"
+    },
+    "scientech luda quantum": {
+      "name": "Scientech Luda Quantum",
+      "type": "company",
+      "sectors": [
+        "quantum computing time-sharing lessor"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T10:10:13.934466+00:00",
+      "last_seen": "2026-12-07T10:10:13.934466+00:00"
+    },
+    "turingq": {
+      "name": "TuringQ",
+      "type": "company",
+      "sectors": [
+        "photonic quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T10:10:13.934466+00:00",
+      "last_seen": "2026-12-07T10:10:13.934466+00:00"
+    },
+    "shanghai fourier intelligence": {
+      "name": "Shanghai Fourier Intelligence",
+      "type": "company",
+      "sectors": [
+        "quantum computing lease customer"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T10:10:13.934466+00:00",
+      "last_seen": "2026-12-07T10:10:13.934466+00:00"
+    },
+    "zhicheng computing": {
+      "name": "Zhicheng Computing",
+      "type": "company",
+      "sectors": [
+        "data center operator (Shenzhen)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T10:10:13.934466+00:00",
+      "last_seen": "2026-12-07T10:10:13.934466+00:00"
+    },
+    "shenzhen smart city": {
+      "name": "Shenzhen Smart City Group",
+      "type": "company",
+      "sectors": [
+        "state-backed smart city / digital infrastructure"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T10:10:13.934466+00:00",
+      "last_seen": "2026-12-07T10:10:13.934466+00:00"
     }
   },
   "edges": [
@@ -57262,6 +57365,111 @@
           "added_at": "2026-12-07T09:11:09.359497+00:00"
         }
       ]
+    },
+    {
+      "source": "luda",
+      "target": "asia ai data centre quantum",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Luda 持有 AI Data Quant Tech 55% 权益",
+          "article_title": "Luda Technology Subsidiary Signs US$5 Million Quantum Computing Lease",
+          "article_url": "https://thequantuminsider.com/2026/12/07/luda-technology-subsidiary-5-million-quantum-computing-lease/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:54:33 +0000",
+          "added_at": "2026-12-07T10:10:13.934466+00:00"
+        }
+      ]
+    },
+    {
+      "source": "asia ai data centre quantum",
+      "target": "scientech luda quantum",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "中科路达量子是 AI Data Quant Tech 的全资子公司",
+          "article_title": "Luda Technology Subsidiary Signs US$5 Million Quantum Computing Lease",
+          "article_url": "https://thequantuminsider.com/2026/12/07/luda-technology-subsidiary-5-million-quantum-computing-lease/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:54:33 +0000",
+          "added_at": "2026-12-07T10:10:13.934466+00:00"
+        }
+      ]
+    },
+    {
+      "source": "scientech luda quantum",
+      "target": "shanghai fourier intelligence",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "签署至少 30 个月分时租赁合同,保底租金约 500 万美元(不含税),每季度保证 360 小时 TuringQ Gen2 光量子机时",
+          "article_title": "Luda Technology Subsidiary Signs US$5 Million Quantum Computing Lease",
+          "article_url": "https://thequantuminsider.com/2026/12/07/luda-technology-subsidiary-5-million-quantum-computing-lease/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:54:33 +0000",
+          "added_at": "2026-12-07T10:10:13.934466+00:00"
+        }
+      ]
+    },
+    {
+      "source": "turingq",
+      "target": "scientech luda quantum",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "中科路达量子签约向图灵量子采购 Gen2 大规模可编程光量子计算系统",
+          "article_title": "Luda Technology Subsidiary Signs US$5 Million Quantum Computing Lease",
+          "article_url": "https://thequantuminsider.com/2026/12/07/luda-technology-subsidiary-5-million-quantum-computing-lease/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:54:33 +0000",
+          "added_at": "2026-12-07T10:10:13.934466+00:00"
+        }
+      ]
+    },
+    {
+      "source": "asia ai data centre quantum",
+      "target": "turingq",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AI Data Quant Tech 是图灵量子光量子产品的代理商,并与其及智城算力签有战略合作框架",
+          "article_title": "Luda Technology Subsidiary Signs US$5 Million Quantum Computing Lease",
+          "article_url": "https://thequantuminsider.com/2026/12/07/luda-technology-subsidiary-5-million-quantum-computing-lease/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:54:33 +0000",
+          "added_at": "2026-12-07T10:10:13.934466+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zhicheng computing",
+      "target": "scientech luda quantum",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "系统预计安装在智城算力深圳数据中心,由其提供调试、运营与运维服务",
+          "article_title": "Luda Technology Subsidiary Signs US$5 Million Quantum Computing Lease",
+          "article_url": "https://thequantuminsider.com/2026/12/07/luda-technology-subsidiary-5-million-quantum-computing-lease/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:54:33 +0000",
+          "added_at": "2026-12-07T10:10:13.934466+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shenzhen smart city",
+      "target": "zhicheng computing",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "智城算力是深圳市智慧城市科技发展集团的全资子公司",
+          "article_title": "Luda Technology Subsidiary Signs US$5 Million Quantum Computing Lease",
+          "article_url": "https://thequantuminsider.com/2026/12/07/luda-technology-subsidiary-5-million-quantum-computing-lease/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:54:33 +0000",
+          "added_at": "2026-12-07T10:10:13.934466+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -68442,6 +68650,15 @@
       "source_name": "The Quantum Insider",
       "published": "Mon, 07 Dec 2026 08:32:08 +0000",
       "added_at": "2026-12-07T09:11:09.651503+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Luda Technology(公司新闻稿,利益相关,未经独立验证)子公司与傅利叶签 30 个月、保底约 500 万美元的 TuringQ 光量子机时租赁,租金不因性能/宕机减免:证明有用户愿为量子机时签刚性长约,但瓶颈在真实付费需求;受益层依次是光量子整机厂、单光子源/探测器/光芯片供应链,运营方 Luda 更多是概念转型,属温和利好",
+      "article_title": "Luda Technology Subsidiary Signs US$5 Million Quantum Computing Lease",
+      "article_url": "https://thequantuminsider.com/2026/12/07/luda-technology-subsidiary-5-million-quantum-computing-lease/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 08:54:33 +0000",
+      "added_at": "2026-12-07T10:10:14.204864+00:00"
     }
   ]
 }
