@@ -478,7 +478,8 @@
         "cloud computing / e-commerce",
         "cloud computing and AI infrastructure",
         "cloud computing (AWS)",
-        "cloud / AI infrastructure"
+        "cloud / AI infrastructure",
+        "hyperscaler / cloud"
       ],
       "sector_tags": [
         "AI板块",
@@ -489,9 +490,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 55,
+      "mentions": 56,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T18:10:29.412518+00:00"
+      "last_seen": "2026-12-07T12:10:29.119194+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -7604,9 +7605,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-11-12T04:06:43.553496+00:00"
+      "last_seen": "2026-12-07T12:10:28.320705+00:00"
     },
     "thrive capital": {
       "name": "Thrive Capital",
@@ -7672,14 +7673,17 @@
       "name": "UK Sovereign AI Fund",
       "type": "institution",
       "sectors": [
-        "government fund"
+        "government fund",
+        "government venture fund"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-11-12T04:06:43.553496+00:00"
+      "last_seen": "2026-12-07T12:10:28.320705+00:00"
     },
     "tapestry": {
       "name": "Tapestry",
@@ -8642,16 +8646,17 @@
       "name": "Olix",
       "type": "company",
       "sectors": [
-        "SRAM + photonics AI chip startup"
+        "SRAM + photonics AI chip startup",
+        "AI chips"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T17:11:08.955963+00:00",
-      "last_seen": "2026-11-13T17:11:08.955963+00:00"
+      "last_seen": "2026-12-07T12:10:28.320705+00:00"
     },
     "fläktgroup": {
       "name": "FläktGroup",
@@ -22614,9 +22619,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-04T12:11:28.833742+00:00",
-      "last_seen": "2026-12-06T10:10:01.197053+00:00"
+      "last_seen": "2026-12-07T12:10:28.320705+00:00"
     },
     "civo": {
       "name": "Civo",
@@ -23481,6 +23486,49 @@
       "mentions": 1,
       "first_seen": "2026-12-07T11:10:12.251110+00:00",
       "last_seen": "2026-12-07T11:10:12.251110+00:00"
+    },
+    "lumai": {
+      "name": "Lumai",
+      "type": "company",
+      "sectors": [
+        "optical AI computing (Oxford spinout)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T12:10:28.320705+00:00",
+      "last_seen": "2026-12-07T12:10:28.320705+00:00"
+    },
+    "british business bank": {
+      "name": "British Business Bank",
+      "type": "institution",
+      "sectors": [
+        "state development bank"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T12:10:28.320705+00:00",
+      "last_seen": "2026-12-07T12:10:28.320705+00:00"
+    },
+    "sunsure energy": {
+      "name": "Sunsure Energy",
+      "type": "company",
+      "sectors": [
+        "Indian renewable IPP"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T12:10:29.119194+00:00",
+      "last_seen": "2026-12-07T12:10:29.119194+00:00"
     }
   },
   "edges": [
@@ -33642,6 +33690,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 11 Nov 2026 21:12:49 +0000",
           "added_at": "2026-11-12T04:06:43.553496+00:00"
+        },
+        {
+          "description": "英国政府此前通过 Sovereign AI 风险基金投资 Fractile",
+          "article_title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+          "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:39:12 +0000",
+          "added_at": "2026-12-07T12:10:28.320705+00:00"
         }
       ]
     },
@@ -57554,6 +57610,96 @@
           "added_at": "2026-12-07T11:10:12.251110+00:00"
         }
       ]
+    },
+    {
+      "source": "fractile",
+      "target": "uk government",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "英国政府通过预先市场承诺采购 Fractile 芯片,用于爱丁堡 7.5 亿英镑 AI 超级计算机(三家合计 1.468 亿英镑)",
+          "article_title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+          "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:39:12 +0000",
+          "added_at": "2026-12-07T12:10:28.320705+00:00"
+        }
+      ]
+    },
+    {
+      "source": "olix",
+      "target": "uk government",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "英国政府通过预先市场承诺采购 Olix 芯片,用于爱丁堡 AI 超级计算机",
+          "article_title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+          "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:39:12 +0000",
+          "added_at": "2026-12-07T12:10:28.320705+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lumai",
+      "target": "uk government",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "英国政府通过预先市场承诺采购 Lumai 硬件(其第一代 Iris Nova 光学服务器已开始早期部署),用于爱丁堡 AI 超级计算机",
+          "article_title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+          "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:39:12 +0000",
+          "added_at": "2026-12-07T12:10:28.320705+00:00"
+        }
+      ]
+    },
+    {
+      "source": "uk sovereign ai fund",
+      "target": "olix",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英国政府此前通过 Sovereign AI 风险基金投资 Olix",
+          "article_title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+          "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:39:12 +0000",
+          "added_at": "2026-12-07T12:10:28.320705+00:00"
+        }
+      ]
+    },
+    {
+      "source": "british business bank",
+      "target": "fractile",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "British Business Bank 参与 Fractile 7.2 亿美元 C 轮融资(估值 70 亿美元)",
+          "article_title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+          "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:39:12 +0000",
+          "added_at": "2026-12-07T12:10:28.320705+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sunsure energy",
+      "target": "amazoncom",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Amazon 与 Sunsure 签 434MW PPA:卡纳塔克邦 Vijayapura 风电 234MW(预计 2027 年 9 月投运)+ Tumakuru 风光互补 200MW(预计 2028 年 6 月投运)",
+          "article_title": "Amazon inks 434MW PPA with Sunsure Energy in India",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-inks-434mw-ppa-with-sunsure-energy-in-india/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 11:07:28 +0000",
+          "added_at": "2026-12-07T12:10:29.119194+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -68761,6 +68907,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 07 Dec 2026 11:03:43 +0000",
       "added_at": "2026-12-07T11:10:12.782435+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "英国政府以预先市场承诺向 Fractile、Lumai、Olix 采购 1.468 亿英镑芯片用于爱丁堡 AI 超算:国家充当首个客户,降低非 Nvidia 推理芯片的商业化门槛;但两家尚未出货、性能未经独立验证,属政策扶持而非市场化需求,利好有限",
+      "article_title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+      "article_url": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 11:39:12 +0000",
+      "added_at": "2026-12-07T12:10:28.602145+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Amazon 与 Sunsure 签 434MW 卡纳塔克邦风电/风光互补 PPA,补全此前 70 亿美元印度绿电承诺中未披露的开发商;投运要到 2027-09 与 2028-06,瓶颈在并网与跨邦输电,受益层是拿到长期合同的独立发电商与印度输电/电网设备,方向性信号不新,小幅利好",
+      "article_title": "Amazon inks 434MW PPA with Sunsure Energy in India",
+      "article_url": "https://www.datacenterdynamics.com/en/news/amazon-inks-434mw-ppa-with-sunsure-energy-in-india/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 11:07:28 +0000",
+      "added_at": "2026-12-07T12:10:29.399090+00:00"
     }
   ]
 }
