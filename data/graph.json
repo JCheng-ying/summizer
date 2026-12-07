@@ -266,9 +266,9 @@
         "AI chips / GPU",
         "GPUs"
       ],
-      "mentions": 153,
+      "mentions": 154,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-05T18:10:29.412518+00:00",
+      "last_seen": "2026-12-07T09:11:08.470671+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -1507,9 +1507,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-01T11:11:22.517839+00:00"
+      "last_seen": "2026-12-07T09:11:09.359497+00:00"
     },
     "quantum circuits": {
       "name": "Quantum Circuits, Inc.",
@@ -4786,7 +4786,8 @@
       "sectors": [
         "US defense research agency",
         "defense research agency",
-        "defense R&D agency"
+        "defense R&D agency",
+        "US defense research agency (QBI)"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -4796,9 +4797,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-05T16:12:00.886107+00:00"
+      "last_seen": "2026-12-07T09:11:07.608483+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -6132,16 +6133,17 @@
       "sectors": [
         "UK innovation agency",
         "UK innovation agency / ProQure procurement",
-        "government innovation agency"
+        "government innovation agency",
+        "UK innovation agency (ProQure)"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 8,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-12-06T10:10:01.197053+00:00"
+      "last_seen": "2026-12-07T09:11:08.470671+00:00"
     },
     "arizona electric power cooperative": {
       "name": "Arizona Electric Power Cooperative",
@@ -10760,16 +10762,18 @@
       "type": "company",
       "sectors": [
         "QKD equipment / network infrastructure",
-        "IT / supercomputer systems"
+        "IT / supercomputer systems",
+        "IT services / AI / networks"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "AI板块"
       ],
       "hot": null,
-      "ticker": "6701.T",
-      "mentions": 2,
+      "ticker": "6701",
+      "mentions": 3,
       "first_seen": "2026-11-17T10:10:23.929985+00:00",
-      "last_seen": "2026-11-17T17:11:16.555720+00:00"
+      "last_seen": "2026-12-07T09:11:09.359497+00:00"
     },
     "ibm japan": {
       "name": "IBM Japan",
@@ -15270,10 +15274,10 @@
         "量子计算板块"
       ],
       "hot": null,
-      "ticker": null,
-      "mentions": 2,
+      "ticker": "INFQ",
+      "mentions": 3,
       "first_seen": "2026-11-22T02:15:56.564982+00:00",
-      "last_seen": "2026-12-01T12:11:20.582907+00:00"
+      "last_seen": "2026-12-07T09:11:08.470671+00:00"
     },
     "scaleway": {
       "name": "Scaleway",
@@ -19230,16 +19234,17 @@
       "name": "Riverlane",
       "type": "company",
       "sectors": [
-        "quantum error correction"
+        "quantum error correction",
+        "quantum error correction decoding"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-30T23:06:03.162474+00:00",
-      "last_seen": "2026-12-06T10:10:01.197053+00:00"
+      "last_seen": "2026-12-07T09:11:08.470671+00:00"
     },
     "planet first partners": {
       "name": "Planet First Partners",
@@ -22949,15 +22954,16 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 8,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-06T10:10:01.197053+00:00"
+      "last_seen": "2026-12-07T09:11:08.470671+00:00"
     },
     "epcc": {
       "name": "EPCC",
       "type": "institution",
       "sectors": [
-        "UK national supercomputing centre (University of Edinburgh)"
+        "UK national supercomputing centre (University of Edinburgh)",
+        "supercomputing centre (University of Edinburgh)"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -22965,9 +22971,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-05T11:10:05.371379+00:00"
+      "last_seen": "2026-12-07T09:11:08.470671+00:00"
     },
     "archi home": {
       "name": "Archi Home",
@@ -23063,37 +23069,24 @@
       "name": "National Physical Laboratory",
       "type": "institution",
       "sectors": [
-        "UK metrology / quantum benchmarking"
+        "UK metrology / quantum benchmarking",
+        "UK national metrology institute"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-05T16:11:59.067188+00:00",
-      "last_seen": "2026-12-05T16:11:59.672461+00:00"
+      "last_seen": "2026-12-07T09:11:08.470671+00:00"
     },
     "quantum motion": {
       "name": "Quantum Motion",
       "type": "company",
       "sectors": [
-        "silicon quantum computing"
-      ],
-      "sector_tags": [
-        "量子计算板块"
-      ],
-      "hot": null,
-      "ticker": null,
-      "mentions": 1,
-      "first_seen": "2026-12-05T16:11:59.067188+00:00",
-      "last_seen": "2026-12-05T16:11:59.067188+00:00"
-    },
-    "phasecraft": {
-      "name": "Phasecraft",
-      "type": "company",
-      "sectors": [
-        "quantum algorithms / software"
+        "silicon quantum computing",
+        "silicon spin quantum computing"
       ],
       "sector_tags": [
         "量子计算板块"
@@ -23101,8 +23094,24 @@
       "hot": null,
       "ticker": null,
       "mentions": 2,
+      "first_seen": "2026-12-05T16:11:59.067188+00:00",
+      "last_seen": "2026-12-07T09:11:07.608483+00:00"
+    },
+    "phasecraft": {
+      "name": "Phasecraft",
+      "type": "company",
+      "sectors": [
+        "quantum algorithms / software",
+        "quantum algorithms"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 4,
       "first_seen": "2026-12-05T16:11:59.672461+00:00",
-      "last_seen": "2026-12-05T16:12:00.288706+00:00"
+      "last_seen": "2026-12-07T09:11:08.470671+00:00"
     },
     "quantum design oxford": {
       "name": "Quantum Design Oxford",
@@ -23123,16 +23132,17 @@
       "name": "University of Edinburgh",
       "type": "institution",
       "sectors": [
-        "university / QEC research"
+        "university / QEC research",
+        "university (Quantum Software Lab)"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-05T16:11:59.672461+00:00",
-      "last_seen": "2026-12-05T16:11:59.672461+00:00"
+      "last_seen": "2026-12-07T09:11:08.470671+00:00"
     },
     "logos research": {
       "name": "Logos Research",
@@ -23276,6 +23286,82 @@
       "mentions": 1,
       "first_seen": "2026-12-07T02:10:29.592844+00:00",
       "last_seen": "2026-12-07T02:10:29.592844+00:00"
+    },
+    "qinetiq": {
+      "name": "QinetiQ",
+      "type": "company",
+      "sectors": [
+        "defence technology"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T09:11:07.608483+00:00",
+      "last_seen": "2026-12-07T09:11:07.608483+00:00"
+    },
+    "johnson matthey": {
+      "name": "Johnson Matthey",
+      "type": "company",
+      "sectors": [
+        "chemicals / catalysts / battery materials"
+      ],
+      "sector_tags": [
+        "量子计算板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T09:11:07.608483+00:00",
+      "last_seen": "2026-12-07T09:11:07.608483+00:00"
+    },
+    "dcvc": {
+      "name": "DCVC",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T09:11:07.608483+00:00",
+      "last_seen": "2026-12-07T09:11:07.608483+00:00"
+    },
+    "kembara": {
+      "name": "Kembara",
+      "type": "company",
+      "sectors": [
+        "deep-tech venture fund"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T09:11:07.608483+00:00",
+      "last_seen": "2026-12-07T09:11:07.608483+00:00"
+    },
+    "university of strathclyde": {
+      "name": "University of Strathclyde",
+      "type": "institution",
+      "sectors": [
+        "university (laser modules, quantum applications)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T09:11:08.470671+00:00",
+      "last_seen": "2026-12-07T09:11:08.470671+00:00"
     }
   },
   "edges": [
@@ -50788,6 +50874,14 @@
           "source_name": "The Quantum Insider",
           "published": "Tue, 01 Dec 2026 10:29:19 +0000",
           "added_at": "2026-12-01T12:11:20.582907+00:00"
+        },
+        {
+          "description": "ProQure 合作伙伴;Nvidia 选择 Sqale 作为其加速量子研究中心首台中性原子计算机,并使用 CUDA-Q",
+          "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+          "added_at": "2026-12-07T09:11:08.470671+00:00"
         }
       ]
     },
@@ -56911,6 +57005,261 @@
           "source_name": "TechCrunch - AI",
           "published": "Sun, 06 Dec 2026 21:42:49 +0000",
           "added_at": "2026-12-06T22:09:56.113720+00:00"
+        }
+      ]
+    },
+    {
+      "source": "innovate uk",
+      "target": "quantum motion",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "通过 ProQure 计划授予 Quantum Motion 1,400 万英镑合同,部署下一代硅自旋量子计算机",
+          "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+          "added_at": "2026-12-07T09:11:07.608483+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantum motion",
+      "target": "national quantum computing centre",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "在 NQCC 第二次部署硅自旋量子计算机(2025 年已交付全栈硅 CMOS 量子计算机)",
+          "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+          "added_at": "2026-12-07T09:11:07.608483+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantum motion",
+      "target": "phasecraft",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 联合体伙伴,用部署的系统开发终端应用与实用基准",
+          "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+          "added_at": "2026-12-07T09:11:07.608483+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantum motion",
+      "target": "qinetiq",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 联合体伙伴,开发工业应用与基准测试",
+          "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+          "added_at": "2026-12-07T09:11:07.608483+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantum motion",
+      "target": "johnson matthey",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 联合体伙伴,目标为材料发现、下一代电池设计和化学建模",
+          "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+          "added_at": "2026-12-07T09:11:07.608483+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dcvc",
+      "target": "quantum motion",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "与 Kembara 共同领投 Quantum Motion 今年 1.6 亿美元融资",
+          "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+          "added_at": "2026-12-07T09:11:07.608483+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kembara",
+      "target": "quantum motion",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "与 DCVC 共同领投 Quantum Motion 今年 1.6 亿美元融资",
+          "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+          "added_at": "2026-12-07T09:11:07.608483+00:00"
+        }
+      ]
+    },
+    {
+      "source": "darpa",
+      "target": "quantum motion",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Quantum Motion 是唯一进入 DARPA QBI 第二阶段(Stage B)的英国公司",
+          "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+          "added_at": "2026-12-07T09:11:07.608483+00:00"
+        }
+      ]
+    },
+    {
+      "source": "innovate uk",
+      "target": "infleqtion",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "授予 Infleqtion 约 1,400 万英镑 ProQure 第一阶段合同,建造 1,000 物理比特、双物种 Sqale 中性原子量子计算机",
+          "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+          "added_at": "2026-12-07T09:11:08.470671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infleqtion",
+      "target": "riverlane",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "将 Riverlane 的实时纠错系统 Deltaflow 与下一代 Sqale 控制系统集成",
+          "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+          "added_at": "2026-12-07T09:11:08.470671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infleqtion",
+      "target": "phasecraft",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ProQure 合作伙伴,制定技术路线图、寻找适配该硬件的高效算法与应用",
+          "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+          "added_at": "2026-12-07T09:11:08.470671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university of strathclyde",
+      "target": "infleqtion",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Jonathan Pritchard 团队为 Sqale 开发激光模块以扩展中性原子平台",
+          "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+          "added_at": "2026-12-07T09:11:08.470671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university of edinburgh",
+      "target": "riverlane",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "量子软件实验室与 Riverlane 合作为 Infleqtion 系统开发新的纠错方法",
+          "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+          "added_at": "2026-12-07T09:11:08.470671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national physical laboratory",
+      "target": "phasecraft",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "NPL 研究员与 Phasecraft 合作开发材料科学应用",
+          "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+          "added_at": "2026-12-07T09:11:08.470671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "epcc",
+      "target": "infleqtion",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "研究如何把 Sqale 系统接入现有高性能计算机",
+          "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+          "added_at": "2026-12-07T09:11:08.470671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infleqtion",
+      "target": "national quantum computing centre",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "此前向 NQCC 交付英国首台 100 物理比特可运行量子计算机",
+          "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+          "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+          "added_at": "2026-12-07T09:11:08.470671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nec",
+      "target": "quera computing",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "签署 MoU,结合 NEC 的 AI 与行业能力和 QuEra 中性原子硬件,评估药物发现、材料开发等工业应用并优化量子线路",
+          "article_title": "NEC and QuEra Computing Sign MoU to Explore Industrial Quantum Applications",
+          "article_url": "https://thequantuminsider.com/2026/12/07/nec-quera-mou-industrial-quantum-applications/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 08:32:08 +0000",
+          "added_at": "2026-12-07T09:11:09.359497+00:00"
         }
       ]
     }
@@ -68048,6 +68397,51 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 07 Dec 2026 01:47:37 +0000",
       "added_at": "2026-12-07T02:10:30.196340+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quantum Motion(公司新闻稿,利益相关)获 ProQure 1,400 万英镑合同在 NQCC 二次部署硅自旋量子计算机,联合 Phasecraft/QinetiQ/Johnson Matthey 做应用基准:硅自旋路线进入政府同台测评,瓶颈在低温控制与比特均一性,利好整机商与潜在的 CMOS 代工/低温设备层",
+      "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+      "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+      "added_at": "2026-12-07T09:11:07.896861+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Quantum Motion 联合体明确以下一代电池设计和化学建模为目标应用(Johnson Matthey 参与),属应用方向探索,对能源板块仅为远期弱关联",
+      "article_title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+      "article_url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 08:45:49 +0000",
+      "added_at": "2026-12-07T09:11:08.186605+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Infleqtion(公司新闻稿,利益相关)获 ProQure 约 1,400 万英镑合同建 1,000 物理比特双物种 Sqale,集成 Riverlane 实时解码:中性原子瓶颈在纠错速度,利好整机商、纠错解码层(Riverlane/Nvidia)与激光光学供应商",
+      "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+      "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+      "added_at": "2026-12-07T09:11:08.768970+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Infleqtion 与 Nvidia 合作(NVAQC、CUDA-Q),纠错解码与量子-HPC 混合计算为 GPU 增加新需求场景,利好算力层,但体量尚小",
+      "article_title": "Infleqtion Wins £14 Million UK Contract to Build 1,000-Qubit Quantum Computer",
+      "article_url": "https://thequantuminsider.com/2026/12/07/uk-awards-infleqtion-14-million-contract-1000-qubit-quantum-computer/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 08:40:12 +0000",
+      "added_at": "2026-12-07T09:11:09.069251+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "NEC 与 QuEra 签 MoU(联合新闻稿,无金额)评估药物发现与材料开发应用:为中性原子路线增加日本工业客户渠道,但 MoU 约束弱、量子杀手级应用仍未验证,属弱利好",
+      "article_title": "NEC and QuEra Computing Sign MoU to Explore Industrial Quantum Applications",
+      "article_url": "https://thequantuminsider.com/2026/12/07/nec-quera-mou-industrial-quantum-applications/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 08:32:08 +0000",
+      "added_at": "2026-12-07T09:11:09.651503+00:00"
     }
   ]
 }
