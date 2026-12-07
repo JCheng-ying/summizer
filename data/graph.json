@@ -427,9 +427,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 43,
+      "mentions": 44,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-04T14:11:01.637294+00:00"
+      "last_seen": "2026-12-07T18:11:02.870128+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -490,9 +490,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 56,
+      "mentions": 57,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-07T12:10:29.119194+00:00"
+      "last_seen": "2026-12-07T18:11:03.714960+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -518,9 +518,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 25,
+      "mentions": 26,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-07T11:10:12.251110+00:00"
+      "last_seen": "2026-12-07T18:11:02.870128+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -2017,9 +2017,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 75,
+      "mentions": 77,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T19:09:58.086315+00:00"
+      "last_seen": "2026-12-07T18:11:03.714960+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -13728,16 +13728,18 @@
       "name": "Open Compute Project",
       "type": "institution",
       "sectors": [
-        "data center hardware standards"
+        "data center hardware standards",
+        "open hardware standards"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T09:09:56.056412+00:00",
-      "last_seen": "2026-11-19T09:09:56.056412+00:00"
+      "last_seen": "2026-12-07T18:11:02.870128+00:00"
     },
     "mitsubishi heavy industries": {
       "name": "Mitsubishi Heavy Industries",
@@ -20170,16 +20172,17 @@
       "type": "product",
       "sectors": [
         "AI agent governance / automated reasoning",
-        "automated-reasoning policy enforcement for agents"
+        "automated-reasoning policy enforcement for agents",
+        "agent automated reasoning security"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-01T17:11:41.236359+00:00",
-      "last_seen": "2026-12-05T18:10:29.412518+00:00"
+      "last_seen": "2026-12-07T18:11:03.714960+00:00"
     },
     "delta air lines": {
       "name": "Delta Air Lines",
@@ -24009,6 +24012,21 @@
       "mentions": 1,
       "first_seen": "2026-12-07T17:11:16.078108+00:00",
       "last_seen": "2026-12-07T17:11:16.078108+00:00"
+    },
+    "national fire protection association": {
+      "name": "National Fire Protection Association",
+      "type": "institution",
+      "sectors": [
+        "fire and electrical safety standards"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T18:11:02.870128+00:00",
+      "last_seen": "2026-12-07T18:11:02.870128+00:00"
     }
   },
   "edges": [
@@ -33578,6 +33596,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 18 Nov 2026 15:40:23 +0000",
           "added_at": "2026-11-18T16:11:39.204972+00:00"
+        },
+        {
+          "description": "theCUBE 认为 AWS 与 Google 等大云厂商、前沿模型公司和新兴云厂商在争夺 agent 时代的 system of intelligence",
+          "article_title": "On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny",
+          "article_url": "https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 17:22:57 +0000",
+          "added_at": "2026-12-07T18:11:03.714960+00:00"
         }
       ]
     },
@@ -52087,6 +52113,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 01 Dec 2026 16:22:37 +0000",
           "added_at": "2026-12-01T17:11:41.236359+00:00"
+        },
+        {
+          "description": "AWS 推出 Greenlight,用数学验证约束 agent 行为规则,是其 agent 安全战略核心",
+          "article_title": "On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny",
+          "article_url": "https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 17:22:57 +0000",
+          "added_at": "2026-12-07T18:11:03.714960+00:00"
         }
       ]
     },
@@ -58880,6 +58914,51 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 07 Dec 2026 16:45:12 +0000",
           "added_at": "2026-12-07T17:11:16.078108+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "open compute project",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Google 与 Meta、Microsoft 共同撰写 OCP Diablo 400 规范,标准化输出 ±400VDC 的分离式电源柜",
+          "article_title": "An introduction to 800VDC in the data center",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 17:08:41 +0000",
+          "added_at": "2026-12-07T18:11:02.870128+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "open compute project",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Meta 参与共同撰写 OCP Diablo 400 ±400VDC 分离式电源柜规范",
+          "article_title": "An introduction to 800VDC in the data center",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 17:08:41 +0000",
+          "added_at": "2026-12-07T18:11:02.870128+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "open compute project",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Microsoft 参与共同撰写 OCP Diablo 400 ±400VDC 分离式电源柜规范",
+          "article_title": "An introduction to 800VDC in the data center",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 17:08:41 +0000",
+          "added_at": "2026-12-07T18:11:02.870128+00:00"
         }
       ]
     }
@@ -70413,6 +70492,42 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 07 Dec 2026 16:45:12 +0000",
       "added_at": "2026-12-07T17:11:16.640680+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "800VDC 机柜配电从试点走向早期商用,边车电源柜、直流保护器件、固态变压器与 SiC/GaN 功率半导体受益;但电弧计算、接地和运维安全标准仍空白,节奏偏慢",
+      "article_title": "An introduction to 800VDC in the data center",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 17:08:41 +0000",
+      "added_at": "2026-12-07T18:11:03.142877+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "兆瓦级 GPU 机柜能否安全经济地供电决定下一代机柜部署节奏,800VDC 是解决铜量与空间瓶颈的配电路线",
+      "article_title": "An introduction to 800VDC in the data center",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 17:08:41 +0000",
+      "added_at": "2026-12-07T18:11:03.433289+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "(播客观点,SiliconANGLE 与 AWS 有商业往来)agent 安全隔离与形式化验证成为企业部署前置条件,利好安全治理子层;但安全投入推迟 AI 回本、Nvidia 治理风波增加政策不确定性,对板块整体偏谨慎",
+      "article_title": "On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny",
+      "article_url": "https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 07 Dec 2026 17:22:57 +0000",
+      "added_at": "2026-12-07T18:11:03.999861+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "AI 网络攻击与未来量子破解两类威胁叠加,PQC 迁移从远期规划变成当下预算项,利好后量子密码与量子安全通信方向",
+      "article_title": "On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny",
+      "article_url": "https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 07 Dec 2026 17:22:57 +0000",
+      "added_at": "2026-12-07T18:11:04.281268+00:00"
     }
   ]
 }
