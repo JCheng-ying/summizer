@@ -1388,9 +1388,9 @@
       ],
       "hot": "cold",
       "ticker": "PSQL",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-07T16:11:20.040084+00:00"
     },
     "xanadu quantum": {
       "name": "Xanadu Quantum Technologies",
@@ -23786,6 +23786,121 @@
       "mentions": 1,
       "first_seen": "2026-12-07T15:11:46.731339+00:00",
       "last_seen": "2026-12-07T15:11:46.731339+00:00"
+    },
+    "qbraid": {
+      "name": "qBraid",
+      "type": "company",
+      "sectors": [
+        "cloud platform for quantum software development"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T16:11:20.040084+00:00",
+      "last_seen": "2026-12-07T16:11:20.040084+00:00"
+    },
+    "babcock wilcox": {
+      "name": "Babcock & Wilcox",
+      "type": "company",
+      "sectors": [
+        "boilers and steam power systems"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "BW",
+      "mentions": 1,
+      "first_seen": "2026-12-07T16:11:20.567299+00:00",
+      "last_seen": "2026-12-07T16:11:20.567299+00:00"
+    },
+    "koç holding": {
+      "name": "Koç Holding",
+      "type": "company",
+      "sectors": [
+        "Turkish industrial conglomerate"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T16:11:21.404239+00:00",
+      "last_seen": "2026-12-07T16:11:21.404239+00:00"
+    },
+    "güntner": {
+      "name": "Güntner Group",
+      "type": "company",
+      "sectors": [
+        "dry coolers, air coolers, condensers for data centers and refrigeration"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T16:11:21.404239+00:00",
+      "last_seen": "2026-12-07T16:11:21.404239+00:00"
+    },
+    "aheat": {
+      "name": "A-HEAT",
+      "type": "company",
+      "sectors": [
+        "heat exchange / cooling holding company"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T16:11:21.404239+00:00",
+      "last_seen": "2026-12-07T16:11:21.404239+00:00"
+    },
+    "greenscale": {
+      "name": "GreenScale",
+      "type": "company",
+      "sectors": [
+        "data center developer (Nordics, Ireland)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T16:11:22.681905+00:00",
+      "last_seen": "2026-12-07T16:11:22.681905+00:00"
+    },
+    "digital transformation capital partners": {
+      "name": "Digital Transformation Capital Partners",
+      "type": "institution",
+      "sectors": [
+        "digital infrastructure investment firm (DTCP)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T16:11:22.681905+00:00",
+      "last_seen": "2026-12-07T16:11:22.681905+00:00"
+    },
+    "atlantic hub": {
+      "name": "Atlantic Hub",
+      "type": "company",
+      "sectors": [
+        "data center campuses in Northern Ireland and Ireland"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T16:11:22.681905+00:00",
+      "last_seen": "2026-12-07T16:11:22.681905+00:00"
     }
   },
   "edges": [
@@ -58456,6 +58571,81 @@
           "added_at": "2026-12-07T15:11:47.822861+00:00"
         }
       ]
+    },
+    {
+      "source": "pasqal",
+      "target": "qbraid",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Pasqal 将中性原子 QPU(Orion Beta FC1)和仿真器接入 qBraid 平台,开发者可用现有 qBraid 账号和额度直接上真机;合作始于 2022 年 Pulser SDK 上架(公司新闻稿)",
+          "article_title": "Pasqal Integrates Quantum Processors into qBraid Platform",
+          "article_url": "https://thequantuminsider.com/2026/12/07/pasqal-quantum-processors-qbraid-platform-integration/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 07 Dec 2026 15:02:04 +0000",
+          "added_at": "2026-12-07T16:11:20.040084+00:00"
+        }
+      ]
+    },
+    {
+      "source": "koç holding",
+      "target": "güntner",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Koç 计划收购 Güntner 75% 股权,交易对 Güntner 估值 16.85 亿欧元,预计 2027 年上半年完成",
+          "article_title": "Koç to acquire majority stake in data center cooling company Güntner",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 15:50:33 +0000",
+          "added_at": "2026-12-07T16:11:21.404239+00:00"
+        }
+      ]
+    },
+    {
+      "source": "aheat",
+      "target": "güntner",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "原股东 A-HEAT 交易后继续持有 Güntner 25% 股权",
+          "article_title": "Koç to acquire majority stake in data center cooling company Güntner",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 15:50:33 +0000",
+          "added_at": "2026-12-07T16:11:21.404239+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital transformation capital partners",
+      "target": "greenscale",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DTCP 于 2024 年发起 GreenScale,目标开发 1GW 数据中心容量",
+          "article_title": "Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 15:15:28 +0000",
+          "added_at": "2026-12-07T16:11:22.681905+00:00"
+        }
+      ]
+    },
+    {
+      "source": "greenscale",
+      "target": "atlantic hub",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "GreenScale 以 DTCP 旗下 Atlantic Hub(北爱尔兰与爱尔兰两个园区)作为种子资产",
+          "article_title": "Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 07 Dec 2026 15:15:28 +0000",
+          "added_at": "2026-12-07T16:11:22.681905+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -69852,6 +70042,69 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 07 Dec 2026 14:09:15 +0000",
       "added_at": "2026-12-07T15:11:48.671628+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Pasqal 通过 qBraid 把 QPU 开放给约 3.5 万开发者,硬件厂商争夺开发者入口以提升 QPU 利用率与服务收入,利好中立聚合平台与开放接入的硬件厂商;公司新闻稿,用户数据未经独立验证",
+      "article_title": "Pasqal Integrates Quantum Processors into qBraid Platform",
+      "article_url": "https://thequantuminsider.com/2026/12/07/pasqal-quantum-processors-qbraid-platform-integration/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 07 Dec 2026 15:02:04 +0000",
+      "added_at": "2026-12-07T16:11:20.306207+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "燃气轮机交付瓶颈下,锅炉加蒸汽轮机被包装为数据中心自备电源的过渡方案并可升级为联合循环,自备火电需求真实存在,燃机厂商仍是最终受益方;Babcock & Wilcox 赞助软文,数据未经独立验证",
+      "article_title": "Sponsored: Steam power reliably supports data center power needs",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/steam-power-reliably-supports-data-center-power-needs/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-07T16:11:20.837288+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "赞助文章显示数据中心每 100MW 每延误一年可能损失超 4500 万美元价值,AI 算力扩张节奏仍被电源交付而非 GPU 卡住;厂商软文,需谨慎",
+      "article_title": "Sponsored: Steam power reliably supports data center power needs",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/steam-power-reliably-supports-data-center-power-needs/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-07T16:11:21.118987+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Koç 以 16.85 亿欧元估值收购干冷器厂商 Güntner 多数股权,散热稀缺性从液冷扩散到末端排热,水资源成为与电力并列的约束,利好不耗水的干冷与换热设备及风机部件",
+      "article_title": "Koç to acquire majority stake in data center cooling company Güntner",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 15:50:33 +0000",
+      "added_at": "2026-12-07T16:11:21.677554+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "散热并购潮延续(ABB/Ziehl-Abegg、Samsung/Modine、Koç/Güntner),散热供给扩张降低高密度 AI 机柜部署节奏风险,属间接利好",
+      "article_title": "Koç to acquire majority stake in data center cooling company Güntner",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 15:50:33 +0000",
+      "added_at": "2026-12-07T16:11:21.942284+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "挪威州行政长官以规划程序瑕疵撤销 GreenScale 24 亿欧元 Tonstad 数据中心批准,继并网暂停后许可确定性成为北欧算力扩张的新瓶颈,对依赖北欧廉价电力的 AI 算力开发偏轻微利空",
+      "article_title": "Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 15:15:28 +0000",
+      "added_at": "2026-12-07T16:11:22.958070+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Tonstad 已有 300MW 电网容量因许可问题暂时无法使用,北欧新增数据中心电力需求落地推迟,对能源板块中性偏利空",
+      "article_title": "Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 07 Dec 2026 15:15:28 +0000",
+      "added_at": "2026-12-07T16:11:23.225258+00:00"
     }
   ]
 }
