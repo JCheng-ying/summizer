@@ -448,9 +448,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 60,
+      "mentions": 61,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T21:10:12.049224+00:00"
+      "last_seen": "2026-12-07T02:10:29.592844+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -537,9 +537,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 81,
+      "mentions": 82,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T21:10:12.049224+00:00"
+      "last_seen": "2026-12-07T02:10:29.592844+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -23260,6 +23260,22 @@
       "mentions": 1,
       "first_seen": "2026-12-06T22:09:56.113720+00:00",
       "last_seen": "2026-12-06T22:09:56.113720+00:00"
+    },
+    "national security agency": {
+      "name": "National Security Agency",
+      "type": "institution",
+      "sectors": [
+        "US signals intelligence / cybersecurity agency"
+      ],
+      "sector_tags": [
+        "量子计算板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-07T02:10:29.592844+00:00",
+      "last_seen": "2026-12-07T02:10:29.592844+00:00"
     }
   },
   "edges": [
@@ -26762,6 +26778,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Sat, 05 Dec 2026 20:22:40 +0000",
           "added_at": "2026-12-05T21:10:12.049224+00:00"
+        },
+        {
+          "description": "周六发表联合声明:已在内部和公开 AI 系统加装防止发现密码缺陷的护栏,但反对 NSA 强制叫停 AI 密码学研究",
+          "article_title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions",
+          "article_url": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 07 Dec 2026 01:47:37 +0000",
+          "added_at": "2026-12-07T02:10:29.592844+00:00"
         }
       ]
     },
@@ -68006,6 +68030,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Sun, 06 Dec 2026 21:42:49 +0000",
       "added_at": "2026-12-06T22:09:56.396759+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "据路透社,NSA 考虑要求前沿实验室研究员持安全许可、限制商用模型识别加密弱点、新破解发现先交 NSA 过目,OpenAI/Anthropic/Google 已暂停 AI 密码学研究:AI 研究首次可能被当作受控学科管理,软件层面临合规成本与发布节奏不确定性(偏利空),叠加中美前沿模型差距约 90 天的追赶压力;算力层影响间接",
+      "article_title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions",
+      "article_url": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 07 Dec 2026 01:47:37 +0000",
+      "added_at": "2026-12-07T02:10:29.900934+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "NSA 拟限制 AI 密码学研究并要求先看发现,弱点细节越不公开、迁移越需提前,周五披露后比特币跌超 20%、Google 与 Mozilla 宣布加速迁移:继续利好量子安全/PQC 迁移与密码敏捷性供应商,而非量子计算硬件本身",
+      "article_title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions",
+      "article_url": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 07 Dec 2026 01:47:37 +0000",
+      "added_at": "2026-12-07T02:10:30.196340+00:00"
     }
   ]
 }
