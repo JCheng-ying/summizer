@@ -267,9 +267,9 @@
         "GPUs",
         "AI chips / data center networking"
       ],
-      "mentions": 159,
+      "mentions": 160,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-08T02:10:59.154073+00:00",
+      "last_seen": "2026-12-08T12:10:39.240269+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -7268,9 +7268,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-11T06:19:45.925248+00:00",
-      "last_seen": "2026-11-14T05:09:59.696688+00:00"
+      "last_seen": "2026-12-08T12:10:39.240269+00:00"
     },
     "swiss quantum": {
       "name": "Swiss Quantum Technology",
@@ -15831,16 +15831,18 @@
       "name": "DayOne Data Centers",
       "type": "company",
       "sectors": [
-        "data center developer"
+        "data center developer",
+        "data center operator / colocation"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T13:11:51.815402+00:00",
-      "last_seen": "2026-11-23T13:11:51.815402+00:00"
+      "last_seen": "2026-12-08T12:10:38.453712+00:00"
     },
     "public power ppc": {
       "name": "Public Power Corporation (PPC)",
@@ -21884,16 +21886,17 @@
       "name": "National Grid",
       "type": "company",
       "sectors": [
-        "electricity transmission / distribution"
+        "electricity transmission / distribution",
+        "electric utility / grid operator"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-03T13:11:13.258983+00:00",
-      "last_seen": "2026-12-03T13:11:13.258983+00:00"
+      "last_seen": "2026-12-08T12:10:39.240269+00:00"
     },
     "sp energy networks": {
       "name": "SP Energy Networks",
@@ -24780,6 +24783,50 @@
       "mentions": 1,
       "first_seen": "2026-12-08T11:10:30.906037+00:00",
       "last_seen": "2026-12-08T11:10:30.906037+00:00"
+    },
+    "gds": {
+      "name": "GDS Holdings",
+      "type": "company",
+      "sectors": [
+        "data center operator (China)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "GDS",
+      "mentions": 1,
+      "first_seen": "2026-12-08T12:10:38.453712+00:00",
+      "last_seen": "2026-12-08T12:10:38.453712+00:00"
+    },
+    "municipality of abrantes": {
+      "name": "Municipality of Abrantes",
+      "type": "institution",
+      "sectors": [
+        "local government (Portugal)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T12:10:38.453712+00:00",
+      "last_seen": "2026-12-08T12:10:38.453712+00:00"
+    },
+    "emerald ai": {
+      "name": "Emerald AI",
+      "type": "company",
+      "sectors": [
+        "data center grid-flexibility orchestration software"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T12:10:39.240269+00:00",
+      "last_seen": "2026-12-08T12:10:39.240269+00:00"
     }
   },
   "edges": [
@@ -60863,6 +60910,81 @@
           "added_at": "2026-12-08T11:10:30.906037+00:00"
         }
       ]
+    },
+    {
+      "source": "dayone data centers",
+      "target": "gds",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "DayOne 原为 GDS 国际业务部门,去年拆分为独立公司",
+          "article_title": "DayOne plans €5bn data center at former coal power station in Portugal",
+          "article_url": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 12:02:27 +0000",
+          "added_at": "2026-12-08T12:10:38.453712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dayone data centers",
+      "target": "municipality of abrantes",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "DayOne 与 Abrantes 市合作,在前 Pego 煤电厂原址建设 50 亿欧元、440MW 数据中心园区",
+          "article_title": "DayOne plans €5bn data center at former coal power station in Portugal",
+          "article_url": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 12:02:27 +0000",
+          "added_at": "2026-12-08T12:10:38.453712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ntt docomo",
+      "target": "emerald ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "NTT Docomo(经 NTT Docomo Ventures)投资 Emerald AI,金额未披露,为与 NTT 集团进一步合作打基础",
+          "article_title": "Emerald AI secures investment from NTT Docomo",
+          "article_url": "https://www.datacenterdynamics.com/en/news/emerald-ai-secures-investment-from-ntt-docomo/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 11:57:03 +0000",
+          "added_at": "2026-12-08T12:10:39.240269+00:00"
+        }
+      ]
+    },
+    {
+      "source": "emerald ai",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Emerald Conductor 首个商业部署落在 Nvidia 在建的 96MW Aurora 数据中心(弗吉尼亚 Manassas);Emerald 也是 Nvidia Inception 成员",
+          "article_title": "Emerald AI secures investment from NTT Docomo",
+          "article_url": "https://www.datacenterdynamics.com/en/news/emerald-ai-secures-investment-from-ntt-docomo/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 11:57:03 +0000",
+          "added_at": "2026-12-08T12:10:39.240269+00:00"
+        }
+      ]
+    },
+    {
+      "source": "emerald ai",
+      "target": "national grid",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Emerald AI 与 National Grid 在英国合作完成数据中心弹性用电示范项目",
+          "article_title": "Emerald AI secures investment from NTT Docomo",
+          "article_url": "https://www.datacenterdynamics.com/en/news/emerald-ai-secures-investment-from-ntt-docomo/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 11:57:03 +0000",
+          "added_at": "2026-12-08T12:10:39.240269+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -72655,6 +72777,42 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 08 Dec 2026 11:00:00 +0000",
       "added_at": "2026-12-08T11:10:31.420466+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "DayOne 计划在葡萄牙最后一座煤电厂原址建 440MW 数据中心,欧洲选址稀缺资源转向现成并网通道,利好输变电设备与本地可再生能源购电方;但 2029 年才上线首期、无锚定客户、IPO 推迟,确定性有限",
+      "article_title": "DayOne plans €5bn data center at former coal power station in Portugal",
+      "article_url": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 12:02:27 +0000",
+      "added_at": "2026-12-08T12:10:38.713541+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "DayOne 50 亿欧元葡萄牙园区很可能瞄准超大规模云租户,长期利好 GPU 与数据中心设备链;当前无客户、首期容量未披露,只能观望",
+      "article_title": "DayOne plans €5bn data center at former coal power station in Portugal",
+      "article_url": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 12:02:27 +0000",
+      "added_at": "2026-12-08T12:10:38.975974+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Emerald AI 获 NTT Docomo 投资,数据中心弹性用电(以灵活性换并网速度)成为独立融资层,利好电网运营方与电网软硬件供应商;效果为公司自述,仍处示范验证期",
+      "article_title": "Emerald AI secures investment from NTT Docomo",
+      "article_url": "https://www.datacenterdynamics.com/en/news/emerald-ai-secures-investment-from-ntt-docomo/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 11:57:03 +0000",
+      "added_at": "2026-12-08T12:10:39.499457+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "弹性用电软件若被电网规则认可可加快算力并网上线,间接利好 GPU 与 neocloud;机制是缩短并网时间而非新增需求,需看 Aurora 实际调节数据",
+      "article_title": "Emerald AI secures investment from NTT Docomo",
+      "article_url": "https://www.datacenterdynamics.com/en/news/emerald-ai-secures-investment-from-ntt-docomo/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 11:57:03 +0000",
+      "added_at": "2026-12-08T12:10:39.754948+00:00"
     }
   ]
 }
