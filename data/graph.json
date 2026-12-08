@@ -1214,7 +1214,8 @@
       "type": "company",
       "sectors": [
         "trapped-ion quantum computing",
-        "trapped-ion quantum computing, quantum networking & QKD"
+        "trapped-ion quantum computing, quantum networking & QKD",
+        "trapped-ion quantum computing, networking"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1222,9 +1223,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-05T13:10:12.551435+00:00"
+      "last_seen": "2026-12-08T09:11:09.175752+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -1378,9 +1379,9 @@
       ],
       "hot": "cold",
       "ticker": "IQMX",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-04T11:10:56.950434+00:00"
+      "last_seen": "2026-12-08T09:11:08.638460+00:00"
     },
     "pasqal": {
       "name": "Pasqal",
@@ -24467,6 +24468,80 @@
       "mentions": 1,
       "first_seen": "2026-12-08T03:10:38.965246+00:00",
       "last_seen": "2026-12-08T03:10:38.965246+00:00"
+    },
+    "ilmarinen": {
+      "name": "Ilmarinen",
+      "type": "institution",
+      "sectors": [
+        "Finnish pension insurer"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T09:11:08.638460+00:00",
+      "last_seen": "2026-12-08T09:11:08.638460+00:00"
+    },
+    "telefónica": {
+      "name": "Telefónica",
+      "type": "company",
+      "sectors": [
+        "telecommunications"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T09:11:08.638460+00:00",
+      "last_seen": "2026-12-08T09:11:08.638460+00:00"
+    },
+    "fabriq": {
+      "name": "FabriQ",
+      "type": "institution",
+      "sectors": [
+        "UK ProQure quantum consortium"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T09:11:08.638460+00:00",
+      "last_seen": "2026-12-08T09:11:08.638460+00:00"
+    },
+    "federal ministry of research and space bmftr": {
+      "name": "Federal Ministry of Research, Technology and Space (BMFTR)",
+      "type": "institution",
+      "sectors": [
+        "German government research ministry"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T09:11:08.638460+00:00",
+      "last_seen": "2026-12-08T09:11:08.638460+00:00"
+    },
+    "notch compute": {
+      "name": "Notch Compute",
+      "type": "company",
+      "sectors": [
+        "quantum-enabled neocloud (Utah)"
+      ],
+      "sector_tags": [
+        "量子计算板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T09:11:09.175752+00:00",
+      "last_seen": "2026-12-08T09:11:09.175752+00:00"
     }
   },
   "edges": [
@@ -60160,6 +60235,81 @@
           "added_at": "2026-12-08T03:10:38.965246+00:00"
         }
       ]
+    },
+    {
+      "source": "ilmarinen",
+      "target": "iqm quantum computers",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Ilmarinen 在 IQM 首次纳斯达克赫尔辛基配售中投资 5500 万欧元,占本次 8250 万欧元募资的三分之二",
+          "article_title": "IQM Raises EUR 82.5 Million in First Nasdaq Helsinki Share Offering",
+          "article_url": "https://thequantuminsider.com/2026/12/08/iqm-82-5-million-first-nasdaq-helsinki-share-offering/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 08:23:28 +0000",
+          "added_at": "2026-12-08T09:11:08.638460+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iqm quantum computers",
+      "target": "telefónica",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "IQM 与 Telefónica 合作为马德里大区提供其第一台量子计算机",
+          "article_title": "IQM Raises EUR 82.5 Million in First Nasdaq Helsinki Share Offering",
+          "article_url": "https://thequantuminsider.com/2026/12/08/iqm-82-5-million-first-nasdaq-helsinki-share-offering/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 08:23:28 +0000",
+          "added_at": "2026-12-08T09:11:08.638460+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iqm quantum computers",
+      "target": "fabriq",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "IQM 牵头九家机构联合体 FabriQ,获英国 ProQure 第一阶段约 1400 万英镑两年合同",
+          "article_title": "IQM Raises EUR 82.5 Million in First Nasdaq Helsinki Share Offering",
+          "article_url": "https://thequantuminsider.com/2026/12/08/iqm-82-5-million-first-nasdaq-helsinki-share-offering/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 08:23:28 +0000",
+          "added_at": "2026-12-08T09:11:08.638460+00:00"
+        }
+      ]
+    },
+    {
+      "source": "federal ministry of research and space bmftr",
+      "target": "iqm quantum computers",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "IQM 牵头的 SuperPilot 联合体在 BMFTR 量子计算竞赛中进入下一阶段",
+          "article_title": "IQM Raises EUR 82.5 Million in First Nasdaq Helsinki Share Offering",
+          "article_url": "https://thequantuminsider.com/2026/12/08/iqm-82-5-million-first-nasdaq-helsinki-share-offering/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 08:23:28 +0000",
+          "added_at": "2026-12-08T09:11:08.638460+00:00"
+        }
+      ]
+    },
+    {
+      "source": "notch compute",
+      "target": "ionq",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Notch Compute 购买一台 100 比特 IonQ Tempo(2027 下半年在犹他州本地部署)及 Clavis XGR QKD、Evergreen-30 光学原子钟,并签三年应用开发与培训协议",
+          "article_title": "IonQ and Notch Compute Partner to Build Quantum Infrastructure in Utah",
+          "article_url": "https://thequantuminsider.com/2026/12/08/ionq-notch-compute-quantum-infrastructure-utah/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 08:22:37 +0000",
+          "added_at": "2026-12-08T09:11:09.175752+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -71853,6 +72003,42 @@
       "source_name": "NASASpaceFlight.com",
       "published": "Tue, 08 Dec 2026 02:45:00 +0000",
       "added_at": "2026-12-08T03:10:39.605489+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "IQM 在赫尔辛基配售募资 8250 万欧元(养老金 Ilmarinen 投 5500 万),订单积压 1.025 亿欧元,资金用于 Espoo 扩产和 qLDPC 纠错路线;利好有制造能力的全栈量子厂商及稀释制冷机、纠错解码供应链(公司新闻稿,路线图未经独立验证)",
+      "article_title": "IQM Raises EUR 82.5 Million in First Nasdaq Helsinki Share Offering",
+      "article_url": "https://thequantuminsider.com/2026/12/08/iqm-82-5-million-first-nasdaq-helsinki-share-offering/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 08:23:28 +0000",
+      "added_at": "2026-12-08T09:11:08.908130+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "neocloud Notch Compute 采购 IonQ Tempo、QKD 和光学原子钟并打包三年用例开发,量子开始进入私人资本驱动的云算力渠道;利好平台型量子厂商与量子网络/授时硬件(IonQ 新闻稿,交易金额未披露)",
+      "article_title": "IonQ and Notch Compute Partner to Build Quantum Infrastructure in Utah",
+      "article_url": "https://thequantuminsider.com/2026/12/08/ionq-notch-compute-quantum-infrastructure-utah/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 08:22:37 +0000",
+      "added_at": "2026-12-08T09:11:09.451719+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "ERCOT 数据中心能耗用水审计中 465 个项目仅 6 个愿意公开,叠加新州长主张暂停,德州新规大概率偏向自带电源、节水散热的项目,利好现场燃气发电、燃料电池和储能",
+      "article_title": "ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 08:39:42 +0000",
+      "added_at": "2026-12-08T09:11:10.179174+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "德州 474GW 并网排队约 90% 来自数据中心,但披露率极低、2027 年立法会和州长更替带来暂停风险,短期对德州新增算力建设偏利空",
+      "article_title": "ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 08:39:42 +0000",
+      "added_at": "2026-12-08T09:11:10.440766+00:00"
     }
   ]
 }
