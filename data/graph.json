@@ -6872,9 +6872,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-10T05:12:46.233917+00:00",
-      "last_seen": "2026-12-07T13:10:13.214497+00:00"
+      "last_seen": "2026-12-08T21:10:34.943960+00:00"
     },
     "metr": {
       "name": "METR",
@@ -9895,12 +9895,14 @@
       "sectors": [
         "venture capital"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-16T11:12:04.379452+00:00",
-      "last_seen": "2026-11-16T11:12:04.379452+00:00"
+      "last_seen": "2026-12-08T21:10:34.943960+00:00"
     },
     "box2bit": {
       "name": "Box2Bit",
@@ -12847,16 +12849,17 @@
       "name": "Mecka AI",
       "type": "company",
       "sectors": [
-        "robotics training data collection"
+        "robotics training data collection",
+        "robotics data"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T12:10:15.580904+00:00",
-      "last_seen": "2026-11-18T12:10:15.580904+00:00"
+      "last_seen": "2026-12-08T21:10:34.943960+00:00"
     },
     "xdof": {
       "name": "XDOF",
@@ -25298,6 +25301,66 @@
       "mentions": 1,
       "first_seen": "2026-12-08T18:10:52.031119+00:00",
       "last_seen": "2026-12-08T18:10:52.031119+00:00"
+    },
+    "concept": {
+      "name": "Concept",
+      "type": "company",
+      "sectors": [
+        "enterprise AI agents / applied AI research"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T21:10:34.943960+00:00",
+      "last_seen": "2026-12-08T21:10:34.943960+00:00"
+    },
+    "nothing": {
+      "name": "Nothing",
+      "type": "company",
+      "sectors": [
+        "consumer electronics / AI wearables"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T21:10:35.463255+00:00",
+      "last_seen": "2026-12-08T21:10:35.463255+00:00"
+    },
+    "granola": {
+      "name": "Granola",
+      "type": "company",
+      "sectors": [
+        "AI meeting notetaker"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T21:10:35.463255+00:00",
+      "last_seen": "2026-12-08T21:10:35.463255+00:00"
+    },
+    "plaud": {
+      "name": "Plaud",
+      "type": "company",
+      "sectors": [
+        "AI notetaking hardware"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T21:10:35.463255+00:00",
+      "last_seen": "2026-12-08T21:10:35.463255+00:00"
     }
   },
   "edges": [
@@ -62266,6 +62329,81 @@
           "added_at": "2026-12-08T20:10:48.037164+00:00"
         }
       ]
+    },
+    {
+      "source": "andreessen horowitz",
+      "target": "concept",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "a16z 领投 Concept 1800 万美元种子轮",
+          "article_title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "article_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 20:32:13 +0000",
+          "added_at": "2026-12-08T21:10:34.943960+00:00"
+        }
+      ]
+    },
+    {
+      "source": "conviction",
+      "target": "concept",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Conviction 参与 Concept 1800 万美元种子轮",
+          "article_title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "article_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 20:32:13 +0000",
+          "added_at": "2026-12-08T21:10:34.943960+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mecka ai",
+      "target": "concept",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "机器人数据公司 Mecka 部署了 Concept 的 AI 员工 Agent Operator",
+          "article_title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "article_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 20:32:13 +0000",
+          "added_at": "2026-12-08T21:10:34.943960+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nothing",
+      "target": "granola",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nothing 与 Granola 合作，让 Ear (note) 录制线下会议并把转写导入 Granola",
+          "article_title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+          "article_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+          "added_at": "2026-12-08T21:10:35.463255+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nothing",
+      "target": "plaud",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Nothing 推出 199 美元会议记录耳机 Ear (note),进入 Plaud 等所在的 AI 记录硬件市场",
+          "article_title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+          "article_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+          "added_at": "2026-12-08T21:10:35.463255+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -74382,6 +74520,33 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 08 Dec 2026 19:45:07 +0000",
       "added_at": "2026-12-08T20:10:48.564855+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Concept 获 a16z 领投 1800 万美元种子轮，用对齐训练让 Agent 像新员工一样入职理解组织，说明企业 Agent 落地瓶颈在上下文与可靠性而非算力，资本在用新训练范式解这个瓶颈；利好算力层和持有企业上下文的平台层，但初创公司本身尚未验证",
+      "article_title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "article_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 20:32:13 +0000",
+      "added_at": "2026-12-08T21:10:35.204123+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Nothing 推出 199 美元会议记录耳机 Ear (note)(指标为厂商说法),改造已有耳机形态做线下上下文采集端，验证 AI 可穿戴需求，利好远场麦克风和低功耗音频芯片层；但转写在云端，端侧推理拉动有限，且文章提到内存涨价拖累手机市场",
+      "article_title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "article_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-08T21:10:35.732683+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Ear (note) 转写/摘要走云端订阅，并开放 MCP、接入 Granola,做上下文供应商，多一个持续采集端即多一份语音推理负载，小幅利好云端推理与 Agent 上下文生态",
+      "article_title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "article_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-08T21:10:35.992585+00:00"
     }
   ]
 }
