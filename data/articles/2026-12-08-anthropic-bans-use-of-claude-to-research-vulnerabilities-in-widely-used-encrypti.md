@@ -1,0 +1,16 @@
+# Anthropic bans use of Claude to research vulnerabilities in widely used encryption
+https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+
+这篇文章是过去一周那条后量子密码线索里的又一个转折点:前几天讨论的还是"NSA 会不会要求 AI 实验室停下密码研究",而这一次是 AI 实验室自己把限制写进了产品。背后的命题是,前沿模型的某一类能力第一次被按"学科"整块划出、对所有用户关闭,连经过认证的安全研究人员也不例外——这意味着模型能力的边界不再只由技术决定,也开始由国家安全框架来决定。
+
+文章指出,Anthropic 宣布禁止用户用 Claude 研究广泛使用的加密标准中的漏洞,新的防护措施已经在 Mythos 5.2、Opus 5.5 和 Fable 5.2 上生效,适用于所有用户,甚至包括 Cyber Verification Program 里的成员——这是一批经过认证、平时被允许较宽松地使用模型做安全研究的专业人员。按 Anthropic 网站上的说法,限制覆盖的是"以找到破解广泛使用密码的新方法为目的"的研究,包括针对今天标准算法的攻击、针对它们的后量子替代方案的攻击,以及安全通信协议的设计。Anthropic 也承认,这些限制可能会误伤"一些并不违规的工作",包括与密码学有交集的某些数学研究,公司表示会继续减少这类误伤;不以破解广泛使用的算法为目标的其他加密相关工作不在限制范围内。
+
+文章把这次政策放在一周的时间线上。第一,12 月 2 日 NSA 发出一份措辞令人警觉但内容模糊的警告,敦促企业采用后量子密码算法;第二,第二天一批科技公司发表声明,呼吁行业跟进政府的建议;第三,12 月 5 日 Anthropic 和 OpenAI 发表联合声明,解释用它们的模型做的密码学研究最近引起了联邦机构的警觉;第四,文章援引《纽约时报》周二的报道补充了关键细节:两家公司最近都在椭圆曲线密码中发现了一个漏洞——这是一种广泛使用的公钥加密方式,支撑着大量服务和应用的安全——Anthropic 在 10 月率先发现,OpenAI 据称在随后一个月复现了这一结果。
+
+这条线前面几篇都写过:[NSA urges national security systems to accelerate post-quantum cryptography migration](2026-12-02-nsa-urges-national-security-systems-to-accelerate-post-quantum-cryptography-migr.md)、[Leading tech companies back faster shift to post-quantum cryptography](2026-12-03-leading-tech-companies-back-faster-shift-to-post-quantum-cryptography.md)、[OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'](2026-12-05-openai-and-anthropic-say-newfound-cryptography-vulnerabilities-aren-t-an-immedia.md)、[NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions](2026-12-06-nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-rest.md)。这篇和 12 月 6 日那篇对照着读最有意思:那篇里 NSA 还在"考虑"要求研究人员持安全许可、限制商用模型识别加密弱点的能力,而 Anthropic 这次的做法,实际上已经主动实现了其中第二条。另外需要注意,这和 11 月 30 日那篇 [Anthropic Finds Theoretical Quantum Attack on Math Behind U.S. Security Standards](2026-11-30-anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards.md) 讲的不是同一件事:那篇是针对格密码 ML-KEM/ML-DSA 的理论性量子攻击,审查组认为对实际参数够不着;这次《纽约时报》披露的是椭圆曲线密码里的漏洞,也就是传统公钥体系,而原文没有说明这个漏洞的性质和严重程度。
+
+个人看法:把这件事放回"先找瓶颈再找解决瓶颈的那一层"的框架里,目前密码体系的瓶颈已经从"量子计算机什么时候造出来"变成了"AI 加速的密码分析什么时候会比迁移更快"。在这个前提下,AI 实验室大致有三种应对方式:1. 继续研究但只向政府和审查组织披露,也就是 [CIRG](2026-11-29-cryptography-researchers-form-new-group-amid-rising-speculation-about-ai-s-abili.md) 这套机制;2. 在模型层面直接关掉这类能力,就是这次的做法;3. 由政府发许可证,只允许获批人员研究。第二种最快、最好执行,但代价也最明显——12 月 6 日那篇里专家说的"没有办法垄断数学"仍然成立,关掉自家模型并不能阻止别国实验室或开源模型做同样的事,而且会误伤正常的数学研究。
+
+投资角度,这件事对 AI 板块是一个偏中性略负面的信号:负面在于前沿模型开始出现由安全监管驱动的"能力削减",监管边界在外扩,这和此前写过的纽约 AI 安全法、Anthropic 推迟新模型等事件是同一个方向,会提高前沿实验室的合规成本;中性在于这次限制的范围很窄,对编程、Agent 这些主要商业场景影响不大。真正被这件事推了一把的是量子计算板块里的后量子密码那一层,因为当连 AI 实验室都主动封禁"攻击后量子替代方案"的研究时,迁移的紧迫性只会进一步上升。受益层次会是:第一层是提供 PQC 硬件信任根和安全芯片的公司,比如图谱里已有的 SEALSQ、IDEMIA Secure Transactions;第二层是网络和 CDN 层面率先部署混合密钥交换的 Cloudflare、Akamai,以及提供迁移服务的 IBM 这类公司;第三层是 HSM 和密钥管理厂商,比如 Thales、Entrust,因为密码敏捷性(随时可换算法)需要从密钥管理这一层改起。至于加密货币,12 月 6 日那篇里提到的比特币抛售说明椭圆曲线问题会直接打到这类资产上,但这不在六个板块之内,只作为情绪指标观察。
+
+现在信息仍然不完整,最关键的漏洞细节两家都没有公开,只能观望。值得关注的是两件事:NSA 最终会不会把"限制商用模型识别加密弱点"变成正式要求、并延伸到 Google 等其他实验室;以及其他前沿实验室和开源模型方会不会跟进同样的限制——如果只有美国闭源模型在关能力,这件事对竞争格局的影响就会比对安全的影响更大。

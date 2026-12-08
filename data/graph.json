@@ -450,9 +450,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 63,
+      "mentions": 64,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T02:10:58.551264+00:00"
+      "last_seen": "2026-12-08T20:10:48.037164+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -543,9 +543,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 85,
+      "mentions": 86,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T18:10:52.031119+00:00"
+      "last_seen": "2026-12-08T20:10:48.037164+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -16499,9 +16499,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T19:10:19.232862+00:00",
-      "last_seen": "2026-11-23T19:10:19.232862+00:00"
+      "last_seen": "2026-12-08T20:10:47.516639+00:00"
     },
     "claude ship": {
       "name": "Claude Ship",
@@ -17186,9 +17186,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-24T16:12:35.059256+00:00",
-      "last_seen": "2026-11-24T16:12:35.059256+00:00"
+      "last_seen": "2026-12-08T20:10:47.516639+00:00"
     },
     "massed compute": {
       "name": "Massed Compute",
@@ -23356,9 +23356,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-07T02:10:29.592844+00:00",
-      "last_seen": "2026-12-07T02:10:29.592844+00:00"
+      "last_seen": "2026-12-08T20:10:48.037164+00:00"
     },
     "qinetiq": {
       "name": "QinetiQ",
@@ -62236,6 +62236,36 @@
           "added_at": "2026-12-08T18:10:52.031119+00:00"
         }
       ]
+    },
+    {
+      "source": "eeroq",
+      "target": "sandia national laboratories",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Sandia 国家实验室将用 MESA 的标准 CMOS 工艺为 EeroQ 制造 Maple Lake 量子芯片(EeroQ 新闻稿)",
+          "article_title": "EeroQ Announces 2026 Tapeout of Largest Quantum Computing Architecture",
+          "article_url": "https://thequantuminsider.com/2026/12/08/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 19:02:18 +0000",
+          "added_at": "2026-12-08T20:10:47.516639+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "openai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "据《纽约时报》,Anthropic 10 月在椭圆曲线密码中发现漏洞,OpenAI 随后一个月复现;两家 12 月 5 日发表联合声明",
+          "article_title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "article_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 19:45:07 +0000",
+          "added_at": "2026-12-08T20:10:48.037164+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -74325,6 +74355,33 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 08 Dec 2026 18:00:00 +0000",
       "added_at": "2026-12-08T18:10:52.295182+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "EeroQ 新闻稿(利益相关、指标未经独立验证):Maple Lake 流片,设计可控制 16,000+ 电子并集成微波读出,由 Sandia 用标准 CMOS 工艺制造,半导体工艺路线在扩展瓶颈上推进,利好代工、低温与控制电子学层,但距可用 QPU 仍早",
+      "article_title": "EeroQ Announces 2026 Tapeout of Largest Quantum Computing Architecture",
+      "article_url": "https://thequantuminsider.com/2026/12/08/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 19:02:18 +0000",
+      "added_at": "2026-12-08T20:10:47.772934+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic 在 Mythos 5.2、Opus 5.5、Fable 5.2 上对所有用户封禁破解广泛使用加密的研究,前沿模型出现安全监管驱动的能力削减、监管边界外扩,对 AI 板块偏中性略负面,但限制范围窄、对主要商业场景影响有限",
+      "article_title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "article_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 19:45:07 +0000",
+      "added_at": "2026-12-08T20:10:48.309800+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "AI 实验室主动封禁攻击现行及后量子密码的研究,且椭圆曲线密码被曝存在漏洞,后量子迁移紧迫性上升,利好 PQC 安全芯片、混合密钥交换和密钥管理这一层",
+      "article_title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "article_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 19:45:07 +0000",
+      "added_at": "2026-12-08T20:10:48.564855+00:00"
     }
   ]
 }
