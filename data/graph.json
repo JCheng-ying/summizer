@@ -1249,16 +1249,17 @@
       "sectors": [
         "quantum computing",
         "quantum annealing / gate-model",
-        "quantum annealing"
+        "quantum annealing",
+        "quantum annealing and gate-model computing"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "hot",
       "ticker": "QBTS",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-22T02:15:56.564982+00:00"
+      "last_seen": "2026-12-08T13:11:30.860705+00:00"
     },
     "ibm": {
       "name": "IBM",
@@ -3640,16 +3641,17 @@
       "name": "Defense Innovation Unit",
       "type": "institution",
       "sectors": [
-        "U.S. defense innovation acquisition unit"
+        "U.S. defense innovation acquisition unit",
+        "defense innovation agency"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-16T20:12:11.022305+00:00",
-      "last_seen": "2026-08-16T20:12:11.022305+00:00"
+      "last_seen": "2026-12-08T13:11:31.912778+00:00"
     },
     "unichem": {
       "name": "Unichem",
@@ -4816,9 +4818,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-07T15:11:45.039052+00:00"
+      "last_seen": "2026-12-08T13:11:31.912778+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -7033,9 +7035,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-10T05:12:47.804011+00:00",
-      "last_seen": "2026-11-10T05:12:47.804011+00:00"
+      "last_seen": "2026-12-08T13:11:30.860705+00:00"
     },
     "huntington ingalls industries": {
       "name": "Huntington Ingalls Industries",
@@ -8863,9 +8865,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T18:10:29.340199+00:00",
-      "last_seen": "2026-11-13T18:10:29.340199+00:00"
+      "last_seen": "2026-12-08T13:11:31.912778+00:00"
     },
     "ant": {
       "name": "Ant Group",
@@ -12125,16 +12127,17 @@
       "type": "institution",
       "sectors": [
         "defense",
-        "US defense department"
+        "US defense department",
+        "government / defense"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-17T18:11:18.536127+00:00",
-      "last_seen": "2026-11-26T20:35:43.600031+00:00"
+      "last_seen": "2026-12-08T13:11:30.860705+00:00"
     },
     "typesafe": {
       "name": "TypeSafe",
@@ -23384,9 +23387,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-07T09:11:07.608483+00:00",
-      "last_seen": "2026-12-07T09:11:07.608483+00:00"
+      "last_seen": "2026-12-08T13:11:31.912778+00:00"
     },
     "kembara": {
       "name": "Kembara",
@@ -24827,6 +24830,65 @@
       "mentions": 1,
       "first_seen": "2026-12-08T12:10:39.240269+00:00",
       "last_seen": "2026-12-08T12:10:39.240269+00:00"
+    },
+    "davidson": {
+      "name": "Davidson Technologies",
+      "type": "company",
+      "sectors": [
+        "defense and aerospace engineering contractor"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T13:11:30.860705+00:00",
+      "last_seen": "2026-12-08T13:11:30.860705+00:00"
+    },
+    "zapata quantum": {
+      "name": "Zapata Quantum",
+      "type": "company",
+      "sectors": [
+        "quantum algorithms and applications software"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": "ZPTA",
+      "mentions": 1,
+      "first_seen": "2026-12-08T13:11:31.386437+00:00",
+      "last_seen": "2026-12-08T13:11:31.386437+00:00"
+    },
+    "wakefield research": {
+      "name": "Wakefield Research",
+      "type": "company",
+      "sectors": [
+        "market research"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T13:11:31.386437+00:00",
+      "last_seen": "2026-12-08T13:11:31.386437+00:00"
+    },
+    "beacon photonics": {
+      "name": "Beacon Photonics",
+      "type": "company",
+      "sectors": [
+        "chip-scale lasers / silicon photonics"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T13:11:31.912778+00:00",
+      "last_seen": "2026-12-08T13:11:31.912778+00:00"
     }
   },
   "edges": [
@@ -60985,6 +61047,126 @@
           "added_at": "2026-12-08T12:10:39.240269+00:00"
         }
       ]
+    },
+    {
+      "source": "dwave quantum",
+      "target": "davidson",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "D-Wave 签署协议收购 Davidson,预计 2027 年一季度完成,Davidson 2026 财年收入有望超 1 亿美元且 EBITDA 为正(公司自述)",
+          "article_title": "D-Wave Announces Agreement to Acquire Davidson Technologies, Inc.",
+          "article_url": "https://thequantuminsider.com/2026/12/08/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 12:38:41 +0000",
+          "added_at": "2026-12-08T13:11:30.860705+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dwave quantum",
+      "target": "anduril",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "早期概念验证结合 Anduril 国防仿真、Davidson 任务建模与 D-Wave 量子技术评估导弹防御规划场景",
+          "article_title": "D-Wave Announces Agreement to Acquire Davidson Technologies, Inc.",
+          "article_url": "https://thequantuminsider.com/2026/12/08/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 12:38:41 +0000",
+          "added_at": "2026-12-08T13:11:30.860705+00:00"
+        }
+      ]
+    },
+    {
+      "source": "davidson",
+      "target": "us department of defense",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Davidson 为美国国防部和航空航天客户提供工程、数字化与 AI 方案",
+          "article_title": "D-Wave Announces Agreement to Acquire Davidson Technologies, Inc.",
+          "article_url": "https://thequantuminsider.com/2026/12/08/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 12:38:41 +0000",
+          "added_at": "2026-12-08T13:11:30.860705+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zapata quantum",
+      "target": "wakefield research",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Zapata 委托 Wakefield Research 开展 300 名高管的企业量子采用调查",
+          "article_title": "Survey Finds More Than Half of Large Enterprises Have Adopted Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/08/survey-finds-more-than-half-of-large-enterprises-have-adopted-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 12:05:00 +0000",
+          "added_at": "2026-12-08T13:11:31.386437+00:00"
+        }
+      ]
+    },
+    {
+      "source": "playground global",
+      "target": "beacon photonics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Playground Global 领投 Beacon Photonics 2000 万美元种子轮",
+          "article_title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+          "article_url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 13:00:43 +0000",
+          "added_at": "2026-12-08T13:11:31.912778+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dcvc",
+      "target": "beacon photonics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DCVC 参投 Beacon Photonics 2000 万美元种子轮",
+          "article_title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+          "article_url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 13:00:43 +0000",
+          "added_at": "2026-12-08T13:11:31.912778+00:00"
+        }
+      ]
+    },
+    {
+      "source": "darpa",
+      "target": "beacon photonics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Beacon 创始团队此前获 DARPA 等政府机构数百万美元资助研发芯片级激光技术",
+          "article_title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+          "article_url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 13:00:43 +0000",
+          "added_at": "2026-12-08T13:11:31.912778+00:00"
+        }
+      ]
+    },
+    {
+      "source": "defense innovation unit",
+      "target": "beacon photonics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "国防创新单元(DIU)资助 Beacon 的芯片级激光研发",
+          "article_title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+          "article_url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 13:00:43 +0000",
+          "added_at": "2026-12-08T13:11:31.912778+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -72813,6 +72995,60 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 08 Dec 2026 11:57:03 +0000",
       "added_at": "2026-12-08T12:10:39.754948+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "俄罗斯要求数据中心一年内转入地下或加固以防无人机,3MW 发电机交期 15-25 个月、冗余与液冷成刚需,利好备用电源/UPS 与液冷热管理层;俄市场受制裁,西方厂商难直接受益,主要看物理防护条款是否外溢到其他国家",
+      "article_title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+      "article_url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+      "source_name": "IEEE Spectrum - Robotics",
+      "published": "Tue, 08 Dec 2026 13:00:01 +0000",
+      "added_at": "2026-12-08T13:11:30.343893+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "数据中心成为军事目标后物理防护成为新增成本项,单位算力建设成本上升、超大园区吸引力下降,分布式小型互联节点更受青睐;为监管报道,规则原文未公开",
+      "article_title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+      "article_url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+      "source_name": "IEEE Spectrum - Robotics",
+      "published": "Tue, 08 Dec 2026 13:00:01 +0000",
+      "added_at": "2026-12-08T13:11:30.594690+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "D-Wave 收购年收入超 1 亿美元的国防承包商 Davidson,用并购换国防渠道和收入规模,中性偏正面;但合并后收入将被国防服务稀释,需分开看量子业务收入,10 倍加速为公司自述",
+      "article_title": "D-Wave Announces Agreement to Acquire Davidson Technologies, Inc.",
+      "article_url": "https://thequantuminsider.com/2026/12/08/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 12:38:41 +0000",
+      "added_at": "2026-12-08T13:11:31.130391+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Zapata 委托调查称 54% 大企业已采用量子但仅 17% 进入试点,ROI 不确定和 IT 整合是主要障碍,利好帮企业找应用、做整合的量子软件服务层和后量子密码迁移;调查为利益相关方发布,意愿到付费仍有距离",
+      "article_title": "Survey Finds More Than Half of Large Enterprises Have Adopted Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/08/survey-finds-more-than-half-of-large-enterprises-have-adopted-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 12:05:00 +0000",
+      "added_at": "2026-12-08T13:11:31.649940+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Beacon Photonics 获 2000 万美元种子轮,把稀土增益材料嵌入硅波导用标准硅代工做激光器,瞄准 CPO/光互连的光源瓶颈,利好硅光代工与光互连链;种子轮早期,性能和量产时间未公开",
+      "article_title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+      "article_url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 13:00:43 +0000",
+      "added_at": "2026-12-08T13:11:32.178301+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "离子阱、中性原子路线依赖大量精密激光器,激光器芯片化可降低量子整机复杂度与成本,利好这两条路线的工程化;目前仍为公司自述,只能观望",
+      "article_title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+      "article_url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 13:00:43 +0000",
+      "added_at": "2026-12-08T13:11:32.439530+00:00"
     }
   ]
 }
