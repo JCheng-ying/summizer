@@ -1010,16 +1010,17 @@
       "type": "company",
       "sectors": [
         "commercial lunar landers, camera operations",
-        "lunar landers"
+        "lunar landers",
+        "lunar landers and space services"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "LUNR",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-09T06:06:01.385594+00:00"
+      "last_seen": "2026-12-08T16:10:28.246724+00:00"
     },
     "viasat": {
       "name": "Viasat",
@@ -2376,7 +2377,8 @@
       "name": "Vertiv Holdings",
       "type": "company",
       "sectors": [
-        "data center power & cooling"
+        "data center power & cooling",
+        "data center power and cooling"
       ],
       "sector_tags": [
         "能源板块",
@@ -2384,9 +2386,9 @@
       ],
       "hot": "hot",
       "ticker": "VRT",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-23T11:10:20.553198+00:00"
+      "last_seen": "2026-12-08T16:10:28.761767+00:00"
     },
     "eaton": {
       "name": "Eaton Corporation",
@@ -18361,7 +18363,8 @@
       "name": "EdgeConneX",
       "type": "company",
       "sectors": [
-        "data center developer"
+        "data center developer",
+        "data center operator"
       ],
       "sector_tags": [
         "AI板块",
@@ -18369,9 +18372,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T17:12:15.502678+00:00",
-      "last_seen": "2026-11-25T17:12:15.502678+00:00"
+      "last_seen": "2026-12-08T16:10:28.246724+00:00"
     },
     "village of ashville": {
       "name": "Village of Ashville",
@@ -25070,6 +25073,79 @@
       "mentions": 1,
       "first_seen": "2026-12-08T15:11:20.104813+00:00",
       "last_seen": "2026-12-08T15:11:20.104813+00:00"
+    },
+    "lonestar data": {
+      "name": "Lonestar Data Holdings",
+      "type": "company",
+      "sectors": [
+        "orbital and lunar data storage"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T16:10:28.246724+00:00",
+      "last_seen": "2026-12-08T16:10:28.246724+00:00"
+    },
+    "space florida": {
+      "name": "Space Florida",
+      "type": "institution",
+      "sectors": [
+        "Florida state aerospace development agency"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T16:10:28.246724+00:00",
+      "last_seen": "2026-12-08T16:10:28.246724+00:00"
+    },
+    "sidus space": {
+      "name": "Sidus Space",
+      "type": "company",
+      "sectors": [
+        "satellite platforms and hosted payloads"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T16:10:28.246724+00:00",
+      "last_seen": "2026-12-08T16:10:28.246724+00:00"
+    },
+    "flexential": {
+      "name": "Flexential",
+      "type": "company",
+      "sectors": [
+        "data center operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T16:10:28.246724+00:00",
+      "last_seen": "2026-12-08T16:10:28.246724+00:00"
+    },
+    "ras al khaimah economic zone": {
+      "name": "Ras Al Khaimah Economic Zone",
+      "type": "institution",
+      "sectors": [
+        "UAE economic free zone"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T16:10:28.761767+00:00",
+      "last_seen": "2026-12-08T16:10:28.761767+00:00"
     }
   },
   "edges": [
@@ -61663,6 +61739,96 @@
           "added_at": "2026-12-08T15:11:20.104813+00:00"
         }
       ]
+    },
+    {
+      "source": "space florida",
+      "target": "lonestar data",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Space Florida 选定 Lonestar 开展 StarVault 轨道数据存储试点,演示加密密钥的安全交付、存储与取回,金额未披露",
+          "article_title": "State of Florida contracts Lonestar for orbital data storage pilot",
+          "article_url": "https://www.datacenterdynamics.com/en/news/florida-contracts-lonestar-for-taxpayer-funded-orbital-data-storage-pilot/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 15:32:00 +0000",
+          "added_at": "2026-12-08T16:10:28.246724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sidus space",
+      "target": "lonestar data",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Sidus Space 在其 LizzieSat 卫星上搭载 Lonestar 的 StarVault 载荷",
+          "article_title": "State of Florida contracts Lonestar for orbital data storage pilot",
+          "article_url": "https://www.datacenterdynamics.com/en/news/florida-contracts-lonestar-for-taxpayer-funded-orbital-data-storage-pilot/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 15:32:00 +0000",
+          "added_at": "2026-12-08T16:10:28.246724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "flexential",
+      "target": "lonestar data",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Flexential 作为地面数据中心方参与佛州轨道数据存储试点",
+          "article_title": "State of Florida contracts Lonestar for orbital data storage pilot",
+          "article_url": "https://www.datacenterdynamics.com/en/news/florida-contracts-lonestar-for-taxpayer-funded-orbital-data-storage-pilot/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 15:32:00 +0000",
+          "added_at": "2026-12-08T16:10:28.246724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "edgeconnex",
+      "target": "lonestar data",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "EdgeConneX 作为地面数据中心方参与佛州轨道数据存储试点",
+          "article_title": "State of Florida contracts Lonestar for orbital data storage pilot",
+          "article_url": "https://www.datacenterdynamics.com/en/news/florida-contracts-lonestar-for-taxpayer-funded-orbital-data-storage-pilot/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 15:32:00 +0000",
+          "added_at": "2026-12-08T16:10:28.246724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "intuitive machines",
+      "target": "lonestar data",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Lonestar 曾借 Intuitive Machines 的 Odysseus 任务测试月面数据中心技术",
+          "article_title": "State of Florida contracts Lonestar for orbital data storage pilot",
+          "article_url": "https://www.datacenterdynamics.com/en/news/florida-contracts-lonestar-for-taxpayer-funded-orbital-data-storage-pilot/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 15:32:00 +0000",
+          "added_at": "2026-12-08T16:10:28.246724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vertiv",
+      "target": "ras al khaimah economic zone",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Vertiv 在 RAKEZ 的 Al Hamra 开设阿联酋第二座工厂,生产 PowerBar 母线槽等配电设备,区域产能提升 120%",
+          "article_title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
+          "article_url": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 15:10:34 +0000",
+          "added_at": "2026-12-08T16:10:28.761767+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -73644,6 +73810,33 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 08 Dec 2026 15:01:22 +0000",
       "added_at": "2026-12-08T15:11:22.440509+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "佛州政府机构 Space Florida 出资让 Lonestar 做 StarVault 轨道数据存储试点(Sidus Space 卫星搭载、Flexential/EdgeConneX 地面配合),说明政府数据主权/灾备可能先于在轨算力成为太空数据基础设施的付费场景,利好卫星平台与托管载荷、地面站;为公司联合声明,金额未披露、仅试点,且卫星存储安全性受网络安全界质疑",
+      "article_title": "State of Florida contracts Lonestar for orbital data storage pilot",
+      "article_url": "https://www.datacenterdynamics.com/en/news/florida-contracts-lonestar-for-taxpayer-funded-orbital-data-storage-pilot/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 15:32:00 +0000",
+      "added_at": "2026-12-08T16:10:28.502470+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Vertiv 在阿联酋开第二座工厂生产 PowerBar 母线槽,区域产能提升 120%,叠加中压 UPS、800VDC 产品线,显示 AI 数据中心瓶颈正从 GPU 转向'把电送到机柜'的配电环节,利好 Vertiv/Schneider/Eaton/ABB 等电力系统厂商及铜、功率半导体上游;为公司声明,单厂对营收影响有限",
+      "article_title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
+      "article_url": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 15:10:34 +0000",
+      "added_at": "2026-12-08T16:10:29.028005+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中东 AI 数据中心需求足以支撑 Vertiv 本地化配电设备制造,是区域 AI 基础设施投资加速的需求侧信号,对算力基础设施配套层是边际利好;需看 Vertiv EMEA 订单与积压数据验证",
+      "article_title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
+      "article_url": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 15:10:34 +0000",
+      "added_at": "2026-12-08T16:10:29.291997+00:00"
     }
   ]
 }
