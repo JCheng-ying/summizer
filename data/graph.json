@@ -4604,16 +4604,17 @@
       "type": "institution",
       "sectors": [
         "computational materials / spin-defect qubits",
-        "research university"
+        "research university",
+        "university"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-10-25T06:05:12.258254+00:00",
-      "last_seen": "2026-11-10T05:12:44.966831+00:00"
+      "last_seen": "2026-12-08T10:11:33.309077+00:00"
     },
     "us department of energy": {
       "name": "U.S. Department of Energy",
@@ -11300,9 +11301,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T14:12:03.245205+00:00",
-      "last_seen": "2026-12-03T11:10:18.662987+00:00"
+      "last_seen": "2026-12-08T10:11:32.539686+00:00"
     },
     "quantum launchpad": {
       "name": "Quantum Launchpad",
@@ -12911,7 +12912,8 @@
       "type": "company",
       "sectors": [
         "secure semiconductors / PKI / post-quantum hardware",
-        "post-quantum security semiconductors"
+        "post-quantum security semiconductors",
+        "post-quantum cryptography chips"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -12919,9 +12921,9 @@
       ],
       "hot": null,
       "ticker": "LAES",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-18T14:10:55.683267+00:00",
-      "last_seen": "2026-12-04T10:09:37.859342+00:00"
+      "last_seen": "2026-12-08T10:11:32.539686+00:00"
     },
     "quintessencelabs": {
       "name": "QuintessenceLabs",
@@ -13638,16 +13640,17 @@
       "name": "Chicago Quantum Exchange",
       "type": "institution",
       "sectors": [
-        "quantum research consortium"
+        "quantum research consortium",
+        "quantum research hub"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T00:11:07.421041+00:00",
-      "last_seen": "2026-11-19T00:11:07.421041+00:00"
+      "last_seen": "2026-12-08T10:11:33.309077+00:00"
     },
     "quantum industry canada": {
       "name": "Quantum Industry Canada",
@@ -15683,16 +15686,17 @@
       "type": "institution",
       "sectors": [
         "US research funding agency",
-        "US science funding agency"
+        "US science funding agency",
+        "US federal science agency"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T12:11:01.757369+00:00",
-      "last_seen": "2026-12-03T09:09:53.541498+00:00"
+      "last_seen": "2026-12-08T10:11:33.309077+00:00"
     },
     "qsecurity": {
       "name": "Q.security",
@@ -19598,7 +19602,8 @@
       "name": "OVHcloud",
       "type": "company",
       "sectors": [
-        "cloud computing"
+        "cloud computing",
+        "European cloud provider"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -19606,9 +19611,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T09:10:53.591226+00:00",
-      "last_seen": "2026-12-01T09:10:53.591226+00:00"
+      "last_seen": "2026-12-08T10:11:32.539686+00:00"
     },
     "soket ai": {
       "name": "Soket AI",
@@ -19993,16 +19998,17 @@
       "name": "Quobly",
       "type": "company",
       "sectors": [
-        "silicon spin-qubit quantum computing"
+        "silicon spin-qubit quantum computing",
+        "silicon spin qubit quantum computers"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T14:12:22.361559+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-08T10:11:32.539686+00:00"
     },
     "c12 quantum electronics": {
       "name": "C12 Quantum Electronics",
@@ -22725,17 +22731,19 @@
       "name": "STMicroelectronics",
       "type": "company",
       "sectors": [
-        "semiconductors / silicon photonics"
+        "semiconductors / silicon photonics",
+        "semiconductors, foundry"
       ],
       "sector_tags": [
         "AI板块",
-        "edge AI板块"
+        "edge AI板块",
+        "量子计算板块"
       ],
       "hot": "hot",
       "ticker": "STM",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-04T17:10:31.644320+00:00",
-      "last_seen": "2026-12-04T17:10:31.644320+00:00"
+      "last_seen": "2026-12-08T10:11:32.539686+00:00"
     },
     "picadvanced": {
       "name": "PICadvanced",
@@ -24542,6 +24550,107 @@
       "mentions": 1,
       "first_seen": "2026-12-08T09:11:09.175752+00:00",
       "last_seen": "2026-12-08T09:11:09.175752+00:00"
+    },
+    "isalt": {
+      "name": "ISALT",
+      "type": "company",
+      "sectors": [
+        "French investment firm (Horizon Dual)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T10:11:32.539686+00:00",
+      "last_seen": "2026-12-08T10:11:32.539686+00:00"
+    },
+    "alc capital": {
+      "name": "ALC Capital",
+      "type": "company",
+      "sectors": [
+        "pan-Asian private equity"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T10:11:32.539686+00:00",
+      "last_seen": "2026-12-08T10:11:32.539686+00:00"
+    },
+    "french defense innovation fund fid": {
+      "name": "French Defense Innovation Fund (FID)",
+      "type": "institution",
+      "sectors": [
+        "French defense venture fund"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T10:11:32.539686+00:00",
+      "last_seen": "2026-12-08T10:11:32.539686+00:00"
+    },
+    "entropica labs": {
+      "name": "Entropica Labs",
+      "type": "company",
+      "sectors": [
+        "quantum error correction software"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T10:11:32.539686+00:00",
+      "last_seen": "2026-12-08T10:11:32.539686+00:00"
+    },
+    "qualla labs": {
+      "name": "Qualla Labs",
+      "type": "company",
+      "sectors": [
+        "quantum biosensing (UChicago spinout)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T10:11:33.309077+00:00",
+      "last_seen": "2026-12-08T10:11:33.309077+00:00"
+    },
+    "deepcyte": {
+      "name": "DeepCyte",
+      "type": "company",
+      "sectors": [
+        "AI single-cell metabolomics toxicology"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T10:11:34.092164+00:00",
+      "last_seen": "2026-12-08T10:11:34.092164+00:00"
+    },
+    "qt sense": {
+      "name": "QT Sense",
+      "type": "company",
+      "sectors": [
+        "nanodiamond quantum sensing for biology"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T10:11:34.092164+00:00",
+      "last_seen": "2026-12-08T10:11:34.092164+00:00"
     }
   },
   "edges": [
@@ -60310,6 +60419,186 @@
           "added_at": "2026-12-08T09:11:09.175752+00:00"
         }
       ]
+    },
+    {
+      "source": "isalt",
+      "target": "quobly",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "ISALT 通过 Horizon Dual 策略投资 Quobly,并成为 1.4 亿欧元 A 轮联合领投方",
+          "article_title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:25:27 +0000",
+          "added_at": "2026-12-08T10:11:32.539686+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alc capital",
+      "target": "quobly",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "ALC Capital 参与 Quobly A 轮 2500 万欧元扩展融资,支持其亚洲扩张",
+          "article_title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:25:27 +0000",
+          "added_at": "2026-12-08T10:11:32.539686+00:00"
+        }
+      ]
+    },
+    {
+      "source": "french defense innovation fund fid",
+      "target": "quobly",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "法国国防创新基金参与 Quobly A 轮扩展融资",
+          "article_title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:25:27 +0000",
+          "added_at": "2026-12-08T10:11:32.539686+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bpifrance",
+      "target": "quobly",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Bpifrance 通过 Deep Tech 2030 基金联合领投 Quobly 1.4 亿欧元 A 轮",
+          "article_title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:25:27 +0000",
+          "added_at": "2026-12-08T10:11:32.539686+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stmicroelectronics",
+      "target": "quobly",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "ST 联合领投 Quobly A 轮,同时以 Crolles 300mm 商用产线制造其 QSOI 量子芯片",
+          "article_title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:25:27 +0000",
+          "added_at": "2026-12-08T10:11:32.539686+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sealsq",
+      "target": "quobly",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "SEALSQ 联合领投 Quobly 1.4 亿欧元 A 轮",
+          "article_title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:25:27 +0000",
+          "added_at": "2026-12-08T10:11:32.539686+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quobly",
+      "target": "ovhcloud",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Quobly 首台商用机 Alloy Pioneer 计划 2026 年 12 月底进入 OVHcloud 量子平台测试,2027 年一季度公开可用",
+          "article_title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:25:27 +0000",
+          "added_at": "2026-12-08T10:11:32.539686+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quobly",
+      "target": "entropica labs",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Entropica Labs 是 Quobly 在量子纠错方面的战略合作伙伴",
+          "article_title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:25:27 +0000",
+          "added_at": "2026-12-08T10:11:32.539686+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national science foundation",
+      "target": "qualla labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "NSF X-Labs Phase 0 拟向 Qualla Labs 牵头的 Q-BIOM 项目投入最高 150 万美元",
+          "article_title": "Qualla Labs Selected for NSF Programme to Advance Quantum Biosensing",
+          "article_url": "https://thequantuminsider.com/2026/12/08/qualla-labs-nsf-quantum-biosensing-programme/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:13:38 +0000",
+          "added_at": "2026-12-08T10:11:33.309077+00:00"
+        }
+      ]
+    },
+    {
+      "source": "qualla labs",
+      "target": "university of chicago",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Qualla Labs 是芝加哥大学衍生公司,与其合作推进 Q-BIOM 量子生物传感平台",
+          "article_title": "Qualla Labs Selected for NSF Programme to Advance Quantum Biosensing",
+          "article_url": "https://thequantuminsider.com/2026/12/08/qualla-labs-nsf-quantum-biosensing-programme/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:13:38 +0000",
+          "added_at": "2026-12-08T10:11:33.309077+00:00"
+        }
+      ]
+    },
+    {
+      "source": "chicago quantum exchange",
+      "target": "qualla labs",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "芝加哥量子交易所托管 Q-BIOM X-Lab 项目",
+          "article_title": "Qualla Labs Selected for NSF Programme to Advance Quantum Biosensing",
+          "article_url": "https://thequantuminsider.com/2026/12/08/qualla-labs-nsf-quantum-biosensing-programme/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:13:38 +0000",
+          "added_at": "2026-12-08T10:11:33.309077+00:00"
+        }
+      ]
+    },
+    {
+      "source": "deepcyte",
+      "target": "qt sense",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "两家结合 Quantum Nuova 活细胞自由基量子传感与 DeeTox 单细胞代谢组学 AI,探索更早识别药物毒性并联合发表结果",
+          "article_title": "DeepCyte and QT Sense Partner to Detect Drug Toxicity Earlier",
+          "article_url": "https://thequantuminsider.com/2026/12/08/deepcyte-and-qt-sense-partner-to-detect-drug-toxicity-earlier/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 09:09:18 +0000",
+          "added_at": "2026-12-08T10:11:34.092164+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -72039,6 +72328,51 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 08 Dec 2026 08:39:42 +0000",
       "added_at": "2026-12-08T09:11:10.440766+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quobly A 轮扩至 1.4 亿欧元,国防基金与 ST、SEALSQ 等产业资本背书硅基自旋路线,芯片已在 ST 300mm 商用产线完成关键操作;利好代工、低温控制和纠错软件层(公司新闻稿,路线图未经独立验证)",
+      "article_title": "Quobly Raises Additional €25 Million, Expands Series A to €140 Million ($152 Million)",
+      "article_url": "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million-152-million/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 09:25:27 +0000",
+      "added_at": "2026-12-08T10:11:32.802292+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "NSF X-Labs 与伊利诺伊州配套资金为 Qualla Labs 等量子生物传感团队付费,量子传感走出实验室获得专项资金;利好光学检测硬件和传感器件层(新闻稿,Phase 0 金额小)",
+      "article_title": "Qualla Labs Selected for NSF Programme to Advance Quantum Biosensing",
+      "article_url": "https://thequantuminsider.com/2026/12/08/qualla-labs-nsf-quantum-biosensing-programme/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 09:13:38 +0000",
+      "added_at": "2026-12-08T10:11:33.573107+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "X-Labs 多个仪器团队依赖 AI 计算成像重建,为 AI for Science 带来小幅但真实的需求,仅边际利好",
+      "article_title": "Qualla Labs Selected for NSF Programme to Advance Quantum Biosensing",
+      "article_url": "https://thequantuminsider.com/2026/12/08/qualla-labs-nsf-quantum-biosensing-programme/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 09:13:38 +0000",
+      "added_at": "2026-12-08T10:11:33.833620+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "QT Sense 纳米金刚石量子传感与 DeepCyte 合作测药物毒性,量子传感在药物安全性上找到有付费意愿的用例(公司新闻稿,未披露金额)",
+      "article_title": "DeepCyte and QT Sense Partner to Detect Drug Toxicity Earlier",
+      "article_url": "https://thequantuminsider.com/2026/12/08/deepcyte-and-qt-sense-partner-to-detect-drug-toxicity-earlier/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 09:09:18 +0000",
+      "added_at": "2026-12-08T10:11:34.354863+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "CellGemma 类虚拟细胞模型让预测变便宜,验证层成为瓶颈,AI for Science 需求扩展到高质量测量数据,对 AI 板块仅边际利好",
+      "article_title": "DeepCyte and QT Sense Partner to Detect Drug Toxicity Earlier",
+      "article_url": "https://thequantuminsider.com/2026/12/08/deepcyte-and-qt-sense-partner-to-detect-drug-toxicity-earlier/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 09:09:18 +0000",
+      "added_at": "2026-12-08T10:11:34.615139+00:00"
     }
   ]
 }
