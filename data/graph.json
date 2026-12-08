@@ -2908,9 +2908,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 20,
+      "mentions": 21,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-08T03:10:38.965246+00:00"
+      "last_seen": "2026-12-08T23:11:33.325075+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -3829,9 +3829,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-03T03:09:28.844253+00:00"
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
     },
     "xiaoice": {
       "name": "Xiaoice",
@@ -4645,9 +4645,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-10-25T06:05:12.258254+00:00",
-      "last_seen": "2026-11-25T14:11:31.943819+00:00"
+      "last_seen": "2026-12-08T23:11:33.325075+00:00"
     },
     "generative bionics": {
       "name": "Generative Bionics",
@@ -6872,9 +6872,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-10T05:12:46.233917+00:00",
-      "last_seen": "2026-12-08T21:10:34.943960+00:00"
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
     },
     "metr": {
       "name": "METR",
@@ -7653,9 +7653,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
     },
     "founders fund": {
       "name": "Founders Fund",
@@ -12005,9 +12005,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T17:11:17.535512+00:00",
-      "last_seen": "2026-12-03T23:10:07.485697+00:00"
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
     },
     "netflix": {
       "name": "Netflix",
@@ -18767,16 +18767,17 @@
       "name": "Mercury",
       "type": "company",
       "sectors": [
-        "renewable generation (New Zealand)"
+        "renewable generation (New Zealand)",
+        "fintech / business banking"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-26T20:35:57.811442+00:00",
-      "last_seen": "2026-11-26T20:35:57.811442+00:00"
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
     },
     "datagrid": {
       "name": "Datagrid",
@@ -19077,9 +19078,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-30T02:03:15.841679+00:00",
-      "last_seen": "2026-12-06T22:09:56.113720+00:00"
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
     },
     "replit": {
       "name": "Replit",
@@ -19255,9 +19256,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-30T02:05:32.065724+00:00",
-      "last_seen": "2026-11-30T02:05:32.065724+00:00"
+      "last_seen": "2026-12-08T23:11:33.325075+00:00"
     },
     "blockstream": {
       "name": "Blockstream",
@@ -24443,9 +24444,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T02:10:58.551264+00:00",
-      "last_seen": "2026-12-08T02:10:58.551264+00:00"
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
     },
     "robotecai": {
       "name": "Robotec.ai",
@@ -25398,6 +25399,112 @@
       "mentions": 1,
       "first_seen": "2026-12-08T22:10:44.374724+00:00",
       "last_seen": "2026-12-08T22:10:44.374724+00:00"
+    },
+    "aitech": {
+      "name": "Aitech",
+      "type": "company",
+      "sectors": [
+        "rad-hardened space flight computing"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T23:11:33.325075+00:00",
+      "last_seen": "2026-12-08T23:11:33.325075+00:00"
+    },
+    "johns hopkins applied physics laboratory": {
+      "name": "Johns Hopkins Applied Physics Laboratory",
+      "type": "institution",
+      "sectors": [
+        "spacecraft engineering / thermal systems"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T23:11:33.325075+00:00",
+      "last_seen": "2026-12-08T23:11:33.325075+00:00"
+    },
+    "advanced cooling": {
+      "name": "Advanced Cooling Technologies",
+      "type": "company",
+      "sectors": [
+        "heat pipes / thermal management"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T23:11:33.325075+00:00",
+      "last_seen": "2026-12-08T23:11:33.325075+00:00"
+    },
+    "aerovironment": {
+      "name": "AeroVironment",
+      "type": "company",
+      "sectors": [
+        "drones / Mars helicopters"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": "AVAV",
+      "mentions": 1,
+      "first_seen": "2026-12-08T23:11:33.325075+00:00",
+      "last_seen": "2026-12-08T23:11:33.325075+00:00"
+    },
+    "formal": {
+      "name": "Formal",
+      "type": "company",
+      "sectors": [
+        "AI agent access security / network proxy"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T23:11:34.109586+00:00",
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
+    },
+    "definition capital": {
+      "name": "Definition Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T23:11:34.109586+00:00",
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
+    },
+    "asana": {
+      "name": "Asana",
+      "type": "company",
+      "sectors": [
+        "work management software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "ASAN",
+      "mentions": 1,
+      "first_seen": "2026-12-08T23:11:34.109586+00:00",
+      "last_seen": "2026-12-08T23:11:34.109586+00:00"
     }
   },
   "edges": [
@@ -62502,6 +62609,231 @@
           "added_at": "2026-12-08T22:10:44.374724+00:00"
         }
       ]
+    },
+    {
+      "source": "nasa",
+      "target": "aitech",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "NASA 格伦研究中心以 1538 万美元单一来源固定总价合同委托 Aitech 开发 SR-1 Freedom 的反应堆控制盒",
+          "article_title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 08 Dec 2026 22:30:22 +0000",
+          "added_at": "2026-12-08T23:11:33.325075+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "johns hopkins applied physics laboratory",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "NASA 选定 APL 开发 SR-1 Freedom 核电系统的散热系统(HRS)",
+          "article_title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 08 Dec 2026 22:30:22 +0000",
+          "added_at": "2026-12-08T23:11:33.325075+00:00"
+        }
+      ]
+    },
+    {
+      "source": "johns hopkins applied physics laboratory",
+      "target": "advanced cooling",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "APL 与 NASA 格伦和 Advanced Cooling Technologies 合作设计、建造 SR-1 散热系统",
+          "article_title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 08 Dec 2026 22:30:22 +0000",
+          "added_at": "2026-12-08T23:11:33.325075+00:00"
+        }
+      ]
+    },
+    {
+      "source": "johns hopkins applied physics laboratory",
+      "target": "johns hopkins university",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "APL 是约翰斯·霍普金斯大学下属的应用物理实验室",
+          "article_title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 08 Dec 2026 22:30:22 +0000",
+          "added_at": "2026-12-08T23:11:33.325075+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "aerovironment",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "AeroVironment 与 JPL 为 SR-1 的 SkyFall 载荷建造三架火星直升机",
+          "article_title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 08 Dec 2026 22:30:22 +0000",
+          "added_at": "2026-12-08T23:11:33.325075+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "us department of energy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "NASA 与能源部合作推进 SR-1 及后续裂变电源系统(含月球 LR-1)",
+          "article_title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 08 Dec 2026 22:30:22 +0000",
+          "added_at": "2026-12-08T23:11:33.325075+00:00"
+        }
+      ]
+    },
+    {
+      "source": "andreessen horowitz",
+      "target": "formal",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "a16z 领投 Formal 3500 万美元 A 轮",
+          "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+          "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+          "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thrive capital",
+      "target": "formal",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Thrive 领投 Formal 680 万美元种子轮并参与 A 轮",
+          "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+          "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+          "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "y combinator",
+      "target": "formal",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Y Combinator 参与 Formal A 轮",
+          "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+          "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+          "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "definition capital",
+      "target": "formal",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Definition Capital 参与 Formal A 轮",
+          "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+          "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+          "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cursor",
+      "target": "formal",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Cursor 用 Formal 管控云端编程 agent 对模型权重、训练数据和基础设施的访问,每周约 60 万次会话",
+          "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+          "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+          "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "notion labs",
+      "target": "formal",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Notion 是 Formal 的客户",
+          "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+          "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+          "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lovable",
+      "target": "formal",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Lovable 是 Formal 的客户",
+          "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+          "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+          "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "asana",
+      "target": "formal",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Asana 是 Formal 的客户",
+          "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+          "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+          "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mercury",
+      "target": "formal",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Mercury 是 Formal 的客户",
+          "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+          "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+          "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -74663,6 +74995,42 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 08 Dec 2026 21:11:47 +0000",
       "added_at": "2026-12-08T22:10:44.640249+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "NASA SR-1 Freedom 核电推进飞船进入按部件招标阶段,Aitech 获 1538 万美元反应堆控制盒合同(单一投标)、APL 获散热系统合同;瓶颈在航天级核控制电子学供应商稀少和真空辐射散热,受益层为抗辐射计算、热控、电源转换,金额小、仍处早期,关注明年 2-3 月更新",
+      "article_title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Tue, 08 Dec 2026 22:30:22 +0000",
+      "added_at": "2026-12-08T23:11:33.582146+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "SR-1 与能源部合作推进太空裂变电源并服务月球 LR-1,小型反应堆控制、散热和工业化生产能力可能反哺地面小型堆,但传导很间接,属早期信号",
+      "article_title": "Aitech and APL join SR-1 Freedom ahead of NASA update",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Tue, 08 Dec 2026 22:30:22 +0000",
+      "added_at": "2026-12-08T23:11:33.842372+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Formal 获 a16z 领投 3500 万美元 A 轮,用网络层代理为 agent 执行最小权限访问(数据未经独立验证);企业 agent 落地瓶颈在敢不敢交出生产系统权限,网络/访问层控制让 Cursor 打开原本封闭的内部系统,利好 agent 安全与身份层,零信任大厂有望收编,间接带动推理调用量",
+      "article_title": "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+      "article_url": "https://siliconangle.com/2026/12/08/formal-raises-35m-to-enforce-least-privilege-security-for-ai-agents-at-the-network-layer/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 22:30:09 +0000",
+      "added_at": "2026-12-08T23:11:34.372038+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "微软 Nadella 与 Brad Smith 呼吁立法限制最危险的 AI 能力,主张政府评估前沿模型、前沿实验室承担安全成本、云厂商对 AI 客户做 KYC;利好 agent 安全治理层和有能力承担合规的头部云,若立法给前沿训练限速则对算力需求预期偏利空,目前仅为表态无法案",
+      "article_title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "article_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "added_at": "2026-12-08T23:11:34.865804+00:00"
     }
   ]
 }
