@@ -1285,9 +1285,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 23,
+      "mentions": 24,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-07T14:13:17.459784+00:00"
+      "last_seen": "2026-12-08T15:11:20.104813+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -1316,9 +1316,9 @@
       ],
       "hot": "hot",
       "ticker": "QNT",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-06T10:10:01.197053+00:00"
+      "last_seen": "2026-12-08T15:11:20.104813+00:00"
     },
     "psiquantum": {
       "name": "PsiQuantum",
@@ -1518,9 +1518,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-07T09:11:09.359497+00:00"
+      "last_seen": "2026-12-08T15:11:20.104813+00:00"
     },
     "quantum circuits": {
       "name": "Quantum Circuits, Inc.",
@@ -11749,14 +11749,15 @@
       "name": "Novartis",
       "type": "company",
       "sectors": [
-        "pharma"
+        "pharma",
+        "pharmaceuticals"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": "NVS",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T15:11:14.452924+00:00",
-      "last_seen": "2026-11-17T15:11:14.452924+00:00"
+      "last_seen": "2026-12-08T15:11:20.104813+00:00"
     },
     "johnson johnson": {
       "name": "Johnson & Johnson",
@@ -25041,6 +25042,34 @@
       "mentions": 1,
       "first_seen": "2026-12-08T14:12:09.643998+00:00",
       "last_seen": "2026-12-08T14:12:09.643998+00:00"
+    },
+    "wellcome leap": {
+      "name": "Wellcome Leap",
+      "type": "institution",
+      "sectors": [
+        "nonprofit health research funder"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T15:11:20.104813+00:00",
+      "last_seen": "2026-12-08T15:11:20.104813+00:00"
+    },
+    "astrazeneca": {
+      "name": "AstraZeneca",
+      "type": "company",
+      "sectors": [
+        "pharmaceuticals"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "AZN",
+      "mentions": 1,
+      "first_seen": "2026-12-08T15:11:20.104813+00:00",
+      "last_seen": "2026-12-08T15:11:20.104813+00:00"
     }
   },
   "edges": [
@@ -61559,6 +61588,81 @@
           "added_at": "2026-12-08T14:12:09.643998+00:00"
         }
       ]
+    },
+    {
+      "source": "ibm",
+      "target": "wellcome leap",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "IBM 为 Wellcome Leap 4000 万美元 Q4Bio 2.0 项目提供量子计算机访问和技术支持",
+          "article_title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs",
+          "article_url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 14:09:13 +0000",
+          "added_at": "2026-12-08T15:11:20.104813+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantinuum",
+      "target": "wellcome leap",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Quantinuum 为 Q4Bio 2.0 药物代谢预测项目提供量子硬件访问和技术支持",
+          "article_title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs",
+          "article_url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 14:09:13 +0000",
+          "added_at": "2026-12-08T15:11:20.104813+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quera computing",
+      "target": "wellcome leap",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "QuEra Computing 为 Q4Bio 2.0 项目提供量子硬件访问和技术支持",
+          "article_title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs",
+          "article_url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 14:09:13 +0000",
+          "added_at": "2026-12-08T15:11:20.104813+00:00"
+        }
+      ]
+    },
+    {
+      "source": "astrazeneca",
+      "target": "wellcome leap",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "AstraZeneca 专家参与 Q4Bio 2.0,定义药物代谢预测在药物设计中所需的精度、速度和成本门槛",
+          "article_title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs",
+          "article_url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 14:09:13 +0000",
+          "added_at": "2026-12-08T15:11:20.104813+00:00"
+        }
+      ]
+    },
+    {
+      "source": "novartis",
+      "target": "wellcome leap",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Novartis 专家参与 Q4Bio 2.0,帮助确定改进的预测可在哪些药物发现决策中发挥作用",
+          "article_title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs",
+          "article_url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 14:09:13 +0000",
+          "added_at": "2026-12-08T15:11:20.104813+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -73486,6 +73590,60 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 08 Dec 2026 14:00:14 +0000",
       "added_at": "2026-12-08T14:12:10.171207+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Wellcome Leap 启动 4000 万美元三年期 Q4Bio 2.0,IBM、Quantinuum、QuEra 三条硬件路线同时入选,AstraZeneca、Novartis 定义需求,以 P450 药物代谢预测为切入点并要求与最佳经典方法正面对比,是有药企背书的应用场景认证和三年后的'判决点';为发布方新闻稿,1000 倍资源下降为目标而非结果,短期难转化为收入",
+      "article_title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs",
+      "article_url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 14:09:13 +0000",
+      "added_at": "2026-12-08T15:11:20.395877+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Q4Bio 2.0 采用经典+量子混合计算,量子化学计算需与经典 HPC/AI 模型协同,且文章称 AI 可能加速硬件与算法两条趋势,对 GPU/HPC 基础设施是边际利好;金额小、周期长",
+      "article_title": "Wellcome Leap Launches $40 Million Quantum Computing Program To Help Design Safer and More Effective Drugs",
+      "article_url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 14:09:13 +0000",
+      "added_at": "2026-12-08T15:11:20.693091+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "CHC 拟在德州 Newton County 旧工业用地建最高 125 亿美元数据中心+表后燃气电厂园区,规划 1.8GW、可扩至 3.3GW,再次印证电网接入瓶颈下天然气表后发电成为默认方案,利好燃气轮机/往复式发动机、变压器与储能;金额为上限、容量未确认、无施工时间表和租户,落地存疑",
+      "article_title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 15:00:46 +0000",
+      "added_at": "2026-12-08T15:11:21.198121+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "表后自发电项目在电网瓶颈下增加可供电的 AI 算力容量,对数据中心与算力层是间接利好;项目处于早期规划阶段,需看是否签下超大规模租户及 2027 年初能否首次供电",
+      "article_title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 15:00:46 +0000",
+      "added_at": "2026-12-08T15:11:21.455788+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "欧盟正式依 DMA 认定 AWS、Azure 为云'守门人',并明确把 AI 投资强化锁定效应作为理由,六个月内须合规;针对的是客户迁移成本而非算力供给,短期对两家收入影响有限、算力硬件需求总量不受影响,中长期利好欧洲本土云/neocloud 和多云迁移软件层,属结构调整而非需求收缩;Amazon 将挑战该决定",
+      "article_title": "EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\"",
+      "article_url": "https://www.datacenterdynamics.com/en/news/eu-antitrust-investigation-concludes-microsoft-and-amazon-are-gatekeepers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 14:49:22 +0000",
+      "added_at": "2026-12-08T15:11:21.948677+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "纽约时报起诉 SpaceXAI 用其版权作品训练 Grok,继 OpenAI、Microsoft、Perplexity 之后又一案,训练数据正从免费资源变成需定价的生产要素,对头部模型公司是边际利空(尤其主打实时新闻的 Grok),利好内容版权方与数据合规工具,算力基础设施需求基本不受影响;案件可能拖数年",
+      "article_title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "article_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 15:01:22 +0000",
+      "added_at": "2026-12-08T15:11:22.440509+00:00"
     }
   ]
 }
