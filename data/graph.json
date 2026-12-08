@@ -267,9 +267,9 @@
         "GPUs",
         "AI chips / data center networking"
       ],
-      "mentions": 160,
+      "mentions": 161,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-08T12:10:39.240269+00:00",
+      "last_seen": "2026-12-08T17:11:10.825596+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -673,16 +673,17 @@
         "wafer-scale AI chips",
         "AI chips",
         "wafer-scale AI inference chips",
-        "AI inference chips"
+        "AI inference chips",
+        "wafer-scale AI chips / inference cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": "CBRS",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T18:10:29.412518+00:00"
+      "last_seen": "2026-12-08T17:11:10.043408+00:00"
     },
     "sambanova systems": {
       "name": "SambaNova Systems",
@@ -2015,7 +2016,8 @@
         "cloud / TPU / AI",
         "internet / cloud / AI",
         "search / advertising / cloud",
-        "big tech / AI"
+        "big tech / AI",
+        "search / AI / cloud"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2027,9 +2029,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 77,
+      "mentions": 78,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-07T18:11:03.714960+00:00"
+      "last_seen": "2026-12-08T17:11:11.349745+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -6404,16 +6406,17 @@
         "Singapore cloud provider",
         "Southeast Asia GPU cloud / reseller",
         "data center operator (Southeast Asia)",
-        "neocloud"
+        "neocloud",
+        "data center operator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 18,
+      "mentions": 19,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-04T01:09:56.087432+00:00"
+      "last_seen": "2026-12-08T17:11:10.825596+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -17693,16 +17696,18 @@
       "type": "company",
       "sectors": [
         "colocation data centers",
-        "data center REIT"
+        "data center REIT",
+        "data center colocation / interconnection"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": "hot",
       "ticker": "DLR",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-25T09:11:19.252647+00:00",
-      "last_seen": "2026-12-04T12:11:26.014877+00:00"
+      "last_seen": "2026-12-08T17:11:09.262061+00:00"
     },
     "global switch": {
       "name": "Global Switch",
@@ -25146,6 +25151,106 @@
       "mentions": 1,
       "first_seen": "2026-12-08T16:10:28.761767+00:00",
       "last_seen": "2026-12-08T16:10:28.761767+00:00"
+    },
+    "speira": {
+      "name": "Speira",
+      "type": "company",
+      "sectors": [
+        "aluminum rolling and recycling"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T17:11:09.262061+00:00",
+      "last_seen": "2026-12-08T17:11:09.262061+00:00"
+    },
+    "interxion": {
+      "name": "Interxion",
+      "type": "company",
+      "sectors": [
+        "data center operator"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T17:11:09.262061+00:00",
+      "last_seen": "2026-12-08T17:11:09.262061+00:00"
+    },
+    "scala data centers": {
+      "name": "Scala Data Centers",
+      "type": "company",
+      "sectors": [
+        "Latin American data center operator"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T17:11:10.043408+00:00",
+      "last_seen": "2026-12-08T17:11:10.043408+00:00"
+    },
+    "shuwei shao": {
+      "name": "Shuwei Shao",
+      "type": "person",
+      "sectors": [
+        "server equipment intermediary (indicted)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T17:11:10.825596+00:00",
+      "last_seen": "2026-12-08T17:11:10.825596+00:00"
+    },
+    "nano banana 3": {
+      "name": "Nano Banana 3",
+      "type": "product",
+      "sectors": [
+        "image generation model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T17:11:11.349745+00:00",
+      "last_seen": "2026-12-08T17:11:11.349745+00:00"
+    },
+    "adobe": {
+      "name": "Adobe",
+      "type": "company",
+      "sectors": [
+        "creative software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "ADBE",
+      "mentions": 1,
+      "first_seen": "2026-12-08T17:11:11.349745+00:00",
+      "last_seen": "2026-12-08T17:11:11.349745+00:00"
+    },
+    "figma": {
+      "name": "Figma",
+      "type": "company",
+      "sectors": [
+        "design software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T17:11:11.349745+00:00",
+      "last_seen": "2026-12-08T17:11:11.349745+00:00"
     }
   },
   "edges": [
@@ -61829,6 +61934,126 @@
           "added_at": "2026-12-08T16:10:28.761767+00:00"
         }
       ]
+    },
+    {
+      "source": "digital realty",
+      "target": "speira",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Digital Realty 从 Speira 购入诺伊斯 Rheinwerk 园区 65 英亩退役电解铝厂用地,规划最高 264MW 数据中心园区",
+          "article_title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 16:53:49 +0000",
+          "added_at": "2026-12-08T17:11:09.262061+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital realty",
+      "target": "interxion",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Digital Realty 于 2020 年 3 月收购 Interxion,后者建成了杜塞尔多夫地区三座数据中心",
+          "article_title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 16:53:49 +0000",
+          "added_at": "2026-12-08T17:11:09.262061+00:00"
+        }
+      ]
+    },
+    {
+      "source": "scala data centers",
+      "target": "cerebras systems",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Scala 在圣保罗 Tamboré 园区为 Cerebras 托管 32.5MW AI 推理基础设施,是 Cerebras 在巴西和南美的首个部署",
+          "article_title": "Scala Data Centers to host Cerebras infrastructure in Brazil",
+          "article_url": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 08 Dec 2026 16:09:00 +0000",
+          "added_at": "2026-12-08T17:11:10.043408+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shuwei shao",
+      "target": "megaspeed",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "起诉书指控 Shao 等三人购买约 25 亿美元含 B200/H200 的服务器,意图违反出口管制转售给 Megaspeed 用于中国",
+          "article_title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+          "article_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 17:00:38 +0000",
+          "added_at": "2026-12-08T17:11:10.825596+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shuwei shao",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "起诉书称三人在 Nvidia 对 Megaspeed 实施供货暂停后,继续采购搭载 Nvidia GPU 的服务器设备并转向 Megaspeed;起诉未指控 Nvidia 人员",
+          "article_title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+          "article_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 17:00:38 +0000",
+          "added_at": "2026-12-08T17:11:10.825596+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "nano banana 3",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google 发布图像生成模型 Nano Banana 3,支持图层拆分、透明背景、SVG 导出等非破坏性编辑",
+          "article_title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+          "article_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-08T17:11:11.349745+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "adobe",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Google 称 Nano Banana 3 可在 Adobe 工具中使用",
+          "article_title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+          "article_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-08T17:11:11.349745+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "figma",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Google 称 Nano Banana 3 可在 Figma 中使用",
+          "article_title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+          "article_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-08T17:11:11.349745+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -73837,6 +74062,60 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 08 Dec 2026 15:10:34 +0000",
       "added_at": "2026-12-08T16:10:29.291997+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Digital Realty 把退役电解铝厂改造成最高 264MW 数据中心园区,2029 开工、2031 上线,德国 AI 算力瓶颈在电网接入和长周期建设,利好电网设备与配电层",
+      "article_title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 16:53:49 +0000",
+      "added_at": "2026-12-08T17:11:09.518159+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Digital Realty 诺伊斯 264MW 园区面向超大规模与 AI 客户,是欧洲 AI 算力的远期需求信号,但上线在 2031 年,属间接利好",
+      "article_title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 16:53:49 +0000",
+      "added_at": "2026-12-08T17:11:09.776840+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Cerebras 在圣保罗部署 32.5MW 推理容量,700MW 锁定容量中 75% 在美国以外,GPU+晶圆级芯片的分离式推理开始海外落地(每兆瓦五倍 token 为公司自述,未经独立验证)",
+      "article_title": "Scala Data Centers to host Cerebras infrastructure in Brazil",
+      "article_url": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 16:09:00 +0000",
+      "added_at": "2026-12-08T17:11:10.306657+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Cerebras 选址强调电力与机柜密度,高密度推理园区拉动巴西当地电力、液冷和配电需求",
+      "article_title": "Scala Data Centers to host Cerebras infrastructure in Brazil",
+      "article_url": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 08 Dec 2026 16:09:00 +0000",
+      "added_at": "2026-12-08T17:11:10.564552+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Megaspeed 走私案首次刑事起诉,涉案约 25 亿美元 B200/H200 服务器;起诉只追中间人不追 Nvidia,直接法律风险偏低,但渠道审查收紧对短期出货和情绪偏利空",
+      "article_title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+      "article_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 17:00:38 +0000",
+      "added_at": "2026-12-08T17:11:11.090095+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nano Banana 3 用分层与非破坏性编辑解决生成图像'改不动'的瓶颈,借搜索、办公套件和 API 分发,利好 Alphabet 及图像推理算力层;Adobe/Figma 为防守姿态",
+      "article_title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+      "article_url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-08T17:11:11.638998+00:00"
     }
   ]
 }
