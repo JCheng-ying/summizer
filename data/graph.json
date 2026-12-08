@@ -267,9 +267,9 @@
         "GPUs",
         "AI chips / data center networking"
       ],
-      "mentions": 161,
+      "mentions": 162,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-08T17:11:10.825596+00:00",
+      "last_seen": "2026-12-08T18:10:51.256859+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -420,7 +420,8 @@
         "hyperscaler / cloud / AI",
         "cloud and software",
         "cloud / software / AI",
-        "software / cloud"
+        "software / cloud",
+        "software / cloud / AI"
       ],
       "sector_tags": [
         "AI板块",
@@ -428,9 +429,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 45,
+      "mentions": 46,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T02:10:58.551264+00:00"
+      "last_seen": "2026-12-08T18:10:52.031119+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -534,16 +535,17 @@
         "AI models / agents",
         "frontier models / Claude Code",
         "frontier models / Claude",
-        "AI lab"
+        "AI lab",
+        "AI foundation models"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 84,
+      "mentions": 85,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-07T17:11:16.078108+00:00"
+      "last_seen": "2026-12-08T18:10:52.031119+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1520,9 +1522,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-08T15:11:20.104813+00:00"
+      "last_seen": "2026-12-08T18:10:51.256859+00:00"
     },
     "quantum circuits": {
       "name": "Quantum Circuits, Inc.",
@@ -11803,9 +11805,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T16:10:36.970756+00:00",
-      "last_seen": "2026-11-19T17:12:43.371685+00:00"
+      "last_seen": "2026-12-08T18:10:51.256859+00:00"
     },
     "qamelion": {
       "name": "Qamelion",
@@ -25233,9 +25235,9 @@
       ],
       "hot": null,
       "ticker": "ADBE",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T17:11:11.349745+00:00",
-      "last_seen": "2026-12-08T17:11:11.349745+00:00"
+      "last_seen": "2026-12-08T18:10:52.031119+00:00"
     },
     "figma": {
       "name": "Figma",
@@ -25248,9 +25250,54 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T17:11:11.349745+00:00",
-      "last_seen": "2026-12-08T17:11:11.349745+00:00"
+      "last_seen": "2026-12-08T18:10:52.031119+00:00"
+    },
+    "ppvm": {
+      "name": "PPVM",
+      "type": "product",
+      "sectors": [
+        "open-source quantum processor digital twin framework"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T18:10:51.256859+00:00",
+      "last_seen": "2026-12-08T18:10:51.256859+00:00"
+    },
+    "canva": {
+      "name": "Canva",
+      "type": "company",
+      "sectors": [
+        "visual design software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T18:10:52.031119+00:00",
+      "last_seen": "2026-12-08T18:10:52.031119+00:00"
+    },
+    "cora": {
+      "name": "Cora",
+      "type": "product",
+      "sectors": [
+        "agentic AI design assistant"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T18:10:52.031119+00:00",
+      "last_seen": "2026-12-08T18:10:52.031119+00:00"
     }
   },
   "edges": [
@@ -62054,6 +62101,141 @@
           "added_at": "2026-12-08T17:11:11.349745+00:00"
         }
       ]
+    },
+    {
+      "source": "quera computing",
+      "target": "nvidia",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "QuEra 与 NVIDIA 多年研究合作,联合发布基于 cuQuantum GPU 加速的数字孪生框架 PPVM,并合作 AI 解码与编译器",
+          "article_title": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 17:41:45 +0000",
+          "added_at": "2026-12-08T18:10:51.256859+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "quera computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "NVentures 参与了 QuEra 2025 年 9 月 2.3 亿美元以上融资轮的扩大部分",
+          "article_title": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 17:41:45 +0000",
+          "added_at": "2026-12-08T18:10:51.256859+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quera computing",
+      "target": "ppvm",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "QuEra 开源发布 PPVM,用于仿真其 Libra 级系统的噪声、原子丢失与解码,已仿真 1,400 多个物理比特的纠错例程",
+          "article_title": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 17:41:45 +0000",
+          "added_at": "2026-12-08T18:10:51.256859+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quera computing",
+      "target": "cudaq",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "QuEra 在日本 ABCI-Q 超算上集成了 NVIDIA CUDA-Q",
+          "article_title": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 17:41:45 +0000",
+          "added_at": "2026-12-08T18:10:51.256859+00:00"
+        }
+      ]
+    },
+    {
+      "source": "canva",
+      "target": "cora",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Canva 发布 AI 设计助手 Cora,基于自研图像生成与设计编辑模型,单一 agent 调用全平台工具,称成本降低 90%",
+          "article_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "article_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+          "added_at": "2026-12-08T18:10:52.031119+00:00"
+        }
+      ]
+    },
+    {
+      "source": "canva",
+      "target": "adobe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Canva 内部评估把 Cora 与 Adobe Express 对比,TechCrunch 称 Adobe 正进入 Canva 的市场",
+          "article_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "article_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+          "added_at": "2026-12-08T18:10:52.031119+00:00"
+        }
+      ]
+    },
+    {
+      "source": "canva",
+      "target": "figma",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "TechCrunch 称 Figma 等公司正在进入 Canva 的设计市场",
+          "article_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "article_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+          "added_at": "2026-12-08T18:10:52.031119+00:00"
+        }
+      ]
+    },
+    {
+      "source": "canva",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Canva 内部评估称 Cora 生成设计成本最低为 Claude Design 等前沿替代方案的 1/16",
+          "article_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "article_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+          "added_at": "2026-12-08T18:10:52.031119+00:00"
+        }
+      ]
+    },
+    {
+      "source": "canva",
+      "target": "microsoft",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "SiliconANGLE 列出 Microsoft Designer 为 Cora 的竞品",
+          "article_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "article_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+          "added_at": "2026-12-08T18:10:52.031119+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -74116,6 +74298,33 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000",
       "added_at": "2026-12-08T17:11:11.638998+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "QuEra 与 NVIDIA 开源 PPVM 数字孪生,用 GPU 生成纠错合成数据训练 AI 解码器、提前验证编译器,缩短容错路线图上软件等硬件的时间(公司新闻稿,预印本未经同行评审)",
+      "article_title": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins",
+      "article_url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 17:41:45 +0000",
+      "added_at": "2026-12-08T18:10:51.510900+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "量子纠错解码与数字孪生成为 GPU 的新工作负载,NVIDIA 通过 cuQuantum/CUDA-Q 与 NVentures 股权双重绑定量子硬件商,属间接利好算力层",
+      "article_title": "QuEra Releases Open-Source Framework for Quantum Processor Digital Twins",
+      "article_url": "https://thequantuminsider.com/2026/12/08/quera-open-source-quantum-processor-digital-twins/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 17:41:45 +0000",
+      "added_at": "2026-12-08T18:10:51.768240+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Canva 因 AI 用量增长导致成本失控、裁员 22% 后用自研垂直模型重建 Cora,称降本 90%(公司自述);推理算力层确定性受益,设计类 SaaS 应用层承压,板块内部分化",
+      "article_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "article_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "added_at": "2026-12-08T18:10:52.295182+00:00"
     }
   ]
 }
