@@ -492,9 +492,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 58,
+      "mentions": 59,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T00:11:28.913535+00:00"
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -24651,6 +24651,135 @@
       "mentions": 1,
       "first_seen": "2026-12-08T10:11:34.092164+00:00",
       "last_seen": "2026-12-08T10:11:34.092164+00:00"
+    },
+    "inco ai": {
+      "name": "Inco AI",
+      "type": "company",
+      "sectors": [
+        "AI inference optimization / inference-as-a-service"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T11:10:30.906037+00:00",
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+    },
+    "b capital": {
+      "name": "B Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T11:10:30.906037+00:00",
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+    },
+    "e14": {
+      "name": "E14",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T11:10:30.906037+00:00",
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+    },
+    "tectonic": {
+      "name": "Tectonic",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T11:10:30.906037+00:00",
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+    },
+    "uc san diego": {
+      "name": "UC San Diego",
+      "type": "institution",
+      "sectors": [
+        "university research"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T11:10:30.906037+00:00",
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+    },
+    "dflash": {
+      "name": "DFlash",
+      "type": "technology",
+      "sectors": [
+        "speculative decoding framework (open source)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T11:10:30.906037+00:00",
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+    },
+    "autoinference": {
+      "name": "AutoInference",
+      "type": "company",
+      "sectors": [
+        "AI inference optimization"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T11:10:30.906037+00:00",
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+    },
+    "asari ai": {
+      "name": "Asari AI",
+      "type": "company",
+      "sectors": [
+        "AI inference optimization"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T11:10:30.906037+00:00",
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+    },
+    "fireworks ai": {
+      "name": "Fireworks AI",
+      "type": "company",
+      "sectors": [
+        "AI inference platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T11:10:30.906037+00:00",
+      "last_seen": "2026-12-08T11:10:30.906037+00:00"
     }
   },
   "edges": [
@@ -60599,6 +60728,141 @@
           "added_at": "2026-12-08T10:11:34.092164+00:00"
         }
       ]
+    },
+    {
+      "source": "b capital",
+      "target": "inco ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "B Capital 与 E14、Tectonic 共同领投 Inco AI 4500 万美元种子轮",
+          "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-08T11:10:30.906037+00:00"
+        }
+      ]
+    },
+    {
+      "source": "e14",
+      "target": "inco ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "E14 共同领投 Inco AI 4500 万美元种子轮",
+          "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-08T11:10:30.906037+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tectonic",
+      "target": "inco ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Tectonic 共同领投 Inco AI 4500 万美元种子轮",
+          "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-08T11:10:30.906037+00:00"
+        }
+      ]
+    },
+    {
+      "source": "inco ai",
+      "target": "dflash",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Inco 平台基于联合创始人 Zhijian Liu 在 UC San Diego 实验室的开源投机解码框架 DFlash 并加以改进",
+          "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-08T11:10:30.906037+00:00"
+        }
+      ]
+    },
+    {
+      "source": "uc san diego",
+      "target": "dflash",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "DFlash 出自 UC San Diego Zhijian Liu 的实验室",
+          "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-08T11:10:30.906037+00:00"
+        }
+      ]
+    },
+    {
+      "source": "inco ai",
+      "target": "autoinference",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两者都用 AI 做推理优化,AutoInference 上周刚走出隐身模式",
+          "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-08T11:10:30.906037+00:00"
+        }
+      ]
+    },
+    {
+      "source": "inco ai",
+      "target": "asari ai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Asari AI 同样用 agent 为客户优化推理",
+          "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-08T11:10:30.906037+00:00"
+        }
+      ]
+    },
+    {
+      "source": "inco ai",
+      "target": "fireworks ai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Fireworks AI 提供自动化推理优化工具,与 Inco 竞争",
+          "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-08T11:10:30.906037+00:00"
+        }
+      ]
+    },
+    {
+      "source": "inco ai",
+      "target": "amazoncom",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "AWS 提供自动化推理优化工具,Inco 押注客户更看重性能而非从云巨头购买推理的便利",
+          "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+          "added_at": "2026-12-08T11:10:30.906037+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -72373,6 +72637,24 @@
       "source_name": "The Quantum Insider",
       "published": "Tue, 08 Dec 2026 09:09:18 +0000",
       "added_at": "2026-12-08T10:11:34.615139+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Inco AI 获 4500 万美元种子轮、自称日处理约 4 万亿 token(公司自述未经验证),推理优化成为独立赛道;但扩张依赖持续采购/租赁算力,确定性受益的仍是 GPU、HBM 存储与 neocloud 算力层,优化软件层护城河有待观察",
+      "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "added_at": "2026-12-08T11:10:31.162990+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Inco 称为一家机器人客户把视频处理吞吐从每周几百小时提升到每天一千小时以上(单一客户自述),推理效率提升可降低机器人数据处理成本,支撑力度有限",
+      "article_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "article_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "added_at": "2026-12-08T11:10:31.420466+00:00"
     }
   ]
 }
