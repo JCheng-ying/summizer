@@ -14491,38 +14491,8 @@
       "name": "Delta Gold Technologies",
       "type": "company",
       "sectors": [
-        "gold nanocluster quantum materials / quantum sensing"
-      ],
-      "sector_tags": [
-        "量子计算板块"
-      ],
-      "hot": null,
-      "ticker": null,
-      "mentions": 1,
-      "first_seen": "2026-11-19T18:10:40.678852+00:00",
-      "last_seen": "2026-11-19T18:10:40.678852+00:00"
-    },
-    "penn state university": {
-      "name": "Penn State University",
-      "type": "institution",
-      "sectors": [
-        "university research (photonic gold nanoclusters)"
-      ],
-      "sector_tags": [
-        "量子计算板块"
-      ],
-      "hot": null,
-      "ticker": null,
-      "mentions": 1,
-      "first_seen": "2026-11-19T18:10:40.678852+00:00",
-      "last_seen": "2026-11-19T18:10:40.678852+00:00"
-    },
-    "university of toronto": {
-      "name": "University of Toronto",
-      "type": "institution",
-      "sectors": [
-        "university research (planar gold spin devices)",
-        "research university"
+        "gold nanocluster quantum materials / quantum sensing",
+        "gold nanocluster qubits / quantum materials"
       ],
       "sector_tags": [
         "量子计算板块"
@@ -14531,7 +14501,40 @@
       "ticker": null,
       "mentions": 2,
       "first_seen": "2026-11-19T18:10:40.678852+00:00",
-      "last_seen": "2026-11-24T13:11:31.743279+00:00"
+      "last_seen": "2026-12-08T22:10:43.844264+00:00"
+    },
+    "penn state university": {
+      "name": "Penn State University",
+      "type": "institution",
+      "sectors": [
+        "university research (photonic gold nanoclusters)",
+        "quantum materials research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 2,
+      "first_seen": "2026-11-19T18:10:40.678852+00:00",
+      "last_seen": "2026-12-08T22:10:43.844264+00:00"
+    },
+    "university of toronto": {
+      "name": "University of Toronto",
+      "type": "institution",
+      "sectors": [
+        "university research (planar gold spin devices)",
+        "research university",
+        "quantum materials research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 3,
+      "first_seen": "2026-11-19T18:10:40.678852+00:00",
+      "last_seen": "2026-12-08T22:10:43.844264+00:00"
     },
     "dmatrix": {
       "name": "d-Matrix",
@@ -14845,12 +14848,14 @@
       "sectors": [
         "venture capital"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-20T01:11:34.801951+00:00",
-      "last_seen": "2026-12-08T00:11:30.054754+00:00"
+      "last_seen": "2026-12-08T22:10:44.374724+00:00"
     },
     "brightai": {
       "name": "BrightAI",
@@ -24299,12 +24304,14 @@
       "sectors": [
         "venture capital"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T00:11:30.054754+00:00",
-      "last_seen": "2026-12-08T00:11:30.054754+00:00"
+      "last_seen": "2026-12-08T22:10:44.374724+00:00"
     },
     "european tech collective": {
       "name": "European Tech Collective",
@@ -25361,6 +25368,36 @@
       "mentions": 1,
       "first_seen": "2026-12-08T21:10:35.463255+00:00",
       "last_seen": "2026-12-08T21:10:35.463255+00:00"
+    },
+    "white circle": {
+      "name": "White Circle",
+      "type": "company",
+      "sectors": [
+        "AI agent safety / guardrails"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T22:10:44.374724+00:00",
+      "last_seen": "2026-12-08T22:10:44.374724+00:00"
+    },
+    "bond": {
+      "name": "BOND",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T22:10:44.374724+00:00",
+      "last_seen": "2026-12-08T22:10:44.374724+00:00"
     }
   },
   "edges": [
@@ -44842,6 +44879,14 @@
           "source_name": "The Quantum Insider",
           "published": "Thu, 19 Nov 2026 17:12:49 +0000",
           "added_at": "2026-11-19T18:10:40.678852+00:00"
+        },
+        {
+          "description": "Delta Gold 赞助 Penn State Knappenberger 团队的金纳米团簇自旋量子比特研究，并持有相关专利申请",
+          "article_title": "Parade of Champions: The Elemental Teams Competing for the Qubit Cup",
+          "article_url": "https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 21:04:32 +0000",
+          "added_at": "2026-12-08T22:10:43.844264+00:00"
         }
       ]
     },
@@ -44857,6 +44902,14 @@
           "source_name": "The Quantum Insider",
           "published": "Thu, 19 Nov 2026 17:12:49 +0000",
           "added_at": "2026-11-19T18:10:40.678852+00:00"
+        },
+        {
+          "description": "Delta Gold 赞助多伦多大学 Ruda 团队用分子束外延生长平面金结构的量子比特研究",
+          "article_title": "Parade of Champions: The Elemental Teams Competing for the Qubit Cup",
+          "article_url": "https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 21:04:32 +0000",
+          "added_at": "2026-12-08T22:10:43.844264+00:00"
         }
       ]
     },
@@ -62404,6 +62457,51 @@
           "added_at": "2026-12-08T21:10:35.463255+00:00"
         }
       ]
+    },
+    {
+      "source": "dst global",
+      "target": "white circle",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DST Global 领投 White Circle 6000 万美元融资，估值 5 亿美元",
+          "article_title": "AI agent safety startup White Circle closes $60M investment",
+          "article_url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 21:11:47 +0000",
+          "added_at": "2026-12-08T22:10:44.374724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bond",
+      "target": "white circle",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "BOND 参与 White Circle 6000 万美元融资",
+          "article_title": "AI agent safety startup White Circle closes $60M investment",
+          "article_url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 21:11:47 +0000",
+          "added_at": "2026-12-08T22:10:44.374724+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantumlight",
+      "target": "white circle",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "QuantumLight 参与 White Circle 6000 万美元融资",
+          "article_title": "AI agent safety startup White Circle closes $60M investment",
+          "article_url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 21:11:47 +0000",
+          "added_at": "2026-12-08T22:10:44.374724+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -74547,6 +74645,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 08 Dec 2026 16:00:00 +0000",
       "added_at": "2026-12-08T21:10:35.992585+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quantum Insider 量子比特路线综述(含 Delta Gold 赞助研究的推介，利益相关)指出各路线突破多来自材料(钽延长超导相干、硅-28 降噪),瓶颈在材料纯度、加工一致性和低温/光学控制，跨路线都需要的低温、控制电子学、同位素和激光层比押单一路线更确定；金团簇路线仍在实验室阶段",
+      "article_title": "Parade of Champions: The Elemental Teams Competing for the Qubit Cup",
+      "article_url": "https://thequantuminsider.com/2026/12/08/parade-of-champions-the-elemental-teams-competing-for-the-qubit-cup/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 21:04:32 +0000",
+      "added_at": "2026-12-08T22:10:44.099669+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Agent 安全初创 White Circle 获 DST Global 领投 6000 万美元、估值 5 亿美元，资金用于买 GPU 训练毫秒级风险判断模型；说明 agent 部署瓶颈正从模型能力转向可控性，安全检查叠加推理负载利好算力层，平台型安全公司有望继续收编该层，独立公司收入未披露仍属早期",
+      "article_title": "AI agent safety startup White Circle closes $60M investment",
+      "article_url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 21:11:47 +0000",
+      "added_at": "2026-12-08T22:10:44.640249+00:00"
     }
   ]
 }
