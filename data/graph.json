@@ -1458,9 +1458,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-05T16:12:00.886107+00:00"
+      "last_seen": "2026-12-08T14:12:08.588134+00:00"
     },
     "seeqc": {
       "name": "SEEQC",
@@ -1486,9 +1486,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-04T09:10:09.199867+00:00"
+      "last_seen": "2026-12-08T14:12:08.066315+00:00"
     },
     "oxford quantum circuits oqc": {
       "name": "Oxford Quantum Circuits (OQC)",
@@ -2064,7 +2064,8 @@
       "type": "company",
       "sectors": [
         "memory / HBM",
-        "memory"
+        "memory",
+        "memory semiconductors"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2072,9 +2073,9 @@
       ],
       "hot": "hot",
       "ticker": "MU",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-11-20T01:11:33.292659+00:00"
+      "last_seen": "2026-12-08T14:12:09.122165+00:00"
     },
     "ambarella": {
       "name": "Ambarella, Inc.",
@@ -5146,9 +5147,9 @@
       ],
       "hot": "hot",
       "ticker": "JPM",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-06T06:49:27.820350+00:00",
-      "last_seen": "2026-12-01T19:11:30.486545+00:00"
+      "last_seen": "2026-12-08T14:12:08.066315+00:00"
     },
     "jariet": {
       "name": "Jariet Technologies",
@@ -6694,16 +6695,17 @@
       "name": "Illinois Quantum and Microelectronics Park",
       "type": "institution",
       "sectors": [
-        "quantum industrial park"
+        "quantum industrial park",
+        "quantum technology park"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-10T05:12:44.966831+00:00",
-      "last_seen": "2026-11-10T05:12:44.966831+00:00"
+      "last_seen": "2026-12-08T14:12:08.588134+00:00"
     },
     "akamai": {
       "name": "Akamai",
@@ -10632,9 +10634,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-12-02T13:10:58.856105+00:00"
+      "last_seen": "2026-12-08T14:12:09.122165+00:00"
     },
     "noeri": {
       "name": "Noeri",
@@ -18297,16 +18299,17 @@
       "type": "company",
       "sectors": [
         "telecom; enterprise AI adopter",
-        "telecom"
+        "telecom",
+        "telecommunications"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "T",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-25T16:11:19.738108+00:00",
-      "last_seen": "2026-12-04T18:10:08.978704+00:00"
+      "last_seen": "2026-12-08T14:12:09.643998+00:00"
     },
     "university of maryland": {
       "name": "University of Maryland",
@@ -18847,14 +18850,15 @@
       "name": "Maverick Silicon",
       "type": "company",
       "sectors": [
-        "semiconductor venture fund"
+        "semiconductor venture fund",
+        "venture capital"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-29T15:56:09.136703+00:00",
-      "last_seen": "2026-11-29T15:56:09.136703+00:00"
+      "last_seen": "2026-12-08T14:12:09.122165+00:00"
     },
     "pitango": {
       "name": "Pitango",
@@ -23387,9 +23391,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-07T09:11:07.608483+00:00",
-      "last_seen": "2026-12-08T13:11:31.912778+00:00"
+      "last_seen": "2026-12-08T14:12:08.066315+00:00"
     },
     "kembara": {
       "name": "Kembara",
@@ -24889,6 +24893,154 @@
       "mentions": 1,
       "first_seen": "2026-12-08T13:11:31.912778+00:00",
       "last_seen": "2026-12-08T13:11:31.912778+00:00"
+    },
+    "usit": {
+      "name": "USIT",
+      "type": "company",
+      "sectors": [
+        "investment firm"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:08.066315+00:00",
+      "last_seen": "2026-12-08T14:12:08.066315+00:00"
+    },
+    "third point ventures": {
+      "name": "Third Point Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:08.066315+00:00",
+      "last_seen": "2026-12-08T14:12:08.066315+00:00"
+    },
+    "fidelity international": {
+      "name": "Fidelity International",
+      "type": "company",
+      "sectors": [
+        "asset management"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:08.066315+00:00",
+      "last_seen": "2026-12-08T14:12:08.066315+00:00"
+    },
+    "academia sinica": {
+      "name": "Academia Sinica",
+      "type": "institution",
+      "sectors": [
+        "research institution"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:08.588134+00:00",
+      "last_seen": "2026-12-08T14:12:08.588134+00:00"
+    },
+    "seoul national university": {
+      "name": "Seoul National University",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:08.588134+00:00",
+      "last_seen": "2026-12-08T14:12:08.588134+00:00"
+    },
+    "ceres compute": {
+      "name": "Ceres Compute",
+      "type": "company",
+      "sectors": [
+        "silicon photonic AI inference processors"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:09.122165+00:00",
+      "last_seen": "2026-12-08T14:12:09.122165+00:00"
+    },
+    "burro": {
+      "name": "Burro",
+      "type": "company",
+      "sectors": [
+        "outdoor autonomous agricultural and industrial robots"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:09.643998+00:00",
+      "last_seen": "2026-12-08T14:12:09.643998+00:00"
+    },
+    "capri ventures": {
+      "name": "Capri Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:09.643998+00:00",
+      "last_seen": "2026-12-08T14:12:09.643998+00:00"
+    },
+    "catalyst investors": {
+      "name": "Catalyst Investors",
+      "type": "company",
+      "sectors": [
+        "growth equity"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:09.643998+00:00",
+      "last_seen": "2026-12-08T14:12:09.643998+00:00"
+    },
+    "driscolls": {
+      "name": "Driscoll's",
+      "type": "company",
+      "sectors": [
+        "agriculture / berries"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:09.643998+00:00",
+      "last_seen": "2026-12-08T14:12:09.643998+00:00"
+    },
+    "bell nursery": {
+      "name": "Bell Nursery",
+      "type": "company",
+      "sectors": [
+        "agriculture / nursery"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T14:12:09.643998+00:00",
+      "last_seen": "2026-12-08T14:12:09.643998+00:00"
     }
   },
   "edges": [
@@ -61167,6 +61319,246 @@
           "added_at": "2026-12-08T13:11:31.912778+00:00"
         }
       ]
+    },
+    {
+      "source": "usit",
+      "target": "atom computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "USIT 领投 Atom Computing 3.55 亿美元 D 轮,投后估值 59 亿美元",
+          "article_title": "Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation",
+          "article_url": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 13:40:05 +0000",
+          "added_at": "2026-12-08T14:12:08.066315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "third point ventures",
+      "target": "atom computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东 Third Point Ventures 跟投 Atom Computing D 轮",
+          "article_title": "Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation",
+          "article_url": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 13:40:05 +0000",
+          "added_at": "2026-12-08T14:12:08.066315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dcvc",
+      "target": "atom computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东 DCVC 跟投 Atom Computing D 轮",
+          "article_title": "Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation",
+          "article_url": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 13:40:05 +0000",
+          "added_at": "2026-12-08T14:12:08.066315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fidelity international",
+      "target": "atom computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Fidelity International 代表旗下基金新进参投 Atom Computing D 轮",
+          "article_title": "Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation",
+          "article_url": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 13:40:05 +0000",
+          "added_at": "2026-12-08T14:12:08.066315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jpmorgan",
+      "target": "atom computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "J.P. Morgan 代表旗下基金新进参投 Atom Computing D 轮",
+          "article_title": "Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation",
+          "article_url": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 13:40:05 +0000",
+          "added_at": "2026-12-08T14:12:08.066315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "illinois quantum and microelectronics park",
+      "target": "quantum machines",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "IQMP 已在运行 Quantum Machines 的 Quanta AI 自主校准系统",
+          "article_title": "Quantum Machines Launches Quanta AI System for Autonomous Quantum Processor Calibration",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 13:29:06 +0000",
+          "added_at": "2026-12-08T14:12:08.588134+00:00"
+        }
+      ]
+    },
+    {
+      "source": "academia sinica",
+      "target": "quantum machines",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "台湾中研院已在运行 Quanta 自主校准系统",
+          "article_title": "Quantum Machines Launches Quanta AI System for Autonomous Quantum Processor Calibration",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 13:29:06 +0000",
+          "added_at": "2026-12-08T14:12:08.588134+00:00"
+        }
+      ]
+    },
+    {
+      "source": "seoul national university",
+      "target": "quantum machines",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "首尔大学计划 12 月开始使用 Quanta",
+          "article_title": "Quantum Machines Launches Quanta AI System for Autonomous Quantum Processor Calibration",
+          "article_url": "https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 08 Dec 2026 13:29:06 +0000",
+          "added_at": "2026-12-08T14:12:08.588134+00:00"
+        }
+      ]
+    },
+    {
+      "source": "maverick silicon",
+      "target": "ceres compute",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Maverick Silicon 领投 Ceres(原 Opticore)6500 万美元融资",
+          "article_title": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
+          "article_url": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+          "added_at": "2026-12-08T14:12:09.122165+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sequoia capital",
+      "target": "ceres compute",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Sequoia Capital 参投 Ceres 6500 万美元融资",
+          "article_title": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
+          "article_url": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+          "added_at": "2026-12-08T14:12:09.122165+00:00"
+        }
+      ]
+    },
+    {
+      "source": "micron",
+      "target": "ceres compute",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Micron Ventures 参投 Ceres 6500 万美元融资",
+          "article_title": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
+          "article_url": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+          "added_at": "2026-12-08T14:12:09.122165+00:00"
+        }
+      ]
+    },
+    {
+      "source": "capri ventures",
+      "target": "burro",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Capri Ventures 领投 Burro 3000 万美元 C 轮",
+          "article_title": "Agricultural and industrial robotics firm Burro bags $30M in funding",
+          "article_url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+          "added_at": "2026-12-08T14:12:09.643998+00:00"
+        }
+      ]
+    },
+    {
+      "source": "catalyst investors",
+      "target": "burro",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东 Catalyst Investors 共同领投 Burro C 轮",
+          "article_title": "Agricultural and industrial robotics firm Burro bags $30M in funding",
+          "article_url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+          "added_at": "2026-12-08T14:12:09.643998+00:00"
+        }
+      ]
+    },
+    {
+      "source": "att",
+      "target": "burro",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "AT&T Ventures 参投 Burro C 轮",
+          "article_title": "Agricultural and industrial robotics firm Burro bags $30M in funding",
+          "article_url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+          "added_at": "2026-12-08T14:12:09.643998+00:00"
+        }
+      ]
+    },
+    {
+      "source": "driscolls",
+      "target": "burro",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Driscoll's 是 Burro 户外自主机器人的客户",
+          "article_title": "Agricultural and industrial robotics firm Burro bags $30M in funding",
+          "article_url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+          "added_at": "2026-12-08T14:12:09.643998+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bell nursery",
+      "target": "burro",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Bell Nursery 是 Burro 户外自主机器人的客户",
+          "article_title": "Agricultural and industrial robotics firm Burro bags $30M in funding",
+          "article_url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+          "added_at": "2026-12-08T14:12:09.643998+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -73049,6 +73441,51 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 08 Dec 2026 13:00:43 +0000",
       "added_at": "2026-12-08T13:11:32.439530+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Atom Computing 以 59 亿美元估值完成 3.55 亿美元 D 轮,Fidelity、J.P. Morgan 等长线资金入场,资金明确投向扩产和部署,利好中性原子整机及上游激光/光学与测控供应链,并抬高同路线公司估值锚;为公司新闻稿,里程碑未经独立验证,需看后续交付",
+      "article_title": "Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation",
+      "article_url": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 13:40:05 +0000",
+      "added_at": "2026-12-08T14:12:08.326957+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quantum Machines 推出 agentic AI 校准系统 Quanta,可无人干预地把未见过的 QPU 校准到可用门操作,针对的是 qubit 扩展中专家工时不成比例增长的运维瓶颈,利好控制/编排层厂商并降低整机进数据中心的门槛;为公司新闻稿,仅几十 qubit 演示、2027 年初才广泛供应",
+      "article_title": "Quantum Machines Launches Quanta AI System for Autonomous Quantum Processor Calibration",
+      "article_url": "https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 08 Dec 2026 13:29:06 +0000",
+      "added_at": "2026-12-08T14:12:08.854719+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Ceres 获 6500 万美元做 256×256 硅光矩阵处理器,时间域编码让调制器按 2N 扩展、ADC 降到约 20MHz,瞄准推理功耗墙,利好硅光代工与存储链;仍为早期风险投资信号,100 倍能效为公司说法,2028 年底才量产,关注明年 3 月 OFC 演示",
+      "article_title": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
+      "article_url": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+      "added_at": "2026-12-08T14:12:09.383183+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Burro 获 3000 万美元 C 轮,800 多台户外搬运机器人、100 万自主运行小时(公司口径)证明窄场景先商业化、靠车队数据攻长尾的路线可行,利好激光雷达/相机/定位等感知硬件;融资规模小,需看车队增速",
+      "article_title": "Agricultural and industrial robotics firm Burro bags $30M in funding",
+      "article_url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+      "added_at": "2026-12-08T14:12:09.908414+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Burro 机器人不依赖 GPS/Wi-Fi 在农田、温室和工地自主导航,推理必须在设备端完成,户外机器人车队扩张带来机载边缘算力需求;原文未披露所用芯片",
+      "article_title": "Agricultural and industrial robotics firm Burro bags $30M in funding",
+      "article_url": "https://siliconangle.com/2026/12/08/agricultural-and-industrial-robotics-firm-burro-bags-30m-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 14:00:14 +0000",
+      "added_at": "2026-12-08T14:12:10.171207+00:00"
     }
   ]
 }
