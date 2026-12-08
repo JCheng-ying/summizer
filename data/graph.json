@@ -2899,9 +2899,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 19,
+      "mentions": 20,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-05T05:24:36.299455+00:00"
+      "last_seen": "2026-12-08T03:10:38.965246+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -8793,7 +8793,8 @@
       "name": "California Institute of Technology (Caltech)",
       "type": "institution",
       "sectors": [
-        "university / in-space assembly research"
+        "university / in-space assembly research",
+        "research university (IPAC / JPL)"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -8801,9 +8802,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T18:10:28.398910+00:00",
-      "last_seen": "2026-11-13T18:10:28.398910+00:00"
+      "last_seen": "2026-12-08T03:10:38.965246+00:00"
     },
     "corvus": {
       "name": "Corvus Robotics",
@@ -24436,6 +24437,36 @@
       "mentions": 1,
       "first_seen": "2026-12-08T02:10:59.154073+00:00",
       "last_seen": "2026-12-08T02:10:59.154073+00:00"
+    },
+    "national reconnaissance office": {
+      "name": "National Reconnaissance Office",
+      "type": "institution",
+      "sectors": [
+        "US reconnaissance satellites / defense"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T03:10:38.965246+00:00",
+      "last_seen": "2026-12-08T03:10:38.965246+00:00"
+    },
+    "space telescope science institute": {
+      "name": "Space Telescope Science Institute",
+      "type": "institution",
+      "sectors": [
+        "space telescope science operations"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T03:10:38.965246+00:00",
+      "last_seen": "2026-12-08T03:10:38.965246+00:00"
     }
   },
   "edges": [
@@ -60084,6 +60115,51 @@
           "added_at": "2026-12-08T02:10:59.154073+00:00"
         }
       ]
+    },
+    {
+      "source": "national reconnaissance office",
+      "target": "nasa",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "2012 年 NRO 把一台闲置侦察望远镜转给 NASA,成为 Roman(原 WFIRST)太空望远镜项目的起点",
+          "article_title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 08 Dec 2026 02:45:00 +0000",
+          "added_at": "2026-12-08T03:10:38.965246+00:00"
+        }
+      ]
+    },
+    {
+      "source": "space telescope science institute",
+      "target": "nasa",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "STScI 参与 Roman 望远镜调试并发布其首批全分辨率图像",
+          "article_title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 08 Dec 2026 02:45:00 +0000",
+          "added_at": "2026-12-08T03:10:38.965246+00:00"
+        }
+      ]
+    },
+    {
+      "source": "california institute of caltech",
+      "target": "nasa",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Caltech/IPAC 参与 Roman 调试团队与星系红移巡天;Caltech 管理的 JPL 负责 Roman 日冕仪(CGI)",
+          "article_title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 08 Dec 2026 02:45:00 +0000",
+          "added_at": "2026-12-08T03:10:38.965246+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -71759,6 +71835,24 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 08 Dec 2026 01:42:57 +0000",
       "added_at": "2026-12-08T02:11:00.025817+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "NASA Roman 望远镜发布首批图像,提前于计划、低于预算,单次视场比满月还大,数据全量免费放到云端 Roman Research Nexus;利好航天光学/红外探测器载荷与地面段、云端数据基础设施,但属政府科学项目,对公司收入的直接影响有限,只能观望",
+      "article_title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Tue, 08 Dec 2026 02:45:00 +0000",
+      "added_at": "2026-12-08T03:10:39.289828+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Roman 星上计算机无法完成日冕仪校正计算,每轮迭代需下传地面计算再上传,暴露航天级星上算力瓶颈;未来直接成像、对地观测和国防卫星需要更快闭环时,能在辐射环境稳定运行的高性能星上计算模块是解决瓶颈的那一层,目前仍处演示阶段",
+      "article_title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Tue, 08 Dec 2026 02:45:00 +0000",
+      "added_at": "2026-12-08T03:10:39.605489+00:00"
     }
   ]
 }
