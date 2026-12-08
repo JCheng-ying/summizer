@@ -267,9 +267,9 @@
         "GPUs",
         "AI chips / data center networking"
       ],
-      "mentions": 157,
+      "mentions": 159,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-08T00:11:28.913535+00:00",
+      "last_seen": "2026-12-08T02:10:59.154073+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -428,9 +428,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 44,
+      "mentions": 45,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-07T18:11:02.870128+00:00"
+      "last_seen": "2026-12-08T02:10:58.551264+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -449,9 +449,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 62,
+      "mentions": 63,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T00:11:28.913535+00:00"
+      "last_seen": "2026-12-08T02:10:58.551264+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -1932,18 +1932,20 @@
         "GPU/CPU chip design",
         "CPU/GPU",
         "semiconductors / GPUs & CPUs",
-        "GPU / AI rack (Helios)"
+        "GPU / AI rack (Helios)",
+        "CPUs / GPUs / embedded AI processors"
       ],
       "sector_tags": [
         "edge AI板块",
         "AI板块",
-        "量子计算板块"
+        "量子计算板块",
+        "机器人板块"
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 33,
+      "mentions": 34,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-24T21:10:30.194544+00:00"
+      "last_seen": "2026-12-08T02:10:59.154073+00:00"
     },
     "mediatek": {
       "name": "MediaTek Inc.",
@@ -5762,7 +5764,8 @@
       "type": "company",
       "sectors": [
         "world models",
-        "3D world models"
+        "3D world models",
+        "world models / spatial intelligence"
       ],
       "sector_tags": [
         "AI板块",
@@ -5770,9 +5773,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-09T06:05:59.960286+00:00",
-      "last_seen": "2026-11-22T02:15:54.166185+00:00"
+      "last_seen": "2026-12-08T02:10:59.154073+00:00"
     },
     "runway": {
       "name": "Runway",
@@ -24372,6 +24375,67 @@
       "mentions": 1,
       "first_seen": "2026-12-08T00:11:30.054754+00:00",
       "last_seen": "2026-12-08T00:11:30.054754+00:00"
+    },
+    "interoperable context working": {
+      "name": "Interoperable Context working group",
+      "type": "institution",
+      "sectors": [
+        "AI agent context interoperability standards"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T02:10:58.551264+00:00",
+      "last_seen": "2026-12-08T02:10:58.551264+00:00"
+    },
+    "notion labs": {
+      "name": "Notion Labs Inc.",
+      "type": "company",
+      "sectors": [
+        "workspace / knowledge management"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T02:10:58.551264+00:00",
+      "last_seen": "2026-12-08T02:10:58.551264+00:00"
+    },
+    "robotecai": {
+      "name": "Robotec.ai",
+      "type": "company",
+      "sectors": [
+        "robot simulation and testing software"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T02:10:59.154073+00:00",
+      "last_seen": "2026-12-08T02:10:59.154073+00:00"
+    },
+    "liquid ai": {
+      "name": "Liquid AI",
+      "type": "company",
+      "sectors": [
+        "vision-language models"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-08T02:10:59.154073+00:00",
+      "last_seen": "2026-12-08T02:10:59.154073+00:00"
     }
   },
   "edges": [
@@ -33972,6 +34036,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 17 Nov 2026 20:05:36 +0000",
           "added_at": "2026-11-17T20:10:43.635133+00:00"
+        },
+        {
+          "description": "此前共同开发 agent 插件通用格式 Agent Plugins",
+          "article_title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+          "article_url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 01:49:28 +0000",
+          "added_at": "2026-12-08T02:10:58.551264+00:00"
         }
       ]
     },
@@ -59892,6 +59964,126 @@
           "added_at": "2026-12-08T00:11:30.054754+00:00"
         }
       ]
+    },
+    {
+      "source": "microsoft",
+      "target": "interoperable context working",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "联合发起 Interoperable Context 工作组,为 agent 上下文制定通用文件格式",
+          "article_title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+          "article_url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 01:49:28 +0000",
+          "added_at": "2026-12-08T02:10:58.551264+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "interoperable context working",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "联合发起 Interoperable Context 工作组",
+          "article_title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+          "article_url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 01:49:28 +0000",
+          "added_at": "2026-12-08T02:10:58.551264+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "interoperable context working",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "联合发起 Interoperable Context 工作组;此前主导 AGENTS.md 格式",
+          "article_title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+          "article_url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 01:49:28 +0000",
+          "added_at": "2026-12-08T02:10:58.551264+00:00"
+        }
+      ]
+    },
+    {
+      "source": "notion labs",
+      "target": "interoperable context working",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "联合发起 Interoperable Context 工作组",
+          "article_title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+          "article_url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 01:49:28 +0000",
+          "added_at": "2026-12-08T02:10:58.551264+00:00"
+        }
+      ]
+    },
+    {
+      "source": "advanced micro devices",
+      "target": "robotecai",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "AMD 收购华沙机器人仿真测试公司 Robotec.ai,金额未披露,用于让开发者在仿真中比较代码在不同 AMD 处理器上的表现",
+          "article_title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+          "article_url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 01:42:57 +0000",
+          "added_at": "2026-12-08T02:10:59.154073+00:00"
+        }
+      ]
+    },
+    {
+      "source": "robotecai",
+      "target": "liquid ai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 AMD 共同做仓储机器人演示:Robotec.ai 搭建虚拟仓库,机器人由 Liquid AI 的视觉语言模型驱动",
+          "article_title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+          "article_url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 01:42:57 +0000",
+          "added_at": "2026-12-08T02:10:59.154073+00:00"
+        }
+      ]
+    },
+    {
+      "source": "advanced micro devices",
+      "target": "liquid ai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "仓储机器人演示中 Liquid AI 的视觉语言模型运行在搭载 AMD Ryzen AI 处理器的迷你电脑上",
+          "article_title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+          "article_url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 01:42:57 +0000",
+          "added_at": "2026-12-08T02:10:59.154073+00:00"
+        }
+      ]
+    },
+    {
+      "source": "world labs",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Nvidia 称 World Labs 曾用 Isaac Sim 验证其世界模型,被 AMD 收购后该关系可能不再延续",
+          "article_title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+          "article_url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 01:42:57 +0000",
+          "added_at": "2026-12-08T02:10:59.154073+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -71531,6 +71723,42 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 07 Dec 2026 23:15:33 +0000",
       "added_at": "2026-12-08T00:11:30.342544+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Microsoft/Nvidia/OpenAI/Notion 成立 Interoperable Context 工作组,为 agent 上下文定通用格式并优先沿用 MCP;多 agent 落地的瓶颈是交接成本和转换幻觉,标准化后利好推理算力、持有结构化上下文的数据/知识平台和跨 agent 权限安全层;目前只有公开信、Anthropic 未加入,需看首版规范",
+      "article_title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+      "article_url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 01:49:28 +0000",
+      "added_at": "2026-12-08T02:10:58.861941+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "AMD 收购仿真测试公司 Robotec.ai,与 World Labs 世界模型、Kria 平台组成对标 Nvidia Isaac/Cosmos/Jetson 的工具链;瓶颈是真实世界测试成本,仿真与世界模型工具降低开发成本,但收购金额和客户规模未披露,仍是生态布局阶段",
+      "article_title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+      "article_url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 01:42:57 +0000",
+      "added_at": "2026-12-08T02:10:59.452219+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Robotec.ai 让开发者在仿真中评估传感器旁与集中处理的算力切分,再选定 AMD Ryzen AI Embedded 等端侧芯片,争夺机器人端侧芯片的设计入口;利好机器人端侧 AI 处理器,需看是否有机器人厂商公开采用",
+      "article_title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+      "article_url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 01:42:57 +0000",
+      "added_at": "2026-12-08T02:10:59.735749+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "训练世界模型和跑大规模机器人仿真需要数据中心算力,AMD 补齐 physical AI 工具链属于 AI 基础设施确定性受益的延伸,但对 AMD 财务的直接贡献暂不可见",
+      "article_title": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
+      "article_url": "https://siliconangle.com/2026/12/07/amd-buys-robot-testing-startup-robotec-ai-to-push-further-into-physical-ai/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 01:42:57 +0000",
+      "added_at": "2026-12-08T02:11:00.025817+00:00"
     }
   ]
 }
