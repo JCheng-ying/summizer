@@ -430,9 +430,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 46,
+      "mentions": 47,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T18:10:52.031119+00:00"
+      "last_seen": "2026-12-09T15:12:00.646442+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -444,16 +444,17 @@
         "foundation models / ChatGPT",
         "AI models / agents",
         "AI models",
-        "frontier models / personal agent Dots"
+        "frontier models / personal agent Dots",
+        "LLM developer"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 65,
+      "mentions": 66,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T08:09:51.577383+00:00"
+      "last_seen": "2026-12-09T15:12:00.646442+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -525,9 +526,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 28,
+      "mentions": 29,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T14:10:42.104000+00:00"
+      "last_seen": "2026-12-09T15:12:00.646442+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -540,16 +541,17 @@
         "frontier models / Claude Code",
         "frontier models / Claude",
         "AI lab",
-        "AI foundation models"
+        "AI foundation models",
+        "LLM developer"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 88,
+      "mentions": 89,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T08:09:51.577383+00:00"
+      "last_seen": "2026-12-09T15:12:00.646442+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -847,7 +849,8 @@
         "launch / satellite communications",
         "launch, Starlink, AI, orbital data centers",
         "launch / satellite internet",
-        "launch / satellite / orbital compute"
+        "launch / satellite / orbital compute",
+        "launch / satellite internet / orbital compute"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -855,9 +858,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 37,
+      "mentions": 38,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-09T00:10:37.959355+00:00"
+      "last_seen": "2026-12-09T15:12:00.098030+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -2040,9 +2043,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 79,
+      "mentions": 80,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T12:11:22.906209+00:00"
+      "last_seen": "2026-12-09T15:12:00.646442+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2980,9 +2983,9 @@
       ],
       "hot": "hot",
       "ticker": "NOW",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-01T17:11:41.236359+00:00"
+      "last_seen": "2026-12-09T15:12:00.646442+00:00"
     },
     "nist": {
       "name": "NIST",
@@ -8812,9 +8815,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-13T17:11:09.897564+00:00",
-      "last_seen": "2026-12-02T16:11:51.267285+00:00"
+      "last_seen": "2026-12-09T15:12:00.098030+00:00"
     },
     "california institute of caltech": {
       "name": "California Institute of Technology (Caltech)",
@@ -9088,9 +9091,9 @@
       ],
       "hot": "hot",
       "ticker": "CRM",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-13T21:09:37.045387+00:00",
-      "last_seen": "2026-12-03T20:10:15.396558+00:00"
+      "last_seen": "2026-12-09T15:12:00.646442+00:00"
     },
     "mirendil": {
       "name": "Mirendil",
@@ -12451,16 +12454,18 @@
       "name": "KTH Royal Institute of Technology",
       "type": "institution",
       "sectors": [
-        "university"
+        "university",
+        "technical university"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T21:11:21.777206+00:00",
-      "last_seen": "2026-11-17T21:11:21.777206+00:00"
+      "last_seen": "2026-12-09T15:11:59.563674+00:00"
     },
     "pacific fusion": {
       "name": "Pacific Fusion",
@@ -13457,7 +13462,8 @@
       "name": "ALATYR",
       "type": "company",
       "sectors": [
-        "orbital data centers (CITADEL modular infrastructure, BYLD in-orbit robotics)"
+        "orbital data centers (CITADEL modular infrastructure, BYLD in-orbit robotics)",
+        "orbital data centers"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -13466,9 +13472,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T22:10:58.792291+00:00",
-      "last_seen": "2026-11-18T22:10:58.792291+00:00"
+      "last_seen": "2026-12-09T15:12:00.098030+00:00"
     },
     "iconiq": {
       "name": "Iconiq",
@@ -14397,24 +14403,25 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-19T17:12:46.407367+00:00",
-      "last_seen": "2026-11-23T17:11:37.911444+00:00"
+      "last_seen": "2026-12-09T15:12:00.372980+00:00"
     },
     "guangdong tianyima information industry": {
       "name": "Guangdong Tianyima Information Industry",
       "type": "company",
       "sectors": [
-        "IT services / data center operator"
+        "IT services / data center operator",
+        "IT services"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T17:12:46.407367+00:00",
-      "last_seen": "2026-11-19T17:12:46.407367+00:00"
+      "last_seen": "2026-12-09T15:12:00.372980+00:00"
     },
     "megarobo": {
       "name": "MegaRobo",
@@ -25272,9 +25279,9 @@
       ],
       "hot": null,
       "ticker": "ADBE",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-08T17:11:11.349745+00:00",
-      "last_seen": "2026-12-08T18:10:52.031119+00:00"
+      "last_seen": "2026-12-09T15:12:00.646442+00:00"
     },
     "figma": {
       "name": "Figma",
@@ -25613,9 +25620,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-09T12:11:22.906209+00:00",
-      "last_seen": "2026-12-09T12:11:22.906209+00:00"
+      "last_seen": "2026-12-09T15:11:59.563674+00:00"
     },
     "adriatic dc": {
       "name": "Adriatic DC",
@@ -25652,16 +25659,17 @@
       "name": "Viettel",
       "type": "company",
       "sectors": [
-        "state-owned telecom / data center operator"
+        "state-owned telecom / data center operator",
+        "Vietnamese military telecom / data centers"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-09T12:11:23.560412+00:00",
-      "last_seen": "2026-12-09T12:11:23.560412+00:00"
+      "last_seen": "2026-12-09T15:11:59.826338+00:00"
     },
     "greennode": {
       "name": "GreenNode",
@@ -25853,6 +25861,65 @@
       "mentions": 1,
       "first_seen": "2026-12-09T14:10:42.104000+00:00",
       "last_seen": "2026-12-09T14:10:42.104000+00:00"
+    },
+    "reech corporations": {
+      "name": "Reech Corporations Group",
+      "type": "company",
+      "sectors": [
+        "Dubai investment group / data center developer"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T15:11:59.826338+00:00",
+      "last_seen": "2026-12-09T15:11:59.826338+00:00"
+    },
+    "nodelis global data centers": {
+      "name": "Nodelis Global Data Centers",
+      "type": "company",
+      "sectors": [
+        "data center developer"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T15:11:59.826338+00:00",
+      "last_seen": "2026-12-09T15:11:59.826338+00:00"
+    },
+    "kn industrial city": {
+      "name": "KN Industrial City",
+      "type": "company",
+      "sectors": [
+        "Vietnamese industrial park developer"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T15:11:59.826338+00:00",
+      "last_seen": "2026-12-09T15:11:59.826338+00:00"
+    },
+    "pmx": {
+      "name": "PMX",
+      "type": "company",
+      "sectors": [
+        "data center design / construction / operations services"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T15:11:59.826338+00:00",
+      "last_seen": "2026-12-09T15:11:59.826338+00:00"
     }
   },
   "edges": [
@@ -32733,6 +32800,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 19 Nov 2026 18:09:11 +0000",
           "added_at": "2026-11-19T19:10:06.322789+00:00"
+        },
+        {
+          "description": "Gemini minis 与 OpenAI 的 Dots 同属卡通化 AI 助手",
+          "article_title": "Google unleashes Gemini agent to transform the way people get work done",
+          "article_url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 14:30:01 +0000",
+          "added_at": "2026-12-09T15:12:00.646442+00:00"
         }
       ]
     },
@@ -32763,6 +32838,14 @@
           "source_name": "DeepLearning.AI - The Batch (Research)",
           "published": "2026-11-06T08:05:00.000-08:00",
           "added_at": "2026-11-09T06:05:59.243640+00:00"
+        },
+        {
+          "description": "Google 全球开放的 Gemini agent 支持用户选用 Anthropic 的 Claude Opus 5.5 和 Claude Sonnet 5.5",
+          "article_title": "Google unleashes Gemini agent to transform the way people get work done",
+          "article_url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 14:30:01 +0000",
+          "added_at": "2026-12-09T15:12:00.646442+00:00"
         }
       ]
     },
@@ -42400,6 +42483,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 17 Nov 2026 20:05:36 +0000",
           "added_at": "2026-11-17T20:10:43.635133+00:00"
+        },
+        {
+          "description": "Gemini agent 的 minis 管理控制台支持用 Microsoft Entra ID 强制最小权限访问",
+          "article_title": "Google unleashes Gemini agent to transform the way people get work done",
+          "article_url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 14:30:01 +0000",
+          "added_at": "2026-12-09T15:12:00.646442+00:00"
         }
       ]
     },
@@ -43704,6 +43795,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 19 Nov 2026 18:09:11 +0000",
           "added_at": "2026-11-19T19:10:06.322789+00:00"
+        },
+        {
+          "description": "Google 推出带卡通形象的 Gemini minis 子 agent,与 Meta 的 Muse 形象助手同类竞争",
+          "article_title": "Google unleashes Gemini agent to transform the way people get work done",
+          "article_url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 14:30:01 +0000",
+          "added_at": "2026-12-09T15:12:00.646442+00:00"
         }
       ]
     },
@@ -62727,6 +62826,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 08 Dec 2026 17:00:00 +0000",
           "added_at": "2026-12-08T17:11:11.349745+00:00"
+        },
+        {
+          "description": "Adobe 提供经验证插件接入 Gemini agent 的合作生态",
+          "article_title": "Google unleashes Gemini agent to transform the way people get work done",
+          "article_url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 14:30:01 +0000",
+          "added_at": "2026-12-09T15:12:00.646442+00:00"
         }
       ]
     },
@@ -63807,6 +63914,171 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 09 Dec 2026 14:00:00 +0000",
           "added_at": "2026-12-09T14:10:42.104000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "google quantum ai",
+      "target": "kth royal institute of",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Google Quantum AI 与 KTH 的 Martin Ekerå 合作预印本,估算容错量子计算机机群可在约 21 秒内从比特币公钥恢复私钥",
+          "article_title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
+          "article_url": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 14:14:13 +0000",
+          "added_at": "2026-12-09T15:11:59.563674+00:00"
+        }
+      ]
+    },
+    {
+      "source": "reech corporations",
+      "target": "nodelis global data centers",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "RCG 通过旗下 Nodelis Global Data Centers 业务推进越南数据中心项目",
+          "article_title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
+          "article_url": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 14:40:43 +0000",
+          "added_at": "2026-12-09T15:11:59.826338+00:00"
+        }
+      ]
+    },
+    {
+      "source": "reech corporations",
+      "target": "kn industrial city",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "RCG 与 KNIC 签署 Heads of Terms,计划在同奈 KNIC Nam Long Thanh 工业城建 260MW AI 数据中心,投资约 28 亿美元",
+          "article_title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
+          "article_url": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 14:40:43 +0000",
+          "added_at": "2026-12-09T15:11:59.826338+00:00"
+        }
+      ]
+    },
+    {
+      "source": "pmx",
+      "target": "reech corporations",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "PMX 为 RCG 同奈数据中心项目提供咨询、设计、施工、培训和运营服务",
+          "article_title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
+          "article_url": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 14:40:43 +0000",
+          "added_at": "2026-12-09T15:11:59.826338+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kn industrial city",
+      "target": "viettel",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "KNIC 与 Viettel 合作智能运营中心和 AI 数据中心方案",
+          "article_title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
+          "article_url": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 14:40:43 +0000",
+          "added_at": "2026-12-09T15:11:59.826338+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alatyr",
+      "target": "spacex",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "ALATYR 计划 2030 年底前部署模块化轨道数据中心,SpaceX 是其资金最充足的竞争者,已与 Nvidia 发布太空算力参考架构",
+          "article_title": "Alatyr plans first data center in space by 2030",
+          "article_url": "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 14:30:40 +0000",
+          "added_at": "2026-12-09T15:12:00.098030+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alatyr",
+      "target": "starcloud",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Starcloud 去年已将 GPU 送入太空,与 ALATYR 同属轨道算力赛道",
+          "article_title": "Alatyr plans first data center in space by 2030",
+          "article_url": "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 14:30:40 +0000",
+          "added_at": "2026-12-09T15:12:00.098030+00:00"
+        }
+      ]
+    },
+    {
+      "source": "guangdong tianyima information industry",
+      "target": "china telecom",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "运营中国电信汕头海缆登陆站上采用华为昇腾 950DT 的 token 出口数据中心",
+          "article_title": "China Telecom launches Hong Kong data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 14:23:28 +0000",
+          "added_at": "2026-12-09T15:12:00.372980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "alphabet",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "OpenAI 首批模型将于下周接入 Google Gemini agent",
+          "article_title": "Google unleashes Gemini agent to transform the way people get work done",
+          "article_url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 14:30:01 +0000",
+          "added_at": "2026-12-09T15:12:00.646442+00:00"
+        }
+      ]
+    },
+    {
+      "source": "servicenow",
+      "target": "alphabet",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ServiceNow 提供经验证插件接入 Gemini agent 的合作生态",
+          "article_title": "Google unleashes Gemini agent to transform the way people get work done",
+          "article_url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 14:30:01 +0000",
+          "added_at": "2026-12-09T15:12:00.646442+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce",
+      "target": "alphabet",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Salesforce 提供经验证插件接入 Gemini agent 的合作生态",
+          "article_title": "Google unleashes Gemini agent to transform the way people get work done",
+          "article_url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 14:30:01 +0000",
+          "added_at": "2026-12-09T15:12:00.646442+00:00"
         }
       ]
     }
@@ -76294,6 +76566,69 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 09 Dec 2026 14:00:00 +0000",
       "added_at": "2026-12-09T14:10:43.444436+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Google Quantum AI 与 KTH 预印本把容错机群恢复比特币私钥的估算从 292 秒压到约 21 秒,强化容错量子计算的杀手级用例叙事并给量子互联标价,利好容错路线硬件、量子网络与后量子密码防御侧;但基于不存在的硬件、未经同行评审",
+      "article_title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
+      "article_url": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 09 Dec 2026 14:14:13 +0000",
+      "added_at": "2026-12-09T15:12:00.933322+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "RCG 拟在越南同奈投 28 亿美元建 260MW AI 数据中心(仅 Heads of Terms),园区 600MWp 屋顶光伏和 60MW 储能远不足以支撑全天候负载,可交付电力是瓶颈,先利好电网设备、储能和机电",
+      "article_title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
+      "article_url": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 14:40:43 +0000",
+      "added_at": "2026-12-09T15:12:01.198899+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "越南 260MW 绿地 AI 数据中心尚无锚定租户,对 GPU 和服务器需求只是间接、远期利好,转化率存疑",
+      "article_title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
+      "article_url": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 14:40:43 +0000",
+      "added_at": "2026-12-09T15:12:01.492258+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "ALATYR 计划 2028 年发射测试卫星、2030 年底前部署模块化轨道数据中心,预计 2030 年成本为地面 2-3 倍、2040 年追平,发射服务商是最先受益层;无火箭、在轨组装未验证,只能观望",
+      "article_title": "Alatyr plans first data center in space by 2030",
+      "article_url": "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 14:30:40 +0000",
+      "added_at": "2026-12-09T15:12:01.754518+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "ALATYR 架构依赖机械臂在轨组装和更换计算模块,若 2028 年测试卫星能演示将是空间机器人少见的真实验证,目前仅为计划",
+      "article_title": "Alatyr plans first data center in space by 2030",
+      "article_url": "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 14:30:40 +0000",
+      "added_at": "2026-12-09T15:12:02.025331+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中国电信启用 100MW 规划的香港 AI 数据中心、五年投超 100 亿港元,并在汕头用昇腾芯片做 token 出口,最确定受益的是海缆与光通信层;芯片构成未披露,对 AI 板块边际影响有限",
+      "article_title": "China Telecom launches Hong Kong data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 14:23:28 +0000",
+      "added_at": "2026-12-09T15:12:02.290856+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 全面开放常驻云端的 Gemini agent 并推出可并行的 minis 子 agent,单用户 token 消耗成倍增加,最确定利好推理算力;同时接入 Claude 与 OpenAI 模型做动态路由,模型层被商品化、定价权向平台转移(案例为厂商口径,未经独立验证)",
+      "article_title": "Google unleashes Gemini agent to transform the way people get work done",
+      "article_url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 14:30:01 +0000",
+      "added_at": "2026-12-09T15:12:02.556781+00:00"
     }
   ]
 }
