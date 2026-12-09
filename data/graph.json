@@ -452,9 +452,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 66,
+      "mentions": 67,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T15:12:00.646442+00:00"
+      "last_seen": "2026-12-09T20:09:30.936169+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -549,9 +549,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 89,
+      "mentions": 90,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T15:12:00.646442+00:00"
+      "last_seen": "2026-12-09T20:09:30.936169+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -6459,16 +6459,17 @@
       "name": "Ramp",
       "type": "company",
       "sectors": [
-        "corporate cards / spend data"
+        "corporate cards / spend data",
+        "corporate spend management"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-09T06:06:10.488090+00:00",
-      "last_seen": "2026-11-09T06:06:10.488090+00:00"
+      "last_seen": "2026-12-09T20:09:30.936169+00:00"
     },
     "physicl": {
       "name": "Physicl",
@@ -26235,6 +26236,21 @@
       "mentions": 1,
       "first_seen": "2026-12-09T18:10:35.312363+00:00",
       "last_seen": "2026-12-09T18:10:35.312363+00:00"
+    },
+    "citadel securities": {
+      "name": "Citadel Securities",
+      "type": "company",
+      "sectors": [
+        "market maker / financial research"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T20:09:30.936169+00:00",
+      "last_seen": "2026-12-09T20:09:30.936169+00:00"
     }
   },
   "edges": [
@@ -27344,6 +27360,14 @@
           "source_name": "DeepLearning.AI - The Batch (Research)",
           "published": "2026-12-04T08:00:00.000-08:00",
           "added_at": "2026-12-05T05:24:35.290521+00:00"
+        },
+        {
+          "description": "Ramp 数据显示 11 月企业在 OpenAI 上的 token 支出降 6.2%,在 Anthropic 上升 5.5%,企业端份额争夺持续",
+          "article_title": "AI’s Jevons paradox may be losing steam",
+          "article_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 20:04:30 +0000",
+          "added_at": "2026-12-09T20:09:30.936169+00:00"
         }
       ]
     },
@@ -65012,6 +65036,21 @@
           "added_at": "2026-12-09T18:10:35.312363+00:00"
         }
       ]
+    },
+    {
+      "source": "citadel securities",
+      "target": "ramp",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Citadel Securities 与 Ramp 联合研究显示 token 用量增长 89% 但支出持平、单价下降 47%",
+          "article_title": "AI’s Jevons paradox may be losing steam",
+          "article_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 20:04:30 +0000",
+          "added_at": "2026-12-09T20:09:30.936169+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -77704,6 +77743,15 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 09 Dec 2026 17:55:01 +0000",
       "added_at": "2026-12-09T18:10:36.392206+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Citadel Securities 与 Ramp 数据显示 token 用量涨 89% 但单价跌 47%、支出持平,杰文斯悖论在美元层面失灵:利好推理算力基础设施和模型网关/成本管理工具,利空模型层收入增速与估值逻辑,混合信号",
+      "article_title": "AI’s Jevons paradox may be losing steam",
+      "article_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 20:04:30 +0000",
+      "added_at": "2026-12-09T20:09:31.204433+00:00"
     }
   ]
 }
