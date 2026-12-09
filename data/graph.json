@@ -265,11 +265,12 @@
         "GPUs / AI systems",
         "AI chips / GPU",
         "GPUs",
-        "AI chips / data center networking"
+        "AI chips / data center networking",
+        "AI chips / models"
       ],
-      "mentions": 162,
+      "mentions": 163,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-08T18:10:51.256859+00:00",
+      "last_seen": "2026-12-09T08:09:51.577383+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -450,9 +451,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 64,
+      "mentions": 65,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T20:10:48.037164+00:00"
+      "last_seen": "2026-12-09T08:09:51.577383+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -543,9 +544,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 87,
+      "mentions": 88,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T00:10:39.247636+00:00"
+      "last_seen": "2026-12-09T08:09:51.577383+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -16552,16 +16553,18 @@
       "name": "Zscaler",
       "type": "company",
       "sectors": [
-        "zero trust / SASE cloud security"
+        "zero trust / SASE cloud security",
+        "zero trust security / AI agent security"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": "ZS",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T22:12:37.614249+00:00",
-      "last_seen": "2026-11-23T22:12:38.615695+00:00"
+      "last_seen": "2026-12-09T08:09:51.577383+00:00"
     },
     "safemind": {
       "name": "SafeMind",
@@ -63088,6 +63091,51 @@
           "added_at": "2026-12-09T04:09:42.459227+00:00"
         }
       ]
+    },
+    {
+      "source": "zscaler",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Zscaler 通过 OpenAI 的 Daybreak Defense Network 用 GPT 网络安全模型处理其发现的风险指标、映射攻击路径并给出修复建议",
+          "article_title": "AI agents have identities. Zscaler wants to hold them accountable",
+          "article_url": "https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 08:01:07 +0000",
+          "added_at": "2026-12-09T08:09:51.577383+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zscaler",
+      "target": "anthropic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Zscaler 将 Anthropic 的 Claude Mythos 5.1 集成进 Endpoint AI Security,驱动计划有限预览的 Exploit Paths 功能",
+          "article_title": "AI agents have identities. Zscaler wants to hold them accountable",
+          "article_url": "https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 08:01:07 +0000",
+          "added_at": "2026-12-09T08:09:51.577383+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "zscaler",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Zscaler AI Guard 的音频防护使用 Nvidia Nemotron 语音模型转写语音,检测隐藏在音频中的攻击",
+          "article_title": "AI agents have identities. Zscaler wants to hold them accountable",
+          "article_url": "https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 08:01:07 +0000",
+          "added_at": "2026-12-09T08:09:51.577383+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -75366,6 +75414,24 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 09 Dec 2026 03:13:18 +0000",
       "added_at": "2026-12-09T04:09:42.976708+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Zscaler 推出 agent 行为回放与终端 AI 检测响应,并把 OpenAI、Anthropic 受限网络安全模型嵌入平台分发;agent 授权与可追溯是企业放权瓶颈,利好同时覆盖终端与网络的安全平台和前沿模型厂商(分析师评论,公司说法未经独立验证)",
+      "article_title": "AI agents have identities. Zscaler wants to hold them accountable",
+      "article_url": "https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 08:01:07 +0000",
+      "added_at": "2026-12-09T08:09:51.841307+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "越来越多 agent 和本地模型跑在员工设备上,Zscaler 把 AI 检测与响应、数据分类下沉到终端,侧面印证端侧 AI 普及带来的端侧监控与策略执行需求",
+      "article_title": "AI agents have identities. Zscaler wants to hold them accountable",
+      "article_url": "https://siliconangle.com/2026/12/09/ai-agents-have-identities-zscaler-wants-to-hold-them-accountable/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 08:01:07 +0000",
+      "added_at": "2026-12-09T08:09:52.104421+00:00"
     }
   ]
 }
