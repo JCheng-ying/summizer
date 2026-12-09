@@ -1976,7 +1976,8 @@
         "memory / foundry",
         "memory / semiconductors / HVAC",
         "memory chips",
-        "semiconductors / electronics"
+        "semiconductors / electronics",
+        "memory chips / data center infrastructure"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1985,9 +1986,9 @@
       ],
       "hot": "hot",
       "ticker": "005930.KS",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-03T16:11:31.529089+00:00"
+      "last_seen": "2026-12-09T04:09:42.459227+00:00"
     },
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -2543,16 +2544,18 @@
       "name": "Modine Manufacturing",
       "type": "company",
       "sectors": [
-        "data center cooling"
+        "data center cooling",
+        "data center thermal management (renamed Modexus Solutions)"
       ],
       "sector_tags": [
-        "能源板块"
+        "能源板块",
+        "AI板块"
       ],
       "hot": "cold",
       "ticker": "MOD",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-13T17:11:09.426836+00:00"
+      "last_seen": "2026-12-09T04:09:42.459227+00:00"
     },
     "nvent electric": {
       "name": "nVent Electric",
@@ -8699,16 +8702,17 @@
       "name": "FläktGroup",
       "type": "company",
       "sectors": [
-        "HVAC / air handling"
+        "HVAC / air handling",
+        "HVAC / cooling"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T17:11:09.426836+00:00",
-      "last_seen": "2026-11-13T17:11:09.426836+00:00"
+      "last_seen": "2026-12-09T04:09:42.459227+00:00"
     },
     "airedale": {
       "name": "Airedale",
@@ -25566,6 +25570,19 @@
       "mentions": 1,
       "first_seen": "2026-12-09T02:09:42.249609+00:00",
       "last_seen": "2026-12-09T02:09:42.249609+00:00"
+    },
+    "harman international": {
+      "name": "Harman International",
+      "type": "company",
+      "sectors": [
+        "automotive electronics / audio"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T04:09:42.459227+00:00",
+      "last_seen": "2026-12-09T04:09:42.459227+00:00"
     }
   },
   "edges": [
@@ -37416,6 +37433,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 16:23:26 +0000",
           "added_at": "2026-11-13T17:11:09.426836+00:00"
+        },
+        {
+          "description": "Samsung 同意以 145 亿美元收购已更名为 Modexus Solutions 的 Modine,为其史上最大收购,预计明年年中完成,仍需美国监管和股东批准",
+          "article_title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
+          "article_url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 03:13:18 +0000",
+          "added_at": "2026-12-09T04:09:42.459227+00:00"
         }
       ]
     },
@@ -37431,6 +37456,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 16:23:26 +0000",
           "added_at": "2026-11-13T17:11:09.426836+00:00"
+        },
+        {
+          "description": "Samsung 此前收购瑞典冷却公司 FläktGroup,Modexus 收购是在此基础上的延伸",
+          "article_title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
+          "article_url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 03:13:18 +0000",
+          "added_at": "2026-12-09T04:09:42.459227+00:00"
         }
       ]
     },
@@ -63040,6 +63073,21 @@
           "added_at": "2026-12-09T02:09:42.249609+00:00"
         }
       ]
+    },
+    {
+      "source": "samsung electronics",
+      "target": "harman international",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Samsung 2017 年以 80 亿美元收购 Harman,是此前的最大收购纪录",
+          "article_title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
+          "article_url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 03:13:18 +0000",
+          "added_at": "2026-12-09T04:09:42.459227+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -75300,6 +75348,24 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 09 Dec 2026 01:18:17 +0000",
       "added_at": "2026-12-09T02:09:42.779990+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Samsung 以 145 亿美元、明显高于市值的溢价收购 Modexus(原 Modine),给数据中心冷却资产重新定价,利好 Vertiv、Schneider、Trane 等规模化冷却产能及液冷部件",
+      "article_title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
+      "article_url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 03:13:18 +0000",
+      "added_at": "2026-12-09T04:09:42.716473+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "存储巨头 Samsung 向数据中心冷却下游延伸以对冲存储周期、加深与超大规模客户绑定,但溢价和整合协同仍待验证,Samsung 股价短线下跌",
+      "article_title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
+      "article_url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 03:13:18 +0000",
+      "added_at": "2026-12-09T04:09:42.976708+00:00"
     }
   ]
 }
