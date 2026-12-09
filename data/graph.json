@@ -10598,9 +10598,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-11-17T00:10:19.451376+00:00"
+      "last_seen": "2026-12-09T02:09:42.249609+00:00"
     },
     "khosla ventures": {
       "name": "Khosla Ventures",
@@ -16087,9 +16087,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T15:12:31.554681+00:00",
-      "last_seen": "2026-11-23T15:12:31.554681+00:00"
+      "last_seen": "2026-12-09T02:09:42.249609+00:00"
     },
     "tiger global": {
       "name": "Tiger Global",
@@ -22445,14 +22445,15 @@
       "name": "Sands Capital",
       "type": "institution",
       "sectors": [
-        "growth equity investor"
+        "growth equity investor",
+        "venture capital"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-04T02:09:33.794545+00:00",
-      "last_seen": "2026-12-04T02:09:33.794545+00:00"
+      "last_seen": "2026-12-09T02:09:42.249609+00:00"
     },
     "polish agency for enterprise development parp": {
       "name": "Polish Agency for Enterprise Development (PARP)",
@@ -25523,6 +25524,48 @@
       "mentions": 1,
       "first_seen": "2026-12-09T00:10:37.959355+00:00",
       "last_seen": "2026-12-09T00:10:37.959355+00:00"
+    },
+    "overland ai": {
+      "name": "Overland AI",
+      "type": "company",
+      "sectors": [
+        "autonomous military ground vehicles"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T02:09:42.249609+00:00",
+      "last_seen": "2026-12-09T02:09:42.249609+00:00"
+    },
+    "triplepoint capital": {
+      "name": "TriplePoint Capital",
+      "type": "company",
+      "sectors": [
+        "venture debt"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T02:09:42.249609+00:00",
+      "last_seen": "2026-12-09T02:09:42.249609+00:00"
+    },
+    "erebor bank": {
+      "name": "Erebor Bank",
+      "type": "company",
+      "sectors": [
+        "banking / venture debt"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T02:09:42.249609+00:00",
+      "last_seen": "2026-12-09T02:09:42.249609+00:00"
     }
   },
   "edges": [
@@ -62922,6 +62965,81 @@
           "added_at": "2026-12-09T00:10:37.959355+00:00"
         }
       ]
+    },
+    {
+      "source": "benchmark",
+      "target": "overland ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Overland AI 3 亿美元股权融资",
+          "article_title": "Overland AI raises $360M to develop autonomous military vehicles",
+          "article_url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 01:18:17 +0000",
+          "added_at": "2026-12-09T02:09:42.249609+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nea",
+      "target": "overland ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Overland AI 3 亿美元股权融资",
+          "article_title": "Overland AI raises $360M to develop autonomous military vehicles",
+          "article_url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 01:18:17 +0000",
+          "added_at": "2026-12-09T02:09:42.249609+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sands capital",
+      "target": "overland ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Overland AI 3 亿美元股权融资",
+          "article_title": "Overland AI raises $360M to develop autonomous military vehicles",
+          "article_url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 01:18:17 +0000",
+          "added_at": "2026-12-09T02:09:42.249609+00:00"
+        }
+      ]
+    },
+    {
+      "source": "triplepoint capital",
+      "target": "overland ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "支持 Overland AI 6000 万美元风险债务额度",
+          "article_title": "Overland AI raises $360M to develop autonomous military vehicles",
+          "article_url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 01:18:17 +0000",
+          "added_at": "2026-12-09T02:09:42.249609+00:00"
+        }
+      ]
+    },
+    {
+      "source": "erebor bank",
+      "target": "overland ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "支持 Overland AI 6000 万美元风险债务额度",
+          "article_title": "Overland AI raises $360M to develop autonomous military vehicles",
+          "article_url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 01:18:17 +0000",
+          "added_at": "2026-12-09T02:09:42.249609+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -75164,6 +75282,24 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 08 Dec 2026 23:54:21 +0000",
       "added_at": "2026-12-09T00:10:39.518725+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Overland AI 融资 3.6 亿美元扩产军用自主地面车,设计重点在复用 MRZR 底盘供应链、兼容航空燃料和改装模块,解决的是部署瓶颈而非算法指标;军方订单可为野外移动机器人和一人管多机调度技术摊薄研发成本(公司自述指标未经独立验证)",
+      "article_title": "Overland AI raises $360M to develop autonomous military vehicles",
+      "article_url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 01:18:17 +0000",
+      "added_at": "2026-12-09T02:09:42.511448+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Overland 把自主车定位为集运输、通信、电力和算力于一体的移动节点,在通信受限的恶劣环境下需本地完成感知与决策,利好加固型边缘计算模块、激光雷达和立体视觉传感器等上游",
+      "article_title": "Overland AI raises $360M to develop autonomous military vehicles",
+      "article_url": "https://siliconangle.com/2026/12/08/overland-ai-raises-360m-to-develop-autonomous-military-vehicles/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 01:18:17 +0000",
+      "added_at": "2026-12-09T02:09:42.779990+00:00"
     }
   ]
 }
