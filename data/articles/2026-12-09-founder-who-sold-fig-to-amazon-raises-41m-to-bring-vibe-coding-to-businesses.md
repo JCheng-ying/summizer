@@ -1,0 +1,12 @@
+# Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses
+https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/
+
+这篇文章背后的命题是:vibe coding 的真正市场也许不在"想创业的个人",而在已经存在、有稳定现金流但没有工程团队的传统中小企业,而一旦它往这个方向走,竞争对象就不再是 Lovable 和 Replit,而是 Salesforce、SAP、ServiceNow 这一整层 SaaS。文中的营收、客户增长数字全部来自创始人自述,没有独立核实,下面按"公司口径"处理。
+
+文章指出,曾把开发者工具公司 Fig 卖给 Amazon Web Services 的 Brendan Falk 新创办的 Hercules 完成 4100 万美元 A 轮,由 General Catalyst 领投,Andreessen Horowitz 跟投;a16z 此前还在 2025 年一轮未公开的种子轮里投了 500 万美元,累计融资 4600 万美元。文章把它放在 vibe coding 赛道正在出清的背景下:Anything 和 Rocket 近期都宣布关停。Falk 的解释是,很多人花钱在平台上搭应用是为了创业,想法没跑通就不再付费,所以 Hercules 专门找已经存在的企业,集中在制造、建筑、物流和批发,只做 CRM、ERP、供应链管理这类业务系统。
+
+文章提出 Hercules 和其他 vibe coding 平台的差别主要有三点。第一是自建底层:托管、身份与访问管理、支付、邮件投递、文件存储和模型调用都是自己做的,而不是拼接第三方服务,用户不需要分别开账号、管理 API key,公司也因此能控制成本、性能和扩展性;同时客户可以随时导出代码自行托管。第二是规模,Falk 称平台上有很多应用超过一百万行代码、超过一万次提交,并直接说 Lovable 和 Replit 做不到。第三是信任问题的补丁:自动化的架构、测试覆盖、可扩展性和数据库设计审计,外加一支技术支持团队帮客户做迁移、集成、修 bug 和安全加固。客户案例里,Komatsu 在英国和爱尔兰的经销商 McHale Komatsu 把整个 CRM 从 Salesforce 迁到 Hercules;货运公司 Petony Transportes 原本收到软件外包公司 23 万美元、八个月的 ERP 报价,创始人自己用 Hercules 两个月上线;MMA Plumbing 用 46 个模块的自建 ERP 替换了 Exact、Visma 等厂商的软件。公司称年化营收从 1 月的约 100 万美元增长到 11 月的"数千万美元",人均年化营收约 300 万美元,收入来自订阅和 AI 额度消耗,但拒绝披露确切营收、估值和员工数。前 SAP 和 Dropbox CTO Quentin Clark 加入董事会。
+
+个人看法:这篇和[Anything 关停](2026-12-06-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching.md)、[Rocket 关停](2026-11-29-rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down.md)放在一起看,其实给出了 vibe coding 赛道分化的一个比较清楚的答案。目前来看有三种活法:1. 面向个人创作者的通用平台,用户留存取决于用户自己的项目能不能活,这一类已经开始出清;2. 面向专业开发者的 agentic coding,比如 [Cognition 的 Devin](2026-12-03-cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform.md),本质上是提高工程师产出;3. Hercules 这种,面向没有工程师的存量企业,卖的其实不是"写代码",而是"定制化的企业软件 + 托管 + 运维",更像一个 AI 原生的软件外包商加 PaaS。第三种的瓶颈不是模型能力,而是信任和维护——一百万行由 AI 生成的代码出了问题谁来修,这也是为什么它要配一支人工技术支持团队,这一层的毛利会比纯软件低。
+
+投资角度,先找瓶颈:SaaS 层被 AI 冲击的讨论很多,但真正卡住替换的不是"能不能生成 CRM",而是数据迁移、集成和长期维护。所以受益的层次会是:第一层仍然是模型与推理算力,Hercules 的收入里有一块直接是 AI 额度消耗,定制软件越多、迭代越频繁,token 消耗越大,最终落到 Nvidia、AMD 和云厂商;第二层是能把托管、身份、支付这些底层能力打包好的平台方,这一层决定毛利和锁定能力;第三层才是应用层本身。反过来,这对 Salesforce、SAP、ServiceNow 这类传统 SaaS 是一个边际利空信号,结合 [Salesforce 最近 cRPO 指引偏弱](2026-12-02-salesforce-s-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter.md)来看,长尾中小客户被定制化 AI 软件蚕食的风险值得留意,不过 McHale Komatsu 这种单个客户迁移还远不能说明趋势。整体挂在 AI板块,偏应用层和推理需求。现在还早,公司数字都是自述,值得关注的是它会不会公布可验证的客户留存率,以及有没有中型以上企业把核心 ERP 迁过来。

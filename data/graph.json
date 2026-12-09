@@ -268,9 +268,9 @@
         "AI chips / data center networking",
         "AI chips / models"
       ],
-      "mentions": 167,
+      "mentions": 168,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-09T17:11:59.791467+00:00",
+      "last_seen": "2026-12-09T18:10:35.312363+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -1290,7 +1290,8 @@
         "enterprise IT / AI",
         "enterprise software / quantum computing",
         "enterprise IT / quantum computing / quantum-safe security",
-        "computing / quantum"
+        "computing / quantum",
+        "enterprise IT"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1298,9 +1299,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 24,
+      "mentions": 25,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-08T15:11:20.104813+00:00"
+      "last_seen": "2026-12-09T18:10:35.312363+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -2983,9 +2984,9 @@
       ],
       "hot": "hot",
       "ticker": "NOW",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-09T15:12:00.646442+00:00"
+      "last_seen": "2026-12-09T18:10:34.771426+00:00"
     },
     "nist": {
       "name": "NIST",
@@ -6892,9 +6893,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 9,
       "first_seen": "2026-11-10T05:12:46.233917+00:00",
-      "last_seen": "2026-12-08T23:11:34.109586+00:00"
+      "last_seen": "2026-12-09T18:10:35.033355+00:00"
     },
     "metr": {
       "name": "METR",
@@ -9088,16 +9089,17 @@
         "CRM / enterprise AI agents",
         "CRM software",
         "CRM / enterprise SaaS / agentic applications",
-        "enterprise software / CRM"
+        "enterprise software / CRM",
+        "enterprise SaaS / CRM"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRM",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-13T21:09:37.045387+00:00",
-      "last_seen": "2026-12-09T15:12:00.646442+00:00"
+      "last_seen": "2026-12-09T18:10:34.771426+00:00"
     },
     "mirendil": {
       "name": "Mirendil",
@@ -9123,9 +9125,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T22:09:22.018399+00:00",
-      "last_seen": "2026-12-01T23:10:57.549427+00:00"
+      "last_seen": "2026-12-09T18:10:35.312363+00:00"
     },
     "clearlake capital": {
       "name": "Clearlake Capital",
@@ -12026,24 +12028,25 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-17T17:11:17.535512+00:00",
-      "last_seen": "2026-12-09T16:10:16.736980+00:00"
+      "last_seen": "2026-12-09T18:10:35.312363+00:00"
     },
     "netflix": {
       "name": "Netflix",
       "type": "company",
       "sectors": [
-        "streaming media"
+        "streaming media",
+        "streaming"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "NFLX",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T17:11:17.535512+00:00",
-      "last_seen": "2026-11-17T17:11:17.535512+00:00"
+      "last_seen": "2026-12-09T18:10:35.312363+00:00"
     },
     "enlight renewable energy": {
       "name": "Enlight Renewable Energy",
@@ -15586,9 +15589,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-23T09:11:15.897312+00:00",
-      "last_seen": "2026-12-04T00:09:40.472848+00:00"
+      "last_seen": "2026-12-09T18:10:34.771426+00:00"
     },
     "eth club": {
       "name": "ETH Robotics Club",
@@ -18875,16 +18878,18 @@
       "name": "SAP",
       "type": "company",
       "sectors": [
-        "enterprise software"
+        "enterprise software",
+        "enterprise software / ERP"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": "SAP",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-29T15:55:54.143166+00:00",
-      "last_seen": "2026-12-03T10:09:32.214573+00:00"
+      "last_seen": "2026-12-09T18:10:34.771426+00:00"
     },
     "altair semiconductor": {
       "name": "Altair Semiconductor",
@@ -19113,9 +19118,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-30T02:03:15.841679+00:00",
-      "last_seen": "2026-12-08T23:11:34.109586+00:00"
+      "last_seen": "2026-12-09T18:10:34.771426+00:00"
     },
     "replit": {
       "name": "Replit",
@@ -19129,9 +19134,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-30T02:03:15.841679+00:00",
-      "last_seen": "2026-12-06T22:09:56.113720+00:00"
+      "last_seen": "2026-12-09T18:10:34.771426+00:00"
     },
     "yangtze river delta project": {
       "name": "Yangtze River Delta Project",
@@ -21665,9 +21670,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-03T01:09:51.171425+00:00",
-      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+      "last_seen": "2026-12-09T18:10:35.033355+00:00"
     },
     "gemini 4 live": {
       "name": "Gemini 4 Live",
@@ -26145,6 +26150,91 @@
       "mentions": 1,
       "first_seen": "2026-12-09T17:12:00.078064+00:00",
       "last_seen": "2026-12-09T17:12:00.078064+00:00"
+    },
+    "hercules": {
+      "name": "Hercules",
+      "type": "company",
+      "sectors": [
+        "AI-native business app builder (vibe coding for enterprises)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T18:10:34.771426+00:00",
+      "last_seen": "2026-12-09T18:10:34.771426+00:00"
+    },
+    "mchale komatsu": {
+      "name": "McHale Komatsu",
+      "type": "company",
+      "sectors": [
+        "Komatsu equipment distributor (UK & Ireland)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T18:10:34.771426+00:00",
+      "last_seen": "2026-12-09T18:10:34.771426+00:00"
+    },
+    "world mechanics": {
+      "name": "World Mechanics",
+      "type": "company",
+      "sectors": [
+        "physical AI / world model interpretability lab (PBC)"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T18:10:35.033355+00:00",
+      "last_seen": "2026-12-09T18:10:35.033355+00:00"
+    },
+    "toyota ventures": {
+      "name": "Toyota Ventures",
+      "type": "company",
+      "sectors": [
+        "corporate venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T18:10:35.033355+00:00",
+      "last_seen": "2026-12-09T18:10:35.033355+00:00"
+    },
+    "samsung venture investment": {
+      "name": "Samsung Venture Investment Corp.",
+      "type": "company",
+      "sectors": [
+        "corporate venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T18:10:35.033355+00:00",
+      "last_seen": "2026-12-09T18:10:35.033355+00:00"
+    },
+    "litellm": {
+      "name": "LiteLLM",
+      "type": "company",
+      "sectors": [
+        "open-source AI gateway / LLM proxy & spend governance"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T18:10:35.312363+00:00",
+      "last_seen": "2026-12-09T18:10:35.312363+00:00"
     }
   },
   "edges": [
@@ -64667,6 +64757,261 @@
           "added_at": "2026-12-09T17:12:00.078064+00:00"
         }
       ]
+    },
+    {
+      "source": "general catalyst",
+      "target": "hercules",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Hercules 4100 万美元 A 轮",
+          "article_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "article_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-09T18:10:34.771426+00:00"
+        }
+      ]
+    },
+    {
+      "source": "andreessen horowitz",
+      "target": "hercules",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 A 轮,此前在 2025 年未公开种子轮投资 500 万美元",
+          "article_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "article_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-09T18:10:34.771426+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hercules",
+      "target": "salesforce",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Falk 称要做 Salesforce、SAP、ServiceNow 的 AI 原生替代;McHale Komatsu 把整个 CRM 从 Salesforce 迁到 Hercules",
+          "article_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "article_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-09T18:10:34.771426+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hercules",
+      "target": "sap",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "定位为 SAP 等 ERP 的 AI 原生替代(创始人口径)",
+          "article_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "article_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-09T18:10:34.771426+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hercules",
+      "target": "servicenow",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "定位为 ServiceNow 等企业平台的 AI 原生替代(创始人口径)",
+          "article_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "article_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-09T18:10:34.771426+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hercules",
+      "target": "lovable",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "同属 vibe coding 赛道,Falk 称 Lovable 和 Replit 做不到百万行代码级应用",
+          "article_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "article_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-09T18:10:34.771426+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hercules",
+      "target": "replit",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "同属 vibe coding 赛道,Hercules 专注存量企业的业务系统",
+          "article_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "article_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-09T18:10:34.771426+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mchale komatsu",
+      "target": "hercules",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Komatsu 英国和爱尔兰经销商,把整个 CRM 从 Salesforce 迁到 Hercules",
+          "article_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "article_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-09T18:10:34.771426+00:00"
+        }
+      ]
+    },
+    {
+      "source": "andreessen horowitz",
+      "target": "world mechanics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 World Mechanics 3000 万美元 pre-seed 轮",
+          "article_title": "World Mechanics debuts with $30M to open the black box of physical AI",
+          "article_url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 18:00:05 +0000",
+          "added_at": "2026-12-09T18:10:35.033355+00:00"
+        }
+      ]
+    },
+    {
+      "source": "radical ventures",
+      "target": "world mechanics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 3000 万美元 pre-seed 轮",
+          "article_title": "World Mechanics debuts with $30M to open the black box of physical AI",
+          "article_url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 18:00:05 +0000",
+          "added_at": "2026-12-09T18:10:35.033355+00:00"
+        }
+      ]
+    },
+    {
+      "source": "toyota ventures",
+      "target": "world mechanics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 3000 万美元 pre-seed 轮",
+          "article_title": "World Mechanics debuts with $30M to open the black box of physical AI",
+          "article_url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 18:00:05 +0000",
+          "added_at": "2026-12-09T18:10:35.033355+00:00"
+        }
+      ]
+    },
+    {
+      "source": "samsung venture investment",
+      "target": "world mechanics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 3000 万美元 pre-seed 轮",
+          "article_title": "World Mechanics debuts with $30M to open the black box of physical AI",
+          "article_url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 18:00:05 +0000",
+          "added_at": "2026-12-09T18:10:35.033355+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kleiner perkins",
+      "target": "litellm",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 LiteLLM 2470 万美元 A 轮",
+          "article_title": "LiteLLM raises $24.7M to help companies control AI access and spending",
+          "article_url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 17:55:01 +0000",
+          "added_at": "2026-12-09T18:10:35.312363+00:00"
+        }
+      ]
+    },
+    {
+      "source": "y combinator",
+      "target": "litellm",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 LiteLLM A 轮",
+          "article_title": "LiteLLM raises $24.7M to help companies control AI access and spending",
+          "article_url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 17:55:01 +0000",
+          "added_at": "2026-12-09T18:10:35.312363+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "litellm",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Nvidia 工程团队在生产环境用 LiteLLM 管理和路由 AI 调用(公司口径)",
+          "article_title": "LiteLLM raises $24.7M to help companies control AI access and spending",
+          "article_url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 17:55:01 +0000",
+          "added_at": "2026-12-09T18:10:35.312363+00:00"
+        }
+      ]
+    },
+    {
+      "source": "netflix",
+      "target": "litellm",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Netflix 工程团队在生产环境使用 LiteLLM(公司口径)",
+          "article_title": "LiteLLM raises $24.7M to help companies control AI access and spending",
+          "article_url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 17:55:01 +0000",
+          "added_at": "2026-12-09T18:10:35.312363+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibm",
+      "target": "litellm",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "IBM 工程团队在生产环境使用 LiteLLM(公司口径)",
+          "article_title": "LiteLLM raises $24.7M to help companies control AI access and spending",
+          "article_url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 17:55:01 +0000",
+          "added_at": "2026-12-09T18:10:35.312363+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -77323,6 +77668,42 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 09 Dec 2026 16:30:00 +0000",
       "added_at": "2026-12-09T17:12:02.531143+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Hercules 4100 万美元 A 轮,vibe coding 转向存量企业定制 CRM/ERP,收入含 AI 额度消耗,利好推理算力与平台层;对 Salesforce、SAP 等传统 SaaS 长尾客户是边际利空(营收数据为创始人自述,未经独立验证)",
+      "article_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "article_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-09T18:10:35.583391+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "World Mechanics 3000 万美元做物理 AI/世界模型可解释性,针对手术机器人、自动驾驶等安全关键场景'敢不敢上'的部署瓶颈,验证与可解释性正成为单独定价的一层;仍处 pre-seed,无产品收入",
+      "article_title": "World Mechanics debuts with $30M to open the black box of physical AI",
+      "article_url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 18:00:05 +0000",
+      "added_at": "2026-12-09T18:10:35.849073+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "可解释性从语言模型扩展到世界模型,把失败追溯回训练数据,利好数据与仿真基础设施和算力层;早期研究阶段,只能观望",
+      "article_title": "World Mechanics debuts with $30M to open the black box of physical AI",
+      "article_url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 18:00:05 +0000",
+      "added_at": "2026-12-09T18:10:36.114245+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "LiteLLM 2470 万美元 A 轮,企业 AI 规模化瓶颈转向成本不可预测与治理,网关/路由/可观测性中间层受益;路由标准化削弱前沿模型定价权,但释放的调用量仍利好推理算力(客户与渗透率为公司口径)",
+      "article_title": "LiteLLM raises $24.7M to help companies control AI access and spending",
+      "article_url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 17:55:01 +0000",
+      "added_at": "2026-12-09T18:10:36.392206+00:00"
     }
   ]
 }
