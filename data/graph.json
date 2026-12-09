@@ -268,9 +268,9 @@
         "AI chips / data center networking",
         "AI chips / models"
       ],
-      "mentions": 165,
+      "mentions": 166,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-09T12:11:23.560412+00:00",
+      "last_seen": "2026-12-09T13:10:20.646357+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -6172,16 +6172,17 @@
         "UK innovation agency",
         "UK innovation agency / ProQure procurement",
         "government innovation agency",
-        "UK innovation agency (ProQure)"
+        "UK innovation agency (ProQure)",
+        "UK government innovation agency"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-12-07T14:13:17.992882+00:00"
+      "last_seen": "2026-12-09T13:10:20.382141+00:00"
     },
     "arizona electric power cooperative": {
       "name": "Arizona Electric Power Cooperative",
@@ -12313,9 +12314,9 @@
       ],
       "hot": "hot",
       "ticker": "DELL",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-11-17T20:10:44.140530+00:00",
-      "last_seen": "2026-12-05T18:10:29.412518+00:00"
+      "last_seen": "2026-12-09T13:10:20.646357+00:00"
     },
     "lumi ai factory": {
       "name": "LUMI AI Factory",
@@ -14123,16 +14124,17 @@
       "name": "DG Matrix",
       "type": "company",
       "sectors": [
-        "solid-state transformers"
+        "solid-state transformers",
+        "solid-state transformer"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T12:12:43.491454+00:00",
-      "last_seen": "2026-11-19T12:12:43.491454+00:00"
+      "last_seen": "2026-12-09T13:10:20.646357+00:00"
     },
     "chronoscale": {
       "name": "ChronoScale",
@@ -15345,9 +15347,9 @@
       ],
       "hot": null,
       "ticker": "INFQ",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-22T02:15:56.564982+00:00",
-      "last_seen": "2026-12-07T14:13:18.751059+00:00"
+      "last_seen": "2026-12-09T13:10:20.382141+00:00"
     },
     "scaleway": {
       "name": "Scaleway",
@@ -15907,16 +15909,17 @@
       "name": "World Wide Technology",
       "type": "company",
       "sectors": [
-        "IT systems integrator"
+        "IT systems integrator",
+        "systems integrator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T13:11:53.083340+00:00",
-      "last_seen": "2026-11-23T13:11:53.083340+00:00"
+      "last_seen": "2026-12-09T13:10:20.646357+00:00"
     },
     "du": {
       "name": "du",
@@ -18762,47 +18765,51 @@
       "name": "Meridian Energy",
       "type": "company",
       "sectors": [
-        "renewable generation (New Zealand)"
+        "renewable generation (New Zealand)",
+        "renewable power generator"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": "MEL.NZ",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-26T20:35:57.811442+00:00",
-      "last_seen": "2026-11-26T20:35:57.811442+00:00"
+      "last_seen": "2026-12-09T13:10:20.921885+00:00"
     },
     "mercury": {
       "name": "Mercury",
       "type": "company",
       "sectors": [
         "renewable generation (New Zealand)",
-        "fintech / business banking"
+        "fintech / business banking",
+        "renewable power generator"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-26T20:35:57.811442+00:00",
-      "last_seen": "2026-12-08T23:11:34.109586+00:00"
+      "last_seen": "2026-12-09T13:10:20.921885+00:00"
     },
     "datagrid": {
       "name": "Datagrid",
       "type": "company",
       "sectors": [
-        "data center developer (New Zealand)"
+        "data center developer (New Zealand)",
+        "New Zealand data center developer"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-26T20:35:57.811442+00:00",
-      "last_seen": "2026-11-26T20:35:57.811442+00:00"
+      "last_seen": "2026-12-09T13:10:20.921885+00:00"
     },
     "llamacpp": {
       "name": "llama.cpp",
@@ -23446,16 +23453,17 @@
       "name": "University of Strathclyde",
       "type": "institution",
       "sectors": [
-        "university (laser modules, quantum applications)"
+        "university (laser modules, quantum applications)",
+        "research university"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-07T09:11:08.470671+00:00",
-      "last_seen": "2026-12-07T09:11:08.470671+00:00"
+      "last_seen": "2026-12-09T13:10:20.382141+00:00"
     },
     "luda": {
       "name": "Luda Technology",
@@ -25709,6 +25717,49 @@
       "mentions": 1,
       "first_seen": "2026-12-09T12:11:23.868087+00:00",
       "last_seen": "2026-12-09T12:11:23.868087+00:00"
+    },
+    "terraflow energy": {
+      "name": "TerraFlow Energy",
+      "type": "company",
+      "sectors": [
+        "vanadium redox flow battery / long-duration UPS"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T13:10:20.646357+00:00",
+      "last_seen": "2026-12-09T13:10:20.646357+00:00"
+    },
+    "transpower": {
+      "name": "Transpower",
+      "type": "company",
+      "sectors": [
+        "New Zealand transmission system operator"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T13:10:20.921885+00:00",
+      "last_seen": "2026-12-09T13:10:20.921885+00:00"
+    },
+    "heb construction": {
+      "name": "HEB Construction",
+      "type": "company",
+      "sectors": [
+        "civil construction"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T13:10:20.921885+00:00",
+      "last_seen": "2026-12-09T13:10:20.921885+00:00"
     }
   },
   "edges": [
@@ -51420,6 +51471,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 26 Nov 2026 12:10:37 +0000",
           "added_at": "2026-11-26T20:35:57.811442+00:00"
+        },
+        {
+          "description": "Meridian 投资 3,000 万美元取得变电站少数股权并持有 Datagrid 11.27% 股权,签 140MW、15 年期购电期权",
+          "article_title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
+          "article_url": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:17:03 +0000",
+          "added_at": "2026-12-09T13:10:20.921885+00:00"
         }
       ]
     },
@@ -59671,6 +59730,14 @@
           "source_name": "The Quantum Insider",
           "published": "Mon, 07 Dec 2026 08:40:12 +0000",
           "added_at": "2026-12-07T09:11:08.470671+00:00"
+        },
+        {
+          "description": "Infleqtion 在 Innovate UK 通过 ProQure 授予的 1,400 万英镑第一阶段合同下建造下一代 Sqale 系统",
+          "article_title": "Infleqtion Partners with Strathclyde Professor on Next-Generation Sqale System",
+          "article_url": "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 12:16:20 +0000",
+          "added_at": "2026-12-09T13:10:20.382141+00:00"
         }
       ]
     },
@@ -63392,6 +63459,126 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 09 Dec 2026 12:00:00 +0000",
           "added_at": "2026-12-09T12:11:23.868087+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infleqtion",
+      "target": "university of strathclyde",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Infleqtion 与斯特拉斯克莱德大学 Jonathan Pritchard 教授合作研发下一代 Sqale 中性原子平台,重点提升单个量子比特控制精度",
+          "article_title": "Infleqtion Partners with Strathclyde Professor on Next-Generation Sqale System",
+          "article_url": "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 12:16:20 +0000",
+          "added_at": "2026-12-09T13:10:20.382141+00:00"
+        }
+      ]
+    },
+    {
+      "source": "terraflow energy",
+      "target": "dell",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "TerraFlow 的 AI 基础设施卓越中心把 Dell AI Factory 堆栈与 250MWh 全钒液流电池、模块化数据中心整合试点",
+          "article_title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+          "article_url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:31:30 +0000",
+          "added_at": "2026-12-09T13:10:20.646357+00:00"
+        }
+      ]
+    },
+    {
+      "source": "terraflow energy",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nvidia 为 TerraFlow 卓越中心提供加速计算和数字孪生能力,此前 TerraFlow 电池已与 Nvidia GPU 联合部署",
+          "article_title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+          "article_url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:31:30 +0000",
+          "added_at": "2026-12-09T13:10:20.646357+00:00"
+        }
+      ]
+    },
+    {
+      "source": "terraflow energy",
+      "target": "world wide",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "WWT 为 TerraFlow 卓越中心提供系统集成和运维能力",
+          "article_title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+          "article_url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:31:30 +0000",
+          "added_at": "2026-12-09T13:10:20.646357+00:00"
+        }
+      ]
+    },
+    {
+      "source": "terraflow energy",
+      "target": "dg matrix",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "DG Matrix 的 Interport Flex 固态变压器集成进 TerraFlow 卓越中心的供电架构",
+          "article_title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+          "article_url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:31:30 +0000",
+          "added_at": "2026-12-09T13:10:20.646357+00:00"
+        }
+      ]
+    },
+    {
+      "source": "datagrid",
+      "target": "transpower",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Transpower 为 Datagrid Makarewa 园区建设并运营 360MVA 的 220/33kV 变电站,Datagrid 获得 350MW 电力并预购四台高压变压器",
+          "article_title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
+          "article_url": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:17:03 +0000",
+          "added_at": "2026-12-09T13:10:20.921885+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mercury",
+      "target": "datagrid",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Mercury 投资 3,000 万美元取得变电站少数股权,并与 Datagrid 签 140MW、15 年期购电期权协议",
+          "article_title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
+          "article_url": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:17:03 +0000",
+          "added_at": "2026-12-09T13:10:20.921885+00:00"
+        }
+      ]
+    },
+    {
+      "source": "heb construction",
+      "target": "datagrid",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "HEB Construction 负责变电站场地平整、道路、土方和平台基础施工",
+          "article_title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
+          "article_url": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:17:03 +0000",
+          "added_at": "2026-12-09T13:10:20.921885+00:00"
         }
       ]
     }
@@ -75798,6 +75985,42 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 09 Dec 2026 12:00:00 +0000",
       "added_at": "2026-12-09T12:11:26.562119+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Infleqtion 与斯特拉斯克莱德 Pritchard 团队合作提升 Sqale 中性原子单比特控制精度(公司新闻稿),瓶颈在控制精度与纠错速度而非比特数,利好激光/光学器件与纠错解码层,ProQure 政府订单持续推进",
+      "article_title": "Infleqtion Partners with Strathclyde Professor on Next-Generation Sqale System",
+      "article_url": "https://thequantuminsider.com/2026/12/09/infleqtion-strathclyde-professor-next-generation-sqale-system/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 09 Dec 2026 12:16:20 +0000",
+      "added_at": "2026-12-09T13:10:21.192203+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "TerraFlow 联合 Dell、Nvidia、WWT、DG Matrix 试点 250MWh 全钒液流电池长时 UPS + 固态变压器供电架构(公司自述,未经独立验证),AI 负载把长时储能和电力电子拉进数据中心标配,利好储能与配电设备层;目前仍是验证平台,选址未披露",
+      "article_title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+      "article_url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 12:31:30 +0000",
+      "added_at": "2026-12-09T13:10:21.501779+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Dell AI Factory 与 Nvidia 把 AI 工厂向下延伸到供电层,供电方案成熟会加快数据中心落地,对算力基础设施层是间接利好",
+      "article_title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+      "article_url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 12:31:30 +0000",
+      "added_at": "2026-12-09T13:10:21.763563+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Datagrid 自费预购四台高压变压器、由 Transpower 建 360MVA 变电站,Mercury/Meridian 各投 3,000 万美元入股变电站并签 140MW 购电期权,印证电源与高压变压器是 AI 园区瓶颈,利好可再生发电商与高压设备商;2027 年才开工,尚无租户",
+      "article_title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
+      "article_url": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 12:17:03 +0000",
+      "added_at": "2026-12-09T13:10:22.021753+00:00"
     }
   ]
 }
