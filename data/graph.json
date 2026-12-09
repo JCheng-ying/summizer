@@ -9022,9 +9022,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T21:09:37.045387+00:00",
-      "last_seen": "2026-11-13T21:09:37.045387+00:00"
+      "last_seen": "2026-12-09T22:10:06.003755+00:00"
     },
     "mintive": {
       "name": "Mintive",
@@ -10695,9 +10695,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T00:10:19.451376+00:00",
-      "last_seen": "2026-11-17T00:10:19.451376+00:00"
+      "last_seen": "2026-12-09T22:10:06.003755+00:00"
     },
     "madrona ventures": {
       "name": "Madrona Ventures",
@@ -12187,9 +12187,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-11-17T19:10:21.770682+00:00"
+      "last_seen": "2026-12-09T22:10:06.003755+00:00"
     },
     "vercel": {
       "name": "Vercel",
@@ -16124,14 +16124,15 @@
       "name": "Tiger Global",
       "type": "company",
       "sectors": [
-        "venture capital"
+        "venture capital",
+        "investment firm"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T15:12:31.554681+00:00",
-      "last_seen": "2026-11-23T15:12:31.554681+00:00"
+      "last_seen": "2026-12-09T22:10:06.003755+00:00"
     },
     "hsbc": {
       "name": "HSBC",
@@ -26251,6 +26252,47 @@
       "mentions": 1,
       "first_seen": "2026-12-09T20:09:30.936169+00:00",
       "last_seen": "2026-12-09T20:09:30.936169+00:00"
+    },
+    "exa": {
+      "name": "Exa",
+      "type": "company",
+      "sectors": [
+        "AI agent web search API / data index"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T22:10:06.003755+00:00",
+      "last_seen": "2026-12-09T22:10:06.003755+00:00"
+    },
+    "tcv": {
+      "name": "TCV",
+      "type": "company",
+      "sectors": [
+        "venture capital / growth equity"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T22:10:06.003755+00:00",
+      "last_seen": "2026-12-09T22:10:06.003755+00:00"
+    },
+    "evantic capital": {
+      "name": "Evantic Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T22:10:06.003755+00:00",
+      "last_seen": "2026-12-09T22:10:06.003755+00:00"
     }
   },
   "edges": [
@@ -65051,6 +65093,96 @@
           "added_at": "2026-12-09T20:09:30.936169+00:00"
         }
       ]
+    },
+    {
+      "source": "menlo ventures",
+      "target": "exa",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Exa 5 亿美元融资,估值 70 亿美元",
+          "article_title": "Exa raises $500M more to help AI applications search the web",
+          "article_url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 21:21:12 +0000",
+          "added_at": "2026-12-09T22:10:06.003755+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tcv",
+      "target": "exa",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "据 Fortune 报道参与 Exa 5 亿美元融资",
+          "article_title": "Exa raises $500M more to help AI applications search the web",
+          "article_url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 21:21:12 +0000",
+          "added_at": "2026-12-09T22:10:06.003755+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tiger global",
+      "target": "exa",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "据 Fortune 报道参与 Exa 5 亿美元融资",
+          "article_title": "Exa raises $500M more to help AI applications search the web",
+          "article_url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 21:21:12 +0000",
+          "added_at": "2026-12-09T22:10:06.003755+00:00"
+        }
+      ]
+    },
+    {
+      "source": "evantic capital",
+      "target": "exa",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "据 Fortune 报道参与 Exa 5 亿美元融资",
+          "article_title": "Exa raises $500M more to help AI applications search the web",
+          "article_url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 21:21:12 +0000",
+          "added_at": "2026-12-09T22:10:06.003755+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sapphire ventures",
+      "target": "exa",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "据 Fortune 报道参与 Exa 5 亿美元融资",
+          "article_title": "Exa raises $500M more to help AI applications search the web",
+          "article_url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 21:21:12 +0000",
+          "added_at": "2026-12-09T22:10:06.003755+00:00"
+        }
+      ]
+    },
+    {
+      "source": "typesafe",
+      "target": "exa",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Exa 新服务 Exa Decisions 基于 TypeSafe 开发的决策模型 Jev",
+          "article_title": "Exa raises $500M more to help AI applications search the web",
+          "article_url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 21:21:12 +0000",
+          "added_at": "2026-12-09T22:10:06.003755+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -77770,6 +77902,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 09 Dec 2026 20:53:13 +0000",
       "added_at": "2026-12-09T21:09:35.515496+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 8-K 披露 Huang 复职后年薪降至 1 美元、2028 财年不拿现金激励和新股权,临时 CEO Kress 获 25 万美元现金和 2000 万美元股票;属象征性治理修补,不改变算力需求,但财报推迟与调查未了,Nvidia 治理折价仍在,整体偏中性",
+      "article_title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "article_url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 21:48:56 +0000",
+      "added_at": "2026-12-09T22:10:05.322751+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Exa 以 70 亿美元估值融资 5 亿美元(Menlo 领投),七个月前刚融 2.5 亿;面向 agent 的搜索 API、并行/推理检索和数据集目录(航班、商家、学术,下一步卫星图像与海洋数据)解决 agent 拿不到可靠外部数据的瓶颈,利好 agent 数据与检索基础设施层,但估值已充分、面临 Google 等大厂竞争",
+      "article_title": "Exa raises $500M more to help AI applications search the web",
+      "article_url": "https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 21:21:12 +0000",
+      "added_at": "2026-12-09T22:10:06.327146+00:00"
     }
   ]
 }
