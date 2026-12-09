@@ -521,9 +521,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 26,
+      "mentions": 27,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-07T18:11:02.870128+00:00"
+      "last_seen": "2026-12-09T00:10:39.247636+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -543,9 +543,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 86,
+      "mentions": 87,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T20:10:48.037164+00:00"
+      "last_seen": "2026-12-09T00:10:39.247636+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -841,7 +841,8 @@
         "space / AI compute",
         "launch / satellite communications",
         "launch, Starlink, AI, orbital data centers",
-        "launch / satellite internet"
+        "launch / satellite internet",
+        "launch / satellite / orbital compute"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -849,9 +850,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 36,
+      "mentions": 37,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-08T00:11:28.913535+00:00"
+      "last_seen": "2026-12-09T00:10:37.959355+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -1550,7 +1551,8 @@
         "EVs / robotics / AI",
         "EVs / autonomy / robotics",
         "EV / humanoid robotics / AI chips",
-        "EVs, robotics, energy"
+        "EVs, robotics, energy",
+        "EV / energy storage / humanoid robotics"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1559,9 +1561,9 @@
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-07T15:11:47.822861+00:00"
+      "last_seen": "2026-12-09T00:10:37.959355+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -22034,7 +22036,8 @@
       "name": "TeraFab",
       "type": "product",
       "sectors": [
-        "semiconductor fab project (Texas)"
+        "semiconductor fab project (Texas)",
+        "chip foundry"
       ],
       "sector_tags": [
         "AI板块",
@@ -22042,9 +22045,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-03T16:11:30.518112+00:00",
-      "last_seen": "2026-12-07T15:11:47.822861+00:00"
+      "last_seen": "2026-12-09T00:10:37.959355+00:00"
     },
     "mitsubishi chemical": {
       "name": "Mitsubishi Chemical",
@@ -25505,6 +25508,21 @@
       "mentions": 1,
       "first_seen": "2026-12-08T23:11:34.109586+00:00",
       "last_seen": "2026-12-08T23:11:34.109586+00:00"
+    },
+    "macrohard": {
+      "name": "Macrohard",
+      "type": "product",
+      "sectors": [
+        "AI agent platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T00:10:37.959355+00:00",
+      "last_seen": "2026-12-09T00:10:37.959355+00:00"
     }
   },
   "edges": [
@@ -34168,6 +34186,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 10 Nov 2026 01:38:35 +0000",
           "added_at": "2026-11-10T05:12:46.751445+00:00"
+        },
+        {
+          "description": "Meta 称 Muse Ember 1.1 在 Terminal-Bench 4.1-AA 得分 54%,高于 Claude Haiku 5.5 的 33.3%,并在多项基准上超过 Anthropic 入门模型(Meta 自测)",
+          "article_title": "Meta launches Muse Ember 1.1 with major efficiency improvements",
+          "article_url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 08 Dec 2026 23:54:21 +0000",
+          "added_at": "2026-12-09T00:10:39.247636+00:00"
         }
       ]
     },
@@ -46430,6 +46456,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 07 Dec 2026 14:09:15 +0000",
           "added_at": "2026-12-07T15:11:47.822861+00:00"
+        },
+        {
+          "description": "两家合并谈判因溢价分歧终止、特别委员会解散,但芯片、AI 平台等项目合作继续",
+          "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+          "added_at": "2026-12-09T00:10:37.959355+00:00"
         }
       ]
     },
@@ -51469,6 +51503,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 27 Nov 2026 14:00:38 +0000",
           "added_at": "2026-11-29T15:56:13.884898+00:00"
+        },
+        {
+          "description": "SpaceX 在 2025 年购买了 5.06 亿美元的 Tesla 商用储能产品",
+          "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+          "added_at": "2026-12-09T00:10:37.959355+00:00"
         }
       ]
     },
@@ -56701,6 +56743,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 03 Dec 2026 16:00:34 +0000",
           "added_at": "2026-12-03T16:11:30.518112+00:00"
+        },
+        {
+          "description": "Tesla 与 SpaceX 承诺至少投入 168 亿美元在德州共建 Terafab 芯片厂",
+          "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+          "added_at": "2026-12-09T00:10:37.959355+00:00"
         }
       ]
     },
@@ -56716,6 +56766,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 03 Dec 2026 16:00:34 +0000",
           "added_at": "2026-12-03T16:11:30.518112+00:00"
+        },
+        {
+          "description": "SpaceX 与 Tesla 承诺至少投入 168 亿美元在德州共建 Terafab 芯片厂",
+          "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+          "added_at": "2026-12-09T00:10:37.959355+00:00"
         }
       ]
     },
@@ -62832,6 +62890,36 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 08 Dec 2026 22:30:09 +0000",
           "added_at": "2026-12-08T23:11:34.109586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tesla",
+      "target": "macrohard",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Tesla 与 SpaceX 共同开发用自主 agent 增强人类工作的 AI 平台 Macrohard",
+          "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+          "added_at": "2026-12-09T00:10:37.959355+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "macrohard",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "SpaceX 与 Tesla 共同开发 AI 平台 Macrohard",
+          "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+          "added_at": "2026-12-09T00:10:37.959355+00:00"
         }
       ]
     }
@@ -75031,6 +75119,51 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 08 Dec 2026 23:06:51 +0000",
       "added_at": "2026-12-08T23:11:34.865804+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Tesla-SpaceX 合并告吹复盘:SpaceX 五年资本开支超 1 万亿美元、刚以 8.28% 平均利率完成 510 亿美元芯片采购,瓶颈从技术转为资本成本;不管资金来源如何,芯片与制造设备(GPU、EUV)仍是确定性受益层,Terafab 168 亿美元投入不受影响",
+      "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+      "added_at": "2026-12-09T00:10:38.215867+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "SpaceX 2025 年采购 5.06 亿美元 Tesla 商用储能,两家合作以关联交易形式延续、不依赖合并,Tesla 能源作为数据中心储能供应商的关系偏正面",
+      "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+      "added_at": "2026-12-09T00:10:38.475814+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "合并失败使 SpaceX 失去借助 Tesla 资产负债表和现金流融资的选项,Starship 常态化与轨道数据中心依赖高息资本市场融资,短期中性偏谨慎,关注下一笔融资利率",
+      "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+      "added_at": "2026-12-09T00:10:38.731343+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Tesla 合并告吹后市值较谈判结束时下跌约 15%,支持者更看重自动驾驶车队而非 Optimus,机器人叙事再次降温,短期偏利空",
+      "article_title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "article_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 08 Dec 2026 23:54:44 +0000",
+      "added_at": "2026-12-09T00:10:38.984589+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Meta 发布 Muse Ember 1.1,靠注意力效率改进降低长上下文成本,取消长上下文溢价、单价降 30%(基准为 Meta 自测未经独立验证);执行层 agent 价格战转向推理架构效率,单 token 成本下降刺激调用量,推理基础设施仍受益,但对靠 API 单价撑估值的独立实验室是压力",
+      "article_title": "Meta launches Muse Ember 1.1 with major efficiency improvements",
+      "article_url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 08 Dec 2026 23:54:21 +0000",
+      "added_at": "2026-12-09T00:10:39.518725+00:00"
     }
   ]
 }
