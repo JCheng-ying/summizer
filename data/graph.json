@@ -483,20 +483,22 @@
         "cloud computing (AWS)",
         "cloud / AI infrastructure",
         "hyperscaler / cloud",
-        "e-commerce / cloud / satellite internet"
+        "e-commerce / cloud / satellite internet",
+        "e-commerce / cloud / devices"
       ],
       "sector_tags": [
         "AI板块",
         "机器人板块",
         "量子计算板块",
         "太空经济板块",
-        "能源板块"
+        "能源板块",
+        "edge AI板块"
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 59,
+      "mentions": 60,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+      "last_seen": "2026-12-09T14:10:42.104000+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -518,13 +520,14 @@
       ],
       "sector_tags": [
         "AI板块",
-        "机器人板块"
+        "机器人板块",
+        "edge AI板块"
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 27,
+      "mentions": 28,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T00:10:39.247636+00:00"
+      "last_seen": "2026-12-09T14:10:42.104000+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -744,16 +747,17 @@
         "open-weight foundation models",
         "AI models",
         "European LLM developer",
-        "foundation models"
+        "foundation models",
+        "LLM developer"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T14:10:01.192062+00:00"
+      "last_seen": "2026-12-09T14:10:41.834663+00:00"
     },
     "cohere": {
       "name": "Cohere",
@@ -1892,7 +1896,8 @@
         "consumer electronics",
         "consumer devices / health platform",
         "consumer hardware / silicon",
-        "consumer devices & operating systems"
+        "consumer devices & operating systems",
+        "consumer devices"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1900,9 +1905,9 @@
       ],
       "hot": "hot",
       "ticker": "AAPL",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-05T05:24:40.771934+00:00"
+      "last_seen": "2026-12-09T14:10:42.104000+00:00"
     },
     "arm plc": {
       "name": "Arm Holdings plc",
@@ -3338,9 +3343,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-15T05:55:30.112336+00:00",
-      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+      "last_seen": "2026-12-09T14:10:41.306404+00:00"
     },
     "kratos defense and security": {
       "name": "Kratos Defense and Security",
@@ -15347,9 +15352,9 @@
       ],
       "hot": null,
       "ticker": "INFQ",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-22T02:15:56.564982+00:00",
-      "last_seen": "2026-12-09T13:10:20.382141+00:00"
+      "last_seen": "2026-12-09T14:10:41.565799+00:00"
     },
     "scaleway": {
       "name": "Scaleway",
@@ -19878,16 +19883,17 @@
       "name": "Hitachi Energy",
       "type": "company",
       "sectors": [
-        "grid equipment"
+        "grid equipment",
+        "high-voltage grid equipment / transformers"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T12:11:19.550045+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-09T14:10:41.834663+00:00"
     },
     "commonwealth fusion systems": {
       "name": "Commonwealth Fusion Systems",
@@ -25760,6 +25766,93 @@
       "mentions": 1,
       "first_seen": "2026-12-09T13:10:20.921885+00:00",
       "last_seen": "2026-12-09T13:10:20.921885+00:00"
+    },
+    "anysignal": {
+      "name": "AnySignal",
+      "type": "company",
+      "sectors": [
+        "software-defined satellite radios / space networking"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T14:10:41.306404+00:00",
+      "last_seen": "2026-12-09T14:10:41.306404+00:00"
+    },
+    "memq": {
+      "name": "memQ",
+      "type": "company",
+      "sectors": [
+        "quantum networking / integrated quantum photonics"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T14:10:41.565799+00:00",
+      "last_seen": "2026-12-09T14:10:41.565799+00:00"
+    },
+    "ecodatacenter": {
+      "name": "EcoDataCenter",
+      "type": "company",
+      "sectors": [
+        "Swedish data center developer"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T14:10:41.834663+00:00",
+      "last_seen": "2026-12-09T14:10:41.834663+00:00"
+    },
+    "areim": {
+      "name": "Areim",
+      "type": "company",
+      "sectors": [
+        "Nordic real estate investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T14:10:41.834663+00:00",
+      "last_seen": "2026-12-09T14:10:41.834663+00:00"
+    },
+    "capman infra": {
+      "name": "CapMan Infra",
+      "type": "company",
+      "sectors": [
+        "infrastructure investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T14:10:41.834663+00:00",
+      "last_seen": "2026-12-09T14:10:41.834663+00:00"
+    },
+    "bee": {
+      "name": "Bee",
+      "type": "company",
+      "sectors": [
+        "ambient AI wearables"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T14:10:42.104000+00:00",
+      "last_seen": "2026-12-09T14:10:42.104000+00:00"
     }
   },
   "edges": [
@@ -63581,6 +63674,141 @@
           "added_at": "2026-12-09T13:10:20.921885+00:00"
         }
       ]
+    },
+    {
+      "source": "anysignal",
+      "target": "us space force",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "AnySignal 推出可接入美国太空军 Space Data Network 及其专有波形的软件定义 S 波段无线电 AstroModem S1(公司新闻稿,未披露订单)",
+          "article_title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+          "article_url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+          "source_name": "SpaceNews",
+          "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+          "added_at": "2026-12-09T14:10:41.306404+00:00"
+        }
+      ]
+    },
+    {
+      "source": "memq",
+      "target": "infleqtion",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "memQ 选用 Infleqtion 磁光阱(MOT)技术作为其芝加哥量子网络互操作性测试平台的首个量子比特平台,延续此前双方的互操作性 MoU",
+          "article_title": "memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed",
+          "article_url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 13:02:37 +0000",
+          "added_at": "2026-12-09T14:10:41.565799+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hitachi energy",
+      "target": "ecodatacenter",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方签署不具约束力的 MoU,从电网接入到运行一体化设计数据中心高压电力基础设施,支撑 EcoDataCenter 的能源枢纽策略",
+          "article_title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 13:46:24 +0000",
+          "added_at": "2026-12-09T14:10:41.834663+00:00"
+        }
+      ]
+    },
+    {
+      "source": "areim",
+      "target": "ecodatacenter",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Areim 2018 年通过 Areim Fund III 以约 2 亿瑞典克朗取得 EcoDataCenter 多数股权",
+          "article_title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 13:46:24 +0000",
+          "added_at": "2026-12-09T14:10:41.834663+00:00"
+        }
+      ]
+    },
+    {
+      "source": "capman infra",
+      "target": "ecodatacenter",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "2025 年 4 月 CapMan Infra 收购 EcoDataCenter 在瑞典的三处数据中心设施",
+          "article_title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 13:46:24 +0000",
+          "added_at": "2026-12-09T14:10:41.834663+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mistral ai",
+      "target": "ecodatacenter",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Mistral 宣布在 EcoDataCenter 的瑞典设施部署 AI 算力",
+          "article_title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 13:46:24 +0000",
+          "added_at": "2026-12-09T14:10:41.834663+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "bee",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "亚马逊去年收购 AI 可穿戴初创公司 Bee,推出 Bee Eclipse 和 Frontier 两款环境 AI 设备",
+          "article_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+          "article_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+          "added_at": "2026-12-09T14:10:42.104000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "meta platforms",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "亚马逊 Bee 与 Meta 随 AI 眼镜推出的 Muse 挂件同属始终在听的环境 AI 设备品类",
+          "article_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+          "article_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+          "added_at": "2026-12-09T14:10:42.104000+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "apple",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Apple Watch 新增 Live Rewind、Siri Recap 等音频智能功能,与亚马逊 Bee 竞争环境 AI 品类",
+          "article_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+          "article_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+          "added_at": "2026-12-09T14:10:42.104000+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -76021,6 +76249,51 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 09 Dec 2026 12:17:03 +0000",
       "added_at": "2026-12-09T13:10:22.021753+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "AnySignal 推出可接入太空军 SDN 专有波形的软件定义 S 波段无线电(公司新闻稿,未经独立验证、未披露订单),多星座互通是扩散型军用网络的瓶颈,利好拿到军方波形授权的终端厂商与可在轨升级的星座运营商",
+      "article_title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+      "article_url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+      "source_name": "SpaceNews",
+      "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "added_at": "2026-12-09T14:10:42.388692+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "memQ 选用 Infleqtion 磁光阱作为量子网络互操作测试平台首个比特平台(公司新闻稿),模块化联网是量子计算扩规模的路径,利好可输出底层组件的硬件商与量子互连/光学上游;仅为实验室测试平台,未披露金额",
+      "article_title": "memQ Selects Infleqtion Technology for Quantum Networking Interoperability Testbed",
+      "article_url": "https://thequantuminsider.com/2026/12/09/memq-selects-infleqtion-technology-quantum-networking-testbed/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 09 Dec 2026 13:02:37 +0000",
+      "added_at": "2026-12-09T14:10:42.648747+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Hitachi Energy 与 EcoDataCenter 签不具约束力 MoU 一体化设计数据中心高压接入,在瑞典暂停大负荷并网背景下,高压设备与变压器是瓶颈,利好电网设备商与已握有并网容量的北欧数据中心资产",
+      "article_title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
+      "article_url": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 13:46:24 +0000",
+      "added_at": "2026-12-09T14:10:42.913935+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "EcoDataCenter 已承接 Mistral AI 算力,欧洲主权算力供电路径在打通,但速度受电网约束,对 AI 板块是间接利好",
+      "article_title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
+      "article_url": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 13:46:24 +0000",
+      "added_at": "2026-12-09T14:10:43.177482+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "亚马逊 Bee Eclipse 端侧处理、续航数周的环境 AI 设备与 Meta、Apple 同时押注始终在听品类,利好低功耗端侧 AI 芯片与麦克风厂商;但说话人分离出错与旁人未同意录音引发州检察长关注,监管可能拖慢节奏",
+      "article_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "article_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "added_at": "2026-12-09T14:10:43.444436+00:00"
     }
   ]
 }
