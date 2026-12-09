@@ -1344,9 +1344,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-22T02:15:56.564982+00:00"
+      "last_seen": "2026-12-09T16:10:16.476645+00:00"
     },
     "intel": {
       "name": "Intel",
@@ -5298,7 +5298,8 @@
       "name": "GlobalFoundries",
       "type": "company",
       "sectors": [
-        "semiconductor foundry"
+        "semiconductor foundry",
+        "semiconductor foundry / silicon photonics"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -5306,9 +5307,9 @@
       ],
       "hot": null,
       "ticker": "GFS",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-06T07:01:15.798724+00:00",
-      "last_seen": "2026-11-22T02:15:56.564982+00:00"
+      "last_seen": "2026-12-09T16:10:16.476645+00:00"
     },
     "infineon": {
       "name": "Infineon Technologies",
@@ -6229,16 +6230,17 @@
       "type": "company",
       "sectors": [
         "telecom operator",
-        "telecom"
+        "telecom",
+        "wireless carrier"
       ],
       "sector_tags": [
         "edge AI板块"
       ],
       "hot": null,
       "ticker": "TMUS",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-09T06:06:06.638896+00:00",
-      "last_seen": "2026-12-04T18:10:08.978704+00:00"
+      "last_seen": "2026-12-09T16:10:17.009204+00:00"
     },
     "grain management": {
       "name": "Grain Management",
@@ -6726,9 +6728,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-10T05:12:44.966831+00:00",
-      "last_seen": "2026-12-08T14:12:08.588134+00:00"
+      "last_seen": "2026-12-09T16:10:16.476645+00:00"
     },
     "akamai": {
       "name": "Akamai",
@@ -12022,9 +12024,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T17:11:17.535512+00:00",
-      "last_seen": "2026-12-08T23:11:34.109586+00:00"
+      "last_seen": "2026-12-09T16:10:16.736980+00:00"
     },
     "netflix": {
       "name": "Netflix",
@@ -18343,16 +18345,17 @@
       "sectors": [
         "telecom; enterprise AI adopter",
         "telecom",
-        "telecommunications"
+        "telecommunications",
+        "wireless carrier"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "T",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-25T16:11:19.738108+00:00",
-      "last_seen": "2026-12-08T14:12:09.643998+00:00"
+      "last_seen": "2026-12-09T16:10:17.009204+00:00"
     },
     "university of maryland": {
       "name": "University of Maryland",
@@ -25920,6 +25923,60 @@
       "mentions": 1,
       "first_seen": "2026-12-09T15:11:59.826338+00:00",
       "last_seen": "2026-12-09T15:11:59.826338+00:00"
+    },
+    "agentphone": {
+      "name": "AgentPhone",
+      "type": "company",
+      "sectors": [
+        "telecom infrastructure for AI agents"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 2,
+      "first_seen": "2026-12-09T16:10:16.736980+00:00",
+      "last_seen": "2026-12-09T16:10:17.009204+00:00"
+    },
+    "robinhood ventures": {
+      "name": "Robinhood Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T16:10:16.736980+00:00",
+      "last_seen": "2026-12-09T16:10:16.736980+00:00"
+    },
+    "swift ventures": {
+      "name": "Swift Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T16:10:16.736980+00:00",
+      "last_seen": "2026-12-09T16:10:16.736980+00:00"
+    },
+    "verizon communications": {
+      "name": "Verizon Communications",
+      "type": "company",
+      "sectors": [
+        "wireless carrier"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "VZ",
+      "mentions": 1,
+      "first_seen": "2026-12-09T16:10:17.009204+00:00",
+      "last_seen": "2026-12-09T16:10:17.009204+00:00"
     }
   },
   "edges": [
@@ -64081,6 +64138,126 @@
           "added_at": "2026-12-09T15:12:00.646442+00:00"
         }
       ]
+    },
+    {
+      "source": "globalfoundries",
+      "target": "psiquantum",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "双方硅光子合作延长并扩大三年,GF 在纽约州工厂为 PsiQuantum 开发制造光子与电子集成电路,PsiQuantum 到 2029 年底累计投入预计约 3.6 亿美元",
+          "article_title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
+          "article_url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 15:24:22 +0000",
+          "added_at": "2026-12-09T16:10:16.476645+00:00"
+        }
+      ]
+    },
+    {
+      "source": "psiquantum",
+      "target": "illinois quantum and microelectronics park",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "GF 制造的光子电路将用于 PsiQuantum 在 IQMP 的中间测试系统",
+          "article_title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
+          "article_url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 15:24:22 +0000",
+          "added_at": "2026-12-09T16:10:16.476645+00:00"
+        }
+      ]
+    },
+    {
+      "source": "robinhood ventures",
+      "target": "agentphone",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 AgentPhone 450 万美元种子轮",
+          "article_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "article_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 15:25:26 +0000",
+          "added_at": "2026-12-09T16:10:16.736980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "swift ventures",
+      "target": "agentphone",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 AgentPhone 450 万美元种子轮",
+          "article_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "article_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 15:25:26 +0000",
+          "added_at": "2026-12-09T16:10:16.736980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "y combinator",
+      "target": "agentphone",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "AgentPhone 是 YC 孵化公司,YC 参投其 450 万美元种子轮",
+          "article_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "article_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 15:25:26 +0000",
+          "added_at": "2026-12-09T16:10:16.736980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tmobile us",
+      "target": "agentphone",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "AgentPhone 为 AI agent 发放的号码通过 T-Mobile 等运营商登记到经验证的企业或个人名下",
+          "article_title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers",
+          "article_url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 16:00:55 +0000",
+          "added_at": "2026-12-09T16:10:17.009204+00:00"
+        }
+      ]
+    },
+    {
+      "source": "verizon communications",
+      "target": "agentphone",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "AgentPhone 为 AI agent 发放的号码通过 Verizon 等运营商登记",
+          "article_title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers",
+          "article_url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 16:00:55 +0000",
+          "added_at": "2026-12-09T16:10:17.009204+00:00"
+        }
+      ]
+    },
+    {
+      "source": "att",
+      "target": "agentphone",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "AgentPhone 为 AI agent 发放的号码通过 AT&T 等运营商登记",
+          "article_title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers",
+          "article_url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 16:00:55 +0000",
+          "added_at": "2026-12-09T16:10:17.009204+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -76629,6 +76806,33 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 09 Dec 2026 14:30:01 +0000",
       "added_at": "2026-12-09T15:12:02.556781+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "PsiQuantum 与 GlobalFoundries 硅光子合作延长三年、累计投入约 3.6 亿美元,目标再产数千片晶圆、数百万颗芯片;光量子路线瓶颈在损耗与量产良率,最先受益的是能把 BTO 等新材料引入 300mm 产线的代工层(新闻稿口径,未经独立验证)",
+      "article_title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
+      "article_url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 09 Dec 2026 15:24:22 +0000",
+      "added_at": "2026-12-09T16:10:17.278126+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "GF 为量子客户积累的硅光子特种工艺与 AI 集群光互联/共封装光学同源,可能间接反哺 AI 光互联,属推测性的间接联系",
+      "article_title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
+      "article_url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 09 Dec 2026 15:24:22 +0000",
+      "added_at": "2026-12-09T16:10:17.590433+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AgentPhone 获 450 万美元种子轮,让 agent 自助获得合规号码,语音/短信 agent 的瓶颈从模型转向电信接入与问责;受益层为运营商、CPaaS 平台和语音推理算力,但公司仅两人、数据为创始人口述,监管收紧风险不小",
+      "article_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "article_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 15:25:26 +0000",
+      "added_at": "2026-12-09T16:10:17.857402+00:00"
     }
   ]
 }
