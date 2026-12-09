@@ -268,9 +268,9 @@
         "AI chips / data center networking",
         "AI chips / models"
       ],
-      "mentions": 168,
+      "mentions": 169,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-09T18:10:35.312363+00:00",
+      "last_seen": "2026-12-09T23:09:50.282712+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -9343,9 +9343,9 @@
       ],
       "hot": "hot",
       "ticker": "2222.SR",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-14T07:09:38.755264+00:00",
-      "last_seen": "2026-11-14T07:09:38.755264+00:00"
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
     },
     "andhra pradesh government": {
       "name": "Andhra Pradesh Government",
@@ -18670,16 +18670,17 @@
       "name": "U.S. Air Force",
       "type": "institution",
       "sectors": [
-        "military / defense HPC"
+        "military / defense HPC",
+        "military"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-26T15:43:08.919154+00:00",
-      "last_seen": "2026-11-26T15:43:08.919154+00:00"
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
     },
     "rbc signals": {
       "name": "RBC Signals",
@@ -26293,6 +26294,118 @@
       "mentions": 1,
       "first_seen": "2026-12-09T22:10:06.003755+00:00",
       "last_seen": "2026-12-09T22:10:06.003755+00:00"
+    },
+    "xage security": {
+      "name": "Xage Security",
+      "type": "company",
+      "sectors": [
+        "zero-trust identity security for critical infrastructure / AI agents"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T23:09:50.282712+00:00",
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
+    },
+    "gi partners": {
+      "name": "GI Partners",
+      "type": "company",
+      "sectors": [
+        "private equity"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T23:09:50.282712+00:00",
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
+    },
+    "piva capital": {
+      "name": "Piva Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T23:09:50.282712+00:00",
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
+    },
+    "science applications international saic": {
+      "name": "Science Applications International Corp. (SAIC)",
+      "type": "company",
+      "sectors": [
+        "government IT services"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "SAIC",
+      "mentions": 1,
+      "first_seen": "2026-12-09T23:09:50.282712+00:00",
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
+    },
+    "aramco ventures": {
+      "name": "Aramco Ventures",
+      "type": "company",
+      "sectors": [
+        "corporate venture capital (Saudi Aramco)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T23:09:50.282712+00:00",
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
+    },
+    "academy securities": {
+      "name": "Academy Securities",
+      "type": "company",
+      "sectors": [
+        "investment bank"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T23:09:50.282712+00:00",
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
+    },
+    "kinder morgan": {
+      "name": "Kinder Morgan",
+      "type": "company",
+      "sectors": [
+        "oil & gas pipelines"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "KMI",
+      "mentions": 1,
+      "first_seen": "2026-12-09T23:09:50.282712+00:00",
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
+    },
+    "scotts miraclegro": {
+      "name": "Scotts Miracle-Gro",
+      "type": "company",
+      "sectors": [
+        "lawn & garden products"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "SMG",
+      "mentions": 1,
+      "first_seen": "2026-12-09T23:09:50.282712+00:00",
+      "last_seen": "2026-12-09T23:09:50.282712+00:00"
     }
   },
   "edges": [
@@ -65183,6 +65296,156 @@
           "added_at": "2026-12-09T22:10:06.003755+00:00"
         }
       ]
+    },
+    {
+      "source": "gi partners",
+      "target": "xage security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Xage 6500 万美元融资,Sendil Rajendran 进入董事会",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "piva capital",
+      "target": "xage security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东跟投 6500 万美元轮,曾领投 2025 年 12 月 1500 万美元轮",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "science applications international saic",
+      "target": "xage security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东跟投 Xage 6500 万美元融资",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "aramco ventures",
+      "target": "xage security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东跟投 Xage 6500 万美元融资",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "academy securities",
+      "target": "xage security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "作为新投资方加入 Xage 6500 万美元融资",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "saudi aramco",
+      "target": "aramco ventures",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Aramco Ventures 为 Saudi Aramco 旗下风投机构",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kinder morgan",
+      "target": "xage security",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Xage 点名的主要客户之一(关键基础设施零信任)",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "scotts miraclegro",
+      "target": "xage security",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Xage 点名的主要客户之一",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us air force",
+      "target": "xage security",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Xage 点名的主要客户之一",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xage security",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "6 月成为 Nvidia AI Factory DOCA 网络安全架构首发合作伙伴",
+          "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+          "added_at": "2026-12-09T23:09:50.282712+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -77920,6 +78183,33 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 09 Dec 2026 21:21:12 +0000",
       "added_at": "2026-12-09T22:10:06.327146+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Xage 融资 6500 万美元(GI Partners 领投),自述 ARR 增长超四倍并盈利(未经独立验证),Agent Sentry 等组件针对自主 agent 越权;agent 进入生产系统的瓶颈是写权限信任,身份/零信任平台与 Nvidia DOCA/DPU 安全执行层受益",
+      "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+      "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+      "added_at": "2026-12-09T23:09:50.582134+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Xage 客户包括 Kinder Morgan 及能源、公用事业财富 500 强,Aramco Ventures 跟投;电网和油气资产在支撑数据中心扩容时同步补工控安全投入,利好电网数字化/工控安全细分,对发电输电量无直接拉动",
+      "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+      "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+      "added_at": "2026-12-09T23:09:50.858645+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Xage 强调站点断网时本地策略仍能执行,本质是边缘零信任;若工厂、变电站部署更多本地推理 agent,这是配套需求,但目前只是方向判断,缺乏边缘 agent 部署数据",
+      "article_title": "Xage Security raises $65M to protect critical infrastructure and AI agents",
+      "article_url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 09 Dec 2026 22:24:42 +0000",
+      "added_at": "2026-12-09T23:09:51.140094+00:00"
     }
   ]
 }
