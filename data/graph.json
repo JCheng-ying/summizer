@@ -268,9 +268,9 @@
         "AI chips / data center networking",
         "AI chips / models"
       ],
-      "mentions": 163,
+      "mentions": 165,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-09T08:09:51.577383+00:00",
+      "last_seen": "2026-12-09T12:11:23.560412+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -2035,9 +2035,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 78,
+      "mentions": 79,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T17:11:11.349745+00:00"
+      "last_seen": "2026-12-09T12:11:22.906209+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -4331,7 +4331,8 @@
         "insect-scale flapping-wing microrobotics and AI control",
         "biohybrid robotics",
         "quantum research",
-        "university"
+        "university",
+        "research university"
       ],
       "sector_tags": [
         "机器人板块",
@@ -4339,9 +4340,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-10-02T05:12:16.946688+00:00",
-      "last_seen": "2026-11-30T02:05:32.065724+00:00"
+      "last_seen": "2026-12-09T12:11:22.906209+00:00"
     },
     "twelvelabs": {
       "name": "TwelveLabs",
@@ -25586,6 +25587,128 @@
       "mentions": 1,
       "first_seen": "2026-12-09T04:09:42.459227+00:00",
       "last_seen": "2026-12-09T04:09:42.459227+00:00"
+    },
+    "google quantum ai": {
+      "name": "Google Quantum AI",
+      "type": "company",
+      "sectors": [
+        "superconducting quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T12:11:22.906209+00:00",
+      "last_seen": "2026-12-09T12:11:22.906209+00:00"
+    },
+    "adriatic dc": {
+      "name": "Adriatic DC",
+      "type": "company",
+      "sectors": [
+        "data center developer"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T12:11:23.178495+00:00",
+      "last_seen": "2026-12-09T12:11:23.178495+00:00"
+    },
+    "terna": {
+      "name": "Terna",
+      "type": "company",
+      "sectors": [
+        "Italian transmission system operator"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T12:11:23.178495+00:00",
+      "last_seen": "2026-12-09T12:11:23.178495+00:00"
+    },
+    "viettel": {
+      "name": "Viettel",
+      "type": "company",
+      "sectors": [
+        "state-owned telecom / data center operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T12:11:23.560412+00:00",
+      "last_seen": "2026-12-09T12:11:23.560412+00:00"
+    },
+    "greennode": {
+      "name": "GreenNode",
+      "type": "company",
+      "sectors": [
+        "Vietnamese GPU cloud"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T12:11:23.560412+00:00",
+      "last_seen": "2026-12-09T12:11:23.560412+00:00"
+    },
+    "reflection": {
+      "name": "Reflection Robotics",
+      "type": "company",
+      "sectors": [
+        "robot foundation model for precision manufacturing"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T12:11:23.868087+00:00",
+      "last_seen": "2026-12-09T12:11:23.868087+00:00"
+    },
+    "cota capital": {
+      "name": "Cota Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T12:11:23.868087+00:00",
+      "last_seen": "2026-12-09T12:11:23.868087+00:00"
+    },
+    "fusion fund": {
+      "name": "Fusion Fund",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T12:11:23.868087+00:00",
+      "last_seen": "2026-12-09T12:11:23.868087+00:00"
     }
   },
   "edges": [
@@ -63136,6 +63259,141 @@
           "added_at": "2026-12-09T08:09:51.577383+00:00"
         }
       ]
+    },
+    {
+      "source": "google quantum ai",
+      "target": "massachusetts institute of",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Google Quantum AI 将在 MIT 新建的 Quantum Systems Laboratory 安装其首台本地部署量子计算机(预计 2028 年可用),双方研究人员联合开展化学、材料、能源和量子传感研究",
+          "article_title": "Google Quantum Computer to be Installed at MIT’s Bew Quantum Systems Laboratory",
+          "article_url": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 11:50:06 +0000",
+          "added_at": "2026-12-09T12:11:22.906209+00:00"
+        }
+      ]
+    },
+    {
+      "source": "google quantum ai",
+      "target": "alphabet",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google Quantum AI 是 Alphabet 旗下 Google 的量子计算部门",
+          "article_title": "Google Quantum Computer to be Installed at MIT’s Bew Quantum Systems Laboratory",
+          "article_url": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 11:50:06 +0000",
+          "added_at": "2026-12-09T12:11:22.906209+00:00"
+        }
+      ]
+    },
+    {
+      "source": "adriatic dc",
+      "target": "terna",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Adriatic DC 称其巴里 1GW AI 园区一期 500MW 电网接入已与意大利输电运营商 Terna 锁定",
+          "article_title": "Plans progress for 1GW AI data center campus in Southern Italy",
+          "article_url": "https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:02:25 +0000",
+          "added_at": "2026-12-09T12:11:23.178495+00:00"
+        }
+      ]
+    },
+    {
+      "source": "adriatic dc",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Adriatic DC1 园区基于 Nvidia DSX 参考设计做原生 AI 负载设计",
+          "article_title": "Plans progress for 1GW AI data center campus in Southern Italy",
+          "article_url": "https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 12:02:25 +0000",
+          "added_at": "2026-12-09T12:11:23.178495+00:00"
+        }
+      ]
+    },
+    {
+      "source": "greennode",
+      "target": "viettel",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "GreenNode 将在 Viettel 河内 An Khanh 数据中心租用 2MW 容量部署 B300 GPU 集群,2027 年投运,提供越南主权 AI 基础设施",
+          "article_title": "Viettel launches two data centers in Vietnam, signs MoU for sovereign AI deployment",
+          "article_url": "https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 11:40:00 +0000",
+          "added_at": "2026-12-09T12:11:23.560412+00:00"
+        }
+      ]
+    },
+    {
+      "source": "viettel",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Viettel 新数据中心以云服务形式向越南企业提供 Nvidia H200、B200、B300 GPU",
+          "article_title": "Viettel launches two data centers in Vietnam, signs MoU for sovereign AI deployment",
+          "article_url": "https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 11:40:00 +0000",
+          "added_at": "2026-12-09T12:11:23.560412+00:00"
+        }
+      ]
+    },
+    {
+      "source": "greennode",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "GreenNode 部署 Nvidia Blackwell B300 GPU 集群",
+          "article_title": "Viettel launches two data centers in Vietnam, signs MoU for sovereign AI deployment",
+          "article_url": "https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 11:40:00 +0000",
+          "added_at": "2026-12-09T12:11:23.560412+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cota capital",
+      "target": "reflection",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Cota Capital 共同领投 Reflection Robotics 1200 万美元种子轮",
+          "article_title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+          "article_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 12:00:00 +0000",
+          "added_at": "2026-12-09T12:11:23.868087+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fusion fund",
+      "target": "reflection",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Fusion Fund 共同领投 Reflection Robotics 1200 万美元种子轮",
+          "article_title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+          "article_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 12:00:00 +0000",
+          "added_at": "2026-12-09T12:11:23.868087+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -75450,6 +75708,96 @@
       "source_name": "The Quantum Insider",
       "published": "Wed, 09 Dec 2026 09:19:56 +0000",
       "added_at": "2026-12-09T10:09:51.956707+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Google Quantum AI 首次把整机装进大学(MIT QSL,2028 年可用),量子计算交付从云端访问走向本地整机+联合研发,利好越过纠错阈值的整机厂商及稀释制冷、低温电子学等设备层,但时间线较远",
+      "article_title": "Google Quantum Computer to be Installed at MIT’s Bew Quantum Systems Laboratory",
+      "article_url": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 09 Dec 2026 11:50:06 +0000",
+      "added_at": "2026-12-09T12:11:24.161400+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Adriatic DC 巴里 1GW AI 园区已锁定 Terna 500MW 接入并配 800MW 燃气电厂做 bridge-to-grid,说明电网接入是 AI 园区最稀缺资源,利好输电运营商与燃气发电;但开工推迟至 2027Q3,租户和资本均未落实",
+      "article_title": "Plans progress for 1GW AI data center campus in Southern Italy",
+      "article_url": "https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 12:02:25 +0000",
+      "added_at": "2026-12-09T12:11:24.427735+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "南欧 GW 级园区按 Nvidia DSX 设计、预留 800VDC,印证 AI 数据中心需求外溢到边缘区域,长期利好 GPU 与配电/液冷设备层;项目尚无锚定租户,确定性低",
+      "article_title": "Plans progress for 1GW AI data center campus in Southern Italy",
+      "article_url": "https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 12:02:25 +0000",
+      "added_at": "2026-12-09T12:11:24.696171+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "越南军方背景 Viettel 启用 60MW AI 数据中心并提供 H200/B200/B300 云服务,GreenNode 租 2MW 部署 B300,主权 AI 让 GPU 买家从 hyperscaler 扩散到国家级运营商,利好 Nvidia 与整机柜 OEM;规模尚小,需留意出口合规",
+      "article_title": "Viettel launches two data centers in Vietnam, signs MoU for sovereign AI deployment",
+      "article_url": "https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 11:40:00 +0000",
+      "added_at": "2026-12-09T12:11:24.961982+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "伊朗威胁战争重启时打击地区内美国 AI 数据中心,且此前已打击 Oracle 迪拜与 Amazon 阿联酋/巴林设施,海湾 AI 园区的地缘风险溢价上升,对当地数据中心资产偏利空,多区域冗余需求对基础设施层中性偏正",
+      "article_title": "Iran threatens to attack US data centers in region if war restarts",
+      "article_url": "https://www.datacenterdynamics.com/en/news/iran-threatens-to-attack-us-data-centers-in-region-if-war-restarts/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 10:49:00 +0000",
+      "added_at": "2026-12-09T12:11:25.225065+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "霍尔木兹海峡持续紧张,油气价格波动会传导到全球数据中心电价和燃气发电成本,对能源板块是波动性而非单向利好",
+      "article_title": "Iran threatens to attack US data centers in region if war restarts",
+      "article_url": "https://www.datacenterdynamics.com/en/news/iran-threatens-to-attack-us-data-centers-in-region-if-war-restarts/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 10:49:00 +0000",
+      "added_at": "2026-12-09T12:11:25.486601+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Starlink 被卷入伊朗冲突报道(SpaceX 否认),凸显低轨通信的战略价值,同时带来监管与政治风险,对太空经济板块是双刃剑",
+      "article_title": "Iran threatens to attack US data centers in region if war restarts",
+      "article_url": "https://www.datacenterdynamics.com/en/news/iran-threatens-to-attack-us-data-centers-in-region-if-war-restarts/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 10:49:00 +0000",
+      "added_at": "2026-12-09T12:11:25.751184+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Reflection Robotics 发布 RM-1,称可让现有工业机械臂看一次演示学会精密装配(未经独立验证),瓶颈在任务切换的集成成本而非机械臂精度,若成立利好存量工业机械臂厂商与工业视觉层",
+      "article_title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "article_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "added_at": "2026-12-09T12:11:26.012592+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "窄域高数据效率的机器人基础模型路线,训练与推理仍依赖 GPU 算力,对 AI 基础设施层是背景性利好",
+      "article_title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "article_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "added_at": "2026-12-09T12:11:26.283421+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "精密装配模型需在产线边缘实时运行,若规模化部署将带动工厂端边缘推理硬件需求,目前仍处试点阶段",
+      "article_title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "article_url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "added_at": "2026-12-09T12:11:26.562119+00:00"
     }
   ]
 }
