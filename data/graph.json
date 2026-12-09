@@ -268,9 +268,9 @@
         "AI chips / data center networking",
         "AI chips / models"
       ],
-      "mentions": 166,
+      "mentions": 167,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-09T13:10:20.646357+00:00",
+      "last_seen": "2026-12-09T17:11:59.791467+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -430,9 +430,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 47,
+      "mentions": 49,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T15:12:00.646442+00:00"
+      "last_seen": "2026-12-09T17:12:00.078064+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -526,9 +526,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 29,
+      "mentions": 30,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T15:12:00.646442+00:00"
+      "last_seen": "2026-12-09T17:11:59.233749+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -590,9 +590,9 @@
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T11:10:19.180394+00:00"
+      "last_seen": "2026-12-09T17:11:59.233749+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -803,9 +803,9 @@
       ],
       "hot": "cold",
       "ticker": "NBIS",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T05:24:42.903266+00:00"
+      "last_seen": "2026-12-09T17:12:00.078064+00:00"
     },
     "langchain": {
       "name": "LangChain",
@@ -5334,16 +5334,17 @@
         "research institute / HPC",
         "Japanese national research / supercomputing",
         "national research lab",
-        "research institute"
+        "research institute",
+        "Japanese national research institute"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-06T07:01:15.798724+00:00",
-      "last_seen": "2026-11-17T21:11:21.777206+00:00"
+      "last_seen": "2026-12-09T17:11:58.946425+00:00"
     },
     "skywater": {
       "name": "SkyWater Technology",
@@ -6349,9 +6350,9 @@
       ],
       "hot": "hot",
       "ticker": "EQIX",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-09T06:06:08.786657+00:00",
-      "last_seen": "2026-12-01T11:11:23.281228+00:00"
+      "last_seen": "2026-12-09T17:11:59.233749+00:00"
     },
     "tallgrass energy": {
       "name": "Tallgrass Energy",
@@ -6821,16 +6822,17 @@
         "AI neocloud",
         "GPU cloud / neocloud",
         "GPU cloud",
-        "neocloud"
+        "neocloud",
+        "AI cloud / neocloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-10T05:12:45.984045+00:00",
-      "last_seen": "2026-11-20T16:12:05.207842+00:00"
+      "last_seen": "2026-12-09T17:11:59.514360+00:00"
     },
     "orbital compute": {
       "name": "Orbital Compute",
@@ -17742,9 +17744,9 @@
       ],
       "hot": "hot",
       "ticker": "DLR",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-25T09:11:19.252647+00:00",
-      "last_seen": "2026-12-08T17:11:09.262061+00:00"
+      "last_seen": "2026-12-09T17:11:59.233749+00:00"
     },
     "global switch": {
       "name": "Global Switch",
@@ -18297,7 +18299,8 @@
       "name": "Arizona Land Consulting",
       "type": "company",
       "sectors": [
-        "data center site assembly / powered land"
+        "data center site assembly / powered land",
+        "data center land development"
       ],
       "sector_tags": [
         "AI板块",
@@ -18305,9 +18308,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T16:11:18.846824+00:00",
-      "last_seen": "2026-11-25T16:11:18.846824+00:00"
+      "last_seen": "2026-12-09T17:12:00.078064+00:00"
     },
     "chamath palihapitiya": {
       "name": "Chamath Palihapitiya",
@@ -18320,9 +18323,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T16:11:18.846824+00:00",
-      "last_seen": "2026-11-25T16:11:18.846824+00:00"
+      "last_seen": "2026-12-09T17:12:00.078064+00:00"
     },
     "tenzai": {
       "name": "Tenzai",
@@ -25977,6 +25980,171 @@
       "mentions": 1,
       "first_seen": "2026-12-09T16:10:17.009204+00:00",
       "last_seen": "2026-12-09T16:10:17.009204+00:00"
+    },
+    "qtrex quantum": {
+      "name": "QTREX Quantum",
+      "type": "company",
+      "sectors": [
+        "additively manufactured cryogenic interconnects"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": "QTEX",
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:58.946425+00:00",
+      "last_seen": "2026-12-09T17:11:58.946425+00:00"
+    },
+    "amtechs": {
+      "name": "AmTechs",
+      "type": "company",
+      "sectors": [
+        "RF / microwave / cryogenic electronics distributor (Japan)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:58.946425+00:00",
+      "last_seen": "2026-12-09T17:11:58.946425+00:00"
+    },
+    "data center coalition": {
+      "name": "Data Center Coalition",
+      "type": "institution",
+      "sectors": [
+        "US data center industry association"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:59.233749+00:00",
+      "last_seen": "2026-12-09T17:11:59.233749+00:00"
+    },
+    "primary digital infrastructure": {
+      "name": "Primary Digital Infrastructure",
+      "type": "company",
+      "sectors": [
+        "data center investment & development platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:59.514360+00:00",
+      "last_seen": "2026-12-09T17:11:59.514360+00:00"
+    },
+    "numeriosai": {
+      "name": "Numerios.AI",
+      "type": "company",
+      "sectors": [
+        "AI data center investment entity"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:59.514360+00:00",
+      "last_seen": "2026-12-09T17:11:59.514360+00:00"
+    },
+    "tadmor": {
+      "name": "Tadmor Group",
+      "type": "company",
+      "sectors": [
+        "diversified investment group"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:59.514360+00:00",
+      "last_seen": "2026-12-09T17:11:59.514360+00:00"
+    },
+    "resetdata": {
+      "name": "ResetData",
+      "type": "company",
+      "sectors": [
+        "sovereign AI cloud / GPU data centers (Australia)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:59.791467+00:00",
+      "last_seen": "2026-12-09T17:11:59.791467+00:00"
+    },
+    "centuria capital": {
+      "name": "Centuria Capital Group",
+      "type": "company",
+      "sectors": [
+        "real estate & infrastructure investment"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:59.791467+00:00",
+      "last_seen": "2026-12-09T17:11:59.791467+00:00"
+    },
+    "cdc data centres": {
+      "name": "CDC Data Centres",
+      "type": "company",
+      "sectors": [
+        "data centers (Australia)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:59.791467+00:00",
+      "last_seen": "2026-12-09T17:11:59.791467+00:00"
+    },
+    "innovation victoria": {
+      "name": "Innovation Victoria",
+      "type": "institution",
+      "sectors": [
+        "Victorian government innovation agency"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:11:59.791467+00:00",
+      "last_seen": "2026-12-09T17:11:59.791467+00:00"
+    },
+    "tract": {
+      "name": "Tract",
+      "type": "company",
+      "sectors": [
+        "data center land acquisition"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-09T17:12:00.078064+00:00",
+      "last_seen": "2026-12-09T17:12:00.078064+00:00"
     }
   },
   "edges": [
@@ -26695,6 +26863,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 12 Nov 2026 21:27:10 +0000",
           "added_at": "2026-11-13T06:17:10.573039+00:00"
+        },
+        {
+          "description": "Nebius 因新泽西站点第三方数据中心和电力交付延迟,把部分微软容量和 70 亿美元 ARR 目标推迟至 2027 年",
+          "article_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "article_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 16:30:00 +0000",
+          "added_at": "2026-12-09T17:12:00.078064+00:00"
         }
       ]
     },
@@ -51007,6 +51183,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 25 Nov 2026 15:41:43 +0000",
           "added_at": "2026-11-25T16:11:18.846824+00:00"
+        },
+        {
+          "description": "Palihapitiya 与 Anita Verma-Lallian 合作,已花约 1 亿美元购入三块亚利桑那土地,计划再投 5 亿美元,走 land, power, shell 模式",
+          "article_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "article_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 16:30:00 +0000",
+          "added_at": "2026-12-09T17:12:00.078064+00:00"
         }
       ]
     },
@@ -64258,6 +64442,231 @@
           "added_at": "2026-12-09T16:10:17.009204+00:00"
         }
       ]
+    },
+    {
+      "source": "qtrex quantum",
+      "target": "amtechs",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AmTechs 在日本营销、分销 QTREX 的 AME 低温互连并提供现场工程支持,帮助其进入只对本地合格供应商开放的政府招标(新闻稿口径)",
+          "article_title": "QTREX Partners with AmTechs to Expand in Japan’s Quantum Market",
+          "article_url": "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 16:43:45 +0000",
+          "added_at": "2026-12-09T17:11:58.946425+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amtechs",
+      "target": "riken",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "AmTechs 曾在 RIKEN 等日本国家研究机构拿到低温射频电子供货合同",
+          "article_title": "QTREX Partners with AmTechs to Expand in Japan’s Quantum Market",
+          "article_url": "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 09 Dec 2026 16:43:45 +0000",
+          "added_at": "2026-12-09T17:11:58.946425+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "data center coalition",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "协会会员,需遵守新增的用水披露、放弃 NDA、'build, bring, or buy' 自担电网成本等会员条件",
+          "article_title": "Data Center Coalition adds community conditions for membership",
+          "article_url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 17:00:40 +0000",
+          "added_at": "2026-12-09T17:11:59.233749+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "data center coalition",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "协会会员,需遵守新增社区条件;已开始减少与地方官员签 NDA",
+          "article_title": "Data Center Coalition adds community conditions for membership",
+          "article_url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 17:00:40 +0000",
+          "added_at": "2026-12-09T17:11:59.233749+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oracle",
+      "target": "data center coalition",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "协会会员,需遵守新增社区与电力成本条件",
+          "article_title": "Data Center Coalition adds community conditions for membership",
+          "article_url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 17:00:40 +0000",
+          "added_at": "2026-12-09T17:11:59.233749+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital realty",
+      "target": "data center coalition",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "协会会员,需遵守新增社区与电力成本条件",
+          "article_title": "Data Center Coalition adds community conditions for membership",
+          "article_url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 17:00:40 +0000",
+          "added_at": "2026-12-09T17:11:59.233749+00:00"
+        }
+      ]
+    },
+    {
+      "source": "equinix",
+      "target": "data center coalition",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "协会会员,需遵守新增社区与电力成本条件",
+          "article_title": "Data Center Coalition adds community conditions for membership",
+          "article_url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 17:00:40 +0000",
+          "added_at": "2026-12-09T17:11:59.233749+00:00"
+        }
+      ]
+    },
+    {
+      "source": "numeriosai",
+      "target": "primary digital infrastructure",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Numerios.AI 从 Primary Digital Infrastructure 收购堪萨斯城 24MW 数据中心园区,Primary Digital Development 保留部分权益并与其合作扩容",
+          "article_title": "Primary Digital Infrastructure sells Lambda-leased Missouri data center campus to new AI investment firm Numerios.AI",
+          "article_url": "https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 16:34:18 +0000",
+          "added_at": "2026-12-09T17:11:59.514360+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lambda",
+      "target": "primary digital infrastructure",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Lambda 长期租用该堪萨斯城 24MW 高密度 GPU 园区",
+          "article_title": "Primary Digital Infrastructure sells Lambda-leased Missouri data center campus to new AI investment firm Numerios.AI",
+          "article_url": "https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 16:34:18 +0000",
+          "added_at": "2026-12-09T17:11:59.514360+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tadmor",
+      "target": "numeriosai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Numerios.AI 由 Gideon Tadmor 领导的 Tadmor Group 支持",
+          "article_title": "Primary Digital Infrastructure sells Lambda-leased Missouri data center campus to new AI investment firm Numerios.AI",
+          "article_url": "https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 16:34:18 +0000",
+          "added_at": "2026-12-09T17:11:59.514360+00:00"
+        }
+      ]
+    },
+    {
+      "source": "centuria capital",
+      "target": "resetdata",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Centuria 是 ResetData 的母公司,将额外出资 8,000 万澳元支持 AIF6 的 B300 部署",
+          "article_title": "ResetData secures AU$200m lease agreement with South Korea multinational",
+          "article_url": "https://www.datacenterdynamics.com/en/news/resetdata-secures-au200m-lease-agreement-with-south-korea-multinational/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 16:25:28 +0000",
+          "added_at": "2026-12-09T17:11:59.791467+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "resetdata",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ResetData 在 AIF6 部署 2MW Nvidia B300,AIF1 二期部署 H200",
+          "article_title": "ResetData secures AU$200m lease agreement with South Korea multinational",
+          "article_url": "https://www.datacenterdynamics.com/en/news/resetdata-secures-au200m-lease-agreement-with-south-korea-multinational/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 16:25:28 +0000",
+          "added_at": "2026-12-09T17:11:59.791467+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cdc data centres",
+      "target": "resetdata",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ResetData 与 CDC Data Centres 签主服务协议,初始分配 7MW 容量",
+          "article_title": "ResetData secures AU$200m lease agreement with South Korea multinational",
+          "article_url": "https://www.datacenterdynamics.com/en/news/resetdata-secures-au200m-lease-agreement-with-south-korea-multinational/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 16:25:28 +0000",
+          "added_at": "2026-12-09T17:11:59.791467+00:00"
+        }
+      ]
+    },
+    {
+      "source": "innovation victoria",
+      "target": "resetdata",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Innovation Victoria 作为澳大利亚 AI 增长计划基础合作伙伴,签最高 5,000 万澳元三年合同",
+          "article_title": "ResetData secures AU$200m lease agreement with South Korea multinational",
+          "article_url": "https://www.datacenterdynamics.com/en/news/resetdata-secures-au200m-lease-agreement-with-south-korea-multinational/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 09 Dec 2026 16:25:28 +0000",
+          "added_at": "2026-12-09T17:11:59.791467+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tract",
+      "target": "arizona land consulting",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Verma-Lallian 曾把一块 4,000 万美元买入的数据中心用地以 1.4 亿美元卖给 Tract",
+          "article_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "article_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 09 Dec 2026 16:30:00 +0000",
+          "added_at": "2026-12-09T17:12:00.078064+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -76833,6 +77242,87 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 09 Dec 2026 15:25:26 +0000",
       "added_at": "2026-12-09T16:10:17.857402+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "QTREX 借 AmTechs 进入日本政府量子采购,点出超导系统迈向千比特时制冷机布线密度与热负载是关键瓶颈;受益层为稀释制冷机、低温互连和低温电子(新闻稿口径,未经独立验证,无订单金额)",
+      "article_title": "QTREX Partners with AmTechs to Expand in Japan’s Quantum Market",
+      "article_url": "https://thequantuminsider.com/2026/12/09/qtrex-amtechs-partnership-japan-quantum-market/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 09 Dec 2026 16:43:45 +0000",
+      "added_at": "2026-12-09T17:12:00.353651+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Rhonexum 推出 cryo-CMOS 开关矩阵做 2/4/16 路控制线复用,针对量子计算从百比特走向千比特的布线与热负载瓶颈;受益层为低温控制电子与大容量制冷机(新闻稿口径,无性能数据,未经独立验证)",
+      "article_title": "Rhonexum Launches Cryo-CMOS Switch Matrix for Quantum Computers",
+      "article_url": "https://thequantuminsider.com/2026/12/09/rhonexum-launches-first-commercial-product-bernina-sm-bb/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 09 Dec 2026 16:35:41 +0000",
+      "added_at": "2026-12-09T17:12:00.628484+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Data Center Coalition 把 'build, bring, or buy' 写进会员条件,新增发电与电网成本由数据中心自担,自带电源(燃气、燃料电池、储能)与输配电设备需求更确定",
+      "article_title": "Data Center Coalition adds community conditions for membership",
+      "article_url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 17:00:40 +0000",
+      "added_at": "2026-12-09T17:12:00.899983+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "数据中心社区与电网成本内部化,AI 算力单位建设成本上升,短期对运营方和 neocloud 偏利空,长期可能换来更稳定的建设许可",
+      "article_title": "Data Center Coalition adds community conditions for membership",
+      "article_url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 17:00:40 +0000",
+      "added_at": "2026-12-09T17:12:01.167058+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Numerios.AI 接手 Lambda 租用的 24MW GPU 园区,说明 AI 数据中心资产仍有财务买家、开发—出租—出售的资金循环在运转;但新进场非专业资本也是周期后期需警惕的信号",
+      "article_title": "Primary Digital Infrastructure sells Lambda-leased Missouri data center campus to new AI investment firm Numerios.AI",
+      "article_url": "https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 16:34:18 +0000",
+      "added_at": "2026-12-09T17:12:01.447480+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "ResetData 与韩国投资级跨国企业签约 2 亿澳元、三年 2MW B300 算力租赁,企业端 GPU 需求真实付费,主权 AI 需求利好 Nvidia;但规模小、客户未公开",
+      "article_title": "ResetData secures AU$200m lease agreement with South Korea multinational",
+      "article_url": "https://www.datacenterdynamics.com/en/news/resetdata-secures-au200m-lease-agreement-with-south-korea-multinational/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 16:25:28 +0000",
+      "added_at": "2026-12-09T17:12:01.717298+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Centuria 锁定 2028 年交付的 72MW 发电机组称可把部署提前约两年,再次说明电力设备交付周期才是算力上线的硬约束",
+      "article_title": "ResetData secures AU$200m lease agreement with South Korea multinational",
+      "article_url": "https://www.datacenterdynamics.com/en/news/resetdata-secures-au200m-lease-agreement-with-south-korea-multinational/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 09 Dec 2026 16:25:28 +0000",
+      "added_at": "2026-12-09T17:12:01.992962+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Chamath 与 Verma-Lallian 在亚利桑那押注通电土地、计划 2031 年上线 6GW 并以天然气表后发电为主;真正硬约束是输配电,利好燃气发电设备与输配电设备层",
+      "article_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "article_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 16:30:00 +0000",
+      "added_at": "2026-12-09T17:12:02.262252+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AI 算力扩张瓶颈转向通电土地和输配电,LPS 模式获 Nvidia 认可;但亚利桑那社区反对、缺水炎热与分区投票不确定,通电土地溢价有回落风险",
+      "article_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "article_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 09 Dec 2026 16:30:00 +0000",
+      "added_at": "2026-12-09T17:12:02.531143+00:00"
     }
   ]
 }
