@@ -1,0 +1,14 @@
+# Finnish Photonics Testing Startup Havuja Raises €3 Million in Seed Funding
+https://thequantuminsider.com/2026/12/10/finnish-photonics-testing-startup-havuja-raises-e3-million-in-seed-funding/
+
+这篇是 Havuja Solutions 的新闻稿(由 The Quantum Insider 转发),属于公司自述,文中关于测试吞吐量、单颗成本和客户情况的说法都应当按"未经独立验证"来读。但它点到的命题是成立的:光子器件"能造出来"和"能大批量出货"之间还隔着一道测试关,当光互连、AR 波导、光子量子芯片的出货量从几千颗走向几百万颗,决定哪条技术路线先进入市场的,可能不是器件性能,而是每颗裸片的测试成本。
+
+文章指出,芬兰深科技公司 Havuja Solutions 完成 300 万欧元种子轮,由赫尔辛基的 Maki.vc 和专注半导体的欧洲基金 Cloudberry VC 共同领投,资金将用于扩大美国市场销售,并把测试平台推广到光互连、AR 波导和量子计算机三个方向。文章对瓶颈的描述很具体:今天每一颗光子裸片仍然要一颗一颗地对准、一颗一颗地做光学测量,单颗测试成本最高约 20 美元,测试环节占到光子制造成本的近三分之一。Havuja 的 Runko 平台把精密运动控制、亚微米级对准、光学测量和数据分析做成可以直接嵌入产线的一体化系统,覆盖从晶圆到成品模块的流程,目标是比现有方案高最多 50 倍的吞吐量,把单颗测试成本压到 1 美元以下。投资方 Cloudberry 合伙人 René Kromhof 的解释点出了效率损失的来源:昂贵的测量设备在每个工位都要等零件重新对准而闲置,Havuja 的思路是只对准一次,让后面所有工位持续测量。需要说明的是,50 倍和 1 美元都是"目标",不是已经实现的指标。
+
+商业进展上,文章提到 Havuja 成立于 2025 年,今年营收已超过 100 万欧元,首批量产系统已经发往国际客户,一家未具名的美国大型科技 OEM 选择它作为一个多年期项目的生产测试和校准合作方。三位创始人此前在触控屏和传感器测试领域有二十多年经验,过去十年开发的 AR 眼镜测试方法据称已成为头部科技公司的事实标准。文章还特意强调了"独立的欧洲供应商"这个定位:近年多家光学测试与计量公司被美国或中国资本收购,Havuja 以此作为面向重视供应链韧性的制造商的卖点。
+
+个人看法:先找瓶颈。之前几篇已经把 AI 光互连这条链的瓶颈一层层往上游推:[网络设备交期拉长到 18 个月](2026-11-30-ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment.md)和 [Beacon Photonics 的芯片级激光器](2026-12-08-beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-.md)说的是光源不够;[STMicroelectronics 收购 PICadvanced](2026-12-04-stmicroelectronics-acquires-portuguese-photonics-company-picadvanced.md) 那篇我当时的判断是,光引擎的瓶颈不完全在晶圆,而在测试、耦合和封装这些依赖经验的环节,第四层"光学测试和封装设备"规模小,但良率问题越突出它越重要。Havuja 正好落在这一层,而且它给出的"测试占近三分之一制造成本"如果属实,说明这一层并不只是配角。目前来看光子测试成本有三种降法:1. 把测试并行化、减少重复对准,Havuja 走的是这条,本质是提高昂贵测量设备的利用率;2. 往前移到晶圆级测试,在切割封装之前就筛掉坏片,这需要光学探针和晶圆级耦合方案,传统半导体测试设备商的优势在这里;3. 在设计端做可测试性,在芯片上预留测试结构和光栅耦合器,让测试更像电芯片的 ATE 流程,这一条和硅光代工的 PDK 绑定。三条路并不互斥,但都指向同一件事:光子要走半导体那套"测试即成本"的规模化逻辑。
+
+受益的层次会是:第一层仍然是决定光互连需求规模的 Nvidia、Broadcom、Marvell,以及 [Lambda 部署 Nvidia 光交换机](2026-11-20-lambda-deploys-nvidia-photonics-switches-at-qscale-data-center.md)这类 CPO 早期部署,这一层挂在 AI 板块;第二层是光模块和光引擎制造方,Lumentum、Coherent、中际旭创以及 ST、GlobalFoundries 这类硅光代工方,测试成本下降直接改善它们的毛利和良率爬坡速度;第三层才是 Havuja 所在的测试与计量设备层,上市公司里可以对照的是做晶圆探针和光电测试的 FormFactor、Teradyne、Keysight 一类,但光子专用测试目前还是小众市场。第二个落点是 edge AI 板块:AR 眼镜是端侧 AI 最直接的硬件形态之一,波导和超透镜的测试成本决定整机能不能降到消费级价格,Havuja 目前的营收恰恰主要来自这一块。第三个落点是量子计算板块,但文章自己也说这是"更长期"的市场;光子量子路线(PsiQuantum、Xanadu、Quandela 等)要扩到实用规模需要海量光子芯片,和 [PsiQuantum 与 GlobalFoundries 延长硅光合作](2026-12-09-psiquantum-and-globalfoundries-extend-silicon-photonics-partnership.md)一样,真正的约束是制造和测试能不能跟上,而不是单颗器件的性能。
+
+另一个值得留意的线索是芬兰。前几天写过 [VTT 在芬兰建 5 亿欧元芯片与量子中心](2026-12-04-vtt-is-building-a-500-million-chip-and-quantum-hub-in-finland.md),加上 IQM,芬兰在光子和量子的中试、测试环节正在形成一个小型产业集群,而 Cloudberry 背后站着 GlobalFoundries 这样的战略出资方,也说明代工厂在关注测试这一环。不过 300 万欧元种子轮非常早期,50 倍吞吐量和 1 美元成本都还是目标,只能观望;值得跟踪的是 Havuja 能否把 AR 眼镜上的客户关系复制到数据中心光模块厂商,也就是是否公布 CPO 或光引擎方向的量产订单。

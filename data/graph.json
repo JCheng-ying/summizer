@@ -5311,9 +5311,9 @@
       ],
       "hot": null,
       "ticker": "GFS",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-06T07:01:15.798724+00:00",
-      "last_seen": "2026-12-09T16:10:16.476645+00:00"
+      "last_seen": "2026-12-10T09:09:45.920638+00:00"
     },
     "infineon": {
       "name": "Infineon Technologies",
@@ -26424,6 +26424,49 @@
       "mentions": 1,
       "first_seen": "2026-12-10T04:09:48.850650+00:00",
       "last_seen": "2026-12-10T04:09:48.850650+00:00"
+    },
+    "havuja solutions": {
+      "name": "Havuja Solutions",
+      "type": "company",
+      "sectors": [
+        "photonics production test & metrology"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块",
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-10T09:09:45.920638+00:00",
+      "last_seen": "2026-12-10T09:09:45.920638+00:00"
+    },
+    "makivc": {
+      "name": "Maki.vc",
+      "type": "institution",
+      "sectors": [
+        "deep tech venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-10T09:09:45.920638+00:00",
+      "last_seen": "2026-12-10T09:09:45.920638+00:00"
+    },
+    "cloudberry vc": {
+      "name": "Cloudberry VC",
+      "type": "institution",
+      "sectors": [
+        "semiconductor & photonics venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-10T09:09:45.920638+00:00",
+      "last_seen": "2026-12-10T09:09:45.920638+00:00"
     }
   },
   "edges": [
@@ -65592,6 +65635,51 @@
           "added_at": "2026-12-10T04:09:48.850650+00:00"
         }
       ]
+    },
+    {
+      "source": "makivc",
+      "target": "havuja solutions",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "共同领投 Havuja 300 万欧元种子轮",
+          "article_title": "Finnish Photonics Testing Startup Havuja Raises €3 Million in Seed Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/10/finnish-photonics-testing-startup-havuja-raises-e3-million-in-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 08:19:51 +0000",
+          "added_at": "2026-12-10T09:09:45.920638+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cloudberry vc",
+      "target": "havuja solutions",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "共同领投 Havuja 300 万欧元种子轮",
+          "article_title": "Finnish Photonics Testing Startup Havuja Raises €3 Million in Seed Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/10/finnish-photonics-testing-startup-havuja-raises-e3-million-in-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 08:19:51 +0000",
+          "added_at": "2026-12-10T09:09:45.920638+00:00"
+        }
+      ]
+    },
+    {
+      "source": "globalfoundries",
+      "target": "cloudberry vc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "作为战略产业出资方支持 Cloudberry 的 3000 万欧元半导体基金",
+          "article_title": "Finnish Photonics Testing Startup Havuja Raises €3 Million in Seed Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/10/finnish-photonics-testing-startup-havuja-raises-e3-million-in-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 08:19:51 +0000",
+          "added_at": "2026-12-10T09:09:45.920638+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -78428,6 +78516,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Thu, 10 Dec 2026 08:00:00 +0000",
       "added_at": "2026-12-10T08:09:42.961966+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "(公司新闻稿,利益相关)光子裸片逐颗对准测试成本最高约 20 美元、占制造成本近三分之一,Havuja 目标把测试吞吐提高 50 倍、单颗降到 1 美元以下,测试是 CPO/光互连放量的隐性瓶颈,利好光引擎制造与光子测试设备层;指标为公司目标未经独立验证",
+      "article_title": "Finnish Photonics Testing Startup Havuja Raises €3 Million in Seed Funding",
+      "article_url": "https://thequantuminsider.com/2026/12/10/finnish-photonics-testing-startup-havuja-raises-e3-million-in-seed-funding/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 08:19:51 +0000",
+      "added_at": "2026-12-10T09:09:46.184900+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "(公司新闻稿,利益相关)Havuja 已为 AR 眼镜波导提供量产测试系统并获美国大型 OEM 多年期合作,AR 光学器件测试成本下降有助端侧 AI 眼镜降到消费级价格;未经独立验证",
+      "article_title": "Finnish Photonics Testing Startup Havuja Raises €3 Million in Seed Funding",
+      "article_url": "https://thequantuminsider.com/2026/12/10/finnish-photonics-testing-startup-havuja-raises-e3-million-in-seed-funding/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 08:19:51 +0000",
+      "added_at": "2026-12-10T09:09:46.450018+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(公司新闻稿,利益相关)光子量子路线扩规模需要海量光子芯片,批量测试能力是制造约束之一;但文章明确称量子是更长期市场,影响偏远期",
+      "article_title": "Finnish Photonics Testing Startup Havuja Raises €3 Million in Seed Funding",
+      "article_url": "https://thequantuminsider.com/2026/12/10/finnish-photonics-testing-startup-havuja-raises-e3-million-in-seed-funding/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 08:19:51 +0000",
+      "added_at": "2026-12-10T09:09:46.711464+00:00"
     }
   ]
 }
