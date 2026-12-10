@@ -268,9 +268,9 @@
         "AI chips / data center networking",
         "AI chips / models"
       ],
-      "mentions": 169,
+      "mentions": 171,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-09T23:09:50.282712+00:00",
+      "last_seen": "2026-12-10T01:10:15.707258+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -452,9 +452,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 67,
+      "mentions": 68,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T20:09:30.936169+00:00"
+      "last_seen": "2026-12-10T01:10:15.707258+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -526,9 +526,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 30,
+      "mentions": 31,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T17:11:59.233749+00:00"
+      "last_seen": "2026-12-10T01:10:15.707258+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -549,9 +549,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 90,
+      "mentions": 91,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T20:09:30.936169+00:00"
+      "last_seen": "2026-12-10T01:10:15.707258+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -564,16 +564,17 @@
         "networking silicon",
         "networking / custom silicon",
         "networking & custom AI chips",
-        "custom ASIC / networking chips"
+        "custom ASIC / networking chips",
+        "custom AI ASIC & networking"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "AVGO",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-03T13:11:12.495224+00:00"
+      "last_seen": "2026-12-10T01:10:15.707258+00:00"
     },
     "oracle": {
       "name": "Oracle Corporation",
@@ -2044,9 +2045,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 80,
+      "mentions": 81,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T15:12:00.646442+00:00"
+      "last_seen": "2026-12-10T01:10:15.707258+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2962,16 +2963,17 @@
         "open-source AI model platform",
         "model hub / open-source AI",
         "model hub",
-        "AI model hub"
+        "AI model hub",
+        "open-source model hub"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-04T14:11:02.460924+00:00"
+      "last_seen": "2026-12-10T01:10:14.386613+00:00"
     },
     "servicenow": {
       "name": "ServiceNow",
@@ -30950,6 +30952,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 25 Nov 2026 15:59:44 +0000",
           "added_at": "2026-11-25T16:11:19.738108+00:00"
+        },
+        {
+          "description": "Nvidia 10-Q 披露待完成的 129.3 亿美元 Hugging Face 收购,并警告交割后该业务可能受限制开源模型的游说与监管影响",
+          "article_title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "article_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+          "added_at": "2026-12-10T01:10:14.386613+00:00"
         }
       ]
     },
@@ -65446,6 +65456,81 @@
           "added_at": "2026-12-09T23:09:50.282712+00:00"
         }
       ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "broadcom",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Meta 是 Broadcom 定制 AI 芯片客户;Broadcom 第四财季 AI 芯片销售同比增长 245% 至 223 亿美元",
+          "article_title": "It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat",
+          "article_url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 00:40:34 +0000",
+          "added_at": "2026-12-10T01:10:15.707258+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "broadcom",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Google 是 Broadcom 定制 AI 芯片客户",
+          "article_title": "It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat",
+          "article_url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 00:40:34 +0000",
+          "added_at": "2026-12-10T01:10:15.707258+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "broadcom",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Anthropic 是 Broadcom 定制 AI 芯片客户,文章认为其 IPO 后有更多资金投入",
+          "article_title": "It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat",
+          "article_url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 00:40:34 +0000",
+          "added_at": "2026-12-10T01:10:15.707258+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "broadcom",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "OpenAI 是 Broadcom 定制 AI 芯片客户",
+          "article_title": "It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat",
+          "article_url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 00:40:34 +0000",
+          "added_at": "2026-12-10T01:10:15.707258+00:00"
+        }
+      ]
+    },
+    {
+      "source": "broadcom",
+      "target": "nvidia",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "文章称 Nvidia 为 Broadcom 主要竞争对手,Nvidia 丑闻拖累 AI 基础设施板块情绪",
+          "article_title": "It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat",
+          "article_url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 00:40:34 +0000",
+          "added_at": "2026-12-10T01:10:15.707258+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -78210,6 +78295,51 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 09 Dec 2026 22:24:42 +0000",
       "added_at": "2026-12-09T23:09:51.140094+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利空:Nvidia 推迟的 10-Q 风险因素从 3 条增至 11 条并转为承认既有问题——内控不可依赖、出口合规罚款可能重大、neocloud 融资困难致 1180 亿美元担保风险回流、18 亿美元初创投资损失,AI 板块面临治理与信用折价",
+      "article_title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "article_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+      "added_at": "2026-12-10T01:10:14.658196+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "中性偏利好:Nvidia 在 10-Q 中确认 neocloud 难以获取土地和电力、数据中心无法按期完工,说明电力与并网仍是 AI 部署硬约束,拥有现成电力和场地的一方议价更强",
+      "article_title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "article_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+      "added_at": "2026-12-10T01:10:14.930122+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "潜在利空:Nvidia 警告有人正游说限制开源模型,若监管落地,依赖开源权重做端侧部署的 edge AI 生态将受损",
+      "article_title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "article_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+      "added_at": "2026-12-10T01:10:15.194901+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好:Broadcom AI 芯片销售同比增长 245% 至 223 亿美元,2027 财年 AI 芯片收入指引上调至 1250 亿美元,说明超大规模客户的定制 ASIC 需求仍在加速,算力基础设施层需求未退潮",
+      "article_title": "It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat",
+      "article_url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 10 Dec 2026 00:40:34 +0000",
+      "added_at": "2026-12-10T01:10:15.994491+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "间接利好:Broadcom 上调 AI 芯片收入指引意味着更多算力需要通电部署,而市场担心的数据中心放缓本质是电力与审批约束,电力供给方仍是瓶颈环节",
+      "article_title": "It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat",
+      "article_url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 10 Dec 2026 00:40:34 +0000",
+      "added_at": "2026-12-10T01:10:16.266696+00:00"
     }
   ]
 }
