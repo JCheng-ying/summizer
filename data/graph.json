@@ -268,9 +268,9 @@
         "AI chips / data center networking",
         "AI chips / models"
       ],
-      "mentions": 171,
+      "mentions": 172,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-10T01:10:15.707258+00:00",
+      "last_seen": "2026-12-10T04:09:48.850650+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -549,9 +549,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 91,
+      "mentions": 92,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-10T01:10:15.707258+00:00"
+      "last_seen": "2026-12-10T04:09:48.850650+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -3839,16 +3839,17 @@
       "sectors": [
         "AI coding agent / code hosting",
         "AI coding tool",
-        "AI coding (now Grok Build)"
+        "AI coding (now Grok Build)",
+        "AI coding tools"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-08T23:11:34.109586+00:00"
+      "last_seen": "2026-12-10T04:09:48.850650+00:00"
     },
     "xiaoice": {
       "name": "Xiaoice",
@@ -26408,6 +26409,21 @@
       "mentions": 1,
       "first_seen": "2026-12-09T23:09:50.282712+00:00",
       "last_seen": "2026-12-09T23:09:50.282712+00:00"
+    },
+    "magic ai": {
+      "name": "Magic AI",
+      "type": "company",
+      "sectors": [
+        "AI coding models / AI alignment research"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-10T04:09:48.850650+00:00",
+      "last_seen": "2026-12-10T04:09:48.850650+00:00"
     }
   },
   "edges": [
@@ -65531,6 +65547,51 @@
           "added_at": "2026-12-10T01:10:15.707258+00:00"
         }
       ]
+    },
+    {
+      "source": "nvidia",
+      "target": "magic ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Magic 多年来囤积 Nvidia GPU 用于训练,如今转用于 Longrun 对齐研究",
+          "article_title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
+          "article_url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 03:42:22 +0000",
+          "added_at": "2026-12-10T04:09:48.850650+00:00"
+        }
+      ]
+    },
+    {
+      "source": "magic ai",
+      "target": "cursor",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Magic 转向前曾训练编程专用模型,与 Cursor 竞争",
+          "article_title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
+          "article_url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 03:42:22 +0000",
+          "added_at": "2026-12-10T04:09:48.850650+00:00"
+        }
+      ]
+    },
+    {
+      "source": "magic ai",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Magic 转向前的编程模型对标 Anthropic 的 Claude Code",
+          "article_title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
+          "article_url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 03:42:22 +0000",
+          "added_at": "2026-12-10T04:09:48.850650+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -78349,6 +78410,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 10 Dec 2026 01:38:28 +0000",
       "added_at": "2026-12-10T02:09:52.402442+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Magic 拒绝 100 亿美元估值、裁员三分之一并从前沿模型转向对齐研究(公司单方说法):安全事件开始改变资本流向,前沿模型赛道向头部集中、二线模型公司估值承压,对 GPU 新增采购是轻微负面边际,对 AI 安全层是趋势性利好,整体中性偏谨慎",
+      "article_title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff",
+      "article_url": "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 10 Dec 2026 03:42:22 +0000",
+      "added_at": "2026-12-10T04:09:49.153042+00:00"
     }
   ]
 }
