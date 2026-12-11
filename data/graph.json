@@ -530,9 +530,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 31,
+      "mentions": 32,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-10T01:10:15.707258+00:00"
+      "last_seen": "2026-12-11T08:10:13.009615+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -18503,16 +18503,17 @@
       "sectors": [
         "AI software engineering agent (Devin)",
         "AI coding agents",
-        "AI coding agents (Devin)"
+        "AI coding agents (Devin)",
+        "AI agents / coding"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-26T02:37:38.588989+00:00",
-      "last_seen": "2026-12-04T00:09:40.472848+00:00"
+      "last_seen": "2026-12-11T08:10:13.009615+00:00"
     },
     "vast data": {
       "name": "Vast Data",
@@ -24282,9 +24283,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T00:11:27.984776+00:00",
-      "last_seen": "2026-12-08T00:11:27.984776+00:00"
+      "last_seen": "2026-12-11T08:10:13.009615+00:00"
     },
     "jeff bezos": {
       "name": "Jeff Bezos",
@@ -26650,6 +26651,62 @@
       "mentions": 1,
       "first_seen": "2026-12-11T04:01:15.153179+00:00",
       "last_seen": "2026-12-11T04:01:15.153179+00:00"
+    },
+    "twin": {
+      "name": "Twin",
+      "type": "company",
+      "sectors": [
+        "AI agent"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T08:10:13.009615+00:00",
+      "last_seen": "2026-12-11T08:10:13.009615+00:00"
+    },
+    "betaworks": {
+      "name": "Betaworks",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T08:10:13.009615+00:00",
+      "last_seen": "2026-12-11T08:10:13.009615+00:00"
+    },
+    "mozilla ventures": {
+      "name": "Mozilla Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T08:10:13.009615+00:00",
+      "last_seen": "2026-12-11T08:10:13.009615+00:00"
+    },
+    "poke": {
+      "name": "Poke",
+      "type": "product",
+      "sectors": [
+        "AI assistant"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T08:10:13.009615+00:00",
+      "last_seen": "2026-12-11T08:10:13.009615+00:00"
     }
   },
   "edges": [
@@ -66338,6 +66395,81 @@
           "added_at": "2026-12-11T04:01:15.153179+00:00"
         }
       ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "instinct",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Meta 将于 12 月 14 日把 Instinct 的 agent 移出 WhatsApp(欧洲、巴西、土耳其除外),同时推广自家 agent Muse",
+          "article_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "article_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+          "added_at": "2026-12-11T08:10:13.009615+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "twin",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Twin 也被要求把 agent 从 WhatsApp 下架",
+          "article_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "article_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+          "added_at": "2026-12-11T08:10:13.009615+00:00"
+        }
+      ]
+    },
+    {
+      "source": "betaworks",
+      "target": "twin",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Betaworks 参与投资 Twin,Twin 累计融资超过 900 万美元",
+          "article_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "article_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+          "added_at": "2026-12-11T08:10:13.009615+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mozilla ventures",
+      "target": "twin",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Mozilla Ventures 参与投资 Twin",
+          "article_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "article_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+          "added_at": "2026-12-11T08:10:13.009615+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cognition ai",
+      "target": "poke",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "AI 助手 Poke 现已并入 Cognition,去年也曾在 WhatsApp 上遇到类似限制",
+          "article_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "article_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+          "added_at": "2026-12-11T08:10:13.009615+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -79381,6 +79513,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 10 Dec 2026 16:45:03 +0000",
       "added_at": "2026-12-11T04:01:15.721976+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Meta 把 Instinct、Twin 等第三方 agent 移出 WhatsApp、推广自家 Muse,英国 CMA 已立案调查:分发入口成为消费级 agent 的瓶颈,短期利好握有入口的平台和 RCS/AgentPhone 这类中立触达通道,应用层护城河薄,监管是主要变量",
+      "article_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "article_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "added_at": "2026-12-11T08:10:13.270607+00:00"
     }
   ]
 }
