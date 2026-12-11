@@ -432,9 +432,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 50,
+      "mentions": 51,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T13:12:11.800111+00:00"
+      "last_seen": "2026-12-11T17:12:48.740910+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -455,9 +455,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 69,
+      "mentions": 70,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T04:01:08.478501+00:00"
+      "last_seen": "2026-12-11T17:12:47.932131+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -641,16 +641,17 @@
         "GPU cloud / neocloud",
         "AI cloud",
         "GPU cloud (neocloud)",
-        "neocloud / GPU cloud"
+        "neocloud / GPU cloud",
+        "neocloud / AI cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 18,
+      "mentions": 19,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T18:10:29.412518+00:00"
+      "last_seen": "2026-12-11T17:12:45.743042+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -1369,7 +1370,8 @@
         "CPUs / foundry",
         "semiconductors",
         "semiconductors / foundry & advanced packaging",
-        "semiconductors / foundry"
+        "semiconductors / foundry",
+        "semiconductors / server CPU"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1378,9 +1380,9 @@
       ],
       "hot": "hot",
       "ticker": "INTC",
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-03T16:11:30.518112+00:00"
+      "last_seen": "2026-12-11T17:12:47.389773+00:00"
     },
     "arqit quantum": {
       "name": "Arqit Quantum",
@@ -2000,7 +2002,8 @@
         "memory / semiconductors / HVAC",
         "memory chips",
         "semiconductors / electronics",
-        "memory chips / data center infrastructure"
+        "memory chips / data center infrastructure",
+        "semiconductors / network equipment (vRAN)"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2009,9 +2012,9 @@
       ],
       "hot": "hot",
       "ticker": "005930.KS",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-09T04:09:42.459227+00:00"
+      "last_seen": "2026-12-11T17:12:47.389773+00:00"
     },
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -2047,7 +2050,8 @@
         "big tech / AI",
         "search / AI / cloud",
         "Google / Gemini",
-        "internet / cloud"
+        "internet / cloud",
+        "hyperscaler (Google)"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2059,9 +2063,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 84,
+      "mentions": 85,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T13:12:11.800111+00:00"
+      "last_seen": "2026-12-11T17:12:48.740910+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -3033,16 +3037,17 @@
         "open-weight LLM lab",
         "AI models",
         "open-source LLMs",
-        "open-weight foundation models"
+        "open-weight foundation models",
+        "foundation models"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-09T05:41:43.881750+00:00",
-      "last_seen": "2026-12-07T22:10:07.394303+00:00"
+      "last_seen": "2026-12-11T17:12:45.208526+00:00"
     },
     "stanford university": {
       "name": "Stanford University",
@@ -10829,12 +10834,14 @@
       "sectors": [
         "research university"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T08:11:06.955753+00:00",
-      "last_seen": "2026-11-17T08:11:06.955753+00:00"
+      "last_seen": "2026-12-11T17:12:45.208526+00:00"
     },
     "pretxt ai": {
       "name": "Pretxt AI",
@@ -11544,9 +11551,9 @@
       ],
       "hot": "hot",
       "ticker": "HPE",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-17T15:11:12.258072+00:00",
-      "last_seen": "2026-12-03T09:09:52.534557+00:00"
+      "last_seen": "2026-12-11T17:12:47.389773+00:00"
     },
     "lux": {
       "name": "Lux",
@@ -13155,22 +13162,8 @@
       "name": "ERCOT",
       "type": "institution",
       "sectors": [
-        "Texas grid operator"
-      ],
-      "sector_tags": [
-        "能源板块"
-      ],
-      "hot": null,
-      "ticker": null,
-      "mentions": 1,
-      "first_seen": "2026-11-18T15:11:09.958945+00:00",
-      "last_seen": "2026-11-18T15:11:09.958945+00:00"
-    },
-    "public utility commission of texas": {
-      "name": "Public Utility Commission of Texas",
-      "type": "institution",
-      "sectors": [
-        "Texas utility regulator"
+        "Texas grid operator",
+        "grid operator (Texas)"
       ],
       "sector_tags": [
         "能源板块"
@@ -13179,7 +13172,23 @@
       "ticker": null,
       "mentions": 2,
       "first_seen": "2026-11-18T15:11:09.958945+00:00",
-      "last_seen": "2026-12-07T11:10:12.251110+00:00"
+      "last_seen": "2026-12-11T17:12:46.573493+00:00"
+    },
+    "public utility commission of texas": {
+      "name": "Public Utility Commission of Texas",
+      "type": "institution",
+      "sectors": [
+        "Texas utility regulator",
+        "utility regulator"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 3,
+      "first_seen": "2026-11-18T15:11:09.958945+00:00",
+      "last_seen": "2026-12-11T17:12:46.573493+00:00"
     },
     "penguin solutions": {
       "name": "Penguin Solutions",
@@ -17805,9 +17814,9 @@
       ],
       "hot": "hot",
       "ticker": "DLR",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-25T09:11:19.252647+00:00",
-      "last_seen": "2026-12-09T17:11:59.233749+00:00"
+      "last_seen": "2026-12-11T17:12:47.932131+00:00"
     },
     "global switch": {
       "name": "Global Switch",
@@ -18787,16 +18796,17 @@
       "name": "Sharon AI",
       "type": "company",
       "sectors": [
-        "neocloud / GPU cloud (Australia)"
+        "neocloud / GPU cloud (Australia)",
+        "neocloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-26T20:35:54.835850+00:00",
-      "last_seen": "2026-11-26T20:35:54.835850+00:00"
+      "last_seen": "2026-12-11T17:12:47.932131+00:00"
     },
     "esds software solution": {
       "name": "ESDS Software Solution",
@@ -18824,9 +18834,9 @@
       ],
       "hot": null,
       "ticker": "NXT.AX",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-26T20:35:54.835850+00:00",
-      "last_seen": "2026-11-26T20:35:54.835850+00:00"
+      "last_seen": "2026-12-11T17:12:47.932131+00:00"
     },
     "greensquaredc": {
       "name": "GreenSquareDC",
@@ -26039,14 +26049,17 @@
       "name": "Verizon Communications",
       "type": "company",
       "sectors": [
-        "wireless carrier"
+        "wireless carrier",
+        "telecom operator"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "edge AI板块"
+      ],
       "hot": null,
       "ticker": "VZ",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-09T16:10:17.009204+00:00",
-      "last_seen": "2026-12-09T16:10:17.009204+00:00"
+      "last_seen": "2026-12-11T17:12:47.389773+00:00"
     },
     "qtrex quantum": {
       "name": "QTREX Quantum",
@@ -27101,6 +27114,147 @@
       "mentions": 1,
       "first_seen": "2026-12-11T14:11:00.377422+00:00",
       "last_seen": "2026-12-11T14:11:00.377422+00:00"
+    },
+    "deepautoai": {
+      "name": "DeepAuto.ai",
+      "type": "company",
+      "sectors": [
+        "AI agents / agentic memory"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:45.208526+00:00",
+      "last_seen": "2026-12-11T17:12:45.208526+00:00"
+    },
+    "fontainebleau digital": {
+      "name": "Fontainebleau Digital",
+      "type": "company",
+      "sectors": [
+        "data center land / development"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:45.743042+00:00",
+      "last_seen": "2026-12-11T17:12:45.743042+00:00"
+    },
+    "warfield 18": {
+      "name": "Warfield 18 LLC",
+      "type": "company",
+      "sectors": [
+        "real estate development"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:45.743042+00:00",
+      "last_seen": "2026-12-11T17:12:45.743042+00:00"
+    },
+    "texas water development board": {
+      "name": "Texas Water Development Board",
+      "type": "institution",
+      "sectors": [
+        "water regulator"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:46.573493+00:00",
+      "last_seen": "2026-12-11T17:12:46.573493+00:00"
+    },
+    "wind river": {
+      "name": "Wind River",
+      "type": "company",
+      "sectors": [
+        "edge cloud software"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:47.389773+00:00",
+      "last_seen": "2026-12-11T17:12:47.389773+00:00"
+    },
+    "goodman": {
+      "name": "Goodman Group",
+      "type": "company",
+      "sectors": [
+        "industrial real estate / data center development"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:47.932131+00:00",
+      "last_seen": "2026-12-11T17:12:47.932131+00:00"
+    },
+    "karman industries": {
+      "name": "Karman Industries",
+      "type": "company",
+      "sectors": [
+        "data center cooling / CO2 heat pumps"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:48.740910+00:00",
+      "last_seen": "2026-12-11T17:12:48.740910+00:00"
+    },
+    "interlagos": {
+      "name": "Interlagos",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:48.740910+00:00",
+      "last_seen": "2026-12-11T17:12:48.740910+00:00"
+    },
+    "riot ventures": {
+      "name": "Riot Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:48.740910+00:00",
+      "last_seen": "2026-12-11T17:12:48.740910+00:00"
+    },
+    "jane street": {
+      "name": "Jane Street",
+      "type": "company",
+      "sectors": [
+        "trading firm / investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T17:12:48.740910+00:00",
+      "last_seen": "2026-12-11T17:12:48.740910+00:00"
     }
   },
   "edges": [
@@ -44866,6 +45020,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 18 Nov 2026 15:03:38 +0000",
           "added_at": "2026-11-18T15:11:09.958945+00:00"
+        },
+        {
+          "description": "ERCOT 完成数据中心并网审计(234 个可行、18 个取消),将于 12 月 17 日 PUCT 会议讨论,并与 PUCT 联合向 25MW 以上项目发放社区影响问卷",
+          "article_title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:37:24 +0000",
+          "added_at": "2026-12-11T17:12:46.573493+00:00"
         }
       ]
     },
@@ -67547,6 +67709,291 @@
           "added_at": "2026-12-11T16:12:28.271055+00:00"
         }
       ]
+    },
+    {
+      "source": "kaist",
+      "target": "deepautoai",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "KAIST 与 DeepAuto.ai 研究者共同开发开源 Agent 记忆后端 WikiTrace(Apache 2.0),可回溯记忆背后的决策与轨迹",
+          "article_title": "Researchers Introduced Wikitrace, A New Framework for Agentic Memory",
+          "article_url": "https://www.deeplearning.ai/the-batch/an-agents-memories-are-its-choices/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-11T08:15:00.000-08:00",
+          "added_at": "2026-12-11T17:12:45.208526+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fontainebleau digital",
+      "target": "coreweave",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Fontainebleau Digital 持有佛州 Indiantown 前钢厂 superfund 地块,作为开发伙伴与 CoreWeave 推进 192.5MW 的 Project Growler",
+          "article_title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+          "article_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:42:01 +0000",
+          "added_at": "2026-12-11T17:12:45.743042+00:00"
+        }
+      ]
+    },
+    {
+      "source": "warfield 18",
+      "target": "coreweave",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Warfield 18 LLC 共同持有 Indiantown 地块并作为开发伙伴,CoreWeave 负责建设和运营数据中心",
+          "article_title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+          "article_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:42:01 +0000",
+          "added_at": "2026-12-11T17:12:45.743042+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ercot",
+      "target": "texas water development board",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ERCOT 与德州水务发展委员会等一起要求大型数据中心披露用电、用水、外国所有权等信息",
+          "article_title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:37:24 +0000",
+          "added_at": "2026-12-11T17:12:46.573493+00:00"
+        }
+      ]
+    },
+    {
+      "source": "samsung electronics",
+      "target": "verizon communications",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Verizon 上线采用三星 vRAN 的商用基站,支持 AI 信道分类与链路自适应,三星宣称容量提升 2.5 倍(厂商数据)",
+          "article_title": "Samsung powers Verizon toward 6G with vRAN deployment",
+          "article_url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:33:22 +0000",
+          "added_at": "2026-12-11T17:12:47.389773+00:00"
+        }
+      ]
+    },
+    {
+      "source": "intel",
+      "target": "samsung electronics",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "三星 vRAN 栈运行在 Intel Xeon 6(Granite Rapids,最多 72 核)SoC 上,双方此前已完成实验室验证",
+          "article_title": "Samsung powers Verizon toward 6G with vRAN deployment",
+          "article_url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:33:22 +0000",
+          "added_at": "2026-12-11T17:12:47.389773+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hewlett packard enterprise",
+      "target": "verizon communications",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Verizon 的三星 vRAN 站点运行在 HPE ProLiant Gen12 服务器上",
+          "article_title": "Samsung powers Verizon toward 6G with vRAN deployment",
+          "article_url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:33:22 +0000",
+          "added_at": "2026-12-11T17:12:47.389773+00:00"
+        }
+      ]
+    },
+    {
+      "source": "wind river",
+      "target": "verizon communications",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Wind River 云软件作为 Verizon 三星 vRAN 部署的云平台层",
+          "article_title": "Samsung powers Verizon toward 6G with vRAN deployment",
+          "article_url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:33:22 +0000",
+          "added_at": "2026-12-11T17:12:47.389773+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital realty",
+      "target": "nextdc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Digital Realty 与 Goodman 各持一半的 Ackland 拟取得 NextDC 19.9% 权益(9.9% 为总收益互换),成为最大股东,NextDC 董事会反对",
+          "article_title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:16:16 +0000",
+          "added_at": "2026-12-11T17:12:47.932131+00:00"
+        }
+      ]
+    },
+    {
+      "source": "goodman",
+      "target": "nextdc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Goodman 通过与 Digital Realty 对半持有的 Ackland 拟取得 NextDC 19.9% 权益",
+          "article_title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:16:16 +0000",
+          "added_at": "2026-12-11T17:12:47.932131+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital realty",
+      "target": "goodman",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "两家以对半持股载体 Ackland Investments No.1 联合入股 NextDC",
+          "article_title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:16:16 +0000",
+          "added_at": "2026-12-11T17:12:47.932131+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital realty",
+      "target": "nextdc",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "NextDC 董事会称 Digital Realty 和 Goodman 是竞争对手,不支持给其董事会席位",
+          "article_title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:16:16 +0000",
+          "added_at": "2026-12-11T17:12:47.932131+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nextdc",
+      "target": "openai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "OpenAI 是 NextDC 的数据中心客户",
+          "article_title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:16:16 +0000",
+          "added_at": "2026-12-11T17:12:47.932131+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nextdc",
+      "target": "sharon ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Sharon AI 是 NextDC 的数据中心客户",
+          "article_title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 16:16:16 +0000",
+          "added_at": "2026-12-11T17:12:47.932131+00:00"
+        }
+      ]
+    },
+    {
+      "source": "interlagos",
+      "target": "karman industries",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Interlagos 领投 Karman 3.2 亿美元 B 轮(投后估值 16 亿美元)",
+          "article_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "article_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+          "added_at": "2026-12-11T17:12:48.740910+00:00"
+        }
+      ]
+    },
+    {
+      "source": "riot ventures",
+      "target": "karman industries",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Riot Ventures 联合领投 Karman 3.2 亿美元 B 轮",
+          "article_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "article_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+          "added_at": "2026-12-11T17:12:48.740910+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "karman industries",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Google 参投 Karman B 轮,Karman 的 CO2 热泵 HPU 用于数据中心排热",
+          "article_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "article_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+          "added_at": "2026-12-11T17:12:48.740910+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "karman industries",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Microsoft 参投 Karman B 轮",
+          "article_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "article_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+          "added_at": "2026-12-11T17:12:48.740910+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jane street",
+      "target": "karman industries",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Jane Street 参投 Karman B 轮",
+          "article_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "article_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+          "added_at": "2026-12-11T17:12:48.740910+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -80860,6 +81307,96 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 11 Dec 2026 15:00:42 +0000",
       "added_at": "2026-12-11T16:12:31.334906+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "WikiTrace 显示 Agent 记忆会因写入/检索错误导致 regression,用回溯轨迹核查记忆把 regression 降到 5%:Agent 长任务可靠性瓶颈推动推理 token 消耗和记忆/编排软件层,属研究层面方向性弱利好,方法开源难形成独占壁垒",
+      "article_title": "Researchers Introduced Wikitrace, A New Framework for Agentic Memory",
+      "article_url": "https://www.deeplearning.ai/the-batch/an-agents-memories-are-its-choices/",
+      "source_name": "DeepLearning.AI - The Batch (Research)",
+      "published": "2026-12-11T08:15:00.000-08:00",
+      "added_at": "2026-12-11T17:12:45.476232+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "CoreWeave 在融资收紧背景下仍在佛州 superfund 棕地规划 192.5MW 园区(开发方持地、CoreWeave 运营),是 neocloud 继续储备站点的信号,但仍待审批与电力,无锚定客户前确定性打折",
+      "article_title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "article_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 16:42:01 +0000",
+      "added_at": "2026-12-11T17:12:46.010929+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Indiantown 同镇叠加 CoreWeave 192.5MW、Silver Fox、Tesoro Groves 等大项目,项目卡在公用事业评估,利好当地受监管公用事业(FPL/NextEra)和输变电设备商",
+      "article_title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "article_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 16:42:01 +0000",
+      "added_at": "2026-12-11T17:12:46.272094+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "ERCOT 预测 2032 年德州峰值负荷升至 184.3GW(约为历史峰值两倍),瓶颈是输电与发电建设速度:利好快速上线的燃气发电与独立发电商、变压器/高压输电设备,以及储能与需求响应",
+      "article_title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 16:37:24 +0000",
+      "added_at": "2026-12-11T17:12:46.851947+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "ERCOT 审计 252 个数据中心并网项目仅取消 18 个,确认 AI 数据中心需求真实存在,是需求端强验证;但兑现取决于电力按时到位和新州政府政策",
+      "article_title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 16:37:24 +0000",
+      "added_at": "2026-12-11T17:12:47.117925+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Verizon 商用三星 vRAN(Intel Xeon 6 + HPE + Wind River),基站服务器腾出算力跑 AI 链路自适应等功能,AI 推理开始以网络功能形式部署在基站侧;运营商瓶颈是 TCO,性能数字为三星宣称,部署从新建站点起步,节奏偏慢",
+      "article_title": "Samsung powers Verizon toward 6G with vRAN deployment",
+      "article_url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 16:33:22 +0000",
+      "added_at": "2026-12-11T17:12:47.662290+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "NextDC 因墨尔本电网延误递延 1.4 亿澳元收入、股价跌 45%,Digital Realty 与 Goodman 趁机入股 19.9%:数据中心层出现分化,交付能力受电力约束的运营商被市场惩罚,掌握电力与土地者处于收购方位置",
+      "article_title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 16:16:16 +0000",
+      "added_at": "2026-12-11T17:12:48.203106+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "NextDC 墨尔本站点因电网升级工程延误被迫递延收入并暂停多个项目,澳大利亚电网升级速度直接转化为数据中心收入风险,利好输变电工程与电网设备",
+      "article_title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 16:16:16 +0000",
+      "added_at": "2026-12-11T17:12:48.470733+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Karman 融资 3.2 亿美元做 CO2 涡轮热泵 HPU,宣称单台替代五台冷水机组、省电 10%(公司数据,2027 年夏才量产):冷却是数据中心第二大能耗,排热能效提升直接缓解电网压力",
+      "article_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "article_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+      "added_at": "2026-12-11T17:12:49.020022+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google、Microsoft 参投 Karman,机架功率走向 600kW,散热瓶颈吸引资本从芯片级到排热设备全面涌入;短期液冷硬件(Vertiv 等)仍是确定性受益方,新型热泵对传统冷水机组厂商构成中期挑战",
+      "article_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "article_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+      "added_at": "2026-12-11T17:12:49.279627+00:00"
     }
   ]
 }
