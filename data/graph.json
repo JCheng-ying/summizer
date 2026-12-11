@@ -12552,9 +12552,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T21:11:21.777206+00:00",
-      "last_seen": "2026-12-03T09:09:52.534557+00:00"
+      "last_seen": "2026-12-11T20:10:09.926244+00:00"
     },
     "motiv space systems": {
       "name": "Motiv Space Systems",
@@ -12980,9 +12980,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-18T13:11:49.640058+00:00",
-      "last_seen": "2026-12-01T09:10:53.591226+00:00"
+      "last_seen": "2026-12-11T20:10:09.926244+00:00"
     },
     "giga energy": {
       "name": "Giga Energy",
@@ -44842,6 +44842,14 @@
           "source_name": "The Quantum Insider",
           "published": "Wed, 18 Nov 2026 12:03:29 +0000",
           "added_at": "2026-11-18T13:11:49.640058+00:00"
+        },
+        {
+          "description": "Alice & Bob 入选 PROQCIMA 第二阶段(三家之一),将在硬件上验证容错纠错并演示逻辑比特上的算法构件",
+          "article_title": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
+          "article_url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 19:30:52 +0000",
+          "added_at": "2026-12-11T20:10:09.926244+00:00"
         }
       ]
     },
@@ -81516,6 +81524,15 @@
       "source_name": "DataCenterDynamics",
       "published": "Fri, 11 Dec 2026 17:23:37 +0000",
       "added_at": "2026-12-11T18:10:10.574562+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "法国 DGA 主导的 PROQCIMA 进入按阶段淘汰的竞争期,Alice & Bob 入选第二阶段(公司新闻稿,未经独立验证),国家级采购把可扩展逻辑比特纠错设为考核瓶颈,利好通过考核的硬件公司及纠错解码、超导低温上游",
+      "article_title": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
+      "article_url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 19:30:52 +0000",
+      "added_at": "2026-12-11T20:10:10.216744+00:00"
     }
   ]
 }
