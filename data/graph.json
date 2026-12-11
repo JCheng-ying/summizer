@@ -855,7 +855,8 @@
         "launch, Starlink, AI, orbital data centers",
         "launch / satellite internet",
         "launch / satellite / orbital compute",
-        "launch / satellite internet / orbital compute"
+        "launch / satellite internet / orbital compute",
+        "launch services / satellite broadband"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -863,9 +864,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 38,
+      "mentions": 39,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-09T15:12:00.098030+00:00"
+      "last_seen": "2026-12-11T16:12:28.271055+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -3476,15 +3477,17 @@
     "eutelsat": {
       "name": "Eutelsat",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "satellite operator / LEO broadband (OneWeb)"
+      ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-15T06:02:52.416096+00:00",
-      "last_seen": "2026-08-15T06:02:52.416096+00:00"
+      "last_seen": "2026-12-11T16:12:28.271055+00:00"
     },
     "telesat": {
       "name": "Telesat",
@@ -15905,16 +15908,17 @@
       "name": "Airbus",
       "type": "company",
       "sectors": [
-        "aerospace"
+        "aerospace",
+        "aerospace / satellite manufacturing"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T13:11:51.320621+00:00",
-      "last_seen": "2026-11-30T23:06:03.995113+00:00"
+      "last_seen": "2026-12-11T16:12:28.271055+00:00"
     },
     "amadeus capital partners": {
       "name": "Amadeus Capital Partners",
@@ -67513,6 +67517,36 @@
           "added_at": "2026-12-11T14:11:01.406561+00:00"
         }
       ]
+    },
+    {
+      "source": "airbus",
+      "target": "eutelsat",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Airbus Defence and Space 在图卢兹制造新一代 OneWeb 低轨卫星,Eutelsat 此前还追加采购 229 颗",
+          "article_title": "Eutelsat launches 32 next gen OneWeb broadband satellites",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eutelsat-launches-32-next-gen-oneweb-broadband-satellites/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 15:53:41 +0000",
+          "added_at": "2026-12-11T16:12:28.271055+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "eutelsat",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SpaceX Falcon 9 于 12 月 7 日从 Vandenberg 发射首批 32 颗新一代 OneWeb 卫星(669 颗更新计划的第一批)",
+          "article_title": "Eutelsat launches 32 next gen OneWeb broadband satellites",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eutelsat-launches-32-next-gen-oneweb-broadband-satellites/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 15:53:41 +0000",
+          "added_at": "2026-12-11T16:12:28.271055+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -80754,6 +80788,78 @@
       "source_name": "The Quantum Insider",
       "published": "Fri, 11 Dec 2026 12:51:03 +0000",
       "added_at": "2026-12-11T14:11:01.674049+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Eutelsat 启动 669 颗 OneWeb 换代并规划 528 颗 Eutelsat Next:低轨星座资本开支是循环性的,瓶颈在发射运力和持续融资,最确定受益的是发射服务(SpaceX,欧洲侧 Ariane 6 若提频)和卫星制造(Airbus),地面信关站随之扩张;Eutelsat 自身融资能力仍待观察",
+      "article_title": "Eutelsat launches 32 next gen OneWeb broadband satellites",
+      "article_url": "https://www.datacenterdynamics.com/en/news/eutelsat-launches-32-next-gen-oneweb-broadband-satellites/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 15:53:41 +0000",
+      "added_at": "2026-12-11T16:12:28.536760+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "DCD 观点文章:AI 训练使 GPU 集群功耗在微秒级同步摆动,并可能向电网回灌谐波(尚未有测量数据):瓶颈从并网总量延伸到电能动态特性,利好机架/园区储能平滑、电能质量治理(有源滤波、谐波测量)和电力测试仪器这一层",
+      "article_title": "After the grid date, who reads the first fault?",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 15:29:30 +0000",
+      "added_at": "2026-12-11T16:12:29.039575+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "DCD 观点文章:并网后 AI 机房的光纤与电力故障需要设施侧看到 IT 侧训练排程,且熟练技术员稀缺:利好打通 DCIM 与 GPU 集群调度的基础设施软件及自动诊断工具,属于对算力基础设施运维层的弱旁证",
+      "article_title": "After the grid date, who reads the first fault?",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 15:29:30 +0000",
+      "added_at": "2026-12-11T16:12:29.302532+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Axios 报道美国官员与头部 AI 公司讨论'软国有化'(派驻国安人员、部署前联邦审批),而大量顶尖研究员难以获得安全许可:同时作用于人才与发布节奏两个瓶颈,对模型层/应用层是不确定性利空;具备政府安全体系的厂商和算力基础设施相对受益,目前仍处讨论阶段",
+      "article_title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "article_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 11 Dec 2026 16:05:06 +0000",
+      "added_at": "2026-12-11T16:12:29.801801+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "黄仁勋众议院情报委员会闭门听证反应负面,议员借 Megaspeed 问题扩大调查商务部出口管制执行:瓶颈从 Nvidia 自身合规转向出口规则可能整体收紧,延续性利空 Nvidia 及依赖其出货的东南亚区域数据中心/neocloud,并可能波及其他 AI 芯片厂商;合规追踪层相对受益",
+      "article_title": "Jensen Huang had another bad day in Congress",
+      "article_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 11 Dec 2026 15:59:27 +0000",
+      "added_at": "2026-12-11T16:12:30.299539+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "美联储加息叠加 Nvidia 走私、neocloud 支出预测下调 40%,道指纳指单日跌 3%,而 VC 仍大量投 AI 初创:AI 基础设施瓶颈转向资本成本,高杠杆 neocloud 首当其冲,超大规模云厂商及 Broadcom 等供货方相对稳,SaaS 面临重估;短期偏利空,冷却与光互联等解决具体瓶颈的环节仍吸引资本",
+      "article_title": "Investors grow even warier of stocks exposed to AI while VCs keep investing in AI startups",
+      "article_url": "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 11 Dec 2026 15:00:42 +0000",
+      "added_at": "2026-12-11T16:12:30.800157+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "SiliconANGLE 周报:IBM 量子收入预测、Google 与 MIT 首笔商用量子计算机交易、Atom Computing 融资 3.55 亿美元,加上后量子加密紧迫性上升,量子线相对独立于 AI 情绪偏利好;但多数公司未盈利,对加息周期同样敏感",
+      "article_title": "Investors grow even warier of stocks exposed to AI while VCs keep investing in AI startups",
+      "article_url": "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 11 Dec 2026 15:00:42 +0000",
+      "added_at": "2026-12-11T16:12:31.066009+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "SiliconANGLE 周报:Mecka 以 14 亿美元估值融资 1.26 亿、Overland AI 融资 3.6 亿、AMD 收购 Robotec.ai,physical AI 仍吸引一级市场资金;但均为私募估值,在公开市场对 AI 转弱、利率上行背景下尚未经检验",
+      "article_title": "Investors grow even warier of stocks exposed to AI while VCs keep investing in AI startups",
+      "article_url": "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 11 Dec 2026 15:00:42 +0000",
+      "added_at": "2026-12-11T16:12:31.334906+00:00"
     }
   ]
 }

@@ -1,0 +1,18 @@
+# Investors grow even warier of stocks exposed to AI while VCs keep investing in AI startups
+https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/
+
+这是 SiliconANGLE 的每周新闻汇总,里面大部分事件之前已经单独写过,这里只抓它最核心的那个判断:公开市场和一级市场对 AI 的态度正在分叉。如果这个分叉持续,意味着 AI 产业的融资结构正在从"公开市场估值 + 循环融资撑起来的基础设施扩张"转向"风险资本继续押注应用和新技术、但基础设施扩张放缓",而利率是这次转向的直接触发因素。
+
+文章指出,周四道指和纳指都下跌了 3%,原因是美联储加息并暗示明年还会继续加息,让投资者开始怀疑在更高利率下,GPU 和数据中心的融资能不能继续以这么快的速度推进;作者的判断是"大概不能",尤其是在"蓝色浪潮"可能带来对 AI 和数据中心更严监管的背景下。文章提到的几个压力点是:第一,Nvidia 基本承认了 GPU 被走私到中国,年薪已降到 1 美元的黄仁勋向国会承诺制止,其中一个手段是对发往区域数据中心运营商的芯片保留所有权;第二,支撑 neocloud 的循环融资可能在放缓,Nscale 在四处找钱,Bloomberg 预测 neocloud 到 2030 年的支出会比此前预测低 40%;第三,Adobe 的财报继续让投资者担心"SaaSpocalypse",也就是软件公司被 AI 替代的风险。
+
+但文章也给出了反面信号。第一,很难判断这些对 Nvidia 本身影响有多大,因为它略超一半的收入来自大型云厂商,而这些客户受影响不大;第二,Broadcom 季度收入增长超出分析师预期,AI 芯片收入增长 245%,它为越来越多的 Nvidia 竞争者造芯片;第三,风险投资依然热情,这一周又出现了一波 1 亿美元以上的融资。汇总列表里与六个板块直接相关的融资和交易包括:Samsung 以 145 亿美元收购冷却技术公司 Modexus Solutions,前比特币矿企 Giga Energy 为 AI 数据中心融资 4.65 亿美元,硅光子初创公司 Ceres 融资 6,500 万美元用于 AI 推理,Atom Computing 融资 3.55 亿美元,Blue Origin 完成首轮超过 100 亿美元的外部融资,自主军用车辆公司 Overland AI 融资 3.6 亿美元,机器人公司 Mecka 以 14 亿美元估值融资 1.26 亿美元,AMD 收购机器人测试初创公司 Robotec.ai。文章还提到,加密被破解的担忧在升级,NSA 已经要求基础模型公司放缓相关研究;量子计算继续升温,Google 和 MIT 签了第一笔商用量子计算机交易,IBM 预测量子业务未来会有数十亿美元收入。
+
+个人看法:这周的大多数事件单独写过,比如 [Bloomberg Intelligence revises neocloud spending forecasts down by 40%](2026-12-07-bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40.md)、[Nscale’s Anthropic data center on hold as Nvidia’s austerity bites](2026-12-10-nscale-s-anthropic-data-center-on-hold-as-nvidia-s-austerity-bites.md)、[It’s business as usual for Broadcom as AI chip sales surge 245%, driving another earnings and revenue beat](2026-12-09-it-s-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-e.md) 和 [Adobe’s stock tumbles on rising concerns it’ll become the first victim of the ‘SaaSpocalypse’](2026-12-09-adobe-s-stock-tumbles-on-rising-concerns-it-ll-become-the-first-victim-of-the-sa.md)。这篇汇总新增的关键信息是加息这个宏观变量,它让之前那几条线索有了一个共同的解释。
+
+先找瓶颈:AI 基础设施扩张当下最大的瓶颈正在从"电力和芯片供给"转向"资本成本"。neocloud 的商业模式本质上是借钱买 GPU、再用长期合同的租金还债,利率一上升,这个模式的利差首先被压缩,所以 Nscale 这类高杠杆 neocloud 最先感受到压力。而 Nvidia 主要卖给资产负债表很厚、靠自有现金流投资的大型云厂商,受影响就小得多。所以我认为 AI 板块内部会分层:第一层,资金实力最强的超大规模云厂商(Microsoft、Google、Amazon、Meta)和给它们供货的芯片厂商相对稳,Broadcom 的定制 ASIC 业务甚至在逆势加速,说明大厂在用自研芯片降低对 Nvidia 的依赖;第二层,依赖外部融资的 neocloud 和区域数据中心运营商是这一轮加息最直接的受害者;第三层,应用层的 SaaS 公司面临"被 AI 替代"的估值重估,Adobe 是第一个被市场点名的。
+
+和之前写的 [Nvidia, OpenAI earnings revelations send tech stocks lower](2026-12-04-nvidia-openai-earnings-revelations-send-tech-stocks-lower.md) 连起来看,公开市场对 AI 的态度已经连续几周转弱,而一级市场的钱仍在大量流入——这种分叉在历史上往往意味着一级市场估值滞后于二级市场,后续可能会有一个下修过程。所以对 AI 板块,我的判断是短期偏利空,但基础设施层里的"解决瓶颈者"仍有结构性机会:Samsung 收购 Modexus、Ceres 的硅光子融资,说明冷却和光互联这两个具体瓶颈仍在吸引资本。
+
+量子计算板块则相对独立于这轮情绪。之前写过的 [IBM Projects Annual Revenue Potential of $30 Billion Within a Decade](2026-12-10-ibm-projects-annual-revenue-potential-of-30-billion-within-a-decade.md)、[Google Quantum Computer to be Installed at MIT’s Bew Quantum Systems Laboratory](2026-12-09-google-quantum-computer-to-be-installed-at-mit-s-bew-quantum-systems-laboratory.md) 和 [Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation](2026-12-08-atom-computing-raises-355-million-in-series-d-funding-at-5-9-billion-valuation.md) 说明资金和商业化进展都在往前走,加上后量子加密的紧迫性在上升,这条线目前是利好。不过量子公司多数还没有盈利,对利率同样敏感,如果加息周期拉长,估值也难以完全独立。机器人板块同理,Mecka、Overland AI 的大额融资和 AMD 收购 Robotec.ai 说明 physical AI 仍在吸引一级市场资金,但这些都是私募估值,还没有经过公开市场的检验。
+
+现在只能说 AI 板块进入了一个对资本成本更敏感的阶段,还谈不上周期见顶。值得关注的是下周 Oracle 和 Micron 的财报:Oracle 是高杠杆扩张 AI 数据中心的代表,Micron 则直接反映 HBM 内存需求,这两份财报会比任何汇总文章都更直接地说明加息是否已经开始传导到 AI 基础设施的订单上。
