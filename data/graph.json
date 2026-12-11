@@ -266,11 +266,13 @@
         "AI chips / GPU",
         "GPUs",
         "AI chips / data center networking",
-        "AI chips / models"
+        "AI chips / models",
+        "AI accelerators / quantum-classical software",
+        "AI accelerators / robotics simulation"
       ],
-      "mentions": 172,
+      "mentions": 176,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-10T04:09:48.850650+00:00",
+      "last_seen": "2026-12-11T04:01:15.153179+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -445,16 +447,17 @@
         "AI models / agents",
         "AI models",
         "frontier models / personal agent Dots",
-        "LLM developer"
+        "LLM developer",
+        "frontier AI models / ChatGPT"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 68,
+      "mentions": 69,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-10T01:10:15.707258+00:00"
+      "last_seen": "2026-12-11T04:01:08.478501+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -485,7 +488,8 @@
         "cloud / AI infrastructure",
         "hyperscaler / cloud",
         "e-commerce / cloud / satellite internet",
-        "e-commerce / cloud / devices"
+        "e-commerce / cloud / devices",
+        "cloud / Amazon Leo LEO constellation"
       ],
       "sector_tags": [
         "AI板块",
@@ -497,9 +501,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 60,
+      "mentions": 61,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T14:10:42.104000+00:00"
+      "last_seen": "2026-12-11T04:01:06.816114+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -549,9 +553,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 92,
+      "mentions": 94,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-10T04:09:48.850650+00:00"
+      "last_seen": "2026-12-11T04:01:11.689384+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1253,9 +1257,9 @@
       ],
       "hot": "hot",
       "ticker": "RGTI",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-07T14:13:18.751059+00:00"
+      "last_seen": "2026-12-11T04:01:07.928588+00:00"
     },
     "dwave quantum": {
       "name": "D-Wave Quantum",
@@ -1292,7 +1296,8 @@
         "enterprise software / quantum computing",
         "enterprise IT / quantum computing / quantum-safe security",
         "computing / quantum",
-        "enterprise IT"
+        "enterprise IT",
+        "quantum computing / hybrid cloud"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1300,9 +1305,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 25,
+      "mentions": 26,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-09T18:10:35.312363+00:00"
+      "last_seen": "2026-12-11T04:01:07.928588+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -2033,7 +2038,8 @@
         "internet / cloud / AI",
         "search / advertising / cloud",
         "big tech / AI",
-        "search / AI / cloud"
+        "search / AI / cloud",
+        "Google / Gemini"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2045,9 +2051,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 81,
+      "mentions": 82,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-10T01:10:15.707258+00:00"
+      "last_seen": "2026-12-11T04:01:08.478501+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2413,16 +2419,17 @@
       "type": "company",
       "sectors": [
         "power equipment",
-        "power management"
+        "power management",
+        "power management / grid"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "ETN",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-11T04:01:07.384472+00:00"
     },
     "bloom energy": {
       "name": "Bloom Energy",
@@ -2844,9 +2851,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T05:07:37.450235+00:00",
-      "last_seen": "2026-12-07T14:13:16.606022+00:00"
+      "last_seen": "2026-12-11T04:01:13.985619+00:00"
     },
     "thinking machines": {
       "name": "Thinking Machines",
@@ -3281,16 +3288,18 @@
       "name": "Black Forest Labs",
       "type": "company",
       "sectors": [
-        "generative image models"
+        "generative image models",
+        "generative image/video models (FLUX) / robotics foundation models"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "机器人板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-15T05:50:17.048449+00:00",
-      "last_seen": "2026-11-13T23:09:29.373228+00:00"
+      "last_seen": "2026-12-11T04:01:13.985619+00:00"
     },
     "bytedance": {
       "name": "ByteDance",
@@ -3342,16 +3351,17 @@
       "name": "U.S. Space Force",
       "type": "institution",
       "sectors": [
-        "military space"
+        "military space",
+        "military space / launch range"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-15T05:55:30.112336+00:00",
-      "last_seen": "2026-12-09T14:10:41.306404+00:00"
+      "last_seen": "2026-12-11T04:01:06.816114+00:00"
     },
     "kratos defense and security": {
       "name": "Kratos Defense and Security",
@@ -4189,16 +4199,17 @@
       "type": "institution",
       "sectors": [
         "legged/humanoid robot locomotion research",
-        "robotics research"
+        "robotics research",
+        "university"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-09-16T06:31:57.817193+00:00",
-      "last_seen": "2026-10-09T05:01:39.884358+00:00"
+      "last_seen": "2026-12-11T04:01:13.985619+00:00"
     },
     "ubtech": {
       "name": "UBTECH",
@@ -4769,7 +4780,8 @@
         "AI cloud / neocloud",
         "AI cloud / data centers",
         "AI neocloud / data centers",
-        "AI infrastructure developer"
+        "AI infrastructure developer",
+        "neocloud / AI data centers"
       ],
       "sector_tags": [
         "AI板块",
@@ -4777,9 +4789,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-11-02T01:41:24.097297+00:00",
-      "last_seen": "2026-12-01T21:11:01.224495+00:00"
+      "last_seen": "2026-12-11T04:01:11.689384+00:00"
     },
     "krafton": {
       "name": "Krafton",
@@ -4844,9 +4856,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-08T13:11:31.912778+00:00"
+      "last_seen": "2026-12-11T04:01:07.928588+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -5165,16 +5177,17 @@
       "type": "company",
       "sectors": [
         "banking",
-        "financial services"
+        "financial services",
+        "banking / quantum finance research"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "hot",
       "ticker": "JPM",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-06T06:49:27.820350+00:00",
-      "last_seen": "2026-12-08T14:12:08.066315+00:00"
+      "last_seen": "2026-12-11T04:01:07.384472+00:00"
     },
     "jariet": {
       "name": "Jariet Technologies",
@@ -5586,16 +5599,17 @@
       "sectors": [
         "heavy machinery / power generation",
         "heavy equipment / gas generators",
-        "gas generators / power equipment"
+        "gas generators / power equipment",
+        "gas generator sets / heavy equipment"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "CAT",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-06T07:01:17.557746+00:00",
-      "last_seen": "2026-11-19T15:10:41.317760+00:00"
+      "last_seen": "2026-12-11T04:01:11.689384+00:00"
     },
     "onepwr": {
       "name": "OnePWR",
@@ -5924,16 +5938,17 @@
       "type": "company",
       "sectors": [
         "fully reusable launch vehicles",
-        "reusable launch"
+        "reusable launch",
+        "reusable launch (Nova)"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-09T06:06:02.324434+00:00",
-      "last_seen": "2026-11-29T15:55:40.835125+00:00"
+      "last_seen": "2026-12-11T04:01:06.816114+00:00"
     },
     "space launch delta 45": {
       "name": "Space Launch Delta 45",
@@ -6439,9 +6454,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 19,
+      "mentions": 20,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-08T17:11:10.825596+00:00"
+      "last_seen": "2026-12-11T04:01:12.572374+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -7333,7 +7348,9 @@
         "US government",
         "government / CHIPS Act",
         "export controls / BIS",
-        "CHIPS Act / export controls"
+        "CHIPS Act / export controls",
+        "CHIPS Act funding / export control",
+        "export control licensing"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -7341,9 +7358,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 10,
+      "mentions": 12,
       "first_seen": "2026-11-11T06:19:45.925248+00:00",
-      "last_seen": "2026-11-30T02:03:16.927724+00:00"
+      "last_seen": "2026-12-11T04:01:12.572374+00:00"
     },
     "applied digital": {
       "name": "Applied Digital",
@@ -7931,9 +7948,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-13T06:17:13.844681+00:00",
-      "last_seen": "2026-11-30T02:03:15.841679+00:00"
+      "last_seen": "2026-12-11T04:01:13.985619+00:00"
     },
     "applied materials": {
       "name": "Applied Materials",
@@ -8099,16 +8116,17 @@
       "name": "Anyscale",
       "type": "company",
       "sectors": [
-        "distributed computing platform (Ray)"
+        "distributed computing platform (Ray)",
+        "AI application platform (Ray)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T08:09:48.085044+00:00",
-      "last_seen": "2026-11-13T08:09:48.085044+00:00"
+      "last_seen": "2026-12-11T04:01:11.689384+00:00"
     },
     "cloud native computing foundation cncf": {
       "name": "Cloud Native Computing Foundation (CNCF)",
@@ -10246,16 +10264,17 @@
       "type": "company",
       "sectors": [
         "industrial real estate / data center developer",
-        "logistics / industrial REIT"
+        "logistics / industrial REIT",
+        "industrial real estate (Prologis Ventures)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "PLD",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-16T15:11:59.855485+00:00",
-      "last_seen": "2026-11-26T20:35:43.600031+00:00"
+      "last_seen": "2026-12-11T04:01:09.847323+00:00"
     },
     "city of trenton ohio": {
       "name": "City of Trenton, Ohio",
@@ -11827,16 +11846,18 @@
       "name": "CUDA-Q",
       "type": "product",
       "sectors": [
-        "hybrid quantum-classical programming platform"
+        "hybrid quantum-classical programming platform",
+        "GPU-accelerated quantum circuit simulation"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T16:10:36.970756+00:00",
-      "last_seen": "2026-12-08T18:10:51.256859+00:00"
+      "last_seen": "2026-12-11T04:01:07.384472+00:00"
     },
     "qamelion": {
       "name": "Qamelion",
@@ -12216,16 +12237,17 @@
       "sectors": [
         "AI model router",
         "model routing / inference marketplace",
-        "LLM routing / inference aggregation"
+        "LLM routing / inference aggregation",
+        "LLM inference marketplace"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-11-25T16:11:19.738108+00:00"
+      "last_seen": "2026-12-11T04:01:11.689384+00:00"
     },
     "sqwish": {
       "name": "Sqwish",
@@ -12941,7 +12963,8 @@
       "name": "Giga Energy",
       "type": "company",
       "sectors": [
-        "modular AI data center manufacturer / developer"
+        "modular AI data center manufacturer / developer",
+        "powered land / factory-built modular AI data centers"
       ],
       "sector_tags": [
         "AI板块",
@@ -12949,9 +12972,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T13:11:50.835921+00:00",
-      "last_seen": "2026-11-18T13:11:50.835921+00:00"
+      "last_seen": "2026-12-11T04:01:09.847323+00:00"
     },
     "sealsq": {
       "name": "SEALSQ",
@@ -14588,16 +14611,17 @@
       "name": "Relativity Space",
       "type": "company",
       "sectors": [
-        "reusable medium/heavy launch vehicles (Terran R)"
+        "reusable medium/heavy launch vehicles (Terran R)",
+        "reusable heavy-lift launch (Terran R)"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T22:11:33.336118+00:00",
-      "last_seen": "2026-11-19T22:11:33.336118+00:00"
+      "last_seen": "2026-12-11T04:01:06.816114+00:00"
     },
     "boltz": {
       "name": "Boltz",
@@ -15348,16 +15372,17 @@
       "type": "company",
       "sectors": [
         "quantum foundry (IBM subsidiary)",
-        "pure-play quantum foundry (300mm superconducting)"
+        "pure-play quantum foundry (300mm superconducting)",
+        "pure-play quantum foundry"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-22T02:15:56.564982+00:00",
-      "last_seen": "2026-12-07T14:13:17.459784+00:00"
+      "last_seen": "2026-12-11T04:01:07.928588+00:00"
     },
     "infleqtion": {
       "name": "Infleqtion",
@@ -15370,9 +15395,9 @@
       ],
       "hot": null,
       "ticker": "INFQ",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-22T02:15:56.564982+00:00",
-      "last_seen": "2026-12-09T14:10:41.565799+00:00"
+      "last_seen": "2026-12-11T04:01:07.384472+00:00"
     },
     "scaleway": {
       "name": "Scaleway",
@@ -22724,9 +22749,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-04T12:11:26.853243+00:00",
-      "last_seen": "2026-12-04T12:11:26.853243+00:00"
+      "last_seen": "2026-12-11T04:01:09.847323+00:00"
     },
     "uk government": {
       "name": "UK Government",
@@ -25161,16 +25186,17 @@
       "name": "Space Florida",
       "type": "institution",
       "sectors": [
-        "Florida state aerospace development agency"
+        "Florida state aerospace development agency",
+        "state spaceport authority"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T16:10:28.246724+00:00",
-      "last_seen": "2026-12-08T16:10:28.246724+00:00"
+      "last_seen": "2026-12-11T04:01:06.816114+00:00"
     },
     "sidus space": {
       "name": "Sidus Space",
@@ -26467,6 +26493,163 @@
       "mentions": 1,
       "first_seen": "2026-12-10T09:09:45.920638+00:00",
       "last_seen": "2026-12-10T09:09:45.920638+00:00"
+    },
+    "hrl laboratories": {
+      "name": "HRL Laboratories",
+      "type": "company",
+      "sectors": [
+        "silicon-spin qubits / defense research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:07.928588+00:00",
+      "last_seen": "2026-12-11T04:01:07.928588+00:00"
+    },
+    "boston consulting": {
+      "name": "Boston Consulting Group",
+      "type": "company",
+      "sectors": [
+        "management consulting"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:07.928588+00:00",
+      "last_seen": "2026-12-11T04:01:07.928588+00:00"
+    },
+    "civ": {
+      "name": "CIV",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:09.847323+00:00",
+      "last_seen": "2026-12-11T04:01:09.847323+00:00"
+    },
+    "magnetar capital": {
+      "name": "Magnetar Capital",
+      "type": "institution",
+      "sectors": [
+        "alternative asset manager"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:09.847323+00:00",
+      "last_seen": "2026-12-11T04:01:09.847323+00:00"
+    },
+    "zainar": {
+      "name": "ZaiNar",
+      "type": "company",
+      "sectors": [
+        "wireless-network-based positioning for robots"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:13.134617+00:00",
+      "last_seen": "2026-12-11T04:01:13.134617+00:00"
+    },
+    "steve jurvetson": {
+      "name": "Steve Jurvetson",
+      "type": "person",
+      "sectors": [
+        "venture capitalist"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:13.134617+00:00",
+      "last_seen": "2026-12-11T04:01:13.134617+00:00"
+    },
+    "ifmagic ventures": {
+      "name": "IfMagic Ventures",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:13.134617+00:00",
+      "last_seen": "2026-12-11T04:01:13.134617+00:00"
+    },
+    "mimic": {
+      "name": "Mimic Robotics",
+      "type": "company",
+      "sectors": [
+        "video-action models / dexterous robotic hands"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:13.985619+00:00",
+      "last_seen": "2026-12-11T04:01:13.985619+00:00"
+    },
+    "audi": {
+      "name": "Audi",
+      "type": "company",
+      "sectors": [
+        "automaker"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:13.985619+00:00",
+      "last_seen": "2026-12-11T04:01:13.985619+00:00"
+    },
+    "lyte ai": {
+      "name": "Lyte AI",
+      "type": "company",
+      "sectors": [
+        "robotics perception / real-to-sim"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:15.153179+00:00",
+      "last_seen": "2026-12-11T04:01:15.153179+00:00"
+    },
+    "isaac sim": {
+      "name": "Isaac Sim",
+      "type": "product",
+      "sectors": [
+        "robotics simulation platform"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T04:01:15.153179+00:00",
+      "last_seen": "2026-12-11T04:01:15.153179+00:00"
     }
   },
   "edges": [
@@ -33379,6 +33562,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 09 Dec 2026 14:30:01 +0000",
           "added_at": "2026-12-09T15:12:00.646442+00:00"
+        },
+        {
+          "description": "OpenAI 公布 ChatGPT 单次查询能耗/用水数据,与 Google 此前公布的 Gemini 中位数 0.24Wh/0.26ml 形成对照",
+          "article_title": "OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water",
+          "article_url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 10 Dec 2026 11:41:08 +0000",
+          "added_at": "2026-12-11T04:01:08.478501+00:00"
         }
       ]
     },
@@ -34390,6 +34581,14 @@
           "source_name": "SiliconANGLE",
           "published": "Thu, 12 Nov 2026 14:55:04 +0000",
           "added_at": "2026-11-13T06:17:09.837038+00:00"
+        },
+        {
+          "description": "Huang 称若端到端合规模式早已到位,可防止 Megaspeed 涉嫌的芯片转运",
+          "article_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "article_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 10 Dec 2026 21:20:03 +0000",
+          "added_at": "2026-12-11T04:01:12.572374+00:00"
         }
       ]
     },
@@ -47283,6 +47482,14 @@
           "source_name": "The Quantum Insider",
           "published": "Mon, 07 Dec 2026 13:05:00 +0000",
           "added_at": "2026-12-07T14:13:17.459784+00:00"
+        },
+        {
+          "description": "Anderon 为 IBM 设立的量子代工厂,IBM 配套投入 10 亿美元",
+          "article_title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+          "article_url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 15:46:34 +0000",
+          "added_at": "2026-12-11T04:01:07.928588+00:00"
         }
       ]
     },
@@ -47298,6 +47505,14 @@
           "source_name": "The Quantum Insider",
           "published": "Fri, 20 Nov 2026 16:05:47 +0000",
           "added_at": "2026-11-22T02:15:56.564982+00:00"
+        },
+        {
+          "description": "Anderon 9 月最终确定 CHIPS 法案 10 亿美元资助",
+          "article_title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+          "article_url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 15:46:34 +0000",
+          "added_at": "2026-12-11T04:01:07.928588+00:00"
         }
       ]
     },
@@ -60982,6 +61197,14 @@
           "source_name": "The Quantum Insider",
           "published": "Mon, 07 Dec 2026 13:05:00 +0000",
           "added_at": "2026-12-07T14:13:17.459784+00:00"
+        },
+        {
+          "description": "Anderon 12 月与 Rigetti 签署量子处理器制造协议",
+          "article_title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+          "article_url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 15:46:34 +0000",
+          "added_at": "2026-12-11T04:01:07.928588+00:00"
         }
       ]
     },
@@ -65678,6 +65901,441 @@
           "source_name": "The Quantum Insider",
           "published": "Thu, 10 Dec 2026 08:19:51 +0000",
           "added_at": "2026-12-10T09:09:45.920638+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "relativity space",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Amazon Leo 与 Relativity 签署新发射协议,Relativity 提供 70 次以上 Terran R 发射,其中 28 次为确定订单,2028 年起发射",
+          "article_title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Fri, 11 Dec 2026 01:46:57 +0000",
+          "added_at": "2026-12-11T04:01:06.816114+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us space force",
+      "target": "relativity space",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "太空军授予 Relativity 进入许可,扩大 LC-16 边界以建设第二个 Terran R 发射台",
+          "article_title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Fri, 11 Dec 2026 01:46:57 +0000",
+          "added_at": "2026-12-11T04:01:06.816114+00:00"
+        }
+      ]
+    },
+    {
+      "source": "space florida",
+      "target": "relativity space",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Space Florida 授予进入许可建设第二座 Terran R 工厂(Project Forge),最高可获 1.34 亿美元州航天港资金",
+          "article_title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Fri, 11 Dec 2026 01:46:57 +0000",
+          "added_at": "2026-12-11T04:01:06.816114+00:00"
+        }
+      ]
+    },
+    {
+      "source": "relativity space",
+      "target": "stoke space",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家均在卡纳维拉尔角 Missile Row 扩建第二个发射台,争夺中重型可复用运力市场",
+          "article_title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Fri, 11 Dec 2026 01:46:57 +0000",
+          "added_at": "2026-12-11T04:01:06.816114+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jpmorgan",
+      "target": "infleqtion",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方在 Infleqtion Sqale 上用 30 个逻辑比特测试房贷池分配问题,最佳有效解达理论最优 89.7%",
+          "article_title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+          "article_url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 17:04:17 +0000",
+          "added_at": "2026-12-11T04:01:07.384472+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infleqtion",
+      "target": "cudaq",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "实验先用 NVIDIA CUDA-Q 做 GPU 加速模拟调参,再在 Sqale 真机运行",
+          "article_title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+          "article_url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 17:04:17 +0000",
+          "added_at": "2026-12-11T04:01:07.384472+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infleqtion",
+      "target": "nvidia",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "与 NVIDIA 及高校用逻辑比特计算电子模型最低能量,相对误差从 13% 降到 2.3%",
+          "article_title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+          "article_url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 17:04:17 +0000",
+          "added_at": "2026-12-11T04:01:07.384472+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infleqtion",
+      "target": "eaton",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "研究电网多点故障引发连锁停电的预测问题",
+          "article_title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+          "article_url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 17:04:17 +0000",
+          "added_at": "2026-12-11T04:01:07.384472+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibm",
+      "target": "hrl laboratories",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "IBM 8 月完成收购 HRL Laboratories,补充硅自旋比特路线",
+          "article_title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+          "article_url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 15:46:34 +0000",
+          "added_at": "2026-12-11T04:01:07.928588+00:00"
+        }
+      ]
+    },
+    {
+      "source": "darpa",
+      "target": "ibm",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "IBM 入选 DARPA 量子基准计划 Stage C 独立测试验证阶段",
+          "article_title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+          "article_url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 15:46:34 +0000",
+          "added_at": "2026-12-11T04:01:07.928588+00:00"
+        }
+      ]
+    },
+    {
+      "source": "boston consulting",
+      "target": "ibm",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "IBM 300 亿美元量子营收潜力估算参考了其委托 BCG 撰写的专有行业报告",
+          "article_title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+          "article_url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 10 Dec 2026 15:46:34 +0000",
+          "added_at": "2026-12-11T04:01:07.928588+00:00"
+        }
+      ]
+    },
+    {
+      "source": "civ",
+      "target": "giga energy",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Giga Energy 4.65 亿美元融资的股权部分",
+          "article_title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
+          "article_url": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 10 Dec 2026 11:26:47 +0000",
+          "added_at": "2026-12-11T04:01:09.847323+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lowercarbon capital",
+      "target": "giga energy",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Giga Energy 4.65 亿美元融资",
+          "article_title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
+          "article_url": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 10 Dec 2026 11:26:47 +0000",
+          "added_at": "2026-12-11T04:01:09.847323+00:00"
+        }
+      ]
+    },
+    {
+      "source": "magnetar capital",
+      "target": "giga energy",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Giga Energy 4.65 亿美元融资",
+          "article_title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
+          "article_url": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 10 Dec 2026 11:26:47 +0000",
+          "added_at": "2026-12-11T04:01:09.847323+00:00"
+        }
+      ]
+    },
+    {
+      "source": "prologis",
+      "target": "giga energy",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Prologis Ventures 参与 Giga Energy 4.65 亿美元融资",
+          "article_title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
+          "article_url": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 10 Dec 2026 11:26:47 +0000",
+          "added_at": "2026-12-11T04:01:09.847323+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nscale",
+      "target": "anthropic",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Nscale 原计划为 Monarch 园区初始 1.38GW 的约三分之一向 Anthropic 供算力,现因融资未到位暂停施工",
+          "article_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "article_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 10 Dec 2026 14:58:02 +0000",
+          "added_at": "2026-12-11T04:01:11.689384+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "nscale",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nvidia 曾为 neocloud 融资兜底,其融资策略收缩背景下 Nscale Monarch 项目融资受阻",
+          "article_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "article_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 10 Dec 2026 14:58:02 +0000",
+          "added_at": "2026-12-11T04:01:11.689384+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nscale",
+      "target": "anyscale",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方放弃 16.5 亿美元全股票收购,改为战略合作,推出基于 Anyscale、由 Nscale 供算力的推理服务",
+          "article_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "article_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 10 Dec 2026 14:58:02 +0000",
+          "added_at": "2026-12-11T04:01:11.689384+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nscale",
+      "target": "openrouter",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nscale 与 Anyscale 联合推理服务将通过 OpenRouter 提供",
+          "article_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "article_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 10 Dec 2026 14:58:02 +0000",
+          "added_at": "2026-12-11T04:01:11.689384+00:00"
+        }
+      ]
+    },
+    {
+      "source": "caterpillar",
+      "target": "nscale",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Monarch 园区电力由 Caterpillar G3500 系列燃气发电机组提供",
+          "article_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "article_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 10 Dec 2026 14:58:02 +0000",
+          "added_at": "2026-12-11T04:01:11.689384+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "us department of commerce",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nvidia 将要求云服务商在需要时先获商务部许可再向最终用户提供 GPU 访问",
+          "article_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "article_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 10 Dec 2026 21:20:03 +0000",
+          "added_at": "2026-12-11T04:01:12.572374+00:00"
+        }
+      ]
+    },
+    {
+      "source": "steve jurvetson",
+      "target": "zainar",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "共同领投 ZaiNar 1.9 亿美元融资,估值 35 亿美元",
+          "article_title": "ZaiNar reels in $190M to track robots’ location with wireless networks",
+          "article_url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 11 Dec 2026 01:57:17 +0000",
+          "added_at": "2026-12-11T04:01:13.134617+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ifmagic ventures",
+      "target": "zainar",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "共同领投 ZaiNar 1.9 亿美元融资,估值 35 亿美元",
+          "article_title": "ZaiNar reels in $190M to track robots’ location with wireless networks",
+          "article_url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 11 Dec 2026 01:57:17 +0000",
+          "added_at": "2026-12-11T04:01:13.134617+00:00"
+        }
+      ]
+    },
+    {
+      "source": "black forest labs",
+      "target": "mimic",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Black Forest Labs 以九位数金额收购 Mimic Robotics,为欧洲最大机器人初创收购",
+          "article_title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+          "article_url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 16:20:16 +0000",
+          "added_at": "2026-12-11T04:01:13.985619+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mimic",
+      "target": "eth zurich",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Mimic 2024 年从 ETH Zurich 软体机器人实验室分拆",
+          "article_title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+          "article_url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 16:20:16 +0000",
+          "added_at": "2026-12-11T04:01:13.985619+00:00"
+        }
+      ]
+    },
+    {
+      "source": "audi",
+      "target": "black forest labs",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "FLUX-mimic 世界-动作模型运行在 Audi 测试和部署的机器人上,完成软体操作任务",
+          "article_title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+          "article_url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 16:20:16 +0000",
+          "added_at": "2026-12-11T04:01:13.985619+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce ventures",
+      "target": "black forest labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "2025 年 12 月共同领投 Black Forest 3 亿美元 B 轮",
+          "article_title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+          "article_url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 16:20:16 +0000",
+          "added_at": "2026-12-11T04:01:13.985619+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lyte ai",
+      "target": "isaac sim",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Lyte 的 real-to-sim 重建场景可直接导入 Nvidia Isaac Sim",
+          "article_title": "Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training",
+          "article_url": "https://siliconangle.com/2026/12/10/physical-ai-perception-startup-lyte-launches-reality-to-simulation-solution-to-assist-robotic-training/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 16:45:03 +0000",
+          "added_at": "2026-12-11T04:01:15.153179+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "isaac sim",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Isaac Sim 为 Nvidia 的开源机器人仿真与合成数据平台",
+          "article_title": "Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training",
+          "article_url": "https://siliconangle.com/2026/12/10/physical-ai-perception-startup-lyte-launches-reality-to-simulation-solution-to-assist-robotic-training/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 10 Dec 2026 16:45:03 +0000",
+          "added_at": "2026-12-11T04:01:15.153179+00:00"
         }
       ]
     }
@@ -78543,6 +79201,186 @@
       "source_name": "The Quantum Insider",
       "published": "Thu, 10 Dec 2026 08:19:51 +0000",
       "added_at": "2026-12-10T09:09:46.711464+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Amazon Leo 向 Relativity 确定 28 次 Terran R 发射并锁定 70+ 名额,Relativity 同步扩建第二发射台/工厂/试车台,运力是太空经济最大瓶颈,供给扩张且需求被大客户锁定,利好发射与地面基础设施层;但 Terran R 尚未首飞",
+      "article_title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Fri, 11 Dec 2026 01:46:57 +0000",
+      "added_at": "2026-12-11T04:01:07.115221+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(Infleqtion 新闻稿,利益相关)与摩根大通用 30 个逻辑比特跑房贷池优化,擦除检测+测量重建使有效结果多 69%,显示纠错/控制栈是解决商业化瓶颈的那一层,利好纠错领先的中性原子厂商与混合软件栈;规模仍为玩具级,未经独立验证",
+      "article_title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+      "article_url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 17:04:17 +0000",
+      "added_at": "2026-12-11T04:01:07.661082+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(IBM 新闻稿,利益相关)IBM 首次给出量子业务营收路径:2030 年 book of business 近 50 亿美元、十年内年营收潜力 300 亿美元,并有 Anderon 代工、HRL 收购、DARPA QBI Stage C 支撑,针对板块'无收入可估值'瓶颈,利好超导路线与量子制造/低温供应链;为潜力而非指引,当日股价跌 1.8%",
+      "article_title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
+      "article_url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 10 Dec 2026 15:46:34 +0000",
+      "added_at": "2026-12-11T04:01:08.202570+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "OpenAI 披露 ChatGPT 平均每次查询 2.9Wh 而中位数仅 0.33Wh,能耗由少数长任务(如 Codex)主导;单位效率半年降 27% 但 Agent/长任务正扩大高耗能长尾,总电力需求逻辑被确认,冷却用水降 49% 也说明热管理技术产生实效",
+      "article_title": "OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water",
+      "article_url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 10 Dec 2026 11:41:08 +0000",
+      "added_at": "2026-12-11T04:01:08.788069+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "单次查询能耗半年下降 27% 主要来自硬件与推理效率提升,利好推理芯片和推理优化软件层;数据仅覆盖约四分之一推理容量、单月、公司自报",
+      "article_title": "OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water",
+      "article_url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 10 Dec 2026 11:41:08 +0000",
+      "added_at": "2026-12-11T04:01:09.070813+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "多数轻量查询中位数仅 0.33Wh,把简单负载下放端侧、云端集中处理重任务的分工更具经济合理性",
+      "article_title": "OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water",
+      "article_url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 10 Dec 2026 11:41:08 +0000",
+      "added_at": "2026-12-11T04:01:09.372314+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Giga Energy 获 4.65 亿美元扩产工厂预制数据中心,手握 14 个已获批带电土地站点、2030 年 7.4GW 目标,资本偏好有现成电力和可复制产品的开发商,利好带电土地、中压电力设备和液冷层",
+      "article_title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
+      "article_url": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 10 Dec 2026 11:26:47 +0000",
+      "added_at": "2026-12-11T04:01:10.222605+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "工厂预制+并行施工缩短数据中心建设周期,让 GPU 更快变成可售算力,对 AI 基础设施是间接利好;目前公开签约客户仅 Project Clay 一个",
+      "article_title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
+      "article_url": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 10 Dec 2026 11:26:47 +0000",
+      "added_at": "2026-12-11T04:01:10.531793+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Ofgem 数据显示英国数据中心并网队列 75.8GW 仅 1.7GW 在建、65GW 排到 2042 年,输电扩容和并网审批是十年级硬约束,利好高压变压器/开关设备/并网工程以及持有近期并网名额的站点和表后发电储能",
+      "article_title": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 10 Dec 2026 10:58:50 +0000",
+      "added_at": "2026-12-11T04:01:11.099193+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "英国 AI 算力落地被电网排队和苏格兰拟限制大型数据中心的规划框架拖慢,对英国本土 AI 基础设施扩张偏中性略利空",
+      "article_title": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 10 Dec 2026 10:58:50 +0000",
+      "added_at": "2026-12-11T04:01:11.403161+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nscale 因融资未到位暂停为 Anthropic 供算力的 Monarch 园区施工、放弃收购 Anyscale、IPO 推迟,Nvidia 兜底能力收缩传导到高杠杆 neocloud,对 AI 基础设施情绪偏利空;但需求方仍在,已建成容量与自有资产负债表的超大规模云相对受益",
+      "article_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "article_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 10 Dec 2026 14:58:02 +0000",
+      "added_at": "2026-12-11T04:01:11.989920+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Monarch 停工可能推迟现场燃气发电设备订单节奏,但资本仍投向有现成电力的开发商,能源层是被筛选而非被抛弃,短期中性偏谨慎",
+      "article_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "article_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 10 Dec 2026 14:58:02 +0000",
+      "added_at": "2026-12-11T04:01:12.273626+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 提出保留所有权、交付整系统、强制 Fleet Intelligence 遥测和实地检查的端到端合规模式,海外 neocloud 无法以 GPU 抵押融资、Nvidia 收入确认可能转向租赁式,叠加股价回吐复职涨幅,对 AI 板块情绪偏利空,并可能推动客户分散到 AMD/定制 ASIC",
+      "article_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "article_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 10 Dec 2026 21:20:03 +0000",
+      "added_at": "2026-12-11T04:01:12.857431+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "ZaiNar 获 1.9 亿美元(估值 35 亿)用 5G/Wi-Fi 网络给机器人做厘米级定位,瞄准多机器人协同所需的共享实时坐标系瓶颈,利好多机调度/车队管理层;50 亿美元订单和精度为公司说法未经独立验证",
+      "article_title": "ZaiNar reels in $190M to track robots’ location with wireless networks",
+      "article_url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 11 Dec 2026 01:57:17 +0000",
+      "added_at": "2026-12-11T04:01:13.431260+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "定位计算发生在 5G 基站和 Wi-Fi 网络侧,把感知能力下放到网络边缘,与 5G 专网/工业 Wi-Fi 设备商的边缘计算逻辑一致",
+      "article_title": "ZaiNar reels in $190M to track robots’ location with wireless networks",
+      "article_url": "https://siliconangle.com/2026/12/10/zainar-reels-in-190m-to-track-robots-location-with-wireless-networks/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 11 Dec 2026 01:57:17 +0000",
+      "added_at": "2026-12-11T04:01:13.709250+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Black Forest Labs 收购 Mimic,把视频生成预训练迁移到机器人控制(VAM 路线),已在 Audi 完成软体操作任务,利好灵巧手/触觉硬件和高端制造自动化;公司引述未经独立验证",
+      "article_title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+      "article_url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 10 Dec 2026 16:20:16 +0000",
+      "added_at": "2026-12-11T04:01:14.301454+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "视频生成预训练是最吃 GPU 的训练任务之一,视频-动作路线越成功,机器人基础模型训练算力需求越大,利好 AI 基础设施",
+      "article_title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+      "article_url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 10 Dec 2026 16:20:16 +0000",
+      "added_at": "2026-12-11T04:01:14.594493+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "70 亿参数开源权重机器人控制模型 FLUX 3 Action 可本地部署,对机器人端侧推理芯片是潜在利好",
+      "article_title": "Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems",
+      "article_url": "https://siliconangle.com/2026/12/10/black-forest-acquires-frontier-robotics-lab-mimic-to-build-next-gen-learning-systems/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 10 Dec 2026 16:20:16 +0000",
+      "added_at": "2026-12-11T04:01:14.881103+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "(产品发布,未经独立验证)Lyte 用相机+FM 激光雷达把真实工厂重建成带质量/摩擦属性的仿真场景,补上 Real-to-Sim 环节、缩短新场地部署调试,利好感知硬件上游和移动机器人运营方",
+      "article_title": "Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training",
+      "article_url": "https://siliconangle.com/2026/12/10/physical-ai-perception-startup-lyte-launches-reality-to-simulation-solution-to-assist-robotic-training/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 10 Dec 2026 16:45:03 +0000",
+      "added_at": "2026-12-11T04:01:15.438916+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Lyte 输出直接对接 Isaac Sim,再次说明 Nvidia 在机器人仿真环节已成事实标准,是 AI 基础设施在机器人领域的延伸",
+      "article_title": "Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training",
+      "article_url": "https://siliconangle.com/2026/12/10/physical-ai-perception-startup-lyte-launches-reality-to-simulation-solution-to-assist-robotic-training/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 10 Dec 2026 16:45:03 +0000",
+      "added_at": "2026-12-11T04:01:15.721976+00:00"
     }
   ]
 }
