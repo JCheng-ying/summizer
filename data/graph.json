@@ -1309,9 +1309,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 26,
+      "mentions": 27,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-11T04:01:07.928588+00:00"
+      "last_seen": "2026-12-11T14:11:01.406561+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -12803,16 +12803,18 @@
       "name": "EigenOrbit",
       "type": "company",
       "sectors": [
-        "quantum-inspired machine learning"
+        "quantum-inspired machine learning",
+        "quantum machine learning software"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T10:10:39.464757+00:00",
-      "last_seen": "2026-11-18T10:10:39.464757+00:00"
+      "last_seen": "2026-12-11T14:11:01.406561+00:00"
     },
     "hospital maggiore of trieste": {
       "name": "Hospital Maggiore of Trieste",
@@ -27069,6 +27071,32 @@
       "mentions": 1,
       "first_seen": "2026-12-11T13:12:11.800111+00:00",
       "last_seen": "2026-12-11T13:12:11.800111+00:00"
+    },
+    "university of rochester": {
+      "name": "University of Rochester",
+      "type": "institution",
+      "sectors": [
+        "materials / mechanical engineering research"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T14:11:00.377422+00:00",
+      "last_seen": "2026-12-11T14:11:00.377422+00:00"
+    },
+    "technionisrael institute of": {
+      "name": "Technion-Israel Institute of Technology",
+      "type": "institution",
+      "sectors": [
+        "materials research"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T14:11:00.377422+00:00",
+      "last_seen": "2026-12-11T14:11:00.377422+00:00"
     }
   },
   "edges": [
@@ -67455,6 +67483,36 @@
           "added_at": "2026-12-11T13:12:11.800111+00:00"
         }
       ]
+    },
+    {
+      "source": "university of rochester",
+      "target": "technionisrael institute of",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "联合发现用纳米压痕仪金刚石针尖在室温下使钼再结晶(PNAS),钼是芯片互连替代铜的候选材料",
+          "article_title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+          "article_url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+          "source_name": "ScienceDaily - Robotics",
+          "published": "Fri, 11 Dec 2026 06:50:52 EST",
+          "added_at": "2026-12-11T14:11:00.377422+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eigenorbit",
+      "target": "ibm",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "EigenOrbit 在 IBM ibm_marrakesh(Heron r2)处理器上验证其量子储备池计算倾斜重置测量协议(公司新闻稿)",
+          "article_title": "EigenOrbit Researchers Develop Tunable Measurement Protocol for Quantum Reservoir Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/11/eigenorbit-tunable-measurement-protocol-quantum-reservoir-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 12:51:03 +0000",
+          "added_at": "2026-12-11T14:11:01.406561+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -80669,6 +80727,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Fri, 11 Dec 2026 12:07:42 +0000",
       "added_at": "2026-12-11T13:12:13.832668+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "室温下用纳米压痕使钼局部再结晶(PNAS 学术成果):钼被视为替代铜的下一代芯片互连材料,互连电阻是先进制程的具体瓶颈,但该方法离晶圆厂量产极远,只是对 AI 芯片底层制造(沉积设备、前驱体、代工)这一层的弱旁证",
+      "article_title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+      "article_url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+      "source_name": "ScienceDaily - Robotics",
+      "published": "Fri, 11 Dec 2026 06:50:52 EST",
+      "added_at": "2026-12-11T14:11:00.639713+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "IonQ 研究者预印本估算:19 个离子阱模块需每模块每秒约 2100 对、97.6% 保真度纠缠对才能匹配单机速度,物理比特多约 64%(利益相关、未经同行评审):模块化扩展的瓶颈转移到量子光子互连,利好量子网络/互连及单光子探测、激光等上游;现有实验尚未同时达到速率和保真度要求",
+      "article_title": "Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine",
+      "article_url": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 12:59:35 +0000",
+      "added_at": "2026-12-11T14:11:01.140496+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "EigenOrbit 新闻稿(未经独立验证):可调测量反作用使量子储备池记忆容量提升,但 IBM 硬件实测仅约为噪声模型一半,且仍需 10–100 倍采样才追平六节点经典网络;瓶颈在中途测量/重置保真度和采样成本,对板块偏中性,真正受益的是中途测量能力强的硬件平台",
+      "article_title": "EigenOrbit Researchers Develop Tunable Measurement Protocol for Quantum Reservoir Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/11/eigenorbit-tunable-measurement-protocol-quantum-reservoir-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 12:51:03 +0000",
+      "added_at": "2026-12-11T14:11:01.674049+00:00"
     }
   ]
 }
