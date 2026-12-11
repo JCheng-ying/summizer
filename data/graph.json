@@ -27255,6 +27255,62 @@
       "mentions": 1,
       "first_seen": "2026-12-11T17:12:48.740910+00:00",
       "last_seen": "2026-12-11T17:12:48.740910+00:00"
+    },
+    "sea limited": {
+      "name": "Sea Limited",
+      "type": "company",
+      "sectors": [
+        "consumer internet / neocloud (Sea Cloud)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "SE",
+      "mentions": 1,
+      "first_seen": "2026-12-11T18:10:10.049296+00:00",
+      "last_seen": "2026-12-11T18:10:10.049296+00:00"
+    },
+    "sea cloud": {
+      "name": "Sea Cloud",
+      "type": "product",
+      "sectors": [
+        "neocloud / sovereign AI cloud"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T18:10:10.049296+00:00",
+      "last_seen": "2026-12-11T18:10:10.049296+00:00"
+    },
+    "jtc": {
+      "name": "JTC",
+      "type": "institution",
+      "sectors": [
+        "Singapore industrial land developer (government)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T18:10:10.049296+00:00",
+      "last_seen": "2026-12-11T18:10:10.049296+00:00"
+    },
+    "digital industry singapore": {
+      "name": "Digital Industry Singapore",
+      "type": "institution",
+      "sectors": [
+        "Singapore government digital industry office"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T18:10:10.049296+00:00",
+      "last_seen": "2026-12-11T18:10:10.049296+00:00"
     }
   },
   "edges": [
@@ -67994,6 +68050,51 @@
           "added_at": "2026-12-11T17:12:48.740910+00:00"
         }
       ]
+    },
+    {
+      "source": "sea limited",
+      "target": "sea cloud",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Sea 于 2026 年 10 月推出 neocloud 业务 Sea Cloud,新建 40MW 数据中心将支持其向主权/受监管客户提供本地化算力",
+          "article_title": "Sea gets approval for 40MW data center in Singapore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 17:23:37 +0000",
+          "added_at": "2026-12-11T18:10:10.049296+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jtc",
+      "target": "sea limited",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "JTC 主导开发的裕廊岛数据中心园区(规划 700MW)为 Sea 40MW AI 数据中心提供站点,Sea 计划十年投资超 12 亿新元",
+          "article_title": "Sea gets approval for 40MW data center in Singapore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 17:23:37 +0000",
+          "added_at": "2026-12-11T18:10:10.049296+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital industry singapore",
+      "target": "sea limited",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "DISG 支持 Sea 的新加坡首座自建数据中心,并称双方战略合作将帮助更多企业部署 AI",
+          "article_title": "Sea gets approval for 40MW data center in Singapore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 17:23:37 +0000",
+          "added_at": "2026-12-11T18:10:10.049296+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -81397,6 +81498,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Fri, 11 Dec 2026 16:10:27 +0000",
       "added_at": "2026-12-11T17:12:49.279627+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Sea 获批在新加坡裕廊岛建 40MW 液冷 AI 数据中心(十年投资超 12 亿新元,2029 年投运),由租户转为业主并借 Sea Cloud 面向主权/受监管负载:有自有推理负载打底的本地平台型 neocloud 出现,区域性温和利好,但 GPU 出口许可是最大不确定性",
+      "article_title": "Sea gets approval for 40MW data center in Singapore",
+      "article_url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 17:23:37 +0000",
+      "added_at": "2026-12-11T18:10:10.309132+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "新加坡新增数据中心电力配额稀缺,政府把有限电力集中到 700MW 低碳裕廊岛园区按产业价值分配,Sea 项目采用液冷提升能效:电力配额本身成为稀缺资产,利好高密度液冷与配电设备商",
+      "article_title": "Sea gets approval for 40MW data center in Singapore",
+      "article_url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 17:23:37 +0000",
+      "added_at": "2026-12-11T18:10:10.574562+00:00"
     }
   ]
 }
