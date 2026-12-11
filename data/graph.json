@@ -432,9 +432,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 49,
+      "mentions": 50,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T17:12:00.078064+00:00"
+      "last_seen": "2026-12-11T13:12:11.800111+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -2058,9 +2058,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 83,
+      "mentions": 84,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T12:11:22.501921+00:00"
+      "last_seen": "2026-12-11T13:12:11.800111+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2081,15 +2081,17 @@
     "texas instruments incorporated": {
       "name": "Texas Instruments Incorporated",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "analog & embedded semiconductors"
+      ],
       "sector_tags": [
         "edge AI板块"
       ],
       "hot": "hot",
       "ticker": "TXN",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-08-06T04:58:40.050696+00:00"
+      "last_seen": "2026-12-11T13:12:10.725641+00:00"
     },
     "micron": {
       "name": "Micron Technology, Inc.",
@@ -2209,15 +2211,17 @@
     "lattice semiconductor": {
       "name": "Lattice Semiconductor Corporation",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "FPGA"
+      ],
       "sector_tags": [
         "edge AI板块"
       ],
       "hot": "cold",
       "ticker": "LSCC",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-08-06T04:58:40.050696+00:00"
+      "last_seen": "2026-12-11T13:12:10.725641+00:00"
     },
     "blaize": {
       "name": "Blaize Holdings, Inc.",
@@ -5332,9 +5336,9 @@
       ],
       "hot": null,
       "ticker": "GFS",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-06T07:01:15.798724+00:00",
-      "last_seen": "2026-12-10T09:09:45.920638+00:00"
+      "last_seen": "2026-12-11T13:12:10.725641+00:00"
     },
     "infineon": {
       "name": "Infineon Technologies",
@@ -7163,9 +7167,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-11T06:19:42.857993+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-11T13:12:11.255969+00:00"
     },
     "photondelta": {
       "name": "PhotonDelta",
@@ -7254,7 +7258,8 @@
         "EU supercomputing programme",
         "EU HPC funding body",
         "European HPC & quantum infrastructure",
-        "European HPC and quantum funding body"
+        "European HPC and quantum funding body",
+        "EU HPC & quantum programme"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -7262,9 +7267,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-11T06:19:44.111949+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-11T13:12:11.255969+00:00"
     },
     "special competitive studies project": {
       "name": "Special Competitive Studies Project",
@@ -7991,9 +7996,9 @@
       ],
       "hot": "hot",
       "ticker": "CSCO",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-13T06:17:15.584969+00:00",
-      "last_seen": "2026-12-02T16:11:51.267285+00:00"
+      "last_seen": "2026-12-11T13:12:10.725641+00:00"
     },
     "hitachi": {
       "name": "Hitachi",
@@ -12990,7 +12995,8 @@
       "sectors": [
         "secure semiconductors / PKI / post-quantum hardware",
         "post-quantum security semiconductors",
-        "post-quantum cryptography chips"
+        "post-quantum cryptography chips",
+        "secure semiconductors / post-quantum cryptography"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -12998,24 +13004,25 @@
       ],
       "hot": null,
       "ticker": "LAES",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-18T14:10:55.683267+00:00",
-      "last_seen": "2026-12-08T10:11:32.539686+00:00"
+      "last_seen": "2026-12-11T13:12:10.725641+00:00"
     },
     "quintessencelabs": {
       "name": "QuintessenceLabs",
       "type": "company",
       "sectors": [
-        "quantum cybersecurity / QRNG / key management"
+        "quantum cybersecurity / QRNG / key management",
+        "quantum cybersecurity"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-18T14:10:55.683267+00:00",
-      "last_seen": "2026-12-04T10:09:37.859342+00:00"
+      "last_seen": "2026-12-11T13:12:10.725641+00:00"
     },
     "luxquanta": {
       "name": "Luxquanta",
@@ -13844,7 +13851,8 @@
       "name": "Mitsubishi Heavy Industries",
       "type": "company",
       "sectors": [
-        "gas turbines / modular data centers"
+        "gas turbines / modular data centers",
+        "gas turbines / carbon capture"
       ],
       "sector_tags": [
         "能源板块",
@@ -13852,9 +13860,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T11:10:42.143677+00:00",
-      "last_seen": "2026-11-19T11:10:42.143677+00:00"
+      "last_seen": "2026-12-11T13:12:11.800111+00:00"
     },
     "sakura internet": {
       "name": "Sakura Internet",
@@ -15882,13 +15890,14 @@
         "aerospace research"
       ],
       "sector_tags": [
-        "太空经济板块"
+        "太空经济板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T13:11:51.320621+00:00",
-      "last_seen": "2026-12-03T10:09:32.214573+00:00"
+      "last_seen": "2026-12-11T13:12:11.255969+00:00"
     },
     "airbus": {
       "name": "Airbus",
@@ -17246,16 +17255,17 @@
       "name": "Miraex",
       "type": "company",
       "sectors": [
-        "quantum photonic interconnects"
+        "quantum photonic interconnects",
+        "quantum transduction / photonics"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-24T16:12:35.059256+00:00",
-      "last_seen": "2026-11-24T16:12:35.059256+00:00"
+      "last_seen": "2026-12-11T13:12:10.725641+00:00"
     },
     "eeroq": {
       "name": "EeroQ",
@@ -26958,6 +26968,107 @@
       "mentions": 1,
       "first_seen": "2026-12-11T12:11:22.501921+00:00",
       "last_seen": "2026-12-11T12:11:22.501921+00:00"
+    },
+    "wecan": {
+      "name": "Wecan",
+      "type": "company",
+      "sectors": [
+        "blockchain / secure infrastructure"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T13:12:10.725641+00:00",
+      "last_seen": "2026-12-11T13:12:10.725641+00:00"
+    },
+    "icalps": {
+      "name": "IC'Alps",
+      "type": "company",
+      "sectors": [
+        "ASIC design services"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T13:12:10.725641+00:00",
+      "last_seen": "2026-12-11T13:12:10.725641+00:00"
+    },
+    "low carbon infrastructure": {
+      "name": "Low Carbon Infrastructure",
+      "type": "company",
+      "sectors": [
+        "gas power with carbon capture"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T13:12:11.800111+00:00",
+      "last_seen": "2026-12-11T13:12:11.800111+00:00"
+    },
+    "i squared capital": {
+      "name": "I Squared Capital",
+      "type": "company",
+      "sectors": [
+        "infrastructure private equity"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T13:12:11.800111+00:00",
+      "last_seen": "2026-12-11T13:12:11.800111+00:00"
+    },
+    "archer daniels midland": {
+      "name": "Archer Daniels Midland",
+      "type": "company",
+      "sectors": [
+        "agribusiness / CO2 sequestration"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "ADM",
+      "mentions": 1,
+      "first_seen": "2026-12-11T13:12:11.800111+00:00",
+      "last_seen": "2026-12-11T13:12:11.800111+00:00"
+    },
+    "kiewit power constructors": {
+      "name": "Kiewit Power Constructors",
+      "type": "company",
+      "sectors": [
+        "power plant EPC"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T13:12:11.800111+00:00",
+      "last_seen": "2026-12-11T13:12:11.800111+00:00"
+    },
+    "equinor": {
+      "name": "Equinor",
+      "type": "company",
+      "sectors": [
+        "oil & gas / CCS"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "EQNR",
+      "mentions": 1,
+      "first_seen": "2026-12-11T13:12:11.800111+00:00",
+      "last_seen": "2026-12-11T13:12:11.800111+00:00"
     }
   },
   "edges": [
@@ -44595,6 +44706,14 @@
           "source_name": "The Quantum Insider",
           "published": "Fri, 04 Dec 2026 08:59:15 +0000",
           "added_at": "2026-12-04T10:09:37.859342+00:00"
+        },
+        {
+          "description": "11 月进入排他谈判拟收购这家澳大利亚量子安全公司,尽调进行中,FY2027 指引不含其收入",
+          "article_title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+          "added_at": "2026-12-11T13:12:10.725641+00:00"
         }
       ]
     },
@@ -67111,6 +67230,231 @@
           "added_at": "2026-12-11T12:11:22.501921+00:00"
         }
       ]
+    },
+    {
+      "source": "sealsq",
+      "target": "texas instruments incorporated",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "12 月 9 日签下长期采购、授权与开发协议,SEALSQ 向 TI 授权技术并合作开发下一代后量子安全产品(公司新闻稿)",
+          "article_title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+          "added_at": "2026-12-11T13:12:10.725641+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cisco systems",
+      "target": "sealsq",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Cisco 是 SEALSQ 的长期客户,构成其美国扩张的客户基础",
+          "article_title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+          "added_at": "2026-12-11T13:12:10.725641+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sealsq",
+      "target": "globalfoundries",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "签署战略备忘录,共同开发安全半导体平台、PQC 安全 IP、安全 chiplet 和面向量子计算的低温 CMOS",
+          "article_title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+          "added_at": "2026-12-11T13:12:10.725641+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sealsq",
+      "target": "lattice semiconductor",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "把基于 TPM 的后量子安全集成进 Lattice FPGA,在 Embedded World 2026 展示联合原型",
+          "article_title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+          "added_at": "2026-12-11T13:12:10.725641+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sealsq",
+      "target": "wecan",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "2026 年 6 月收购并并表,与 Miraex 合计贡献 FY2026 部分并购增长",
+          "article_title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+          "added_at": "2026-12-11T13:12:10.725641+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sealsq",
+      "target": "miraex",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "2026 年 6 月收购并并表,公司称其仍处较早期发展阶段",
+          "article_title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+          "added_at": "2026-12-11T13:12:10.725641+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sealsq",
+      "target": "icalps",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "IC'Alps ASIC 设计业务 FY2026 全年并表(2025 财年仅并表五个月),是四季度营收主要驱动之一",
+          "article_title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+          "added_at": "2026-12-11T13:12:10.725641+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurohpc joint undertaking",
+      "target": "quix quantum",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "QuiX 入选 Quantum Grand Challenge 第一阶段(16 家之一),通过评估后可在 InvestEU 下向 EIB 申请融资",
+          "article_title": "QuiX Quantum Selected for EuroHPC Quantum Grand Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 11:52:47 +0000",
+          "added_at": "2026-12-11T13:12:11.255969+00:00"
+        }
+      ]
+    },
+    {
+      "source": "german aerospace center dlr",
+      "target": "quix quantum",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "QuiX 向 DLR 量子计算计划交付 Carina 核心硬件子系统(公司新闻稿)",
+          "article_title": "QuiX Quantum Selected for EuroHPC Quantum Grand Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 11:52:47 +0000",
+          "added_at": "2026-12-11T13:12:11.255969+00:00"
+        }
+      ]
+    },
+    {
+      "source": "i squared capital",
+      "target": "low carbon infrastructure",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "I Squared Capital 支持 LCI,后者就 400MW Broadwing Energy 燃气+碳捕集项目做出 FID,获 29 亿美元建设融资",
+          "article_title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+          "article_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:41:01 +0000",
+          "added_at": "2026-12-11T13:12:11.800111+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "low carbon infrastructure",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Google 去年 10 月签 PPA 作为 Broadwing 锚定买家,经 MISO 电网采购大部分发电量,计划 2030 年投运",
+          "article_title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+          "article_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:41:01 +0000",
+          "added_at": "2026-12-11T13:12:11.800111+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mitsubishi heavy industries",
+      "target": "low carbon infrastructure",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "为 Broadwing 提供三菱电力 M501JAC 燃气轮机及三菱重工胺法燃烧后碳捕集技术",
+          "article_title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+          "article_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:41:01 +0000",
+          "added_at": "2026-12-11T13:12:11.800111+00:00"
+        }
+      ]
+    },
+    {
+      "source": "archer daniels midland",
+      "target": "low carbon infrastructure",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ADM 提供 CCS 技术,并将二氧化碳封存在相邻地下封存设施,潜在每年超 200 万吨",
+          "article_title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+          "article_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:41:01 +0000",
+          "added_at": "2026-12-11T13:12:11.800111+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kiewit power constructors",
+      "target": "low carbon infrastructure",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "担任 Broadwing Energy 项目 EPC 承包商",
+          "article_title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+          "article_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:41:01 +0000",
+          "added_at": "2026-12-11T13:12:11.800111+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "equinor",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Microsoft 去年 9 月与 Equinor 达成协议,支持西北欧和美国的 CO2 运输与封存价值链及碳移除信用",
+          "article_title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+          "article_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:41:01 +0000",
+          "added_at": "2026-12-11T13:12:11.800111+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -80253,6 +80597,78 @@
       "source_name": "DataCenterDynamics",
       "published": "Fri, 11 Dec 2026 12:03:43 +0000",
       "added_at": "2026-12-11T12:11:22.774516+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "SEALSQ 把 FY2026 营收指引收窄到至少 2850 万美元(原 2700–3600 万)、给出 2027 年 5000 万目标(公司新闻稿,未经独立验证):PQC 迁移需求真实但瓶颈在客户认证转量产,30 多家仍在评估 QS7001;TI 授权协议借通用 MCU 厂商解决分发瓶颈,利好把 PQC 做成标配的大型嵌入式芯片厂,专业厂商弹性大但规模小",
+      "article_title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+      "article_url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 12:05:16 +0000",
+      "added_at": "2026-12-11T13:12:10.992174+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "QuiX 入选 EuroHPC Quantum Grand Challenge 第一阶段(公司新闻稿):欧洲从补助创新转向用 EIB 债务资助产业化,对准量子硬件扩产的资本瓶颈,利好有收入和交付记录、能通过银行尽调的硬件公司及光子集成上游;目前仅入选,待第二阶段与首笔贷款落地",
+      "article_title": "QuiX Quantum Selected for EuroHPC Quantum Grand Challenge",
+      "article_url": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 11:52:47 +0000",
+      "added_at": "2026-12-11T13:12:11.534371+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "LCI 就 Google 锚定的 400MW 燃气+碳捕集电厂 FID,获 29 亿美元融资:AI 数据中心对可调度低碳电力的需求把燃气轮机和 CCS 拉回投资视野,利好大型燃气轮机厂、拥有地质封存场地的公司和 EPC;CCS 实际捕集率历来不达标(Gorgon 仅 43%),2030 年才投运",
+      "article_title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+      "article_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 12:41:01 +0000",
+      "added_at": "2026-12-11T13:12:12.071339+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 为 2030 年前后的算力扩张锁定 400MW 可调度电力,说明超大规模厂商的长期算力需求预期没有降温,对 AI 基础设施是间接支撑",
+      "article_title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+      "article_url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 12:41:01 +0000",
+      "added_at": "2026-12-11T13:12:12.335445+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "NSW 强制 15MW 以上数据中心以新增可再生能源匹配用电(至少 40% 风电、25% 电池储能)、签十年合同并自付电网升级:监管把数据中心电力需求直接转化为新增风电和储能订单,利好储能系统与风电开发/设备商",
+      "article_title": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
+      "article_url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 12:37:45 +0000",
+      "added_at": "2026-12-11T13:12:12.821442+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "NSW 新规抬高在当地建设 AI 算力的成本和门槛,小型开发商被挤出、头部运营商换取 75 天快速审批,对 AI 基础设施扩张偏中性略偏利空;第四年才需投运的宽限期说明政府无意卡死项目",
+      "article_title": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
+      "article_url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 12:37:45 +0000",
+      "added_at": "2026-12-11T13:12:13.080109+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Synergy:Q3 全球托管收入 200 亿美元、同比增 18%,四季度平均增速从 11% 升至 17%,超大规模厂商占 42% 并愿付溢价锁定容量、批发型份额每季升超 1 个百分点:实际租金显示 AI 算力需求在加速,但集中到资产负债表强的客户,利好手握已并网容量的头部托管商和转型矿企",
+      "article_title": "Global colocation revenues surpass $20bn in Q3 2026",
+      "article_url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 12:07:42 +0000",
+      "added_at": "2026-12-11T13:12:13.568072+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "托管增长的真正约束是有电、有地、能快速交付的容量,带着电力资产转型的矿企(Core Scientific、TeraWulf 等)被点名影响托管市场,能把电接进来的一方是瓶颈所在,对能源板块是间接支撑",
+      "article_title": "Global colocation revenues surpass $20bn in Q3 2026",
+      "article_url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 12:07:42 +0000",
+      "added_at": "2026-12-11T13:12:13.832668+00:00"
     }
   ]
 }
