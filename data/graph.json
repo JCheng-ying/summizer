@@ -270,9 +270,9 @@
         "AI accelerators / quantum-classical software",
         "AI accelerators / robotics simulation"
       ],
-      "mentions": 176,
+      "mentions": 177,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-11T04:01:15.153179+00:00",
+      "last_seen": "2026-12-11T09:10:54.066726+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -996,16 +996,17 @@
         "direct-to-device satellites",
         "satellite direct-to-device",
         "direct-to-device LEO satellite constellation",
-        "satellite direct-to-cell"
+        "satellite direct-to-cell",
+        "direct-to-device satellite"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "ASTS",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-05T05:24:36.299455+00:00"
+      "last_seen": "2026-12-11T09:10:55.401650+00:00"
     },
     "iridium communications": {
       "name": "Iridium Communications",
@@ -1576,9 +1577,9 @@
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-09T00:10:37.959355+00:00"
+      "last_seen": "2026-12-11T09:10:54.600222+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -18382,16 +18383,17 @@
         "telecom; enterprise AI adopter",
         "telecom",
         "telecommunications",
-        "wireless carrier"
+        "wireless carrier",
+        "telecom operator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "T",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-25T16:11:19.738108+00:00",
-      "last_seen": "2026-12-09T16:10:17.009204+00:00"
+      "last_seen": "2026-12-11T09:10:55.401650+00:00"
     },
     "university of maryland": {
       "name": "University of Maryland",
@@ -26143,16 +26145,17 @@
       "name": "CDC Data Centres",
       "type": "company",
       "sectors": [
-        "data centers (Australia)"
+        "data centers (Australia)",
+        "data center operator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-09T17:11:59.791467+00:00",
-      "last_seen": "2026-12-09T17:11:59.791467+00:00"
+      "last_seen": "2026-12-11T09:10:54.600222+00:00"
     },
     "innovation victoria": {
       "name": "Innovation Victoria",
@@ -26707,6 +26710,129 @@
       "mentions": 1,
       "first_seen": "2026-12-11T08:10:13.009615+00:00",
       "last_seen": "2026-12-11T08:10:13.009615+00:00"
+    },
+    "zayo": {
+      "name": "Zayo Group",
+      "type": "company",
+      "sectors": [
+        "fiber network operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T09:10:54.066726+00:00",
+      "last_seen": "2026-12-11T09:10:54.066726+00:00"
+    },
+    "nevada governors office of science innovation and": {
+      "name": "Nevada Governor's Office of Science, Innovation and Technology",
+      "type": "institution",
+      "sectors": [
+        "state government"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T09:10:54.066726+00:00",
+      "last_seen": "2026-12-11T09:10:54.066726+00:00"
+    },
+    "ntia": {
+      "name": "NTIA",
+      "type": "institution",
+      "sectors": [
+        "US federal telecom agency"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T09:10:54.066726+00:00",
+      "last_seen": "2026-12-11T09:10:54.066726+00:00"
+    },
+    "hyperdc": {
+      "name": "HyperDC",
+      "type": "company",
+      "sectors": [
+        "data center developer"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T09:10:54.600222+00:00",
+      "last_seen": "2026-12-11T09:10:54.600222+00:00"
+    },
+    "infratil": {
+      "name": "Infratil",
+      "type": "company",
+      "sectors": [
+        "infrastructure investment"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T09:10:54.600222+00:00",
+      "last_seen": "2026-12-11T09:10:54.600222+00:00"
+    },
+    "ausnet services": {
+      "name": "AusNet Services",
+      "type": "company",
+      "sectors": [
+        "electricity transmission"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T09:10:54.600222+00:00",
+      "last_seen": "2026-12-11T09:10:54.600222+00:00"
+    },
+    "illuma": {
+      "name": "Illuma",
+      "type": "company",
+      "sectors": [
+        "grid battery storage"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T09:10:54.600222+00:00",
+      "last_seen": "2026-12-11T09:10:54.600222+00:00"
+    },
+    "hmc capital": {
+      "name": "HMC Capital",
+      "type": "company",
+      "sectors": [
+        "investment"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T09:10:54.600222+00:00",
+      "last_seen": "2026-12-11T09:10:54.600222+00:00"
+    },
+    "firstnet": {
+      "name": "FirstNet",
+      "type": "product",
+      "sectors": [
+        "public safety network"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T09:10:55.401650+00:00",
+      "last_seen": "2026-12-11T09:10:55.401650+00:00"
     }
   },
   "edges": [
@@ -66470,6 +66596,141 @@
           "added_at": "2026-12-11T08:10:13.009615+00:00"
         }
       ]
+    },
+    {
+      "source": "zayo",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Zayo 到 2030 年新建 15,000 路由英里长途光纤的计划中,有超过 8,000 英里与 Nvidia 合作建设,服务 AI 工作负载",
+          "article_title": "Zayo breaks ground on Nevada Middle Mile project",
+          "article_url": "https://www.datacenterdynamics.com/en/news/zayo-breaks-ground-on-nevada-middle-mile-project/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 09:00:42 +0000",
+          "added_at": "2026-12-11T09:10:54.066726+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zayo",
+      "target": "nevada governors office of science innovation and",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Zayo 与 OSIT 合作建设超过 800 英里的内华达中间一公里开放接入光纤,并负责运营和商业化",
+          "article_title": "Zayo breaks ground on Nevada Middle Mile project",
+          "article_url": "https://www.datacenterdynamics.com/en/news/zayo-breaks-ground-on-nevada-middle-mile-project/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 09:00:42 +0000",
+          "added_at": "2026-12-11T09:10:54.066726+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ntia",
+      "target": "zayo",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "内华达中间一公里项目主要由 NTIA 和财政部 Capital Projects Fund 拨款资助;Zayo 此前还获 NTIA 中间一公里计划资助在八州建约 2,100 路由英里",
+          "article_title": "Zayo breaks ground on Nevada Middle Mile project",
+          "article_url": "https://www.datacenterdynamics.com/en/news/zayo-breaks-ground-on-nevada-middle-mile-project/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 09:00:42 +0000",
+          "added_at": "2026-12-11T09:10:54.066726+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cdc data centres",
+      "target": "hyperdc",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Moorabool 480MW 园区项目最初由 HyperDC 开发规划,之后被 CDC 收购",
+          "article_title": "CDC plans 480MW data center campus outside Melbourne, Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 08:59:14 +0000",
+          "added_at": "2026-12-11T09:10:54.600222+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infratil",
+      "target": "cdc data centres",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "CDC 由投资公司 Infratil 支持",
+          "article_title": "CDC plans 480MW data center campus outside Melbourne, Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 08:59:14 +0000",
+          "added_at": "2026-12-11T09:10:54.600222+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hmc capital",
+      "target": "illuma",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "建设 300MW Victorian Big Battery 的 Illuma 由 HMC Capital 支持",
+          "article_title": "CDC plans 480MW data center campus outside Melbourne, Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 08:59:14 +0000",
+          "added_at": "2026-12-11T09:10:54.600222+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tesla",
+      "target": "illuma",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Victorian Big Battery 共使用 210 台 Tesla Megapack",
+          "article_title": "CDC plans 480MW data center campus outside Melbourne, Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 08:59:14 +0000",
+          "added_at": "2026-12-11T09:10:54.600222+00:00"
+        }
+      ]
+    },
+    {
+      "source": "att",
+      "target": "ast spacemobile",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方在得州完成首批在 BlueBird 卫星与 AT&T 地面网络之间无缝切换的原生 VoLTE 通话(AT&T 自述)",
+          "article_title": "AT&T touts AST SpaceMobile VoLTE calls hand-off success",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 08:56:46 +0000",
+          "added_at": "2026-12-11T09:10:55.401650+00:00"
+        }
+      ]
+    },
+    {
+      "source": "att",
+      "target": "firstnet",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AT&T 称卫星切换能力将支持其急救人员网络 FirstNet 未来推出 FirstNetSatellite",
+          "article_title": "AT&T touts AST SpaceMobile VoLTE calls hand-off success",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 08:56:46 +0000",
+          "added_at": "2026-12-11T09:10:55.401650+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -79522,6 +79783,42 @@
       "source_name": "TechCrunch - AI",
       "published": "Fri, 11 Dec 2026 07:41:20 +0000",
       "added_at": "2026-12-11T08:10:13.270607+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Zayo 长途光纤新建计划三年内从 5,000 扩到 15,000 路由英里,其中 8,000 英里与 Nvidia 合作:多园区 AI 集群让园区间互联成为新瓶颈,利好拥有路权和施工能力的光纤运营商、光缆与光传输设备层",
+      "article_title": "Zayo breaks ground on Nevada Middle Mile project",
+      "article_url": "https://www.datacenterdynamics.com/en/news/zayo-breaks-ground-on-nevada-middle-mile-project/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 09:00:42 +0000",
+      "added_at": "2026-12-11T09:10:54.336270+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "CDC 480MW 园区选址紧贴 AusNet 的 Moorabool 变电站和 Victorian Big Battery:数据中心选址由可用输电接入点决定,利好拥有现成变电站余量的电网公司和电网侧储能",
+      "article_title": "CDC plans 480MW data center campus outside Melbourne, Australia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 08:59:14 +0000",
+      "added_at": "2026-12-11T09:10:54.871781+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "CDC 在墨尔本外规划 480MW 园区、管线达 1.6GW,澳大利亚 AI 算力外溢继续推进,但吉瓦级项目审批和社区许可放缓,只能按计划产能看待",
+      "article_title": "CDC plans 480MW data center campus outside Melbourne, Australia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 08:59:14 +0000",
+      "added_at": "2026-12-11T09:10:55.136375+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "AT&T 与 AST SpaceMobile 完成卫星与地面网络间不掉线的原生 VoLTE 切换(公司自述、未经独立验证):D2D 融合运营商网络的门槛被跨过,剩余瓶颈是卫星数量,利好 AST 及其发射合作方",
+      "article_title": "AT&T touts AST SpaceMobile VoLTE calls hand-off success",
+      "article_url": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 08:56:46 +0000",
+      "added_at": "2026-12-11T09:10:55.672362+00:00"
     }
   ]
 }
