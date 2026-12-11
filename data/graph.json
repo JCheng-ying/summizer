@@ -501,9 +501,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 61,
+      "mentions": 62,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T04:01:06.816114+00:00"
+      "last_seen": "2026-12-11T12:11:21.710769+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -910,15 +910,17 @@
     "boeing": {
       "name": "Boeing",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "aerospace"
+      ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "BA",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-08-06T04:44:48.296846+00:00"
+      "last_seen": "2026-12-11T12:11:20.393424+00:00"
     },
     "lockheed martin": {
       "name": "Lockheed Martin",
@@ -1234,7 +1236,8 @@
       "sectors": [
         "trapped-ion quantum computing",
         "trapped-ion quantum computing, quantum networking & QKD",
-        "trapped-ion quantum computing, networking"
+        "trapped-ion quantum computing, networking",
+        "trapped-ion quantum computing / quantum sensing"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1242,9 +1245,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-08T09:11:09.175752+00:00"
+      "last_seen": "2026-12-11T12:11:20.393424+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -1314,16 +1317,18 @@
       "name": "Honeywell",
       "type": "company",
       "sectors": [
-        "industrial conglomerate"
+        "industrial conglomerate",
+        "aerospace / avionics / navigation"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "HON",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-11-12T04:06:40.629138+00:00"
+      "last_seen": "2026-12-11T12:11:20.393424+00:00"
     },
     "quantinuum": {
       "name": "Quantinuum",
@@ -1916,9 +1921,9 @@
       ],
       "hot": "hot",
       "ticker": "AAPL",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-09T14:10:42.104000+00:00"
+      "last_seen": "2026-12-11T12:11:22.501921+00:00"
     },
     "arm plc": {
       "name": "Arm Holdings plc",
@@ -2040,7 +2045,8 @@
         "search / advertising / cloud",
         "big tech / AI",
         "search / AI / cloud",
-        "Google / Gemini"
+        "Google / Gemini",
+        "internet / cloud"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2052,9 +2058,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 82,
+      "mentions": 83,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T04:01:08.478501+00:00"
+      "last_seen": "2026-12-11T12:11:22.501921+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -3677,16 +3683,17 @@
       "type": "institution",
       "sectors": [
         "U.S. defense innovation acquisition unit",
-        "defense innovation agency"
+        "defense innovation agency",
+        "US defense innovation"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-16T20:12:11.022305+00:00",
-      "last_seen": "2026-12-08T13:11:31.912778+00:00"
+      "last_seen": "2026-12-11T12:11:20.393424+00:00"
     },
     "unichem": {
       "name": "Unichem",
@@ -5186,9 +5193,9 @@
       ],
       "hot": "hot",
       "ticker": "JPM",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-06T06:49:27.820350+00:00",
-      "last_seen": "2026-12-11T04:01:07.384472+00:00"
+      "last_seen": "2026-12-11T12:11:21.181994+00:00"
     },
     "jariet": {
       "name": "Jariet Technologies",
@@ -8312,9 +8319,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T10:11:34.590052+00:00",
-      "last_seen": "2026-11-13T10:11:34.590052+00:00"
+      "last_seen": "2026-12-11T12:11:21.181994+00:00"
     },
     "mizuho bank": {
       "name": "Mizuho Bank",
@@ -13601,7 +13608,8 @@
       "name": "Mastercard",
       "type": "company",
       "sectors": [
-        "payments network"
+        "payments network",
+        "payments"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -13609,9 +13617,9 @@
       ],
       "hot": null,
       "ticker": "MA",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-19T00:11:07.421041+00:00",
-      "last_seen": "2026-11-19T00:11:09.118387+00:00"
+      "last_seen": "2026-12-11T12:11:21.181994+00:00"
     },
     "bbva": {
       "name": "BBVA",
@@ -13742,16 +13750,17 @@
       "name": "Visa",
       "type": "company",
       "sectors": [
-        "payments network"
+        "payments network",
+        "payments"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "V",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T00:11:09.118387+00:00",
-      "last_seen": "2026-11-19T00:11:09.118387+00:00"
+      "last_seen": "2026-12-11T12:11:21.181994+00:00"
     },
     "american express": {
       "name": "American Express",
@@ -15767,16 +15776,18 @@
       "sectors": [
         "US research funding agency",
         "US science funding agency",
-        "US federal science agency"
+        "US federal science agency",
+        "US federal research funding"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-23T12:11:01.757369+00:00",
-      "last_seen": "2026-12-08T10:11:33.309077+00:00"
+      "last_seen": "2026-12-11T12:11:21.181994+00:00"
     },
     "qsecurity": {
       "name": "Q.security",
@@ -26833,6 +26844,120 @@
       "mentions": 1,
       "first_seen": "2026-12-11T09:10:55.401650+00:00",
       "last_seen": "2026-12-11T09:10:55.401650+00:00"
+    },
+    "vector atomic": {
+      "name": "Vector Atomic",
+      "type": "company",
+      "sectors": [
+        "quantum inertial sensing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T12:11:20.393424+00:00",
+      "last_seen": "2026-12-11T12:11:20.393424+00:00"
+    },
+    "abbvie": {
+      "name": "AbbVie",
+      "type": "company",
+      "sectors": [
+        "biopharma"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "ABBV",
+      "mentions": 1,
+      "first_seen": "2026-12-11T12:11:21.181994+00:00",
+      "last_seen": "2026-12-11T12:11:21.181994+00:00"
+    },
+    "moderna": {
+      "name": "Moderna",
+      "type": "company",
+      "sectors": [
+        "biotech"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "MRNA",
+      "mentions": 1,
+      "first_seen": "2026-12-11T12:11:21.181994+00:00",
+      "last_seen": "2026-12-11T12:11:21.181994+00:00"
+    },
+    "bp": {
+      "name": "bp",
+      "type": "company",
+      "sectors": [
+        "oil & gas / energy"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "BP",
+      "mentions": 1,
+      "first_seen": "2026-12-11T12:11:21.181994+00:00",
+      "last_seen": "2026-12-11T12:11:21.181994+00:00"
+    },
+    "slb": {
+      "name": "SLB",
+      "type": "company",
+      "sectors": [
+        "oilfield services"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "SLB",
+      "mentions": 1,
+      "first_seen": "2026-12-11T12:11:21.181994+00:00",
+      "last_seen": "2026-12-11T12:11:21.181994+00:00"
+    },
+    "jagreen development": {
+      "name": "JAGreen Development",
+      "type": "company",
+      "sectors": [
+        "land development"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T12:11:21.710769+00:00",
+      "last_seen": "2026-12-11T12:11:21.710769+00:00"
+    },
+    "enbw": {
+      "name": "EnBW",
+      "type": "company",
+      "sectors": [
+        "German utility / offshore wind"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T12:11:22.501921+00:00",
+      "last_seen": "2026-12-11T12:11:22.501921+00:00"
+    },
+    "ib vogt": {
+      "name": "ib vogt",
+      "type": "company",
+      "sectors": [
+        "renewable energy developer"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-11T12:11:22.501921+00:00",
+      "last_seen": "2026-12-11T12:11:22.501921+00:00"
     }
   },
   "edges": [
@@ -66731,6 +66856,261 @@
           "added_at": "2026-12-11T09:10:55.401650+00:00"
         }
       ]
+    },
+    {
+      "source": "ionq",
+      "target": "honeywell",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "IonQ 与 Honeywell Aerospace 签署新 MoU,推进面向 GPS 拒止环境的量子惯性导航,探讨 E170 第二次飞行测试和军机测试(联合新闻稿)",
+          "article_title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 11:18:35 +0000",
+          "added_at": "2026-12-11T12:11:20.393424+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ionq",
+      "target": "vector atomic",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "IonQ 于 2025 年 10 月收购量子惯性传感公司 Vector Atomic",
+          "article_title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 11:18:35 +0000",
+          "added_at": "2026-12-11T12:11:20.393424+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vector atomic",
+      "target": "honeywell",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "自 2020 年起合作 DIU QuIX 项目及 Embraer 170 飞行测试,并开发紧凑型铷原子惯性传感单元 CRUISE",
+          "article_title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 11:18:35 +0000",
+          "added_at": "2026-12-11T12:11:20.393424+00:00"
+        }
+      ]
+    },
+    {
+      "source": "defense innovation unit",
+      "target": "vector atomic",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "DIU 的 QuIX 项目旨在把单轴量子陀螺仪送上 Boeing X-37B OTV-8 任务",
+          "article_title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 11:18:35 +0000",
+          "added_at": "2026-12-11T12:11:20.393424+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vector atomic",
+      "target": "boeing",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "QuIX 项目的量子陀螺仪搭载于 Boeing X-37B OTV-8 任务",
+          "article_title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 11:18:35 +0000",
+          "added_at": "2026-12-11T12:11:20.393424+00:00"
+        }
+      ]
+    },
+    {
+      "source": "abbvie",
+      "target": "national science foundation",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "作为 Quantum+X 竞赛生物技术方向的行业伙伴,协助定义问题和评审标准",
+          "article_title": "NSF Launches $33 Million Quantum+X Research Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+          "added_at": "2026-12-11T12:11:21.181994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "moderna",
+      "target": "national science foundation",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "作为 Quantum+X 竞赛生物技术方向的行业伙伴",
+          "article_title": "NSF Launches $33 Million Quantum+X Research Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+          "added_at": "2026-12-11T12:11:21.181994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bp",
+      "target": "national science foundation",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "作为 Quantum+X 竞赛能源方向的行业伙伴",
+          "article_title": "NSF Launches $33 Million Quantum+X Research Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+          "added_at": "2026-12-11T12:11:21.181994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "slb",
+      "target": "national science foundation",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "作为 Quantum+X 竞赛能源方向的行业伙伴",
+          "article_title": "NSF Launches $33 Million Quantum+X Research Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+          "added_at": "2026-12-11T12:11:21.181994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "citibank",
+      "target": "national science foundation",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "作为 Quantum+X 竞赛金融服务与支付方向的行业伙伴(原文为 Citi)",
+          "article_title": "NSF Launches $33 Million Quantum+X Research Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+          "added_at": "2026-12-11T12:11:21.181994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jpmorgan",
+      "target": "national science foundation",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "作为 Quantum+X 竞赛金融服务与支付方向的行业伙伴",
+          "article_title": "NSF Launches $33 Million Quantum+X Research Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+          "added_at": "2026-12-11T12:11:21.181994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mastercard",
+      "target": "national science foundation",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "作为 Quantum+X 竞赛金融服务与支付方向的行业伙伴",
+          "article_title": "NSF Launches $33 Million Quantum+X Research Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+          "added_at": "2026-12-11T12:11:21.181994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "visa",
+      "target": "national science foundation",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "作为 Quantum+X 竞赛金融服务与支付方向的行业伙伴",
+          "article_title": "NSF Launches $33 Million Quantum+X Research Challenge",
+          "article_url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+          "added_at": "2026-12-11T12:11:21.181994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "jagreen development",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Amazon Data Services 以 7865 万美元从 JAGreen Development 购入 Aurora 约 150 英亩土地,位于当地数据中心暂停令范围之外",
+          "article_title": "AWS buys 150 acres for data center project in Aurora, Colorado",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:05:26 +0000",
+          "added_at": "2026-12-11T12:11:21.710769+00:00"
+        }
+      ]
+    },
+    {
+      "source": "apple",
+      "target": "enbw",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Apple 与 EnBW 签下首份海上风电 PPA,购买 960MW He Dreiht 风电场 100MW,用于抵消用户设备用电而非数据中心",
+          "article_title": "Apple signs 100MW offshore wind PPA with EnBW in Germany",
+          "article_url": "https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:03:43 +0000",
+          "added_at": "2026-12-11T12:11:22.501921+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "enbw",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Google 于 2 月签下 He Dreiht 海上风电场 100MW PPA,与 Apple 合计约占项目容量 21%",
+          "article_title": "Apple signs 100MW offshore wind PPA with EnBW in Germany",
+          "article_url": "https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:03:43 +0000",
+          "added_at": "2026-12-11T12:11:22.501921+00:00"
+        }
+      ]
+    },
+    {
+      "source": "apple",
+      "target": "ib vogt",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Apple 与 ib vogt 签下德国太阳能协议(容量未披露),为继 2024 年西班牙 134MW PPA 后的第二笔交易",
+          "article_title": "Apple signs 100MW offshore wind PPA with EnBW in Germany",
+          "article_url": "https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 11 Dec 2026 12:03:43 +0000",
+          "added_at": "2026-12-11T12:11:22.501921+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -79819,6 +80199,60 @@
       "source_name": "DataCenterDynamics",
       "published": "Fri, 11 Dec 2026 08:56:46 +0000",
       "added_at": "2026-12-11T09:10:55.672362+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "IonQ 与 Honeywell Aerospace 签 MoU 推进量子惯性导航(联合新闻稿,指标未经独立验证):量子传感是不依赖容错量子计算机的近期商业化路径,瓶颈在 SWaP 工程化和航空认证,利好量子传感核心厂商与航电一级供应商;MoU 非订单,待军机测试落地",
+      "article_title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+      "article_url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 11:18:35 +0000",
+      "added_at": "2026-12-11T12:11:20.653155+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "IonQ/Vector Atomic 的量子陀螺仪曾随 X-37B 入轨,卫星与深空任务同样需要不依赖 GNSS 的高精度惯性导航,量子传感对太空经济板块有间接支撑,仍处演示阶段",
+      "article_title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+      "article_url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 11:18:35 +0000",
+      "added_at": "2026-12-11T12:11:20.917718+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "NSF 推出三年 3300 万美元 Quantum+X 奖金竞赛,每阶段都要求优于最好的经典方法:量子行业当下瓶颈在可证明优势的算法与应用,利好被选为演示平台的硬件公司和量子算法软件层;金额不大,更像信号",
+      "article_title": "NSF Launches $33 Million Quantum+X Research Challenge",
+      "article_url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 11 Dec 2026 10:53:56 +0000",
+      "added_at": "2026-12-11T12:11:21.451927+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 在 Aurora 暂停令范围之外购地 150 英亩:地方暂停令没有压掉需求,只是把选址挤到边界外,合规土地+电网接入成为稀缺资源,利好能提前囤地的超大规模云厂商,开发商项目更易被打断",
+      "article_title": "AWS buys 150 acres for data center project in Aurora, Colorado",
+      "article_url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 12:05:26 +0000",
+      "added_at": "2026-12-11T12:11:21.974843+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Aurora 先后出现 Vantage 退出、Microsoft 提议园区、AWS 购地,每一次选址都意味着新的变电站和输电投资,利好电网设备与低耗水冷却等能缓解社区反对的技术",
+      "article_title": "AWS buys 150 acres for data center project in Aurora, Colorado",
+      "article_url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 12:05:26 +0000",
+      "added_at": "2026-12-11T12:11:22.235956+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Apple 与 Google 合计包下 He Dreiht 海上风电场约 21% 容量:科技公司长期 PPA 降低新能源项目融资风险,利好拥有已建成项目的公用事业公司及海上风电设备、海缆和并网设备链;Apple 这份用于抵消用户设备用电,不是 AI 算力需求的直接证据",
+      "article_title": "Apple signs 100MW offshore wind PPA with EnBW in Germany",
+      "article_url": "https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 11 Dec 2026 12:03:43 +0000",
+      "added_at": "2026-12-11T12:11:22.774516+00:00"
     }
   ]
 }
