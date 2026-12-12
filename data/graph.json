@@ -522,7 +522,8 @@
         "personal AI agent Muse",
         "social media / open-weight models",
         "social media / AI models",
-        "AI / hyperscaler"
+        "AI / hyperscaler",
+        "social media / frontier AI"
       ],
       "sector_tags": [
         "AI板块",
@@ -531,9 +532,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 32,
+      "mentions": 33,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T08:10:13.009615+00:00"
+      "last_seen": "2026-12-12T21:10:55.348154+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -786,16 +787,17 @@
       "name": "Scale AI",
       "type": "company",
       "sectors": [
-        "AI data / evaluation"
+        "AI data / evaluation",
+        "AI data labeling"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-11-16T14:12:38.501060+00:00"
+      "last_seen": "2026-12-12T21:10:55.348154+00:00"
     },
     "nebius": {
       "name": "Nebius Group",
@@ -1313,9 +1315,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 27,
+      "mentions": 28,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-11T14:11:01.406561+00:00"
+      "last_seen": "2026-12-12T21:10:56.008229+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -2053,7 +2055,8 @@
         "search / AI / cloud",
         "Google / Gemini",
         "internet / cloud",
-        "hyperscaler (Google)"
+        "hyperscaler (Google)",
+        "search / cloud / frontier AI"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2065,9 +2068,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 85,
+      "mentions": 86,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T17:12:48.740910+00:00"
+      "last_seen": "2026-12-12T21:10:55.348154+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -4878,9 +4881,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-11T04:01:07.928588+00:00"
+      "last_seen": "2026-12-12T21:10:56.008229+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -5438,7 +5441,8 @@
         "DOE national lab",
         "US DOE national lab",
         "national laboratory / HPC",
-        "national lab / supercomputing"
+        "national lab / supercomputing",
+        "national lab / HPC"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -5446,9 +5450,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-06T07:01:16.365949+00:00",
-      "last_seen": "2026-11-17T15:11:12.258072+00:00"
+      "last_seen": "2026-12-12T21:10:56.008229+00:00"
     },
     "chemours": {
       "name": "Chemours",
@@ -26547,16 +26551,17 @@
       "name": "HRL Laboratories",
       "type": "company",
       "sectors": [
-        "silicon-spin qubits / defense research"
+        "silicon-spin qubits / defense research",
+        "silicon spin qubits"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-11T04:01:07.928588+00:00",
-      "last_seen": "2026-12-11T04:01:07.928588+00:00"
+      "last_seen": "2026-12-12T21:10:56.008229+00:00"
     },
     "boston consulting": {
       "name": "Boston Consulting Group",
@@ -26567,9 +26572,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-11T04:01:07.928588+00:00",
-      "last_seen": "2026-12-11T04:01:07.928588+00:00"
+      "last_seen": "2026-12-12T21:10:56.008229+00:00"
     },
     "civ": {
       "name": "CIV",
@@ -27361,6 +27366,36 @@
       "mentions": 1,
       "first_seen": "2026-12-12T18:10:45.564122+00:00",
       "last_seen": "2026-12-12T18:10:45.564122+00:00"
+    },
+    "mercor": {
+      "name": "Mercor",
+      "type": "company",
+      "sectors": [
+        "AI data labeling / expert post-training data"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-12T21:10:55.348154+00:00",
+      "last_seen": "2026-12-12T21:10:55.348154+00:00"
+    },
+    "micro1": {
+      "name": "Micro1",
+      "type": "company",
+      "sectors": [
+        "AI data labeling / expert post-training data"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-12T21:10:55.348154+00:00",
+      "last_seen": "2026-12-12T21:10:55.348154+00:00"
     }
   },
   "edges": [
@@ -28010,6 +28045,14 @@
           "source_name": "CNBC",
           "published": "2025-06-12",
           "added_at": "2026-08-06T04:43:25.270278+00:00"
+        },
+        {
+          "description": "Meta 向 Scale AI 投资 143 亿美元,Scale 创始人 Alexandr Wang 随后出任 Meta 首席 AI 官",
+          "article_title": "Google may have paused its work with data labeling startup Mercor",
+          "article_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 12 Dec 2026 20:50:56 +0000",
+          "added_at": "2026-12-12T21:10:55.348154+00:00"
         }
       ]
     },
@@ -33540,6 +33583,14 @@
           "source_name": "The Quantum Insider",
           "published": "Wed, 11 Nov 2026 14:03:23 +0000",
           "added_at": "2026-11-12T04:06:39.295430+00:00"
+        },
+        {
+          "description": "IBM 与 Oak Ridge 团队模拟磁性材料行为,结果与中子散射实验一致,Nighthawk r2 上重跑快 12 倍",
+          "article_title": "From MIPs to qubits: Can quantum become a $30B business for IBM?",
+          "article_url": "https://siliconangle.com/2026/12/12/from-mips-to-qubits-can-quantum-become-a-30b-business-for-ibm/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 12 Dec 2026 20:25:58 +0000",
+          "added_at": "2026-12-12T21:10:56.008229+00:00"
         }
       ]
     },
@@ -66779,6 +66830,14 @@
           "source_name": "The Quantum Insider",
           "published": "Thu, 10 Dec 2026 15:46:34 +0000",
           "added_at": "2026-12-11T04:01:07.928588+00:00"
+        },
+        {
+          "description": "IBM 收购 HRL,在超导路线之外增加硅基量子点自旋比特路线以降低规模化成本",
+          "article_title": "From MIPs to qubits: Can quantum become a $30B business for IBM?",
+          "article_url": "https://siliconangle.com/2026/12/12/from-mips-to-qubits-can-quantum-become-a-30b-business-for-ibm/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 12 Dec 2026 20:25:58 +0000",
+          "added_at": "2026-12-12T21:10:56.008229+00:00"
         }
       ]
     },
@@ -68264,6 +68323,66 @@
           "source_name": "TechCrunch - AI",
           "published": "Sat, 12 Dec 2026 17:27:55 +0000",
           "added_at": "2026-12-12T18:10:45.564122+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "mercor",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Google 是 Mercor 最大客户之一;据 Forbes 报道 Google 已暂停与 Mercor 的合作(Google 未置评,信源称与中国业务无关)",
+          "article_title": "Google may have paused its work with data labeling startup Mercor",
+          "article_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 12 Dec 2026 20:50:56 +0000",
+          "added_at": "2026-12-12T21:10:55.348154+00:00"
+        }
+      ]
+    },
+    {
+      "source": "micro1",
+      "target": "mercor",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Micro1 作为竞争对手公开指称美国数据供应商向中国公司出售专家后训练数据,其 CEO 质疑 Mercor 的对华业务",
+          "article_title": "Google may have paused its work with data labeling startup Mercor",
+          "article_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 12 Dec 2026 20:50:56 +0000",
+          "added_at": "2026-12-12T21:10:55.348154+00:00"
+        }
+      ]
+    },
+    {
+      "source": "darpa",
+      "target": "ibm",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "IBM 入选 DARPA 量子基准的独立验证阶段",
+          "article_title": "From MIPs to qubits: Can quantum become a $30B business for IBM?",
+          "article_url": "https://siliconangle.com/2026/12/12/from-mips-to-qubits-can-quantum-become-a-30b-business-for-ibm/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 12 Dec 2026 20:25:58 +0000",
+          "added_at": "2026-12-12T21:10:56.008229+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibm",
+      "target": "boston consulting",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "IBM 的 300 亿美元量子营收潜力估算部分基于委托 BCG 完成的专有研究",
+          "article_title": "From MIPs to qubits: Can quantum become a $30B business for IBM?",
+          "article_url": "https://siliconangle.com/2026/12/12/from-mips-to-qubits-can-quantum-become-a-30b-business-for-ibm/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 12 Dec 2026 20:25:58 +0000",
+          "added_at": "2026-12-12T21:10:56.008229+00:00"
         }
       ]
     }
@@ -81777,6 +81896,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Sat, 12 Dec 2026 17:27:55 +0000",
       "added_at": "2026-12-12T18:10:45.894993+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 据报暂停与数据标注商 Mercor 合作,背景是竞争对手 Micro1 指控美国供应商向中国出售专家后训练数据、协助蒸馏;说明后训练数据正被当作战略资源,数据外包层的'中立'估值逻辑受损、客户集中度高的供应商风险上升,实验室数据内化与合规溯源需求增加;信源匿名,只能观望",
+      "article_title": "Google may have paused its work with data labeling startup Mercor",
+      "article_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 12 Dec 2026 20:50:56 +0000",
+      "added_at": "2026-12-12T21:10:55.671813+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "theCUBE Research 拆解 IBM 300 亿美元量子营收潜力:2350 亿用户价值×40% 供应商份额×30% IBM 份额,假设下调即降至 141 亿,2030 年 50 亿 book of business 不是营收;技术上 Nighthawk r2/ORNL 材料模拟、HRL 自旋路线降本有进展,PQC 是不依赖量子计算机的确定性需求;估值锚仍待 2028 年首个客户生产工作流验证",
+      "article_title": "From MIPs to qubits: Can quantum become a $30B business for IBM?",
+      "article_url": "https://siliconangle.com/2026/12/12/from-mips-to-qubits-can-quantum-become-a-30b-business-for-ibm/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 12 Dec 2026 20:25:58 +0000",
+      "added_at": "2026-12-12T21:10:56.340669+00:00"
     }
   ]
 }
