@@ -448,16 +448,17 @@
         "AI models",
         "frontier models / personal agent Dots",
         "LLM developer",
-        "frontier AI models / ChatGPT"
+        "frontier AI models / ChatGPT",
+        "frontier LLM"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 70,
+      "mentions": 71,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T17:12:47.932131+00:00"
+      "last_seen": "2026-12-12T02:10:09.293249+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -546,16 +547,17 @@
         "frontier models / Claude",
         "AI lab",
         "AI foundation models",
-        "LLM developer"
+        "LLM developer",
+        "frontier LLM"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 94,
+      "mentions": 95,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T04:01:11.689384+00:00"
+      "last_seen": "2026-12-12T02:10:09.293249+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -28461,6 +28463,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 09 Dec 2026 20:04:30 +0000",
           "added_at": "2026-12-09T20:09:30.936169+00:00"
+        },
+        {
+          "description": "OpenAI 发布 GPT-6.3 Astra,自测九项基准中七项超过 Anthropic 的 Fable 5.2;Terminal-Bench 4.1 上 67.3% 对 65.8%,单题成本 4.4 美元对 50 美元(OpenAI 自测,未经独立验证)",
+          "article_title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+          "article_url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 12 Dec 2026 01:31:16 +0000",
+          "added_at": "2026-12-12T02:10:09.293249+00:00"
         }
       ]
     },
@@ -81671,6 +81681,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Sat, 12 Dec 2026 00:11:21 +0000",
       "added_at": "2026-12-12T01:10:15.591873+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "OpenAI 发布 GPT-6.3 Astra,自称编程基准略超 Fable 5.2 而单任务成本约为其 9%,同时把 ChatGPT 用量上限提高三倍并推出可连续运行一天以上的 persistent mode:单价下降叠加长任务,总推理量只会更大,推理算力层确定性受益,模型公司本身利润率承压;数据为 OpenAI 自测,待第三方评测验证",
+      "article_title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+      "article_url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 12 Dec 2026 01:31:16 +0000",
+      "added_at": "2026-12-12T02:10:09.562973+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "GPT-6.3 Astra 的 persistent mode 让 agent 在一个任务上连续运行超过一天,加上用量上限三倍,推理负载更接近全天候高功率负载,数据中心电力与电网侧需求继续承压",
+      "article_title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+      "article_url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 12 Dec 2026 01:31:16 +0000",
+      "added_at": "2026-12-12T02:10:09.835026+00:00"
     }
   ]
 }
