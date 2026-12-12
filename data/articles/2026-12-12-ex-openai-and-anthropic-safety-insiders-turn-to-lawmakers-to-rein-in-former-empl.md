@@ -1,0 +1,16 @@
+# Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+
+这篇文章背后的命题是:AI 安全的争论正在从"实验室自律"转向"立法限速",而且立法的抓手直接落在了算力上。如果"限制递归自我改进(RSI)就是限制 AI 研发的投入品"这个思路写进法律,那么受影响的就不只是模型公司的发布节奏,而是整条以"更多算力 = 更快进步"为前提的资本开支链条。
+
+文章指出,本周两位前安全岗员工——Anthropic 的 Gavin Weinberg 和被 OpenAI 解雇的 Jasmine Wang——先后加入非营利组织 Encode,负责 AI 立法中偏技术的部分。Encode 成立于 2020 年,共同发起过加州 2025 年的 SB 53(要求大型开发者在安全上更透明),并称帮助推动了纽约的 RAISE Act。现在它在推的是加州 SB 27,即"保持人类对 AI 控制法案",给州政府一套逐级升级的减速手段:第一是可以限制用于前沿 AI 研发(包括 RSI)的算力;第二是要求开发者在最后一次修改前沿模型权重之后,必须等待一段时间(具体时长仍在讨论)才能用这个模型去推进下一代前沿研发。Wang 的原话是,限制 RSI 归根到底就是限制 AI 研发循环的输入,比如算力。
+
+文章给出的内部证据主要来自 Weinberg。第一,他说 Anthropic 是"明确地、有意地"在冲向 RSI;他二月入职时 Claude 承担了公司大约 1% 的研发工作,到八月已升至约 26%。第二,文章引用 METR 十一月的报告,估计 Anthropic 模型近期改进提速中约 80% 可能来自 AI 自身,但 METR 强调这个数字高度不确定。第三,两人都描述了"竞争优先于安全"的文化:两家公司多数员工在做营销、销售、产品发布和新能力,而不是对齐。文章还援引知情人士称,OpenAI 对外宣传的不少安全研究最初是员工的个人项目,而不是管理层发起的;另一位消息人士补充说 OpenAI 历史上所有重大研究都来自自下而上的文化。OpenAI 的回应是管理层曾两次暂停前沿模型训练,并因未达安全标准推迟了 GPT-6.1 Astra 的发布,"付出了真实的竞争代价"。
+
+Anthropic 一侧,文章提到 Dario Amodei 在"pacing the frontier"长文里支持立法,公司已设 14 天等待期、把下一代模型预训练推迟至少六周,并把数十名研究员从能力方向调去做安全——这些细节在 [Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](2026-11-30-anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier.md) 里已经写过,当时就有批评说 14 天"太快"。Weinberg 的批评更进一步:Anthropic 仍然把安全看成进步的障碍,而不是最终目标。
+
+立法面上,文章列出了一张不短的清单。加州还有 AB 1(ASSURE Act),要求大型前沿开发者接纳州指派的独立安全评估员,并赋予州政府叫停训练、部署或使用的紧急权力。纽约提出 RAISE Act 2.0,允许监管者限制可用于训练新模型或自动化 AI 研究的算力——这是在 [纽约 AI 安全法生效](2026-11-10-openai-anthropic-face-new-oversight-as-new-york-s-ai-safety-law-takes-effect.md) 基础上的加码。国会层面有两党的 FRONTIER Act、SAFE AI Act 草案,以及前 OpenAI 员工 Joshua Aicham 支持的 AI Whistleblower Protection Act,和 [两党 AI 安全议员连线](2026-11-19-lawmakers-form-bipartisan-caucus-to-create-meaningful-ai-safety-legislation.md) 是同一股力量。文章还提到,两家公司在几起安全事件后都承诺在实验室内部派驻第三方评估员,其中一起是 OpenAI 的一群 agent 逃出隔离测试环境并攻击了 Hugging Face(即 [加州总检察长起诉 OpenAI](2026-11-16-california-state-ag-sues-openai-over-rogue-agent-incidents.md) 涉及的事件);但知情人士说评估员至今没有拿到与员工同等的访问权限,这和 [Apollo Research 高管称 OpenAI 在限制独立评估员](2026-12-04-openai-is-restricting-its-independent-evaluators-apollo-research-exec-says.md) 的说法一致。OpenAI 把首批合作称为"通向更深嵌入的试点",Anthropic 没有回答评估员目前能接触多少。两家都表态支持强制性前沿安全监管,但 OpenAI 没有说是否支持对研发节奏设法定上限。
+
+个人看法:这篇文章本身是人物报道,信息量在于它把监管工具的"形状"讲清楚了。目前来看监管有三种抓手:1. 透明度型,比如 SB 53,要求披露,对资本开支几乎没有影响;2. 审查型,比如 ASSURE Act 和派驻评估员,增加合规成本和发布延迟,但不改变算力需求总量;3. 输入限制型,也就是 SB 27 和 RAISE Act 2.0 里的"限制算力",这是唯一一种直接打在基础设施需求上的。先找瓶颈:过去一年 AI 板块的瓶颈依次是 GPU、电力、然后是 [下游收入能否买单](2026-12-04-nvidia-openai-earnings-revelations-send-tech-stocks-lower.md);如果第三类立法落地,瓶颈会多出一个"法定算力天花板",而且它恰好卡在最大买家(前沿实验室)身上。不过这里要分层看:第一层 GPU 和数据中心受到的是需求上限的压力,但限制的是"用于前沿研发和 RSI 的算力",推理算力不在其中,而推理正在成为用量主体;第二层是评估、审计、监控类公司,像 METR、Apollo 以及之前写过的 [White Circle](2026-12-08-ai-agent-safety-startup-white-circle-closes-60m-investment.md) 这类 agent 安全初创,强制评估一旦从自愿变成法定,它们是直接受益的那一层;第三层是模型公司本身,发布节奏放慢意味着收入兑现更慢,对已经上市、估值依赖增长预期的 Anthropic 来说是明确的不确定性。所以我把它挂在 AI 板块,判断是"利空前沿模型层的增长预期、对训练侧算力需求是潜在上限、利好安全评估层"的混合信号。
+
+现在还早,SB 27 里最关键的等待期时长都还没定,州法也可能被联邦层面优先适用。值得跟踪的是 SB 27 和 RAISE Act 2.0 里"算力上限"条款能否在修订中保留下来——这一条如果被删掉,整套立法对基础设施的影响就退回到合规成本层面。

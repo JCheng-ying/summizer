@@ -456,9 +456,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 71,
+      "mentions": 72,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-12T02:10:09.293249+00:00"
+      "last_seen": "2026-12-12T18:10:45.564122+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -12270,9 +12270,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-12-11T04:01:11.689384+00:00"
+      "last_seen": "2026-12-12T18:10:45.564122+00:00"
     },
     "sqwish": {
       "name": "Sqwish",
@@ -27257,9 +27257,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-11T17:12:48.740910+00:00",
-      "last_seen": "2026-12-11T17:12:48.740910+00:00"
+      "last_seen": "2026-12-12T18:10:45.564122+00:00"
     },
     "sea limited": {
       "name": "Sea Limited",
@@ -27346,6 +27346,21 @@
       "mentions": 1,
       "first_seen": "2026-12-12T01:10:15.014207+00:00",
       "last_seen": "2026-12-12T01:10:15.014207+00:00"
+    },
+    "github": {
+      "name": "GitHub",
+      "type": "company",
+      "sectors": [
+        "developer platform / AI coding"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-12T18:10:45.564122+00:00",
+      "last_seen": "2026-12-12T18:10:45.564122+00:00"
     }
   },
   "edges": [
@@ -68206,6 +68221,51 @@
           "added_at": "2026-12-12T01:10:15.014207+00:00"
         }
       ]
+    },
+    {
+      "source": "github",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据 WSJ 报道,GitHub 是 OpenAI 关键客户之一,但其在 OpenAI 上的支出近期大幅下降",
+          "article_title": "OpenAI reportedly sees major revenue slowdown",
+          "article_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+          "added_at": "2026-12-12T18:10:45.564122+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jane street",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据 WSJ 报道,Jane Street 是 OpenAI 关键客户之一,支出近期大幅下降",
+          "article_title": "OpenAI reportedly sees major revenue slowdown",
+          "article_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+          "added_at": "2026-12-12T18:10:45.564122+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openrouter",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据 WSJ 报道,OpenRouter 是 OpenAI 关键客户之一,支出近期大幅下降",
+          "article_title": "OpenAI reportedly sees major revenue slowdown",
+          "article_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+          "added_at": "2026-12-12T18:10:45.564122+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -81699,6 +81759,24 @@
       "source_name": "SiliconANGLE",
       "published": "Sat, 12 Dec 2026 01:31:16 +0000",
       "added_at": "2026-12-12T02:10:09.835026+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "前 Anthropic/OpenAI 安全员工加入 Encode 推动加州 SB 27、纽约 RAISE Act 2.0 等立法,其中限制前沿研发与 RSI 算力的条款若落地,将压制前沿模型层增长预期并给训练侧算力需求设上限,而强制第三方评估则利好安全评估层;混合偏利空,条款细节未定",
+      "article_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "article_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "added_at": "2026-12-12T18:10:45.242076+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "据 WSJ,OpenAI 11 月企业产品收入低于目标 42%、企业收入环比仅增 1%,GitHub、Jane Street、OpenRouter 等客户支出大降,原因含降价与 GPT-6.2 反响平平;偏利空模型层估值和依赖 OpenAI 的算力租赁商,算力总需求要看用量而非收入",
+      "article_title": "OpenAI reportedly sees major revenue slowdown",
+      "article_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "added_at": "2026-12-12T18:10:45.894993+00:00"
     }
   ]
 }
