@@ -869,9 +869,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 39,
+      "mentions": 40,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-11T16:12:28.271055+00:00"
+      "last_seen": "2026-12-13T14:10:15.378538+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -2952,9 +2952,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 21,
+      "mentions": 22,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-08T23:11:33.325075+00:00"
+      "last_seen": "2026-12-13T14:10:15.378538+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -68385,6 +68385,21 @@
           "added_at": "2026-12-12T21:10:56.008229+00:00"
         }
       ]
+    },
+    {
+      "source": "spacex",
+      "target": "nasa",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "SpaceX 将 Booster 24 运抵 NASA 肯尼迪航天中心,准备在 LC-39A 完成 Starship 发射场激活;NASA Artemis III 的 SLS 短堆叠可能同期在相邻 LC-39B 做加注测试",
+          "article_title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Sun, 13 Dec 2026 13:23:52 +0000",
+          "added_at": "2026-12-13T14:10:15.378538+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -81914,6 +81929,15 @@
       "source_name": "SiliconANGLE",
       "published": "Sat, 12 Dec 2026 20:25:58 +0000",
       "added_at": "2026-12-12T21:10:56.340669+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Starship Flight 16 完成发射前测试(最早 12 月 20 日,可能携带 26 颗 Starlink V3),Booster 24 运抵 KSC 准备激活 LC-39A 第二发射场;Pad 2 喷水系统燃气发生器故障拖延近一周、环评限制封路日期,说明瓶颈正从生产转向发射场与地面设施,双发射场分散单点风险,利好 Starlink 部署速度及工业气体、地面设备、重型物流;LC-39A 激活约在 2027 年 2 月,仍需观望",
+      "article_title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Sun, 13 Dec 2026 13:23:52 +0000",
+      "added_at": "2026-12-13T14:10:15.654339+00:00"
     }
   ]
 }
