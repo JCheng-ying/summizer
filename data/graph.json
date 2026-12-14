@@ -8883,9 +8883,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-13T17:11:09.897564+00:00",
-      "last_seen": "2026-12-09T15:12:00.098030+00:00"
+      "last_seen": "2026-12-14T18:09:34.753326+00:00"
     },
     "california institute of caltech": {
       "name": "California Institute of Technology (Caltech)",
@@ -27659,6 +27659,38 @@
       "mentions": 1,
       "first_seen": "2026-12-14T17:11:57.973986+00:00",
       "last_seen": "2026-12-14T17:11:57.973986+00:00"
+    },
+    "orbital chenguang": {
+      "name": "Orbital Chenguang Technology",
+      "type": "company",
+      "sectors": [
+        "orbital data centers"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T18:09:34.753326+00:00",
+      "last_seen": "2026-12-14T18:09:34.753326+00:00"
+    },
+    "intercosmic energy": {
+      "name": "Intercosmic Energy",
+      "type": "company",
+      "sectors": [
+        "space-based solar power / orbital compute"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T18:09:34.753326+00:00",
+      "last_seen": "2026-12-14T18:09:34.753326+00:00"
     }
   },
   "edges": [
@@ -69327,6 +69359,36 @@
           "added_at": "2026-12-14T17:11:59.460967+00:00"
         }
       ]
+    },
+    {
+      "source": "starcloud",
+      "target": "orbital chenguang",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两者都在建设太空数据中心:Starcloud 计划用 Starcloud-2 在轨挖比特币,轨道辰光获 570 亿元银团授信计划 2035 年前建成超 1GW 晨昏轨道数据中心",
+          "article_title": "Space compute for who?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 17:16:53 +0000",
+          "added_at": "2026-12-14T18:09:34.753326+00:00"
+        }
+      ]
+    },
+    {
+      "source": "intercosmic energy",
+      "target": "starcloud",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Intercosmic Energy 与 Starcloud 均为在轨计算初创公司,都把比特币挖矿视为早期用例",
+          "article_title": "Space compute for who?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 17:16:53 +0000",
+          "added_at": "2026-12-14T18:09:34.753326+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -83288,6 +83350,33 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 14 Dec 2026 16:27:54 +0000",
       "added_at": "2026-12-14T17:11:59.994744+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "ODC 供给叙事远超需求:EO 运营商已自带星上算力,政府是锚定客户但长期是少数买家,挖矿只是填空;发射(Starship)与下行带宽是真正瓶颈,解决这两层的公司先受益,关注 24 个月内政府是否采购在轨算力",
+      "article_title": "Space compute for who?",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 17:16:53 +0000",
+      "added_at": "2026-12-14T18:09:35.024145+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "短中期真正落地的是 EO 卫星星上边缘计算(过滤云图、告警检测、SAR/多传感器融合须在轨完成),利好抗辐射处理器与星载 AI 芯片,早于大型 ODC 获得订单",
+      "article_title": "Space compute for who?",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 17:16:53 +0000",
+      "added_at": "2026-12-14T18:09:35.305499+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "ABI Research 估计 ODC 成为 AI 算力枢纽要到 2030 年代中后期,短期对 GPU 需求增量有限,更多是叙事支撑",
+      "article_title": "Space compute for who?",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 17:16:53 +0000",
+      "added_at": "2026-12-14T18:09:35.638557+00:00"
     }
   ]
 }
