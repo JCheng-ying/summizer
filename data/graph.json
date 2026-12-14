@@ -1648,7 +1648,8 @@
       "type": "company",
       "sectors": [
         "industrial robots",
-        "electrification / motors and drives"
+        "electrification / motors and drives",
+        "power equipment"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1656,9 +1657,9 @@
       ],
       "hot": "hot",
       "ticker": "ABBN",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-11-24T17:10:55.936275+00:00"
+      "last_seen": "2026-12-14T12:10:23.689801+00:00"
     },
     "fanuc": {
       "name": "Fanuc Corporation",
@@ -2431,9 +2432,9 @@
       ],
       "hot": "hot",
       "ticker": "VRT",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-08T16:10:28.761767+00:00"
+      "last_seen": "2026-12-14T12:10:23.689801+00:00"
     },
     "eaton": {
       "name": "Eaton Corporation",
@@ -2448,9 +2449,9 @@
       ],
       "hot": "hot",
       "ticker": "ETN",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-11T04:01:07.384472+00:00"
+      "last_seen": "2026-12-14T12:10:23.689801+00:00"
     },
     "bloom energy": {
       "name": "Bloom Energy",
@@ -6194,16 +6195,17 @@
       "type": "company",
       "sectors": [
         "telecom operator",
-        "telecom"
+        "telecom",
+        "telecommunications, quantum-safe networks"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": "BT-A.L",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-11-12T04:06:48.588948+00:00"
+      "last_seen": "2026-12-14T12:10:22.666584+00:00"
     },
     "colt services": {
       "name": "Colt Technology Services",
@@ -11931,9 +11933,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T16:10:37.707122+00:00",
-      "last_seen": "2026-11-19T12:12:43.491454+00:00"
+      "last_seen": "2026-12-14T12:10:23.689801+00:00"
     },
     "vantage data centers": {
       "name": "Vantage Data Centers",
@@ -13061,7 +13063,8 @@
       "name": "Ciena",
       "type": "company",
       "sectors": [
-        "optical networking"
+        "optical networking",
+        "optical networking, Layer 1 encryption"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -13069,9 +13072,9 @@
       ],
       "hot": null,
       "ticker": "CIEN",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T14:10:56.438966+00:00",
-      "last_seen": "2026-11-18T14:10:56.438966+00:00"
+      "last_seen": "2026-12-14T12:10:22.666584+00:00"
     },
     "university of the basque country ehu": {
       "name": "University of the Basque Country (EHU)",
@@ -14216,9 +14219,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-19T12:12:43.491454+00:00",
-      "last_seen": "2026-12-09T13:10:20.646357+00:00"
+      "last_seen": "2026-12-14T12:10:23.689801+00:00"
     },
     "chronoscale": {
       "name": "ChronoScale",
@@ -15954,7 +15957,8 @@
       "type": "company",
       "sectors": [
         "data center developer",
-        "data center operator / colocation"
+        "data center operator / colocation",
+        "hyperscale data centers"
       ],
       "sector_tags": [
         "AI板块",
@@ -15962,9 +15966,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T13:11:51.815402+00:00",
-      "last_seen": "2026-12-08T12:10:38.453712+00:00"
+      "last_seen": "2026-12-14T12:10:23.689801+00:00"
     },
     "public power ppc": {
       "name": "Public Power Corporation (PPC)",
@@ -27427,6 +27431,37 @@
       "mentions": 1,
       "first_seen": "2026-12-14T11:09:46.996615+00:00",
       "last_seen": "2026-12-14T11:09:46.996615+00:00"
+    },
+    "national cyber security centre uk": {
+      "name": "National Cyber Security Centre (UK)",
+      "type": "institution",
+      "sectors": [
+        "UK cybersecurity authority"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T12:10:22.666584+00:00",
+      "last_seen": "2026-12-14T12:10:22.666584+00:00"
+    },
+    "shanghai electric": {
+      "name": "Shanghai Electric",
+      "type": "company",
+      "sectors": [
+        "power equipment, solid-state transformers"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T12:10:23.689801+00:00",
+      "last_seen": "2026-12-14T12:10:23.689801+00:00"
     }
   },
   "edges": [
@@ -68476,6 +68511,126 @@
           "added_at": "2026-12-14T11:09:46.996615+00:00"
         }
       ]
+    },
+    {
+      "source": "ciena",
+      "target": "bt",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "BT 在曼彻斯特至克罗伊登 510 公里固网干线上部署 Ciena Waveserver,以 Layer 1 加密结合 ML-KEM(FIPS 203)实现量子安全连接",
+          "article_title": "BT and Ciena Deploy Quantum-Safe Connection Between Manchester and Croydon",
+          "article_url": "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 11:09:57 +0000",
+          "added_at": "2026-12-14T12:10:22.666584+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bt",
+      "target": "national cyber security centre uk",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "BT 按 NCSC 指引部署 PQC 链路,并以此帮助客户满足 NCSC 2028 年前制定初步 PQC 迁移计划的要求",
+          "article_title": "BT and Ciena Deploy Quantum-Safe Connection Between Manchester and Croydon",
+          "article_url": "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 11:09:57 +0000",
+          "added_at": "2026-12-14T12:10:22.666584+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shanghai electric",
+      "target": "dayone data centers",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "上海电气为 DayOne 在芬兰拉赫蒂的超大规模数据中心园区供应高低压开关柜",
+          "article_title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
+          "article_url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 11:46:33 +0000",
+          "added_at": "2026-12-14T12:10:23.689801+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shanghai electric",
+      "target": "abb",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "上海电气开发面向 AI 数据中心的 SST,与已发布 SST 产品的 ABB 形成竞争",
+          "article_title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
+          "article_url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 11:46:33 +0000",
+          "added_at": "2026-12-14T12:10:23.689801+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shanghai electric",
+      "target": "vertiv",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "上海电气开发面向 AI 数据中心的 SST,与已发布 SST 产品的 Vertiv 形成竞争",
+          "article_title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
+          "article_url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 11:46:33 +0000",
+          "added_at": "2026-12-14T12:10:23.689801+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shanghai electric",
+      "target": "eaton",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "上海电气开发面向 AI 数据中心的 SST,与已发布 SST 产品的 Eaton 形成竞争",
+          "article_title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
+          "article_url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 11:46:33 +0000",
+          "added_at": "2026-12-14T12:10:23.689801+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shanghai electric",
+      "target": "dg matrix",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "上海电气入局数据中心 SST,与新玩家 DG Matrix 竞争",
+          "article_title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
+          "article_url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 11:46:33 +0000",
+          "added_at": "2026-12-14T12:10:23.689801+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shanghai electric",
+      "target": "heron power",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "上海电气入局数据中心 SST,与新玩家 Heron Power 竞争",
+          "article_title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
+          "article_url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 11:46:33 +0000",
+          "added_at": "2026-12-14T12:10:23.689801+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -82095,6 +82250,60 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 14 Dec 2026 11:02:32 +0000",
       "added_at": "2026-12-14T11:09:47.538301+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(公司新闻稿,未经独立验证)BT 在 510 公里城际干线用 Ciena Waveserver+ML-KEM 部署量子安全连接,对应 NCSC 2028 迁移时间表;利好由监管驱动的 PQC 防御支出(光层加密设备、运营商迁移服务、PQC 软件),而非量子硬件商业化",
+      "article_title": "BT and Ciena Deploy Quantum-Safe Connection Between Manchester and Croydon",
+      "article_url": "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 11:09:57 +0000",
+      "added_at": "2026-12-14T12:10:22.924107+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "(公司新闻稿,未经独立验证)量子安全链路主要用途之一是连接云与 AI 设施,为数据中心间光互联提供新的升级理由,侧面利好 AI 基础设施网络层",
+      "article_title": "BT and Ciena Deploy Quantum-Safe Connection Between Manchester and Croydon",
+      "article_url": "https://thequantuminsider.com/2026/12/14/bt-quantum-safe-encryption-510km-uk-fibre-route/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 11:09:57 +0000",
+      "added_at": "2026-12-14T12:10:23.197481+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "上海电气为 AI 数据中心开发固态变压器(样机待发布)并在佛山投资 10 亿元建输配电产业园,全球电力装备商集体入局 SST,利好中压到机柜配电链路换代及上游 SiC/GaN 功率器件层",
+      "article_title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
+      "article_url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 11:46:33 +0000",
+      "added_at": "2026-12-14T12:10:23.958761+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "主要电力装备商专门为 AI 数据中心开发 SST,侧面印证数据中心资本开支持续性;尚无规格与订单,只能观望",
+      "article_title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
+      "article_url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 11:46:33 +0000",
+      "added_at": "2026-12-14T12:10:24.221180+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Bedrock 规划怀俄明两座合计 2GW 燃气能源园区为数据中心供电,燃气自备电继续成为默认电源并催生专为数据中心开发电厂的独立发电商;但尚无客户、资金和建设时间表,利好燃气轮机/往复机组与配电设备层",
+      "article_title": "Bedrock Infrastructure plans two gas-fired power parks to supply data centers in Wyoming",
+      "article_url": "https://www.datacenterdynamics.com/en/news/bedrock-infrastructure-plans-two-gas-fired-power-parks-to-supply-data-centers-in-wyoming/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 11:43:48 +0000",
+      "added_at": "2026-12-14T12:10:24.709584+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "又一个 GW 级数据中心配套电源规划出现,侧面印证 AI 电力需求仍在扩张;项目处于分区申请阶段,确定性低",
+      "article_title": "Bedrock Infrastructure plans two gas-fired power parks to supply data centers in Wyoming",
+      "article_url": "https://www.datacenterdynamics.com/en/news/bedrock-infrastructure-plans-two-gas-fired-power-parks-to-supply-data-centers-in-wyoming/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 11:43:48 +0000",
+      "added_at": "2026-12-14T12:10:24.968272+00:00"
     }
   ]
 }
