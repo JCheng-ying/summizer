@@ -490,7 +490,8 @@
         "hyperscaler / cloud",
         "e-commerce / cloud / satellite internet",
         "e-commerce / cloud / devices",
-        "cloud / Amazon Leo LEO constellation"
+        "cloud / Amazon Leo LEO constellation",
+        "cloud computing, e-commerce"
       ],
       "sector_tags": [
         "AI板块",
@@ -502,9 +503,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 63,
+      "mentions": 64,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-12T01:10:15.014207+00:00"
+      "last_seen": "2026-12-14T13:09:51.186759+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -5743,7 +5744,8 @@
         "alternative asset manager",
         "alternative asset manager / digital infrastructure investor",
         "asset management",
-        "private equity / infrastructure investor"
+        "private equity / infrastructure investor",
+        "alternative asset management, data center investment"
       ],
       "sector_tags": [
         "AI板块",
@@ -5751,9 +5753,9 @@
       ],
       "hot": "hot",
       "ticker": "BX",
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-11-06T07:01:18.116586+00:00",
-      "last_seen": "2026-12-07T17:11:15.249240+00:00"
+      "last_seen": "2026-12-14T13:09:51.186759+00:00"
     },
     "martin uav": {
       "name": "Martin UAV",
@@ -10506,13 +10508,14 @@
         "data center REIT"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": null,
       "ticker": "BXDC",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-16T18:11:41.269696+00:00",
-      "last_seen": "2026-11-16T18:11:41.269696+00:00"
+      "last_seen": "2026-12-14T13:09:51.186759+00:00"
     },
     "qts": {
       "name": "QTS",
@@ -27462,6 +27465,19 @@
       "mentions": 1,
       "first_seen": "2026-12-14T12:10:23.689801+00:00",
       "last_seen": "2026-12-14T12:10:23.689801+00:00"
+    },
+    "kbra": {
+      "name": "KBRA",
+      "type": "company",
+      "sectors": [
+        "credit rating agency"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T13:09:51.186759+00:00",
+      "last_seen": "2026-12-14T13:09:51.186759+00:00"
     }
   },
   "edges": [
@@ -41853,6 +41869,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 16 Nov 2026 17:07:37 +0000",
           "added_at": "2026-11-16T18:11:41.269696+00:00"
+        },
+        {
+          "description": "BXDC 是 Blackstone 今年 5 月上市的数据中心 REIT",
+          "article_title": "Blackstone to purchase four buildings at Amazon’s JAN campus in Mississippi for $1.42bn",
+          "article_url": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 12:15:34 +0000",
+          "added_at": "2026-12-14T13:09:51.186759+00:00"
         }
       ]
     },
@@ -68631,6 +68655,51 @@
           "added_at": "2026-12-14T12:10:23.689801+00:00"
         }
       ]
+    },
+    {
+      "source": "blackstone digital infrastructure trust",
+      "target": "amazoncom",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "BXDC 以 14.2 亿美元售后回租方式收购 AWS 密西西比 JAN 园区四座数据中心建筑(199.2MW),其中 7.2 亿美元由 CMBS 贷款融资",
+          "article_title": "Blackstone to purchase four buildings at Amazon’s JAN campus in Mississippi for $1.42bn",
+          "article_url": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 12:15:34 +0000",
+          "added_at": "2026-12-14T13:09:51.186759+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "blackstone digital infrastructure trust",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Amazon Data Services 以 12 年租约(可续至 2058 年)整体租回 JAN 园区四座建筑",
+          "article_title": "Blackstone to purchase four buildings at Amazon’s JAN campus in Mississippi for $1.42bn",
+          "article_url": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 12:15:34 +0000",
+          "added_at": "2026-12-14T13:09:51.186759+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kbra",
+      "target": "blackstone digital infrastructure trust",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "KBRA 为 JAN 园区 7.2 亿美元 CMBS 贷款出具评级报告,披露交易细节",
+          "article_title": "Blackstone to purchase four buildings at Amazon’s JAN campus in Mississippi for $1.42bn",
+          "article_url": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 12:15:34 +0000",
+          "added_at": "2026-12-14T13:09:51.186759+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -82304,6 +82373,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 14 Dec 2026 11:43:48 +0000",
       "added_at": "2026-12-14T12:10:24.968272+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "埃及发布 2027–2030 国家量子战略,不设自研量子计算机目标,却为 PQC 迁移设定逐年硬指标(2030 年存量 30% 迁移、新采购 75% 抗量子),并通过至少三个国际合作获取量子云算力;利好 PQC 防御支出(密码盘点、HSM/PKI、密码敏捷设备)和量子云访问提供商,对量子硬件制造商无直接收入,预算未披露",
+      "article_title": "Egypt Reveals National Quantum Strategy, Targets Regional Leadership by 2030",
+      "article_url": "https://thequantuminsider.com/2026/12/14/egypt-reveals-national-quantum-strategy-targets-regional-leadership-by-2030/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 12:27:11 +0000",
+      "added_at": "2026-12-14T13:09:50.669575+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "BXDC 以 14.2 亿美元售后回租 AWS 密西西比 JAN 园区四座数据中心(199.2MW),约一半由 SOFR+1.75% 的 CMBS 融资;超大规模云厂商数据中心外壳正变成债券市场标准化资产,AWS 算力扩张资金来源更便宜可复制,利好有投资级信用的云厂商与长期资本提供方",
+      "article_title": "Blackstone to purchase four buildings at Amazon’s JAN campus in Mississippi for $1.42bn",
+      "article_url": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 12:15:34 +0000",
+      "added_at": "2026-12-14T13:09:51.504229+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "JAN 园区首期 199.2MW、规划约 1GW IT 容量,外壳估值依赖'已通电',意味着当地需要相应规模的电力与配电配套;原文未披露电力来源,仅作背景判断",
+      "article_title": "Blackstone to purchase four buildings at Amazon’s JAN campus in Mississippi for $1.42bn",
+      "article_url": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 12:15:34 +0000",
+      "added_at": "2026-12-14T13:09:51.800434+00:00"
     }
   ]
 }
