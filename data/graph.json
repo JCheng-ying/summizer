@@ -12099,9 +12099,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-17T17:11:17.535512+00:00",
-      "last_seen": "2026-12-09T18:10:35.312363+00:00"
+      "last_seen": "2026-12-14T23:09:23.316354+00:00"
     },
     "netflix": {
       "name": "Netflix",
@@ -27747,6 +27747,35 @@
       "mentions": 1,
       "first_seen": "2026-12-14T21:09:41.400364+00:00",
       "last_seen": "2026-12-14T21:09:41.400364+00:00"
+    },
+    "kara": {
+      "name": "Kara",
+      "type": "company",
+      "sectors": [
+        "CVD diamond heat spreaders for AI chips"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T23:09:23.316354+00:00",
+      "last_seen": "2026-12-14T23:09:23.316354+00:00"
+    },
+    "initialized capital": {
+      "name": "Initialized Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T23:09:23.316354+00:00",
+      "last_seen": "2026-12-14T23:09:23.316354+00:00"
     }
   },
   "edges": [
@@ -69535,6 +69564,36 @@
           "added_at": "2026-12-14T21:09:41.400364+00:00"
         }
       ]
+    },
+    {
+      "source": "initialized capital",
+      "target": "kara",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Kara 820 万美元种子轮,用于把芯片外的铜替换为 CVD 金刚石热扩散层",
+          "article_title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "article_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 14 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-14T23:09:23.316354+00:00"
+        }
+      ]
+    },
+    {
+      "source": "y combinator",
+      "target": "kara",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Kara 是 Y Combinator 孵化的初创公司",
+          "article_title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "article_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 14 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-14T23:09:23.316354+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -83559,6 +83618,24 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 14 Dec 2026 21:05:28 +0000",
       "added_at": "2026-12-14T21:09:41.712236+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Kara 融资 820 万美元用 CVD 金刚石替代铜做芯片热扩散层,说明加速器热流密度上升后芯片侧热阻成为散热链最内层瓶颈;关键在大尺寸低缺陷金刚石成本与金刚石-硅键合可靠性,公司尚未公布性能数据",
+      "article_title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "article_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-14T23:09:23.644815+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Kara 首席科学官研究背景为量子用金刚石缺陷控制,CVD 金刚石产能与晶体质量提升对 NV 色心量子硬件是同方向供给改善;但量子只是公司远期方向,目前无相关产品",
+      "article_title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "article_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-14T23:09:23.978973+00:00"
     }
   ]
 }
