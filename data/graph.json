@@ -268,11 +268,12 @@
         "AI chips / data center networking",
         "AI chips / models",
         "AI accelerators / quantum-classical software",
-        "AI accelerators / robotics simulation"
+        "AI accelerators / robotics simulation",
+        "GPUs and AI software"
       ],
-      "mentions": 177,
+      "mentions": 178,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-11T09:10:54.066726+00:00",
+      "last_seen": "2026-12-14T17:11:59.460967+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -424,7 +425,8 @@
         "cloud and software",
         "cloud / software / AI",
         "software / cloud",
-        "software / cloud / AI"
+        "software / cloud / AI",
+        "software and cloud"
       ],
       "sector_tags": [
         "AI板块",
@@ -432,9 +434,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 51,
+      "mentions": 52,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T17:12:48.740910+00:00"
+      "last_seen": "2026-12-14T17:11:59.460967+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -449,16 +451,17 @@
         "frontier models / personal agent Dots",
         "LLM developer",
         "frontier AI models / ChatGPT",
-        "frontier LLM"
+        "frontier LLM",
+        "AI lab"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 72,
+      "mentions": 73,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-12T18:10:45.564122+00:00"
+      "last_seen": "2026-12-14T17:11:57.973986+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -1316,9 +1319,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 28,
+      "mentions": 29,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-12T21:10:56.008229+00:00"
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -1385,9 +1388,9 @@
       ],
       "hot": "hot",
       "ticker": "INTC",
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-11T17:12:47.389773+00:00"
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
     },
     "arqit quantum": {
       "name": "Arqit Quantum",
@@ -1922,7 +1925,8 @@
         "consumer devices / health platform",
         "consumer hardware / silicon",
         "consumer devices & operating systems",
-        "consumer devices"
+        "consumer devices",
+        "consumer hardware"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1930,9 +1934,9 @@
       ],
       "hot": "hot",
       "ticker": "AAPL",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-11T12:11:22.501921+00:00"
+      "last_seen": "2026-12-14T17:11:59.460967+00:00"
     },
     "arm plc": {
       "name": "Arm Holdings plc",
@@ -5406,9 +5410,9 @@
       ],
       "hot": null,
       "ticker": "SKYT",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-06T07:01:16.080547+00:00",
-      "last_seen": "2026-12-14T15:10:58.593697+00:00"
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
     },
     "elisity": {
       "name": "Elisity",
@@ -7413,9 +7417,9 @@
       ],
       "hot": null,
       "ticker": "APLD",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-11T06:19:46.422486+00:00",
-      "last_seen": "2026-11-24T15:10:31.840626+00:00"
+      "last_seen": "2026-12-14T17:11:57.177393+00:00"
     },
     "new york state digit": {
       "name": "New York State DIGIT",
@@ -12389,16 +12393,18 @@
         "AI servers",
         "AI servers / PCs",
         "servers / OEM",
-        "AI servers / infrastructure"
+        "AI servers / infrastructure",
+        "PCs, servers and storage"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "edge AI板块"
       ],
       "hot": "hot",
       "ticker": "DELL",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-11-17T20:10:44.140530+00:00",
-      "last_seen": "2026-12-09T13:10:20.646357+00:00"
+      "last_seen": "2026-12-14T17:11:59.460967+00:00"
     },
     "lumi ai factory": {
       "name": "LUMI AI Factory",
@@ -14237,16 +14243,17 @@
       "name": "ChronoScale",
       "type": "company",
       "sectors": [
-        "AI cloud (Applied Digital spin-off)"
+        "AI cloud (Applied Digital spin-off)",
+        "AI cloud provider"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T12:12:45.718352+00:00",
-      "last_seen": "2026-11-19T12:12:45.718352+00:00"
+      "last_seen": "2026-12-14T17:11:57.177393+00:00"
     },
     "stn": {
       "name": "STN",
@@ -20209,16 +20216,17 @@
       "name": "Classiq",
       "type": "company",
       "sectors": [
-        "quantum software and fault-tolerant compilation"
+        "quantum software and fault-tolerant compilation",
+        "quantum software"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T14:12:22.921665+00:00",
-      "last_seen": "2026-12-01T14:12:22.921665+00:00"
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
     },
     "bluecore energy": {
       "name": "Bluecore Energy",
@@ -22051,16 +22059,17 @@
       "type": "company",
       "sectors": [
         "electricity transmission / distribution",
-        "electric utility / grid operator"
+        "electric utility / grid operator",
+        "electric transmission utility"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-03T13:11:13.258983+00:00",
-      "last_seen": "2026-12-08T12:10:39.240269+00:00"
+      "last_seen": "2026-12-14T17:11:57.973986+00:00"
     },
     "sp energy networks": {
       "name": "SP Energy Networks",
@@ -22088,9 +22097,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-03T13:11:13.258983+00:00",
-      "last_seen": "2026-12-03T13:11:13.258983+00:00"
+      "last_seen": "2026-12-14T17:11:57.973986+00:00"
     },
     "0g labs": {
       "name": "0G Labs",
@@ -25731,9 +25740,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-09T12:11:22.906209+00:00",
-      "last_seen": "2026-12-09T15:11:59.563674+00:00"
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
     },
     "adriatic dc": {
       "name": "Adriatic DC",
@@ -27135,14 +27144,15 @@
       "name": "Technion-Israel Institute of Technology",
       "type": "institution",
       "sectors": [
-        "materials research"
+        "materials research",
+        "research university"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-11T14:11:00.377422+00:00",
-      "last_seen": "2026-12-11T14:11:00.377422+00:00"
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
     },
     "deepautoai": {
       "name": "DeepAuto.ai",
@@ -27561,6 +27571,94 @@
       "mentions": 1,
       "first_seen": "2026-12-14T16:10:49.233066+00:00",
       "last_seen": "2026-12-14T16:10:49.233066+00:00"
+    },
+    "quamcore": {
+      "name": "QuamCore",
+      "type": "company",
+      "sectors": [
+        "superconducting quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T17:11:55.644249+00:00",
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+    },
+    "aleph": {
+      "name": "Aleph",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T17:11:55.644249+00:00",
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+    },
+    "israel innovation authority": {
+      "name": "Israel Innovation Authority",
+      "type": "institution",
+      "sectors": [
+        "government innovation funding"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T17:11:55.644249+00:00",
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+    },
+    "weizmann institute of science": {
+      "name": "Weizmann Institute of Science",
+      "type": "institution",
+      "sectors": [
+        "research institute"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T17:11:55.644249+00:00",
+      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+    },
+    "soluna": {
+      "name": "Soluna Holdings",
+      "type": "company",
+      "sectors": [
+        "renewable-powered data centers"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": "cold",
+      "ticker": "SLNH",
+      "mentions": 1,
+      "first_seen": "2026-12-14T17:11:57.177393+00:00",
+      "last_seen": "2026-12-14T17:11:57.177393+00:00"
+    },
+    "stack infrastructure": {
+      "name": "Stack Infrastructure",
+      "type": "company",
+      "sectors": [
+        "data center developer"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T17:11:57.973986+00:00",
+      "last_seen": "2026-12-14T17:11:57.973986+00:00"
     }
   },
   "edges": [
@@ -44313,6 +44411,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 26 Nov 2026 14:17:50 +0000",
           "added_at": "2026-11-26T20:35:46.329007+00:00"
+        },
+        {
+          "description": "Dell 的 Deskside Agentic AI 方案结合高性能工作站与 Nvidia 的 NemoClaw 软件",
+          "article_title": "Dell built the AI factory. The real battle is over who runs it",
+          "article_url": "https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 16:27:54 +0000",
+          "added_at": "2026-12-14T17:11:59.460967+00:00"
         }
       ]
     },
@@ -68996,6 +69102,231 @@
           "added_at": "2026-12-14T16:10:51.733561+00:00"
         }
       ]
+    },
+    {
+      "source": "aleph",
+      "target": "quamcore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Aleph 领投 QuamCore 3,400 万美元 A-1 轮,合伙人 Tomer Diari 进入董事会",
+          "article_title": "QuamCore Secures $34 Million in Series A-1 Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+          "added_at": "2026-12-14T17:11:55.644249+00:00"
+        }
+      ]
+    },
+    {
+      "source": "israel innovation authority",
+      "target": "quamcore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "以色列创新署批准向 QuamCore 提供 580 万美元政府资金",
+          "article_title": "QuamCore Secures $34 Million in Series A-1 Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+          "added_at": "2026-12-14T17:11:55.644249+00:00"
+        }
+      ]
+    },
+    {
+      "source": "skywater",
+      "target": "quamcore",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SkyWater 为 QuamCore 制造超导控制芯片,已送达实验室测试",
+          "article_title": "QuamCore Secures $34 Million in Series A-1 Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+          "added_at": "2026-12-14T17:11:55.644249+00:00"
+        }
+      ]
+    },
+    {
+      "source": "technionisrael institute of",
+      "target": "quamcore",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "QuamCore 源自 Technion 量子研究者的合作,CTO 来自 Technion",
+          "article_title": "QuamCore Secures $34 Million in Series A-1 Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+          "added_at": "2026-12-14T17:11:55.644249+00:00"
+        }
+      ]
+    },
+    {
+      "source": "weizmann institute of science",
+      "target": "quamcore",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "QuamCore 资助魏茨曼研究所 Rosenblum 实验室,展示了比特翻转时间约 450 秒的 Kerr-cat 比特",
+          "article_title": "QuamCore Secures $34 Million in Series A-1 Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+          "added_at": "2026-12-14T17:11:55.644249+00:00"
+        }
+      ]
+    },
+    {
+      "source": "intel",
+      "target": "classiq",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "QuamCore CEO 称英特尔宣布以 23 亿美元收购 Classiq 后投资者兴趣上升",
+          "article_title": "QuamCore Secures $34 Million in Series A-1 Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+          "added_at": "2026-12-14T17:11:55.644249+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quamcore",
+      "target": "ibm",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "QuamCore 称其超导量子计算机比 IBM 等现有方案更小、更便宜、更省电",
+          "article_title": "QuamCore Secures $34 Million in Series A-1 Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+          "added_at": "2026-12-14T17:11:55.644249+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quamcore",
+      "target": "google quantum ai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "QuamCore 称其超导架构比 Google 等现有方案更紧凑高效",
+          "article_title": "QuamCore Secures $34 Million in Series A-1 Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+          "added_at": "2026-12-14T17:11:55.644249+00:00"
+        }
+      ]
+    },
+    {
+      "source": "applied digital",
+      "target": "soluna",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方完成德州 300MW Dorothy 3 园区合资交割,Applied Digital 持股 51%、Soluna 持股 49%",
+          "article_title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 16:50:24 +0000",
+          "added_at": "2026-12-14T17:11:57.177393+00:00"
+        }
+      ]
+    },
+    {
+      "source": "chronoscale",
+      "target": "applied digital",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "ChronoScale 是 Applied Digital 旗下 AI 云子公司",
+          "article_title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 16:50:24 +0000",
+          "added_at": "2026-12-14T17:11:57.177393+00:00"
+        }
+      ]
+    },
+    {
+      "source": "chronoscale",
+      "target": "soluna",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ChronoScale 为 Dorothy 3 合资项目的 52MW+ 数据中心签下十年三净租约,基础租金约 10.53 亿美元",
+          "article_title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 16:50:24 +0000",
+          "added_at": "2026-12-14T17:11:57.177393+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stack infrastructure",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Stack 与 OpenAI 考虑在英国 Watford 开发数据中心,双方已在新墨西哥州合作 2.5GW 的 Stargate 项目 Project Jupiter",
+          "article_title": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+          "article_url": "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 16:50:12 +0000",
+          "added_at": "2026-12-14T17:11:57.973986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stack infrastructure",
+      "target": "national grid",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Stack 申请接入 National Grid 在 Watford 附近约 10 亿英镑的电网升级,工程排在 2031 年 1 月",
+          "article_title": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+          "article_url": "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 16:50:12 +0000",
+          "added_at": "2026-12-14T17:11:57.973986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dell",
+      "target": "microsoft",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Dell 参与 Microsoft 的 Windows Hybrid Intelligence 试点,GitHub Copilot Fusion 可将编码任务路由到本地 PC 模型",
+          "article_title": "Dell built the AI factory. The real battle is over who runs it",
+          "article_url": "https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 16:27:54 +0000",
+          "added_at": "2026-12-14T17:11:59.460967+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dell",
+      "target": "apple",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Apple 把 Mac mini 定位为常驻 Agent 主机,与 Dell 的 Agent PC 和工作站争夺企业 Agent 终端需求",
+          "article_title": "Dell built the AI factory. The real battle is over who runs it",
+          "article_url": "https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 16:27:54 +0000",
+          "added_at": "2026-12-14T17:11:59.460967+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -82876,6 +83207,87 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 14 Dec 2026 15:09:13 +0000",
       "added_at": "2026-12-14T16:10:52.289535+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "QuamCore 获 3,400 万美元 A-1 轮、估值抬升,把控制芯片搬进制冷机以解决超导路线的布线与制冷瓶颈;利好低温控制芯片代工、稀释制冷机等上游,整机层风险仍高,路线图为公司口径未经验证",
+      "article_title": "QuamCore Secures $34 Million in Series A-1 Funding",
+      "article_url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 16:02:34 +0000",
+      "added_at": "2026-12-14T17:11:55.924124+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "厂商署名观点文章(数据未经独立验证):DRAM 合约价单季上涨九成以上、新晶圆厂 2029 年前帮不上忙,CXL 扩展/池化与推理侧 KV cache 分层成为提升内存利用率的过渡方案,利好内存原厂、CXL 控制器与推理调度软件",
+      "article_title": "The AI memory shortage is also an architecture problem",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/the-ai-memory-shortage-is-also-an-architecture-problem/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 17:00:44 +0000",
+      "added_at": "2026-12-14T17:11:56.420565+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Wikimedia 硬件成本因 AI 引发的内存与芯片短缺涨三倍,SK Hynix DRAM/HBM 售罄至 2029 年;短缺利好内存原厂和获优先供货的云厂商,自建机房的中小机构承压并被推向上云",
+      "article_title": "Wikimedia's hardware costs have tripled since December 2025",
+      "article_url": "https://www.datacenterdynamics.com/en/news/w/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 16:56:27 +0000",
+      "added_at": "2026-12-14T17:11:56.914851+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Soluna 先锁定 150MW 风电场和土地,换得 Dorothy 3 合资项目 49% 股权和十年租约,印证电力获取是 AI 数据中心的核心约束,利好拥有并网/自建电源的场地方与风电储能链",
+      "article_title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 16:50:24 +0000",
+      "added_at": "2026-12-14T17:11:57.449665+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Applied Digital 与 Soluna 合资的 Dorothy 3 获 ChronoScale 约 10.53 亿美元十年租约,新增 AI 云容量;但租户为集团内部子公司,外部需求待检验",
+      "article_title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 16:50:24 +0000",
+      "added_at": "2026-12-14T17:11:57.713197+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Stack/OpenAI 英国 Watford 项目取决于排到 2031 年、已推迟 18 个月的电网升级,电网接入时间是英国 AI 基建的首要瓶颈,利好输配电设备与电网工程",
+      "article_title": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+      "article_url": "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 16:50:12 +0000",
+      "added_at": "2026-12-14T17:11:58.240664+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "OpenAI 退出 Nscale 英国计划后借 Stack 重返英国 Stargate,但项目仍处考虑阶段、规模未披露,AI 算力扩张受制于电网排期",
+      "article_title": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+      "article_url": "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 16:50:12 +0000",
+      "added_at": "2026-12-14T17:11:58.504183+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Agent harness 即便模型在云端也会占用本地 PC 资源(Dell 口径最多 24%),企业开始为 Agent 而非员工采购常驻设备,终端内存配置上移,利好终端芯片与内存;数字为厂商估计",
+      "article_title": "Dell built the AI factory. The real battle is over who runs it",
+      "article_url": "https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 14 Dec 2026 16:27:54 +0000",
+      "added_at": "2026-12-14T17:11:59.731119+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Agent 编排与混合推理成为企业计算新控制点,Microsoft、Nvidia、模型厂商争夺'谁决定 Agent 在哪里运行'这一层,AI 软件平台层与基础设施继续受益,赢家未定",
+      "article_title": "Dell built the AI factory. The real battle is over who runs it",
+      "article_url": "https://siliconangle.com/2026/12/14/dell-built-the-ai-factory-the-real-battle-is-over-who-runs-it/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 14 Dec 2026 16:27:54 +0000",
+      "added_at": "2026-12-14T17:11:59.994744+00:00"
     }
   ]
 }
