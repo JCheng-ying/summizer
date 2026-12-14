@@ -1252,9 +1252,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-11T12:11:20.393424+00:00"
+      "last_seen": "2026-12-14T15:10:58.593697+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -1286,9 +1286,9 @@
       ],
       "hot": "hot",
       "ticker": "QBTS",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-08T13:11:30.860705+00:00"
+      "last_seen": "2026-12-14T15:10:58.593697+00:00"
     },
     "ibm": {
       "name": "IBM",
@@ -5403,9 +5403,9 @@
       ],
       "hot": null,
       "ticker": "SKYT",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-06T07:01:16.080547+00:00",
-      "last_seen": "2026-11-13T16:11:02.858942+00:00"
+      "last_seen": "2026-12-14T15:10:58.593697+00:00"
     },
     "elisity": {
       "name": "Elisity",
@@ -7353,9 +7353,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-11T06:19:45.925248+00:00",
-      "last_seen": "2026-12-08T12:10:39.240269+00:00"
+      "last_seen": "2026-12-14T15:10:58.593697+00:00"
     },
     "swiss quantum": {
       "name": "Swiss Quantum Technology",
@@ -12567,9 +12567,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-17T21:11:21.777206+00:00",
-      "last_seen": "2026-12-11T20:10:09.926244+00:00"
+      "last_seen": "2026-12-14T15:10:58.051675+00:00"
     },
     "motiv space systems": {
       "name": "Motiv Space Systems",
@@ -23350,16 +23350,17 @@
       "type": "institution",
       "sectors": [
         "university / QEC research",
-        "university (Quantum Software Lab)"
+        "university (Quantum Software Lab)",
+        "university research"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-05T16:11:59.672461+00:00",
-      "last_seen": "2026-12-07T09:11:08.470671+00:00"
+      "last_seen": "2026-12-14T15:10:58.051675+00:00"
     },
     "logos research": {
       "name": "Logos Research",
@@ -24998,16 +24999,17 @@
       "name": "Davidson Technologies",
       "type": "company",
       "sectors": [
-        "defense and aerospace engineering contractor"
+        "defense and aerospace engineering contractor",
+        "defense engineering"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T13:11:30.860705+00:00",
-      "last_seen": "2026-12-08T13:11:30.860705+00:00"
+      "last_seen": "2026-12-14T15:10:58.593697+00:00"
     },
     "zapata quantum": {
       "name": "Zapata Quantum",
@@ -27514,6 +27516,19 @@
       "mentions": 1,
       "first_seen": "2026-12-14T14:10:21.405154+00:00",
       "last_seen": "2026-12-14T14:10:21.405154+00:00"
+    },
+    "université parissaclay": {
+      "name": "Université Paris-Saclay",
+      "type": "institution",
+      "sectors": [
+        "university research"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T15:10:58.051675+00:00",
+      "last_seen": "2026-12-14T15:10:58.051675+00:00"
     }
   },
   "edges": [
@@ -33580,6 +33595,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 15:22:52 +0000",
           "added_at": "2026-11-13T16:11:02.858942+00:00"
+        },
+        {
+          "description": "IonQ 7 月收购 SkyWater,Q3 IonQ 1.738 亿美元收入中约 8,350 万来自 SkyWater;研究视之为用并购收入填补量子业务资金缺口",
+          "article_title": "Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds",
+          "article_url": "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 13:50:13 +0000",
+          "added_at": "2026-12-14T15:10:58.593697+00:00"
         }
       ]
     },
@@ -63957,6 +63980,14 @@
           "source_name": "The Quantum Insider",
           "published": "Tue, 08 Dec 2026 12:38:41 +0000",
           "added_at": "2026-12-08T13:11:30.860705+00:00"
+        },
+        {
+          "description": "D-Wave 12 月同意收购年收入预计超 1 亿美元的国防工程承包商 Davidson,被研究列为过渡期融资方式之一",
+          "article_title": "Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds",
+          "article_url": "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 13:50:13 +0000",
+          "added_at": "2026-12-14T15:10:58.593697+00:00"
         }
       ]
     },
@@ -68826,6 +68857,51 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 14 Dec 2026 14:02:04 +0000",
           "added_at": "2026-12-14T14:10:21.405154+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alice bob",
+      "target": "université parissaclay",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "FeMoco 猫比特资源估算论文的合著者来自巴黎萨克雷大学(估算 6,808 物理比特、23.6 小时完成 FeMoco-54)",
+          "article_title": "Cat Qubits Could Reduce Hardware Needs for Quantum Chemistry Calculations by Up to 39 Times",
+          "article_url": "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-to-39-times/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 13:52:03 +0000",
+          "added_at": "2026-12-14T15:10:58.051675+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alice bob",
+      "target": "university of edinburgh",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "FeMoco 猫比特资源估算论文的合著者来自爱丁堡大学",
+          "article_title": "Cat Qubits Could Reduce Hardware Needs for Quantum Chemistry Calculations by Up to 39 Times",
+          "article_url": "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-to-39-times/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 13:52:03 +0000",
+          "added_at": "2026-12-14T15:10:58.051675+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ntt docomo",
+      "target": "dwave quantum",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "NTT Docomo 网络优化是 D-Wave 披露的生产级应用之一,此类应用占其 2026 上半年云收入 37.3%(约 130 万美元)",
+          "article_title": "Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds",
+          "article_url": "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 13:50:13 +0000",
+          "added_at": "2026-12-14T15:10:58.593697+00:00"
         }
       ]
     }
@@ -82582,6 +82658,69 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 14 Dec 2026 13:56:34 +0000",
       "added_at": "2026-12-14T14:10:23.197397+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Alice & Bob(利益相关的自家新闻稿与预印本,数据未经独立验证)估算猫比特+LDPC 码做 FeMoco 比表面码少 15–39 倍物理比特;降低每个逻辑比特成本是商业化的核心瓶颈,方向性利好,但依赖比特翻转可忽略的硬件假设,仍需规模化实测",
+      "article_title": "Cat Qubits Could Reduce Hardware Needs for Quantum Chemistry Calculations by Up to 39 Times",
+      "article_url": "https://thequantuminsider.com/2026/12/14/cat-qubits-could-reduce-hardware-needs-for-quantum-chemistry-calculations-by-up-to-39-times/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 13:52:03 +0000",
+      "added_at": "2026-12-14T15:10:58.324200+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "研究测算七家上市量子公司 78 亿美元现金仅够约 3.3 年,2030–2033 或现资金缺口;收入主要来自政府与科研,生产应用仅 D-Wave 有可测量贡献;偏谨慎信号,估值隐含的商业化速度可能过快,需看现金跑道与收入构成",
+      "article_title": "Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds",
+      "article_url": "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 13:50:13 +0000",
+      "added_at": "2026-12-14T15:10:58.896594+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "研究指出 AI 辅助数学研究可能独立于硬件进度加快加密威胁时间表,后量子密码迁移需求提前,AI 与量子安全交叉受益,但规模尚无法测量",
+      "article_title": "Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds",
+      "article_url": "https://thequantuminsider.com/2026/12/14/of-runways-and-roadmaps-quantum-computing-companies-could-face-funding-gap-between-technical-advances-and-commercial-payoffs-study-finds/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 13:50:13 +0000",
+      "added_at": "2026-12-14T15:10:59.159679+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Ciena FY26 收入 64.7 亿美元增 33%、积压订单 109 亿美元翻倍,CFO 称供需 2028 年前难平衡;AI 互联瓶颈在供给端,数据中心间 scale-across 光互联放量,上游光器件扩产者是真正受益层,但需警惕周期顶部与毛利受库存减值拖累",
+      "article_title": "AI demand drives Ciena revenue growth, but $10.9bn backlog sees supply chain pressures mount",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ai-demand-drives-ciena-revenue-growth-but-109bn-backlog-sees-supply-chain-pressures-mount/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 15:03:47 +0000",
+      "added_at": "2026-12-14T15:10:59.679216+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "scale-across 兴起的根本原因是单一园区电力不足、算力被迫分散到多地,光互联需求是电力约束的下游结果",
+      "article_title": "AI demand drives Ciena revenue growth, but $10.9bn backlog sees supply chain pressures mount",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ai-demand-drives-ciena-revenue-growth-but-109bn-backlog-sees-supply-chain-pressures-mount/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 15:03:47 +0000",
+      "added_at": "2026-12-14T15:10:59.952027+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "马来西亚提高并网费、要求有客户才保电、30% 绿电门槛与 CRESS 机制,把数据中心需求导向新增可再生能源和储能,利好手握绿电资产与储能的供应方(TNB、Solarvest、Brookfield 等)",
+      "article_title": "Malaysia introduces new data center regulations including higher grid connection charges",
+      "article_url": "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 14:27:00 +0000",
+      "added_at": "2026-12-14T15:11:01.405884+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "马来西亚规划 23GW 但以'幽灵需求'为由收紧电力分配,加上芯片出口管控,东南亚算力外溢落地可能放慢、成本上升;对 AI 板块中性偏谨慎,头部云厂商因有真实租户反而占优",
+      "article_title": "Malaysia introduces new data center regulations including higher grid connection charges",
+      "article_url": "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 14:27:00 +0000",
+      "added_at": "2026-12-14T15:11:01.674919+00:00"
     }
   ]
 }
