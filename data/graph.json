@@ -557,9 +557,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 95,
+      "mentions": 97,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-12T02:10:09.293249+00:00"
+      "last_seen": "2026-12-14T14:10:22.664447+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -632,9 +632,9 @@
       ],
       "hot": "hot",
       "ticker": "TSM",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-05T05:24:40.771934+00:00"
+      "last_seen": "2026-12-14T14:10:20.604335+00:00"
     },
     "coreweave": {
       "name": "CoreWeave",
@@ -3061,7 +3061,8 @@
       "type": "institution",
       "sectors": [
         "research university",
-        "university"
+        "university",
+        "university research"
       ],
       "sector_tags": [
         "AI板块",
@@ -3069,9 +3070,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-09T21:12:08.362431+00:00",
-      "last_seen": "2026-11-30T02:05:32.065724+00:00"
+      "last_seen": "2026-12-14T14:10:20.604335+00:00"
     },
     "intology": {
       "name": "Intology",
@@ -4808,7 +4809,8 @@
         "AI cloud / data centers",
         "AI neocloud / data centers",
         "AI infrastructure developer",
-        "neocloud / AI data centers"
+        "neocloud / AI data centers",
+        "neocloud, AI data centers"
       ],
       "sector_tags": [
         "AI板块",
@@ -4816,9 +4818,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-11-02T01:41:24.097297+00:00",
-      "last_seen": "2026-12-11T04:01:11.689384+00:00"
+      "last_seen": "2026-12-14T14:10:22.664447+00:00"
     },
     "krafton": {
       "name": "Krafton",
@@ -5628,16 +5630,17 @@
         "heavy machinery / power generation",
         "heavy equipment / gas generators",
         "gas generators / power equipment",
-        "gas generator sets / heavy equipment"
+        "gas generator sets / heavy equipment",
+        "on-site gas generation equipment"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "CAT",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-06T07:01:17.557746+00:00",
-      "last_seen": "2026-12-11T04:01:11.689384+00:00"
+      "last_seen": "2026-12-14T14:10:22.664447+00:00"
     },
     "onepwr": {
       "name": "OnePWR",
@@ -9275,16 +9278,17 @@
       "name": "SLAC National Accelerator Laboratory",
       "type": "institution",
       "sectors": [
-        "national lab / X-ray laser (LCLS-II)"
+        "national lab / X-ray laser (LCLS-II)",
+        "national lab"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-14T05:09:59.228591+00:00",
-      "last_seen": "2026-11-14T05:09:59.228591+00:00"
+      "last_seen": "2026-12-14T14:10:20.604335+00:00"
     },
     "imt engineering": {
       "name": "IMT Engineering",
@@ -15371,16 +15375,17 @@
       "name": "Hypertec",
       "type": "company",
       "sectors": [
-        "IT hardware / cloud (Canada)"
+        "IT hardware / cloud (Canada)",
+        "AI infrastructure, data center construction"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-20T16:12:07.131582+00:00",
-      "last_seen": "2026-11-20T16:12:07.131582+00:00"
+      "last_seen": "2026-12-14T14:10:21.405154+00:00"
     },
     "fit energy usa": {
       "name": "Fit Energy USA",
@@ -24188,7 +24193,8 @@
       "name": "EverWind Fuels",
       "type": "company",
       "sectors": [
-        "green fuels / data center developer (Point Tupper, Nova Scotia)"
+        "green fuels / data center developer (Point Tupper, Nova Scotia)",
+        "energy, data center development"
       ],
       "sector_tags": [
         "能源板块",
@@ -24196,9 +24202,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-07T17:11:16.078108+00:00",
-      "last_seen": "2026-12-07T17:11:16.078108+00:00"
+      "last_seen": "2026-12-14T14:10:21.405154+00:00"
     },
     "national fire protection association": {
       "name": "National Fire Protection Association",
@@ -27478,6 +27484,36 @@
       "mentions": 1,
       "first_seen": "2026-12-14T13:09:51.186759+00:00",
       "last_seen": "2026-12-14T13:09:51.186759+00:00"
+    },
+    "niobium phosphide nbp interconnects": {
+      "name": "Niobium phosphide (NbP) interconnects",
+      "type": "technology",
+      "sectors": [
+        "topological semimetal chip interconnects"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T14:10:20.604335+00:00",
+      "last_seen": "2026-12-14T14:10:20.604335+00:00"
+    },
+    "nuveen": {
+      "name": "Nuveen",
+      "type": "company",
+      "sectors": [
+        "asset management, infrastructure credit"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T14:10:21.405154+00:00",
+      "last_seen": "2026-12-14T14:10:21.405154+00:00"
     }
   },
   "edges": [
@@ -33992,6 +34028,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 10:05:00 +0000",
           "added_at": "2026-11-13T11:09:39.674798+00:00"
+        },
+        {
+          "description": "Monarch 园区第一期 460MW 签约给 Anthropic;若 Nscale 未按期交付,Anthropic 可无责终止对应批次",
+          "article_title": "Nscale denies reports of plans to sell Monarch Compute Campus in West Virginia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-denies-reports-of-plans-to-sell-monarch-compute-campus-in-west-virginia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 13:56:34 +0000",
+          "added_at": "2026-12-14T14:10:22.664447+00:00"
         }
       ]
     },
@@ -40109,6 +40153,14 @@
           "source_name": "ScienceDaily - Robotics",
           "published": "Fri, 13 Nov 2026 18:41:08 EST",
           "added_at": "2026-11-14T05:09:59.228591+00:00"
+        },
+        {
+          "description": "斯坦福与 SLAC 合作开展磷化铌拓扑半金属纳米线研究",
+          "article_title": "Tiny wires that outperform copper could revolutionize computer chips",
+          "article_url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+          "source_name": "ScienceDaily - Robotics",
+          "published": "Mon, 14 Dec 2026 06:31:17 EST",
+          "added_at": "2026-12-14T14:10:20.604335+00:00"
         }
       ]
     },
@@ -62637,6 +62689,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 07 Dec 2026 16:45:12 +0000",
           "added_at": "2026-12-07T17:11:16.078108+00:00"
+        },
+        {
+          "description": "Anthropic 是 Point Tupper 一期数据中心的最终用户",
+          "article_title": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 14:02:04 +0000",
+          "added_at": "2026-12-14T14:10:21.405154+00:00"
         }
       ]
     },
@@ -67093,6 +67153,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 10 Dec 2026 14:58:02 +0000",
           "added_at": "2026-12-11T04:01:11.689384+00:00"
+        },
+        {
+          "description": "Monarch 园区电力由 Caterpillar G3520 K 快速响应燃气发电机组提供",
+          "article_title": "Nscale denies reports of plans to sell Monarch Compute Campus in West Virginia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-denies-reports-of-plans-to-sell-monarch-compute-campus-in-west-virginia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 13:56:34 +0000",
+          "added_at": "2026-12-14T14:10:22.664447+00:00"
         }
       ]
     },
@@ -68698,6 +68766,66 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 14 Dec 2026 12:15:34 +0000",
           "added_at": "2026-12-14T13:09:51.186759+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stanford university",
+      "target": "taiwan semiconductor manufacturing tsmc",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "TSMC 研究人员参与斯坦福主导的 NbP 纳米带互连研究(Nature 2026),最窄 5-6nm 纳米带电阻率随变窄而下降",
+          "article_title": "Tiny wires that outperform copper could revolutionize computer chips",
+          "article_url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+          "source_name": "ScienceDaily - Robotics",
+          "published": "Mon, 14 Dec 2026 06:31:17 EST",
+          "added_at": "2026-12-14T14:10:20.604335+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stanford university",
+      "target": "niobium phosphide nbp interconnects",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "斯坦福团队证明 NbP 纳米带在室温下导电优于铜,可能替代先进芯片铜互连",
+          "article_title": "Tiny wires that outperform copper could revolutionize computer chips",
+          "article_url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+          "source_name": "ScienceDaily - Robotics",
+          "published": "Mon, 14 Dec 2026 06:31:17 EST",
+          "added_at": "2026-12-14T14:10:20.604335+00:00"
+        }
+      ]
+    },
+    {
+      "source": "everwind fuels",
+      "target": "hypertec",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "EverWind 选定 Hypertec 承建 Point Tupper 数据中心园区一期(95MW,约 15 亿加元投资)",
+          "article_title": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 14:02:04 +0000",
+          "added_at": "2026-12-14T14:10:21.405154+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nuveen",
+      "target": "everwind fuels",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Nuveen 通过其能源基础设施信贷部门支持 EverWind",
+          "article_title": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 14:02:04 +0000",
+          "added_at": "2026-12-14T14:10:21.405154+00:00"
         }
       ]
     }
@@ -82400,6 +82528,60 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 14 Dec 2026 12:15:34 +0000",
       "added_at": "2026-12-14T13:09:51.800434+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "斯坦福(TSMC 参与)证明 NbP 拓扑半金属纳米带越细越导电、室温成立且对加工缺陷不敏感,指向先进 AI 芯片互连电阻瓶颈的新解法;受益层依次为先进代工、沉积刻蚀设备、新材料供应,但仍处实验室阶段,只能观望",
+      "article_title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "article_url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "source_name": "ScienceDaily - Robotics",
+      "published": "Mon, 14 Dec 2026 06:31:17 EST",
+      "added_at": "2026-12-14T14:10:20.873653+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "互连能效改善最终会让端侧芯片在同等功耗下跑更大模型,但 NbP 离量产尚远,属远期间接利好",
+      "article_title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "article_url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "source_name": "ScienceDaily - Robotics",
+      "published": "Mon, 14 Dec 2026 06:31:17 EST",
+      "added_at": "2026-12-14T14:10:21.138111+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "EverWind 以旧炼油厂码头和规划中的 20 亿美元陆上风电支撑 Point Tupper 园区,Nuveen 能源基础设施信贷打底;数据中心需求把老旧工业用地和本地风电开发重新变成可融资资产",
+      "article_title": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 14:02:04 +0000",
+      "added_at": "2026-12-14T14:10:21.677985+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Point Tupper 一期 95MW 选定 Hypertec 承建、Anthropic 为最终用户,与同日 Nscale Monarch 融资受阻形成对照;中等规模、能源打底的项目更可能按期交付,Anthropic 通过多开发商分散算力交付风险",
+      "article_title": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 14:02:04 +0000",
+      "added_at": "2026-12-14T14:10:21.943665+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nscale 否认出售 Monarch 但承认放缓施工等待 2027Q1 融资,招股书显示未签融资协议且 Anthropic 可在延期时无责终止批次;交付风险集中在高杠杆 neocloud,偏利空,反衬已建成通电容量的稀缺价值",
+      "article_title": "Nscale denies reports of plans to sell Monarch Compute Campus in West Virginia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nscale-denies-reports-of-plans-to-sell-monarch-compute-campus-in-west-virginia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 13:56:34 +0000",
+      "added_at": "2026-12-14T14:10:22.932131+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Monarch 由 Caterpillar G3520 K 燃气机组供电,施工放缓可能顺延现场发电设备交付节奏,但项目未出售、订单未消失,能源层是被筛选而非被抛弃",
+      "article_title": "Nscale denies reports of plans to sell Monarch Compute Campus in West Virginia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nscale-denies-reports-of-plans-to-sell-monarch-compute-campus-in-west-virginia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 13:56:34 +0000",
+      "added_at": "2026-12-14T14:10:23.197397+00:00"
     }
   ]
 }
