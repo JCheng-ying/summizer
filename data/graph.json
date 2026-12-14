@@ -503,9 +503,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 64,
+      "mentions": 65,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-14T13:09:51.186759+00:00"
+      "last_seen": "2026-12-14T16:10:51.733561+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -2322,29 +2322,32 @@
       "sectors": [
         "power generation / nuclear",
         "independent power producer / Texas utility",
-        "independent power producer"
+        "independent power producer",
+        "independent power producer, nuclear"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "VST",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-04T14:11:01.637294+00:00"
+      "last_seen": "2026-12-14T16:10:51.733561+00:00"
     },
     "talen energy": {
       "name": "Talen Energy",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "independent power producer, nuclear"
+      ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "TLN",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-08-06T04:59:53.197516+00:00"
+      "last_seen": "2026-12-14T16:10:51.733561+00:00"
     },
     "american electric power": {
       "name": "American Electric Power",
@@ -20175,16 +20178,17 @@
       "name": "C12 Quantum Electronics",
       "type": "company",
       "sectors": [
-        "carbon-nanotube spin-qubit quantum computing"
+        "carbon-nanotube spin-qubit quantum computing",
+        "carbon nanotube spin qubits"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T14:12:22.361559+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-14T16:10:49.233066+00:00"
     },
     "neqxt": {
       "name": "neQxt",
@@ -27529,6 +27533,34 @@
       "mentions": 1,
       "first_seen": "2026-12-14T15:10:58.051675+00:00",
       "last_seen": "2026-12-14T15:10:58.051675+00:00"
+    },
+    "qc design": {
+      "name": "QC Design",
+      "type": "company",
+      "sectors": [
+        "quantum error correction design software"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T16:10:49.233066+00:00",
+      "last_seen": "2026-12-14T16:10:49.233066+00:00"
+    },
+    "university college london": {
+      "name": "University College London",
+      "type": "institution",
+      "sectors": [
+        "university research"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T16:10:49.233066+00:00",
+      "last_seen": "2026-12-14T16:10:49.233066+00:00"
     }
   },
   "edges": [
@@ -68904,6 +68936,66 @@
           "added_at": "2026-12-14T15:10:58.593697+00:00"
         }
       ]
+    },
+    {
+      "source": "qc design",
+      "target": "c12 quantum electronics",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "C12 用 QC Design 的 Plaquette 工具在自家芯片条件下模拟两类纠错码,并把阈值换算为 0.025 µeV²/Hz 的电荷噪声目标",
+          "article_title": "C12 Reports Three Advances in Carbon Nanotube Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/14/c12-three-advances-carbon-nanotube-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 15:32:29 +0000",
+          "added_at": "2026-12-14T16:10:49.233066+00:00"
+        }
+      ]
+    },
+    {
+      "source": "c12 quantum electronics",
+      "target": "university college london",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "C12 芯片 0.026 ± 0.002 µeV²/Hz 的最低电荷噪声在 UCL Mark Buitelaar 实验室测得",
+          "article_title": "C12 Reports Three Advances in Carbon Nanotube Quantum Computing",
+          "article_url": "https://thequantuminsider.com/2026/12/14/c12-three-advances-carbon-nanotube-quantum-computing/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 15:32:29 +0000",
+          "added_at": "2026-12-14T16:10:49.233066+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "vistra",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "PUCT 批准 AWS 通过表后连接从 Vistra 2.4GW Comanche Peak 核电站采购最多 1.2GW,供电 2027Q4 起、2032 年满容量,20 年 PPA,紧急时须 30 分钟内完全削减",
+          "article_title": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 15:09:13 +0000",
+          "added_at": "2026-12-14T16:10:51.733561+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "talen energy",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "AWS 此前与 Talen 签 17 年 PPA,从 2.5GW Susquehanna 核电站获得 1.92GW,合同至 2042 年",
+          "article_title": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 15:09:13 +0000",
+          "added_at": "2026-12-14T16:10:51.733561+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -82721,6 +82813,69 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 14 Dec 2026 14:27:00 +0000",
       "added_at": "2026-12-14T15:11:01.674919+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "C12(利益相关的公司新闻稿,数据未经独立验证)称碳纳米管芯片电荷噪声 0.026 µeV²/Hz 接近 LDPC 纠错阈值,并实现四器件共享超导谐振腔;瓶颈是逻辑比特成本与长程连接,方向性利好,上游稀释制冷与纠错设计软件更确定,但仍需多比特芯片验证",
+      "article_title": "C12 Reports Three Advances in Carbon Nanotube Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/14/c12-three-advances-carbon-nanotube-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 15:32:29 +0000",
+      "added_at": "2026-12-14T16:10:49.494809+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quantum Art(公司新闻稿,未经独立验证)编译器把任意 Clifford 操作压到四个多比特门以内,100 比特时约 1,500 门对 4 门;从门设计层面压低纠错开销,对离子阱阵营叙事小幅利好,但多比特门的实际保真度尚未公布",
+      "article_title": "Quantum Art Develops Compiler to Reduce Clifford Operations to Four Gates or Fewer",
+      "article_url": "https://thequantuminsider.com/2026/12/14/quantum-art-compiler-reduce-clifford-operations/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 15:24:31 +0000",
+      "added_at": "2026-12-14T16:10:49.997316+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Qedma(公司发布,仅为数值模拟)Banana Codes 在平面近邻连接下逻辑比特密度较 Surface-17 提升 3.1–4.3 倍;不改硬件、改编码,对平面超导架构与实时解码算力方向性利好,但码距仅 3 且无硬件验证,只能观望",
+      "article_title": "Qedma Introduces Banana Codes for Quantum Error Correction",
+      "article_url": "https://thequantuminsider.com/2026/12/14/qedma-banana-codes-quantum-error-correction/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 15:19:36 +0000",
+      "added_at": "2026-12-14T16:10:50.487124+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "ACT 赞助文章(利益相关,厂商观点)转述 OCP 白皮书:加速器走向数千瓦,散热成为算力部署的一级约束,风冷→单相→两相/浸没的过渡与'复杂性债务'利好液冷系统集成商、介电流体与快接头等零部件",
+      "article_title": "Sponsored: Thermal boundaries in AI infrastructure",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/thermal-boundaries-in-ai-infrastructure/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-14T16:10:50.974840+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "散热能耗逼近效率边界,同样电力能支撑的算力下降,进一步加重数据中心电力约束;两相流体还受 PFAS 监管不确定性影响",
+      "article_title": "Sponsored: Thermal boundaries in AI infrastructure",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/thermal-boundaries-in-ai-infrastructure/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-14T16:10:51.234979+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "PUCT 附六项条件批准 AWS 表后直连 Vistra Comanche Peak 核电 1.2GW、20 年 PPA;在运核电容量稀缺,Vistra/Constellation/Talen 等独立发电商是最直接受益方,30 分钟完全削减要求也带动现场备用电源与储能",
+      "article_title": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 15:09:13 +0000",
+      "added_at": "2026-12-14T16:10:52.028927+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Project Spectrum 最高 50 亿美元、18 栋建筑,2032 年满容量;为 AI 数据中心电力瓶颈提供可复制但带削减条件的解法,但挪用在运核电的政治阻力和 36–60 个月复审是风险",
+      "article_title": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 15:09:13 +0000",
+      "added_at": "2026-12-14T16:10:52.289535+00:00"
     }
   ]
 }

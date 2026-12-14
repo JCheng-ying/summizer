@@ -1,0 +1,12 @@
+# PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas
+https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/
+
+这条新闻的意义不在于又多了一份核电购电协议,而在于监管机构第一次以明确的条件,给出了"大型数据中心表后直连现有核电站"在德州的游戏规则。如果这个模式能被复制,那么 AI 数据中心获取电力的路径就会从"排队等电网接入"变成"直接贴着电厂建",而代价是在电网紧急时必须让出电力。
+
+文章指出,德州公用事业委员会(PUCT)批准了 AWS 与 Vistra 的供电协议:AWS 可以通过表后(behind-the-meter)连接,从 Vistra 位于萨默维尔县、装机 2.4GW 的 Comanche Peak 核电站直接采购最多 1.2GW 电力,剩余发电量继续供给 ERCOT 电网。电力将用于 AWS 在电站旁约 435 英亩土地上开发的数据中心,项目代号 Project Spectrum,投资最高 50 亿美元,规划 18 栋数据中心建筑,目前已在施工。供电预计 2027 年第四季度开始,逐步爬坡到 2032 年达到全部合同容量。协议最早在 2025 年 9 月签署,当时 Vistra 没有披露买方身份;购电协议期限 20 年,另有再延长 20 年的选项。五位委员在 12 月 11 日一致通过,但附带 ERCOT 为保障电网可靠性设定的六项条件,最核心的一条是:在符合条件的电网紧急状态下,Amazon 必须能在接到 ERCOT 指令后 30 分钟内完全切断从核电站取电;其他条件包括限制 AWS 参与需求响应项目、紧急削减后强制报告、遵守未来 ERCOT 规程,以及在批准后 36 到 60 个月之间进行监管复审。Comanche Peak 的两台压水堆分别于 1990 和 1993 年投运,2024 年已获美国核管会 20 年延寿,运行期延到 2050 年代。这是 AWS 近年第二份大型传统核电 PPA,此前是与 Talen Energy 签下的 17 年协议,从 2.5GW 的 Susquehanna 核电站获得 1.92GW。
+
+这里有一个容易被忽略的细节:30 分钟内完全削减负荷,对一个 GW 级数据中心意味着要么有能在半小时内顶上的现场备用电源和储能,要么有能在半小时内把负载迁移或暂停的软件调度能力。也就是说,监管实际上是把电网可靠性的一部分成本转嫁给了数据中心运营方。
+
+个人看法:这篇和最近几篇德州相关文章是一条线。[ERCOT 预测德州用电需求到 2032 年可能翻倍](2026-12-11-ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers.md),这份协议爬坡到满容量的时间点也恰好是 2032 年;[Vistra 与 Diamondback、Helix 组建 486MW 过渡电源合资公司](2026-12-02-vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solut.md) 说明 Vistra 在同时做"核电表后直供"和"燃气过渡电源"两条线;[ERCOT 要求数据中心自愿披露能耗和用水](2026-12-08-ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead.md) 则是同一种监管趋势:允许数据中心用电,但要换取透明度和可削减性。目前来看,大型云厂商拿电的方式大概有三种:1. 表后直连现有核电或燃气电厂(本篇,速度快但受监管条件约束,而且是把已有的清洁电力从电网"挪"给自己);2. 签长期 PPA 支持新建可再生能源加储能(比如之前写过的 [Amazon 在马来西亚的光储 PPA](2026-12-04-amazon-inks-20-year-malaysian-solar-and-storage-ppa-with-solarvest-and-brookfiel.md));3. 押注小型模块化反应堆等新建核电,时间线在 2030 年以后。
+
+先找瓶颈:AI 数据中心当下最硬的瓶颈是可用电力和并网时间,而不是 GPU。解决这个瓶颈的层次:第一层是手里已经有在运核电和可调度电源的独立发电商,Vistra、Constellation、Talen 这类,现有核电站因为容量稀缺、可以直接谈溢价长约,是最直接的受益方;第二层是让"30 分钟完全削减"可行的设施,包括现场燃气轮机、大型储能和备用电源(GE Vernova、Caterpillar、Tesla Megapack、Fluence 这类),以及柴油/燃气备用发电和配电设备(Vertiv、Eaton、Schneider);第三层是 AI 算力本身,Project Spectrum 的 18 栋建筑最终会装满 AWS 的 Trainium 和 NVIDIA GPU。能源板块是主要受益方;对 AI板块则意味着电力约束有了一条可复制但带附加条件的解法。值得注意的风险是,把在运核电挪给单一用户会推高其他电网用户的电价,这类协议在政治上的阻力可能比技术阻力更大。现在协议还要到 2027 年底才开始供电,值得跟踪的信号是 36 到 60 个月复审时监管态度有没有收紧,以及其他州的公用事业委员会会不会照搬这六项条件。
