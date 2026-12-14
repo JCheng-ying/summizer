@@ -12986,9 +12986,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-18T13:11:49.640058+00:00",
-      "last_seen": "2026-12-11T20:10:09.926244+00:00"
+      "last_seen": "2026-12-14T11:09:46.235211+00:00"
     },
     "giga energy": {
       "name": "Giga Energy",
@@ -20155,9 +20155,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-01T14:12:22.361559+00:00",
-      "last_seen": "2026-12-08T10:11:32.539686+00:00"
+      "last_seen": "2026-12-14T11:09:46.235211+00:00"
     },
     "c12 quantum electronics": {
       "name": "C12 Quantum Electronics",
@@ -22894,9 +22894,9 @@
       ],
       "hot": "hot",
       "ticker": "STM",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-04T17:10:31.644320+00:00",
-      "last_seen": "2026-12-08T10:11:32.539686+00:00"
+      "last_seen": "2026-12-14T11:09:46.235211+00:00"
     },
     "picadvanced": {
       "name": "PICadvanced",
@@ -27396,6 +27396,37 @@
       "mentions": 1,
       "first_seen": "2026-12-12T21:10:55.348154+00:00",
       "last_seen": "2026-12-12T21:10:55.348154+00:00"
+    },
+    "sapphire": {
+      "name": "Sapphire Technologies",
+      "type": "company",
+      "sectors": [
+        "oil-free centrifugal compressors, turboexpanders"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T11:09:46.996615+00:00",
+      "last_seen": "2026-12-14T11:09:46.996615+00:00"
+    },
+    "anax": {
+      "name": "Anax Technologies",
+      "type": "company",
+      "sectors": [
+        "data center power"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T11:09:46.996615+00:00",
+      "last_seen": "2026-12-14T11:09:46.996615+00:00"
     }
   },
   "edges": [
@@ -68400,6 +68431,51 @@
           "added_at": "2026-12-13T14:10:15.378538+00:00"
         }
       ]
+    },
+    {
+      "source": "quobly",
+      "target": "proqcima",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Quobly 完成 PROQCIMA 第一阶段里程碑并入选第二阶段,继续开发硅自旋比特技术并制定 HPC 集成方案",
+          "article_title": "Quobly Selected for Phase 2 of France’s PROQCIMA Programme",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quobly-selected-phase-2-france-proqcima/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 10:12:14 +0000",
+          "added_at": "2026-12-14T11:09:46.235211+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stmicroelectronics",
+      "target": "quobly",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "第一阶段运行的三台量子器件均由 ST 在商用工业产线(Crolles 300mm)上制造,验证了可复现性",
+          "article_title": "Quobly Selected for Phase 2 of France’s PROQCIMA Programme",
+          "article_url": "https://thequantuminsider.com/2026/12/14/quobly-selected-phase-2-france-proqcima/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 14 Dec 2026 10:12:14 +0000",
+          "added_at": "2026-12-14T11:09:46.235211+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sapphire",
+      "target": "anax",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方合作在纽约州用 Sapphire 的透平膨胀机回收管道降压能量,为一座数据中心供电",
+          "article_title": "Sapphire Technologies launches oil-free compressor for air-cooled data centers",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sapphire-technologies-launches-oil-free-compressor-for-air-cooled-data-centers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 14 Dec 2026 11:02:32 +0000",
+          "added_at": "2026-12-14T11:09:46.996615+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -81992,6 +82068,33 @@
       "source_name": "The Quantum Insider",
       "published": "Mon, 14 Dec 2026 08:11:22 +0000",
       "added_at": "2026-12-14T09:09:22.198239+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(公司新闻稿,未经独立验证)Quobly 入选法国国防采购方主导的 PROQCIMA 第二阶段,第一阶段在 ST 商用产线器件上演示门集、三器件可复现和自动标定,硅自旋路线获阶段性背书,利好代工产线与测控/标定层",
+      "article_title": "Quobly Selected for Phase 2 of France’s PROQCIMA Programme",
+      "article_url": "https://thequantuminsider.com/2026/12/14/quobly-selected-phase-2-france-proqcima/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 14 Dec 2026 10:12:14 +0000",
+      "added_at": "2026-12-14T11:09:46.501763+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "(厂商产品发布,未经独立验证)AI 数据中心冷水机组供应链吃紧,瓶颈传导到压缩机;高温高压比无油磁悬浮压缩机提升排热效率、降低冷却用电,利好冷水机组整机与高速电机/磁轴承/功率电子层",
+      "article_title": "Sapphire Technologies launches oil-free compressor for air-cooled data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/sapphire-technologies-launches-oil-free-compressor-for-air-cooled-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 11:02:32 +0000",
+      "added_at": "2026-12-14T11:09:47.273440+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "(厂商产品发布,未经独立验证)超大规模云厂商推动新一代风冷冷水机组,压缩机成为 AI 数据中心散热交付的新约束,利好热管理基础设施层",
+      "article_title": "Sapphire Technologies launches oil-free compressor for air-cooled data centers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/sapphire-technologies-launches-oil-free-compressor-for-air-cooled-data-centers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 14 Dec 2026 11:02:32 +0000",
+      "added_at": "2026-12-14T11:09:47.538301+00:00"
     }
   ]
 }
