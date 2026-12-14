@@ -1,0 +1,12 @@
+# Relational database startup ClickHouse raises $500M at $25B valuation
+https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/
+
+一家开源分析型数据库公司在两年内连续完成三轮九位数融资、估值一轮就涨了 100 亿美元,这件事背后的命题是:AI 时代的软件层里,数据基础设施正在被资本重新定价。模型和 agent 越多,查询数据的不再只是分析师写的报表,而是成千上万个自动发起查询的 agent,"查得快、写得快、存得便宜"从一个数据库性能指标变成了 AI 应用的成本问题。
+
+文章指出,ClickHouse Inc. 宣布完成 5 亿美元融资,由 Goldman Sachs 领投,QRT、Archerman Capital 以及 10 家老股东跟投,投后估值 250 亿美元,比上一轮多出 100 亿美元,这也是公司过去两年内第三轮九位数融资。技术上,文章解释了 ClickHouse 快的原因:第一是列式存储,它把同一列的记录放在硬盘上物理相邻的位置,这样需要对大量数据做聚合计算的查询可以连续读取,分析型负载因此比其他组织方式的关系型数据库更快;第二是索引,除了普通索引之外,它支持 projections 和 skip indexes 两种专门的"快捷方式",性能提升比标准索引更大;第三是写入,公司称它在写入新记录时会跳过一部分通常的计算步骤,保存后再对记录压缩以节省存储空间。
+
+产品层面,文章提到 ClickHouse 除了旗舰数据库之外还有几个开源项目:chDB 是一个依赖模块更少、功能更精简但性能更好的版本,另外几个项目分别用于开发 AI agent 和监控基础设施健康状况。收入来自两个托管服务:ClickHouse Cloud 是 serverless 版本的 ClickHouse,ClickHouse Managed Postgres 基于 PostgreSQL。文章区分了两者的定位:ClickHouse 面向分析型负载,而 PostgreSQL 面向事务型操作(原文写作 translational,应为 transactional 的笔误),也就是诸如新一批货到仓时更新库存记录这种小而频繁的查询。上个月公司还推出了 ClickHouse Security,用自家数据库收集和分析企业网络里的可疑活动数据,并用 AI agent 自动化一部分入侵调查的人工工作。公司披露付费产品已有超过 5,000 家机构在用,客户包括 Cisco Systems 和 Lyft 等科技公司。这笔钱将用于改进付费产品和开源项目,并投入市场拓展。需要说明的是,客户数和性能表述都来自公司自己的披露,未经独立验证。
+
+个人看法:这篇和 [12 月 2 日 Snowflake 财报那篇](2026-12-02-snowflake-s-shares-surge-as-strong-revenue-growth-and-guidance-outweigh-earnings.md)其实是同一条线索的两面。Snowflake 那篇说明企业 AI 预算在软件层最先兑现的,是"把数据准备好、让模型能用上"的那一层,而且是按用量计费;ClickHouse 这次估值跳涨,说明资本在一级市场上也在为这一层加价。同一天的 [Starburst 用向量化执行引擎解决 agent 查询瓶颈](2026-12-02-starburst-targets-ai-agent-query-bottlenecks-with-vectorized-execution-engine.md)更直接点出了瓶颈在哪:agent 发起的查询数量和频率远超人类分析师,传统数据仓库的查询延迟和成本会被放大。我理解现在的数据层竞争有三条路线:1. 大一统的云数据平台(Snowflake、Databricks),靠"数据都在我这里"形成飞轮;2. 极致性能的开源分析引擎(ClickHouse 这一类),靠开源获客、再用托管云服务变现;3. 面向 AI 新数据形态的专用层,比如 [LanceDB 做多模态数据](2026-11-17-lancedb-raises-57-5m-to-accelerate-ai-model-training-with-multimodal-data-platfo.md)、[Eon 做企业数据保护和 AI 就绪](2026-12-01-eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for.md)。ClickHouse 同时推 Managed Postgres,说明它也想把事务型数据库一起吃下来,往第一类靠。
+
+从投资角度,这篇落在 AI 板块,但落点不是模型而是数据基础设施。按"先找瓶颈"的思路,agent 规模化之后卡住的是数据访问的延迟和单次查询成本,所以受益的层次会是:第一层是数据引擎本身,性能好、成本低的分析型数据库(ClickHouse、Snowflake、Databricks)直接吃到 agent 查询量增长的红利;第二层是底层存储和内存,列式存储和压缩降低了单位数据成本,但查询总量的上升最终还是会传导到云厂商的存储、SSD 和服务器内存需求上;第三层是在数据之上叠加的安全和可观测性应用,ClickHouse Security 这种"用自家数据库 + agent 做安全分析"的产品,和之前几篇讲的 agent 安全赛道是交叉的。不过,ClickHouse 尚未上市,Snowflake 和 Databricks 的竞争也会压低这个赛道的定价权,目前能确认的只是资本对数据层的偏好在上升。值得关注的是 ClickHouse 后续会不会披露 Cloud 业务的收入增速,以及它的开源用户里有多少比例真正转化成了付费客户。

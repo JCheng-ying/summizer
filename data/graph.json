@@ -271,9 +271,9 @@
         "AI accelerators / robotics simulation",
         "GPUs and AI software"
       ],
-      "mentions": 178,
+      "mentions": 179,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-14T17:11:59.460967+00:00",
+      "last_seen": "2026-12-14T21:09:40.738939+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -8016,7 +8016,8 @@
         "networking / observability",
         "networking / security infrastructure",
         "networking equipment",
-        "networking / security"
+        "networking / security",
+        "networking / enterprise IT"
       ],
       "sector_tags": [
         "AI板块",
@@ -8024,9 +8025,9 @@
       ],
       "hot": "hot",
       "ticker": "CSCO",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-13T06:17:15.584969+00:00",
-      "last_seen": "2026-12-11T13:12:10.725641+00:00"
+      "last_seen": "2026-12-14T21:09:41.400364+00:00"
     },
     "hitachi": {
       "name": "Hitachi",
@@ -8396,9 +8397,9 @@
       ],
       "hot": "hot",
       "ticker": "GS",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-13T10:11:34.590052+00:00",
-      "last_seen": "2026-11-30T23:06:05.641528+00:00"
+      "last_seen": "2026-12-14T21:09:41.400364+00:00"
     },
     "quinbrook infrastructure partners": {
       "name": "Quinbrook Infrastructure Partners",
@@ -21417,16 +21418,17 @@
       "name": "Perplexity",
       "type": "company",
       "sectors": [
-        "AI search"
+        "AI search",
+        "enterprise AI agents / AI search"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T20:09:24.891926+00:00",
-      "last_seen": "2026-12-02T20:09:24.891926+00:00"
+      "last_seen": "2026-12-14T21:09:40.738939+00:00"
     },
     "cairn": {
       "name": "Cairn",
@@ -27691,6 +27693,60 @@
       "mentions": 1,
       "first_seen": "2026-12-14T18:09:34.753326+00:00",
       "last_seen": "2026-12-14T18:09:34.753326+00:00"
+    },
+    "clickhouse": {
+      "name": "ClickHouse",
+      "type": "company",
+      "sectors": [
+        "open-source analytical database"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T21:09:41.400364+00:00",
+      "last_seen": "2026-12-14T21:09:41.400364+00:00"
+    },
+    "qrt": {
+      "name": "QRT",
+      "type": "company",
+      "sectors": [
+        "quantitative investment firm"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T21:09:41.400364+00:00",
+      "last_seen": "2026-12-14T21:09:41.400364+00:00"
+    },
+    "archerman capital": {
+      "name": "Archerman Capital",
+      "type": "company",
+      "sectors": [
+        "investment firm"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-14T21:09:41.400364+00:00",
+      "last_seen": "2026-12-14T21:09:41.400364+00:00"
+    },
+    "lyft": {
+      "name": "Lyft",
+      "type": "company",
+      "sectors": [
+        "ride-hailing"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "LYFT",
+      "mentions": 1,
+      "first_seen": "2026-12-14T21:09:41.400364+00:00",
+      "last_seen": "2026-12-14T21:09:41.400364+00:00"
     }
   },
   "edges": [
@@ -69389,6 +69445,96 @@
           "added_at": "2026-12-14T18:09:34.753326+00:00"
         }
       ]
+    },
+    {
+      "source": "nvidia",
+      "target": "perplexity",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Perplexity 以 350 亿美元估值完成新一轮融资,CEO 称获得 Nvidia 大力支持(融资金额未披露)",
+          "article_title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+          "article_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 14 Dec 2026 20:41:52 +0000",
+          "added_at": "2026-12-14T21:09:40.738939+00:00"
+        }
+      ]
+    },
+    {
+      "source": "goldman sachs",
+      "target": "clickhouse",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 ClickHouse 5 亿美元融资,投后估值 250 亿美元",
+          "article_title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+          "article_url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 21:05:28 +0000",
+          "added_at": "2026-12-14T21:09:41.400364+00:00"
+        }
+      ]
+    },
+    {
+      "source": "qrt",
+      "target": "clickhouse",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 ClickHouse 5 亿美元融资",
+          "article_title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+          "article_url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 21:05:28 +0000",
+          "added_at": "2026-12-14T21:09:41.400364+00:00"
+        }
+      ]
+    },
+    {
+      "source": "archerman capital",
+      "target": "clickhouse",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 ClickHouse 5 亿美元融资",
+          "article_title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+          "article_url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 21:05:28 +0000",
+          "added_at": "2026-12-14T21:09:41.400364+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cisco systems",
+      "target": "clickhouse",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Cisco 是 ClickHouse 付费产品客户",
+          "article_title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+          "article_url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 21:05:28 +0000",
+          "added_at": "2026-12-14T21:09:41.400364+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lyft",
+      "target": "clickhouse",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Lyft 是 ClickHouse 付费产品客户",
+          "article_title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+          "article_url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 21:05:28 +0000",
+          "added_at": "2026-12-14T21:09:41.400364+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -83395,6 +83541,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 14 Dec 2026 19:32:28 +0000",
       "added_at": "2026-12-14T20:09:38.675521+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Perplexity 以 350 亿美元估值融资、Nvidia 参投,企业收入占 48%、今年处理超一千万亿 token 且 74% 为 agent 任务,说明资本仍在押注企业 agent,推理算力需求持续放大;但数据来自 CEO 社交媒体帖子,收入与融资金额未披露",
+      "article_title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "article_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 14 Dec 2026 20:41:52 +0000",
+      "added_at": "2026-12-14T21:09:41.093920+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "ClickHouse 以 250 亿美元估值融资 5 亿美元(估值一轮涨 100 亿),与 Snowflake 财报超预期呼应,说明 agent 规模化后数据访问延迟与查询成本成为瓶颈,资本正为分析型数据库这一数据基础设施层加价;客户数与性能为公司自述",
+      "article_title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+      "article_url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 14 Dec 2026 21:05:28 +0000",
+      "added_at": "2026-12-14T21:09:41.712236+00:00"
     }
   ]
 }
