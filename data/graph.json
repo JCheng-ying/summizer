@@ -271,9 +271,9 @@
         "AI accelerators / robotics simulation",
         "GPUs and AI software"
       ],
-      "mentions": 185,
+      "mentions": 186,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-15T17:10:19.604694+00:00",
+      "last_seen": "2026-12-15T18:09:49.567597+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -606,9 +606,9 @@
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T01:09:19.244602+00:00"
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -699,16 +699,17 @@
         "AI chips",
         "wafer-scale AI inference chips",
         "AI inference chips",
-        "wafer-scale AI chips / inference cloud"
+        "wafer-scale AI chips / inference cloud",
+        "wafer-scale inference chips"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": "CBRS",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T17:11:10.043408+00:00"
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
     },
     "sambanova systems": {
       "name": "SambaNova Systems",
@@ -1992,9 +1993,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 34,
+      "mentions": 35,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-08T02:10:59.154073+00:00"
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
     },
     "mediatek": {
       "name": "MediaTek Inc.",
@@ -2195,15 +2196,18 @@
     "kneron": {
       "name": "Kneron, Inc.",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "edge NPUs"
+      ],
       "sector_tags": [
-        "edge AI板块"
+        "edge AI板块",
+        "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-08-06T04:58:40.050696+00:00"
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
     },
     "ceva": {
       "name": "CEVA, Inc.",
@@ -2822,13 +2826,14 @@
         "automotive"
       ],
       "sector_tags": [
-        "机器人板块"
+        "机器人板块",
+        "edge AI板块"
       ],
       "hot": "hot",
       "ticker": "TM",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T05:07:36.963318+00:00",
-      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
     },
     "persona": {
       "name": "Persona",
@@ -15352,16 +15357,18 @@
       "name": "LG Electronics",
       "type": "company",
       "sectors": [
-        "consumer electronics / quantum R&D"
+        "consumer electronics / quantum R&D",
+        "consumer electronics"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-20T13:10:36.877954+00:00",
-      "last_seen": "2026-11-20T13:10:36.877954+00:00"
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
     },
     "mega or": {
       "name": "Mega Or",
@@ -15536,7 +15543,8 @@
       "name": "Positron AI",
       "type": "company",
       "sectors": [
-        "inference chips / appliances (commodity memory)"
+        "inference chips / appliances (commodity memory)",
+        "inference accelerators (LPDDR5X)"
       ],
       "sector_tags": [
         "AI板块",
@@ -15544,9 +15552,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-22T02:16:02.499365+00:00",
-      "last_seen": "2026-11-22T02:16:02.499365+00:00"
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
     },
     "china manned space agency cmsa": {
       "name": "China Manned Space Agency (CMSA)",
@@ -16456,16 +16464,17 @@
       "type": "company",
       "sectors": [
         "internet / cloud",
-        "Korean internet / cloud"
+        "Korean internet / cloud",
+        "internet / AI"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-23T17:11:37.911444+00:00",
-      "last_seen": "2026-12-04T12:11:26.853243+00:00"
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
     },
     "subsea cloud": {
       "name": "Subsea Cloud",
@@ -28656,6 +28665,36 @@
       "mentions": 1,
       "first_seen": "2026-12-15T17:10:21.871637+00:00",
       "last_seen": "2026-12-15T17:10:21.871637+00:00"
+    },
+    "garmin": {
+      "name": "Garmin",
+      "type": "company",
+      "sectors": [
+        "consumer electronics"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": "GRMN",
+      "mentions": 1,
+      "first_seen": "2026-12-15T18:09:49.567597+00:00",
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
+    },
+    "panasonic": {
+      "name": "Panasonic",
+      "type": "company",
+      "sectors": [
+        "electronics"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T18:09:49.567597+00:00",
+      "last_seen": "2026-12-15T18:09:49.567597+00:00"
     }
   },
   "edges": [
@@ -56904,6 +56943,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 01 Dec 2026 14:43:00 +0000",
           "added_at": "2026-12-01T15:10:02.066495+00:00"
+        },
+        {
+          "description": "Cerebras 与 Nvidia 合作解耦推理:GPU 处理 prompt,CS-3 生成答案,公司称推理提速 15 倍",
+          "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+          "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+          "added_at": "2026-12-15T18:09:49.567597+00:00"
         }
       ]
     },
@@ -71978,6 +72025,111 @@
           "added_at": "2026-12-15T17:10:21.871637+00:00"
         }
       ]
+    },
+    {
+      "source": "positron ai",
+      "target": "oracle",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Positron 的 Atlas 推理系统已在 Oracle 上线,为客户生成 token;其芯片跳过 HBM 改用 LPDDR5X",
+          "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+          "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+          "added_at": "2026-12-15T18:09:49.567597+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cerebras systems",
+      "target": "advanced micro devices",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Cerebras 与 AMD 合作解耦推理:GPU 处理 prompt,CS-3 生成答案",
+          "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+          "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+          "added_at": "2026-12-15T18:09:49.567597+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kneron",
+      "target": "garmin",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Kneron 称 Garmin 是其 NPU 客户之一",
+          "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+          "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+          "added_at": "2026-12-15T18:09:49.567597+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kneron",
+      "target": "lg electronics",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Kneron 称 LG 是其 NPU 客户之一",
+          "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+          "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+          "added_at": "2026-12-15T18:09:49.567597+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kneron",
+      "target": "panasonic",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Kneron 称 Panasonic 是其 NPU 客户之一",
+          "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+          "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+          "added_at": "2026-12-15T18:09:49.567597+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kneron",
+      "target": "toyota motor",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Kneron 称 Toyota 是其 NPU 客户之一",
+          "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+          "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+          "added_at": "2026-12-15T18:09:49.567597+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kneron",
+      "target": "naver",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Kneron 称 Naver 是其 NPU 客户之一",
+          "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+          "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+          "added_at": "2026-12-15T18:09:49.567597+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -86443,6 +86595,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 15 Dec 2026 16:27:46 +0000",
       "added_at": "2026-12-15T17:10:22.168180+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "GSA 颁奖活动高管集体指向 GPU 之外的瓶颈:HBM 市场达 800 亿美元、Credo 三年营收十倍、Astera Labs 翻倍,内存与互联是解决瓶颈的一层;Cerebras 与 AMD/Nvidia 解耦推理、Positron 跳过 HBM 改用 LPDDR5X 在 Oracle 上线(均为公司自述,未经独立验证)",
+      "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+      "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+      "added_at": "2026-12-15T18:09:49.868778+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "电力与水资源上限推动高能效推理芯片:Kneron 称 NPU 把数据中心功耗降到 GPU 方案的 10%,Axelera 35 瓦卡跑 LLM,Intel 称开源模型推动端云混合部署,同一套低功耗架构同时进数据中心与设备端(公司自述)",
+      "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+      "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+      "added_at": "2026-12-15T18:09:50.163722+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "SiTime 预计人形机器人量产后每台约 30 美元时序芯片价值,Lattice FPGA 与 ST 嵌入式处理器押注 physical AI,按台数线性受益而不必押注哪家机器人胜出;前提是人形机器人真正量产,属高管估算",
+      "article_title": "19 insights from the GSA Awards Celebration 2026: AI turns chipmaking into a systems race",
+      "article_url": "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 09:15:21 +0000",
+      "added_at": "2026-12-15T18:09:50.457958+00:00"
     }
   ]
 }
