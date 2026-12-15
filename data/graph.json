@@ -271,9 +271,9 @@
         "AI accelerators / robotics simulation",
         "GPUs and AI software"
       ],
-      "mentions": 180,
+      "mentions": 181,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-15T00:10:14.726936+00:00",
+      "last_seen": "2026-12-15T09:09:35.499316+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -23866,16 +23866,17 @@
       "name": "Maybell Quantum",
       "type": "company",
       "sectors": [
-        "quantum cryogenic infrastructure (ColdCloud)"
+        "quantum cryogenic infrastructure (ColdCloud)",
+        "dilution refrigerators / cryogenic infrastructure"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-07T15:11:44.113279+00:00",
-      "last_seen": "2026-12-07T15:11:44.113279+00:00"
+      "last_seen": "2026-12-15T09:09:35.499316+00:00"
     },
     "nord quantique": {
       "name": "Nord Quantique",
@@ -27901,6 +27902,21 @@
       "mentions": 1,
       "first_seen": "2026-12-15T08:10:06.450206+00:00",
       "last_seen": "2026-12-15T08:10:06.450206+00:00"
+    },
+    "sdt": {
+      "name": "SDT",
+      "type": "company",
+      "sectors": [
+        "Korean quantum computer builder / system integrator"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T09:09:35.499316+00:00",
+      "last_seen": "2026-12-15T09:09:35.499316+00:00"
     }
   },
   "edges": [
@@ -70058,6 +70074,51 @@
           "added_at": "2026-12-15T08:10:06.450206+00:00"
         }
       ]
+    },
+    {
+      "source": "maybell quantum",
+      "target": "sdt",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Maybell 任命 SDT 为韩国独家分销商及日本、马来西亚、台湾地区等亚洲部分市场分销伙伴,SDT 负责 Fridge+ 销售、安装和一线支持",
+          "article_title": "Maybell Quantum Partners with SDT to Expand in Asia",
+          "article_url": "https://thequantuminsider.com/2026/12/15/maybell-quantum-sdt-asia-partnership/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:28:26 +0000",
+          "added_at": "2026-12-15T09:09:35.499316+00:00"
+        }
+      ]
+    },
+    {
+      "source": "maybell quantum",
+      "target": "sdt",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SDT 将 Maybell 的 Fridge+ 稀释制冷机集成进自己交付的量子计算系统,并将 Maybell 定为韩国和日本系统的首选低温合作伙伴",
+          "article_title": "Maybell Quantum Partners with SDT to Expand in Asia",
+          "article_url": "https://thequantuminsider.com/2026/12/15/maybell-quantum-sdt-asia-partnership/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:28:26 +0000",
+          "added_at": "2026-12-15T09:09:35.499316+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "sdt",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SDT 首尔量子-AI 混合数据中心把 20 比特超导量子计算机 Kreo 与 NVIDIA DGX B200 配套,SDT 也是首家加入 NVQLink 生态的韩国公司",
+          "article_title": "Maybell Quantum Partners with SDT to Expand in Asia",
+          "article_url": "https://thequantuminsider.com/2026/12/15/maybell-quantum-sdt-asia-partnership/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:28:26 +0000",
+          "added_at": "2026-12-15T09:09:35.499316+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -84190,6 +84251,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 15 Dec 2026 08:00:00 +0000",
       "added_at": "2026-12-15T08:10:07.209884+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(Maybell 公司新闻稿,未经独立验证)美国制冷厂商绑定韩国整机集成商 SDT 进入韩日马台市场,亚洲国家项目的瓶颈在交付与运维能力,利好稀释制冷机等低温基础设施层与本地系统集成商;未披露订单金额,且需留意美国出口管制门槛变化",
+      "article_title": "Maybell Quantum Partners with SDT to Expand in Asia",
+      "article_url": "https://thequantuminsider.com/2026/12/15/maybell-quantum-sdt-asia-partnership/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 08:28:26 +0000",
+      "added_at": "2026-12-15T09:09:35.760995+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "SDT 首尔量子-AI 混合数据中心以 DGX B200 + NVQLink 配套量子计算机,亚洲量子部署与 AI 算力打包建设,对 GPU 算力层是小的边际支撑",
+      "article_title": "Maybell Quantum Partners with SDT to Expand in Asia",
+      "article_url": "https://thequantuminsider.com/2026/12/15/maybell-quantum-sdt-asia-partnership/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 08:28:26 +0000",
+      "added_at": "2026-12-15T09:09:36.028797+00:00"
     }
   ]
 }
