@@ -271,9 +271,9 @@
         "AI accelerators / robotics simulation",
         "GPUs and AI software"
       ],
-      "mentions": 179,
+      "mentions": 180,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-14T21:09:40.738939+00:00",
+      "last_seen": "2026-12-15T00:10:14.726936+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -459,9 +459,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 73,
+      "mentions": 74,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-14T17:11:57.973986+00:00"
+      "last_seen": "2026-12-15T00:10:14.726936+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -536,9 +536,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 33,
+      "mentions": 34,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-12T21:10:55.348154+00:00"
+      "last_seen": "2026-12-15T00:10:14.726936+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -595,16 +595,18 @@
         "cloud",
         "cloud infrastructure",
         "cloud / AI data centers",
-        "database / cloud"
+        "database / cloud",
+        "cloud infrastructure & database"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T17:11:59.233749+00:00"
+      "last_seen": "2026-12-15T00:10:14.726936+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -865,7 +867,8 @@
         "launch / satellite internet",
         "launch / satellite / orbital compute",
         "launch / satellite internet / orbital compute",
-        "launch services / satellite broadband"
+        "launch services / satellite broadband",
+        "launch & satellite internet"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -873,9 +876,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 40,
+      "mentions": 41,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-13T14:10:15.378538+00:00"
+      "last_seen": "2026-12-15T00:10:14.726936+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -2062,7 +2065,8 @@
         "Google / Gemini",
         "internet / cloud",
         "hyperscaler (Google)",
-        "search / cloud / frontier AI"
+        "search / cloud / frontier AI",
+        "AI models & cloud"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2074,9 +2078,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 86,
+      "mentions": 88,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-12T21:10:55.348154+00:00"
+      "last_seen": "2026-12-15T00:10:14.726936+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -4802,9 +4806,9 @@
       ],
       "hot": "hot",
       "ticker": "9434.T",
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-11-02T01:41:22.570043+00:00",
-      "last_seen": "2026-12-04T16:10:44.771807+00:00"
+      "last_seen": "2026-12-15T00:10:14.726936+00:00"
     },
     "nscale": {
       "name": "Nscale",
@@ -21784,7 +21788,8 @@
       "name": "Gemini 4 Live",
       "type": "product",
       "sectors": [
-        "real-time voice AI model"
+        "real-time voice AI model",
+        "real-time voice multimodal model"
       ],
       "sector_tags": [
         "AI板块",
@@ -21792,9 +21797,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-03T04:09:36.183091+00:00",
-      "last_seen": "2026-12-03T04:09:36.183091+00:00"
+      "last_seen": "2026-12-15T00:10:13.750646+00:00"
     },
     "gemini 4 live translate": {
       "name": "Gemini 4 Live Translate",
@@ -27776,6 +27781,21 @@
       "mentions": 1,
       "first_seen": "2026-12-14T23:09:23.316354+00:00",
       "last_seen": "2026-12-14T23:09:23.316354+00:00"
+    },
+    "ampere computing": {
+      "name": "Ampere Computing",
+      "type": "company",
+      "sectors": [
+        "Arm server CPUs"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T00:10:14.726936+00:00",
+      "last_seen": "2026-12-15T00:10:14.726936+00:00"
     }
   },
   "edges": [
@@ -49359,6 +49379,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 23 Nov 2026 11:40:40 +0000",
           "added_at": "2026-11-23T12:11:01.012891+00:00"
+        },
+        {
+          "description": "Oracle 从 Nvidia 等采购芯片和计算系统建设云基础设施并租给 AI 公司",
+          "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+          "added_at": "2026-12-15T00:10:14.726936+00:00"
         }
       ]
     },
@@ -58529,6 +58557,14 @@
           "source_name": "SiliconANGLE",
           "published": "Thu, 03 Dec 2026 03:16:16 +0000",
           "added_at": "2026-12-03T04:09:36.183091+00:00"
+        },
+        {
+          "description": "Google 把 Gemini app 的 Gemini Live 语音模式切换到 Gemini 4 Live,首个音频响应时间缩短到上一代三分之一以下,并随消费级 Gemini agent 免费上线",
+          "article_title": "Google releases new Gemini agent, major Gemini Live upgrade",
+          "article_url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 23:43:02 +0000",
+          "added_at": "2026-12-15T00:10:13.750646+00:00"
         }
       ]
     },
@@ -69592,6 +69628,111 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 14 Dec 2026 17:00:00 +0000",
           "added_at": "2026-12-14T23:09:23.316354+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "oracle",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "本季 Oracle 与 Google、Meta 等客户签下合计 420 亿美元新云基础设施合同",
+          "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+          "added_at": "2026-12-15T00:10:14.726936+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "oracle",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Oracle 至今已向 Meta 提供超过 10 万块 Nvidia GPU,本季又与 Meta 等签下新云合同",
+          "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+          "added_at": "2026-12-15T00:10:14.726936+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "oracle",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Oracle CEO 称 OCI 很快将提供 Google TPU 访问,作为 Nvidia GPU 的替代选项",
+          "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+          "added_at": "2026-12-15T00:10:14.726936+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "oracle",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Oracle 将 AI 算力租给 OpenAI 等 AI 公司,云基础设施收入同比增长 146%",
+          "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+          "added_at": "2026-12-15T00:10:14.726936+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "oracle",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "文章称 SpaceX 是租用 Oracle AI 算力的 AI 公司之一",
+          "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+          "added_at": "2026-12-15T00:10:14.726936+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oracle",
+      "target": "ampere computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Oracle 将所持 Ampere Computing 股权出售给软银,本季录得税前收益",
+          "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+          "added_at": "2026-12-15T00:10:14.726936+00:00"
+        }
+      ]
+    },
+    {
+      "source": "softbank",
+      "target": "ampere computing",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "软银从 Oracle 手中买下其所持 Ampere Computing 股权",
+          "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+          "added_at": "2026-12-15T00:10:14.726936+00:00"
         }
       ]
     }
@@ -83636,6 +83777,42 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 14 Dec 2026 17:00:00 +0000",
       "added_at": "2026-12-14T23:09:23.978973+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 向消费者免费推出可调用 Google Passwords/Pay、能代打电话询价的常驻 Gemini agent,后台网页任务跑在硬件隔离虚拟机中,每用户推理与通用计算消耗数倍于聊天模式,利好 TPU/云推理算力;瓶颈在信任安全与免费模式下的算力成本",
+      "article_title": "Google releases new Gemini agent, major Gemini Live upgrade",
+      "article_url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 14 Dec 2026 23:43:02 +0000",
+      "added_at": "2026-12-15T00:10:14.074056+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Gemini 4 Live 首个音频时间降至三分之一以下并支持摄像头实时识物,若低延迟多模态交互成为手机高频场景,端侧 NPU 与终端芯片能力将成为体验差异关键;原文未说明端侧推理占比,属推测",
+      "article_title": "Google releases new Gemini agent, major Gemini Live upgrade",
+      "article_url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 14 Dec 2026 23:43:02 +0000",
+      "added_at": "2026-12-15T00:10:14.407970+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Oracle 云收入同比增 80% 至 143 亿美元、云基础设施增 146%,与 Google、Meta 签 420 亿美元新合同并将在 OCI 提供 Google TPU,说明 AI 基础设施正转化为真实收入且客户在多元化,利好 GPU 与定制芯片算力层;但负债 1350 亿美元、FCF 为负 244 亿美元、RPO 环比下降,瓶颈从融资转向交付执行",
+      "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+      "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+      "added_at": "2026-12-15T00:10:15.042184+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Oracle 德州 Abilene 园区提前建成并开始贡献收入,下季云收入增速指引 75%-81%,意味着电力接入、变电和液冷设备交付节奏持续偏紧,利好数据中心电力与散热供应链",
+      "article_title": "Oracle’s cloud revenue jumps 80%, helping it to another solid earnings beat",
+      "article_url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 14 Dec 2026 23:36:13 +0000",
+      "added_at": "2026-12-15T00:10:15.350991+00:00"
     }
   ]
 }
