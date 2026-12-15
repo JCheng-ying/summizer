@@ -426,7 +426,8 @@
         "cloud / software / AI",
         "software / cloud",
         "software / cloud / AI",
-        "software and cloud"
+        "software and cloud",
+        "cloud / AI / quantum software"
       ],
       "sector_tags": [
         "AI板块",
@@ -434,9 +435,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 52,
+      "mentions": 53,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-14T17:11:59.460967+00:00"
+      "last_seen": "2026-12-15T08:10:06.450206+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -4913,9 +4914,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-11-23T19:10:19.232862+00:00"
+      "last_seen": "2026-12-15T08:10:06.450206+00:00"
     },
     "sparxity": {
       "name": "Sparxity",
@@ -16638,9 +16639,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-23T19:10:19.232862+00:00",
-      "last_seen": "2026-12-08T20:10:47.516639+00:00"
+      "last_seen": "2026-12-15T08:10:06.450206+00:00"
     },
     "claude ship": {
       "name": "Claude Ship",
@@ -27840,6 +27841,66 @@
       "mentions": 1,
       "first_seen": "2026-12-15T02:09:25.261473+00:00",
       "last_seen": "2026-12-15T02:09:25.261473+00:00"
+    },
+    "lobo catalyst": {
+      "name": "Lobo Catalyst",
+      "type": "institution",
+      "sectors": [
+        "UNM-affiliated nonprofit, quantum infrastructure"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T08:10:06.450206+00:00",
+      "last_seen": "2026-12-15T08:10:06.450206+00:00"
+    },
+    "university of new mexico": {
+      "name": "University of New Mexico",
+      "type": "institution",
+      "sectors": [
+        "public research university"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T08:10:06.450206+00:00",
+      "last_seen": "2026-12-15T08:10:06.450206+00:00"
+    },
+    "quantum new mexico institute": {
+      "name": "Quantum New Mexico Institute",
+      "type": "institution",
+      "sectors": [
+        "joint quantum research institute"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T08:10:06.450206+00:00",
+      "last_seen": "2026-12-15T08:10:06.450206+00:00"
+    },
+    "economic development new mexico": {
+      "name": "Economic Development New Mexico",
+      "type": "institution",
+      "sectors": [
+        "state economic development agency"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T08:10:06.450206+00:00",
+      "last_seen": "2026-12-15T08:10:06.450206+00:00"
     }
   },
   "edges": [
@@ -69892,6 +69953,111 @@
           "added_at": "2026-12-15T02:09:25.261473+00:00"
         }
       ]
+    },
+    {
+      "source": "microsoft",
+      "target": "lobo catalyst",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "微软被选为 New Mexico Quantum Applications Center 的基础量子软件提供方,平台跨硬件类型,由 Lobo Catalyst 公开招标选硬件",
+          "article_title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 07:36:45 +0000",
+          "added_at": "2026-12-15T08:10:06.450206+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university of new mexico",
+      "target": "lobo catalyst",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Lobo Catalyst 是 UNM 下属的非营利机构,作为伞形主体建设量子基础设施并招标 50 逻辑比特系统",
+          "article_title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 07:36:45 +0000",
+          "added_at": "2026-12-15T08:10:06.450206+00:00"
+        }
+      ]
+    },
+    {
+      "source": "economic development new mexico",
+      "target": "lobo catalyst",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "州经济发展部门通过 UNM 和 Lobo Catalyst 为量子应用中心投入 4,250 万美元(含 3,800 万美元州议会拨款)",
+          "article_title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 07:36:45 +0000",
+          "added_at": "2026-12-15T08:10:06.450206+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "quantum new mexico institute",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "微软与 Lobo Catalyst 将和 QNM-I 合作,由 QNM-I 提供学术与研究基础",
+          "article_title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 07:36:45 +0000",
+          "added_at": "2026-12-15T08:10:06.450206+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university of new mexico",
+      "target": "quantum new mexico institute",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "UNM 是联合研究机构 QNM-I 的组成方之一",
+          "article_title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 07:36:45 +0000",
+          "added_at": "2026-12-15T08:10:06.450206+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sandia national laboratories",
+      "target": "quantum new mexico institute",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Sandia 国家实验室是联合研究机构 QNM-I 的组成方之一",
+          "article_title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 07:36:45 +0000",
+          "added_at": "2026-12-15T08:10:06.450206+00:00"
+        }
+      ]
+    },
+    {
+      "source": "los alamos national laboratory",
+      "target": "quantum new mexico institute",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Los Alamos 国家实验室是联合研究机构 QNM-I 的组成方之一",
+          "article_title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
+          "article_url": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 07:36:45 +0000",
+          "added_at": "2026-12-15T08:10:06.450206+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -84006,6 +84172,24 @@
       "source_name": "IEEE Spectrum - Robotics",
       "published": "Fri, 11 Dec 2026 17:30:02 +0000",
       "added_at": "2026-12-15T06:09:08.683546+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "新墨西哥州投入 4,250 万美元建量子应用中心,微软做硬件中立软件底座、公开招标 50 逻辑比特系统(2028 年扩展到 100+),再次说明现阶段量子公司的现金主要来自政府整机/系统采购,利好中标硬件厂商和跨硬件软件层,但金额与时间表需观望",
+      "article_title": "New Mexico, Microsoft Announce Strategic Quantum Collaboration",
+      "article_url": "https://thequantuminsider.com/2026/12/15/new-mexico-microsoft-announce-strategic-quantum-collaboration/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 07:36:45 +0000",
+      "added_at": "2026-12-15T08:10:06.714098+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "(CommScope 赞助内容,指标未经独立验证)AI 集群光纤连接点激增,人工检查清洁成为 GPU 上线速度瓶颈,免清洁高密度连接器等无源连接层和预集成方案受益,属 AI 基础设施层的细分机会;CPO 普及是长期不确定性",
+      "article_title": "Sponsored: Giving AI data centers the gift of time",
+      "article_url": "https://www.datacenterdynamics.com/en/marketwatch/giving-ai-data-centers-the-gift-of-time/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 08:00:00 +0000",
+      "added_at": "2026-12-15T08:10:07.209884+00:00"
     }
   ]
 }
