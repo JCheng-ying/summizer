@@ -562,9 +562,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 97,
+      "mentions": 98,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-14T14:10:22.664447+00:00"
+      "last_seen": "2026-12-15T14:11:21.618671+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1357,9 +1357,9 @@
       ],
       "hot": "hot",
       "ticker": "QNT",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-08T15:11:20.104813+00:00"
+      "last_seen": "2026-12-15T14:11:18.455952+00:00"
     },
     "psiquantum": {
       "name": "PsiQuantum",
@@ -3058,16 +3058,17 @@
         "AI models",
         "open-source LLMs",
         "open-weight foundation models",
-        "foundation models"
+        "foundation models",
+        "open-weight LLM"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-09T05:41:43.881750+00:00",
-      "last_seen": "2026-12-11T17:12:45.208526+00:00"
+      "last_seen": "2026-12-15T14:11:21.618671+00:00"
     },
     "stanford university": {
       "name": "Stanford University",
@@ -3311,16 +3312,17 @@
       "type": "company",
       "sectors": [
         "AI models",
-        "open-weight LLM lab"
+        "open-weight LLM lab",
+        "open-weight LLM"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-15T05:50:17.048449+00:00",
-      "last_seen": "2026-11-13T19:09:50.917587+00:00"
+      "last_seen": "2026-12-15T14:11:21.618671+00:00"
     },
     "black forest labs": {
       "name": "Black Forest Labs",
@@ -6414,13 +6416,14 @@
       ],
       "sector_tags": [
         "AI板块",
-        "量子计算板块"
+        "量子计算板块",
+        "能源板块"
       ],
       "hot": "hot",
       "ticker": "EQIX",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-09T06:06:08.786657+00:00",
-      "last_seen": "2026-12-09T17:11:59.233749+00:00"
+      "last_seen": "2026-12-15T14:11:20.034564+00:00"
     },
     "tallgrass energy": {
       "name": "Tallgrass Energy",
@@ -7408,9 +7411,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-11-11T06:19:45.925248+00:00",
-      "last_seen": "2026-12-11T04:01:12.572374+00:00"
+      "last_seen": "2026-12-15T14:11:18.455952+00:00"
     },
     "applied digital": {
       "name": "Applied Digital",
@@ -12111,9 +12114,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 9,
       "first_seen": "2026-11-17T17:11:17.535512+00:00",
-      "last_seen": "2026-12-14T23:09:23.316354+00:00"
+      "last_seen": "2026-12-15T14:11:21.618671+00:00"
     },
     "netflix": {
       "name": "Netflix",
@@ -12279,16 +12282,17 @@
       "type": "company",
       "sectors": [
         "developer platform / AI model router",
-        "frontend cloud / developer platform"
+        "frontend cloud / developer platform",
+        "developer platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-12-02T13:10:58.856105+00:00"
+      "last_seen": "2026-12-15T14:11:21.618671+00:00"
     },
     "openrouter": {
       "name": "OpenRouter",
@@ -28229,6 +28233,259 @@
       "mentions": 1,
       "first_seen": "2026-12-15T13:12:26.452762+00:00",
       "last_seen": "2026-12-15T13:12:26.452762+00:00"
+    },
+    "monarch quantum": {
+      "name": "Monarch Quantum",
+      "type": "company",
+      "sectors": [
+        "integrated quantum photonics / lasers"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:18.455952+00:00",
+      "last_seen": "2026-12-15T14:11:18.455952+00:00"
+    },
+    "serendipity capital": {
+      "name": "Serendipity Capital",
+      "type": "company",
+      "sectors": [
+        "VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:18.455952+00:00",
+      "last_seen": "2026-12-15T14:11:18.455952+00:00"
+    },
+    "formosa chemicals fibre": {
+      "name": "Formosa Chemicals & Fibre Corporation",
+      "type": "company",
+      "sectors": [
+        "petrochemicals / textiles"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:18.994779+00:00",
+      "last_seen": "2026-12-15T14:11:18.994779+00:00"
+    },
+    "formosa plastics": {
+      "name": "Formosa Plastics",
+      "type": "company",
+      "sectors": [
+        "petrochemicals"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:18.994779+00:00",
+      "last_seen": "2026-12-15T14:11:18.994779+00:00"
+    },
+    "nan ya plastics": {
+      "name": "Nan Ya Plastics",
+      "type": "company",
+      "sectors": [
+        "plastics / materials"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:18.994779+00:00",
+      "last_seen": "2026-12-15T14:11:18.994779+00:00"
+    },
+    "fubon financial holding": {
+      "name": "Fubon Financial Holding",
+      "type": "company",
+      "sectors": [
+        "financial holding"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:18.994779+00:00",
+      "last_seen": "2026-12-15T14:11:18.994779+00:00"
+    },
+    "fubon intelligent computing": {
+      "name": "Fubon Intelligent Computing",
+      "type": "company",
+      "sectors": [
+        "AI data center"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:18.994779+00:00",
+      "last_seen": "2026-12-15T14:11:18.994779+00:00"
+    },
+    "amogy": {
+      "name": "Amogy",
+      "type": "company",
+      "sectors": [
+        "ammonia-to-power / ammonia cracking"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:20.034564+00:00",
+      "last_seen": "2026-12-15T14:11:20.034564+00:00"
+    },
+    "astar": {
+      "name": "A*STAR",
+      "type": "institution",
+      "sectors": [
+        "Singapore research agency"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:20.034564+00:00",
+      "last_seen": "2026-12-15T14:11:20.034564+00:00"
+    },
+    "2g energy": {
+      "name": "2G Energy",
+      "type": "company",
+      "sectors": [
+        "gas / hydrogen engines (Germany)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:20.034564+00:00",
+      "last_seen": "2026-12-15T14:11:20.034564+00:00"
+    },
+    "grip": {
+      "name": "Grip Robotics",
+      "type": "company",
+      "sectors": [
+        "AI waste-sorting robotics"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:20.805762+00:00",
+      "last_seen": "2026-12-15T14:11:20.805762+00:00"
+    },
+    "la coulette sa": {
+      "name": "La Coulette SA",
+      "type": "company",
+      "sectors": [
+        "organic waste facility"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:20.805762+00:00",
+      "last_seen": "2026-12-15T14:11:20.805762+00:00"
+    },
+    "biogas zürich ag": {
+      "name": "Biogas Zürich AG",
+      "type": "company",
+      "sectors": [
+        "biogas / organic waste"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:20.805762+00:00",
+      "last_seen": "2026-12-15T14:11:20.805762+00:00"
+    },
+    "vitaminºc": {
+      "name": "VitaminºC",
+      "type": "company",
+      "sectors": [
+        "VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:20.805762+00:00",
+      "last_seen": "2026-12-15T14:11:20.805762+00:00"
+    },
+    "movens capital": {
+      "name": "Movens Capital",
+      "type": "company",
+      "sectors": [
+        "VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:20.805762+00:00",
+      "last_seen": "2026-12-15T14:11:20.805762+00:00"
+    },
+    "freebuff": {
+      "name": "Freebuff",
+      "type": "company",
+      "sectors": [
+        "ad-supported AI coding agent"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:21.618671+00:00",
+      "last_seen": "2026-12-15T14:11:21.618671+00:00"
+    },
+    "standard capital": {
+      "name": "Standard Capital",
+      "type": "company",
+      "sectors": [
+        "VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:21.618671+00:00",
+      "last_seen": "2026-12-15T14:11:21.618671+00:00"
+    },
+    "koah labs": {
+      "name": "Koah Labs",
+      "type": "company",
+      "sectors": [
+        "ad-supported AI inference"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T14:11:21.618671+00:00",
+      "last_seen": "2026-12-15T14:11:21.618671+00:00"
     }
   },
   "edges": [
@@ -49226,6 +49483,14 @@
           "source_name": "The Quantum Insider",
           "published": "Fri, 20 Nov 2026 16:05:47 +0000",
           "added_at": "2026-11-22T02:15:56.564982+00:00"
+        },
+        {
+          "description": "向 Quantinuum 授予最高 1 亿美元 CHIPS 研发资助,Monarch 被列为本土激光光学合作方",
+          "article_title": "Quantinuum Invests $40 Million in Monarch Quantum",
+          "article_url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 13:26:14 +0000",
+          "added_at": "2026-12-15T14:11:18.455952+00:00"
         }
       ]
     },
@@ -70875,6 +71140,336 @@
           "added_at": "2026-12-15T13:12:26.452762+00:00"
         }
       ]
+    },
+    {
+      "source": "quantinuum",
+      "target": "monarch quantum",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "向 Monarch 提供 4,000 万美元可转换票据融资,另有 2,000 万美元追加选择权",
+          "article_title": "Quantinuum Invests $40 Million in Monarch Quantum",
+          "article_url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 13:26:14 +0000",
+          "added_at": "2026-12-15T14:11:18.455952+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantinuum",
+      "target": "monarch quantum",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Quantinuum 是 Monarch 的客户,Monarch 为其离子阱系统(含 Apollo)开发制造激光与光学子系统",
+          "article_title": "Quantinuum Invests $40 Million in Monarch Quantum",
+          "article_url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 13:26:14 +0000",
+          "added_at": "2026-12-15T14:11:18.455952+00:00"
+        }
+      ]
+    },
+    {
+      "source": "serendipity capital",
+      "target": "monarch quantum",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Monarch 2026 年 3 月 5,500 万美元成长轮",
+          "article_title": "Quantinuum Invests $40 Million in Monarch Quantum",
+          "article_url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 13:26:14 +0000",
+          "added_at": "2026-12-15T14:11:18.455952+00:00"
+        }
+      ]
+    },
+    {
+      "source": "formosa chemicals fibre",
+      "target": "fubon intelligent computing",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "签署投资合作协议,合建宜兰龙德厂 80MW AI 数据中心,投资新台币 300 亿元,用厂区汽电共生余电供电供水",
+          "article_title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 14:00:56 +0000",
+          "added_at": "2026-12-15T14:11:18.994779+00:00"
+        }
+      ]
+    },
+    {
+      "source": "formosa plastics",
+      "target": "fubon intelligent computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "取得 10% 股权,并负责电力与供水的规划、设计和施工",
+          "article_title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 14:00:56 +0000",
+          "added_at": "2026-12-15T14:11:18.994779+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nan ya plastics",
+      "target": "fubon intelligent computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "取得 4.5% 股权",
+          "article_title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 14:00:56 +0000",
+          "added_at": "2026-12-15T14:11:18.994779+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fubon financial holding",
+      "target": "fubon intelligent computing",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Fubon Intelligent Computing 为富邦金控旗下子公司",
+          "article_title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 14:00:56 +0000",
+          "added_at": "2026-12-15T14:11:18.994779+00:00"
+        }
+      ]
+    },
+    {
+      "source": "equinix",
+      "target": "amogy",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "资助 Amogy 在新加坡裕廊岛的氨制电试点,目标 2028 年运行,属 Equinix 900 万新元清洁能源承诺的一部分",
+          "article_title": "Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 13:20:34 +0000",
+          "added_at": "2026-12-15T14:11:20.034564+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amogy",
+      "target": "astar",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "在裕廊岛 LCT³ 测试平台合作氨制氢,本次试点在此基础上建立",
+          "article_title": "Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 13:20:34 +0000",
+          "added_at": "2026-12-15T14:11:20.034564+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amogy",
+      "target": "2g energy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "8 月在 Amogy 休斯敦设施合作进行氨制电测试,评估为数据中心供电能力",
+          "article_title": "Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 13:20:34 +0000",
+          "added_at": "2026-12-15T14:11:20.034564+00:00"
+        }
+      ]
+    },
+    {
+      "source": "la coulette sa",
+      "target": "grip",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "融资前已与 Grip 合作,在有机垃圾中分拣塑料",
+          "article_title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
+          "article_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:42 +0000",
+          "added_at": "2026-12-15T14:11:20.805762+00:00"
+        }
+      ]
+    },
+    {
+      "source": "biogas zürich ag",
+      "target": "grip",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "融资前已与 Grip 合作",
+          "article_title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
+          "article_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:42 +0000",
+          "added_at": "2026-12-15T14:11:20.805762+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vitaminºc",
+      "target": "grip",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "联合领投 300 万美元种子前轮",
+          "article_title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
+          "article_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:42 +0000",
+          "added_at": "2026-12-15T14:11:20.805762+00:00"
+        }
+      ]
+    },
+    {
+      "source": "movens capital",
+      "target": "grip",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "联合领投 300 万美元种子前轮",
+          "article_title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
+          "article_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:42 +0000",
+          "added_at": "2026-12-15T14:11:20.805762+00:00"
+        }
+      ]
+    },
+    {
+      "source": "y combinator",
+      "target": "grip",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Grip 参加 YC 2026 夏季批次,YC 参投本轮",
+          "article_title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
+          "article_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:42 +0000",
+          "added_at": "2026-12-15T14:11:20.805762+00:00"
+        }
+      ]
+    },
+    {
+      "source": "standard capital",
+      "target": "freebuff",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 1,330 万美元 A 轮",
+          "article_title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
+          "article_url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:39 +0000",
+          "added_at": "2026-12-15T14:11:21.618671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "y combinator",
+      "target": "freebuff",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "种子轮领投方,参投 A 轮",
+          "article_title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
+          "article_url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:39 +0000",
+          "added_at": "2026-12-15T14:11:21.618671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vercel",
+      "target": "freebuff",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 A 轮",
+          "article_title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
+          "article_url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:39 +0000",
+          "added_at": "2026-12-15T14:11:21.618671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "freebuff",
+      "target": "deepseek",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Freebuff 将底层模型换成 DeepSeek V4 Flash 与 Pro 后代码质量与用户量大幅提升(DeepSeek 为模型供应方)",
+          "article_title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
+          "article_url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:39 +0000",
+          "added_at": "2026-12-15T14:11:21.618671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "freebuff",
+      "target": "minimax",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "3 月重新上线时使用 MiniMax M2.5,因代码质量不足失败后弃用",
+          "article_title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
+          "article_url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:39 +0000",
+          "added_at": "2026-12-15T14:11:21.618671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "freebuff",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "早期终端编程 agent 被 Claude Code 凭资金优势挤压",
+          "article_title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
+          "article_url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:39 +0000",
+          "added_at": "2026-12-15T14:11:21.618671+00:00"
+        }
+      ]
+    },
+    {
+      "source": "freebuff",
+      "target": "koah labs",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Koah Labs 也推出免费广告支撑的推理服务,但面向开发者而非终端用户",
+          "article_title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
+          "article_url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 14:00:39 +0000",
+          "added_at": "2026-12-15T14:11:21.618671+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -85178,6 +85773,69 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 15 Dec 2026 12:00:00 +0000",
       "added_at": "2026-12-15T13:12:26.993520+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quantinuum 以 4,000 万美元可转债投资激光/光学子系统供应商 Monarch Quantum(公司新闻稿),说明容错量子计算的规模化瓶颈正转向精密激光与集成光学供应链,头部厂商用资本锁定瓶颈,利好量子光学集成商与上游激光器厂商;二线厂商的光学部件获取可能更难",
+      "article_title": "Quantinuum Invests $40 Million in Monarch Quantum",
+      "article_url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 13:26:14 +0000",
+      "added_at": "2026-12-15T14:11:18.725042+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "台塑集团用宜兰厂汽电共生余电和闲置厂房换取 80MW AI 数据中心股权,印证可调度的现成电源是 AI 数据中心最稀缺的资源,利好手握自备电厂/现场电源的能源资产方;规模中等、2027 年底才通电,需观望是否被其他石化钢铁企业复制",
+      "article_title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 14:00:56 +0000",
+      "added_at": "2026-12-15T14:11:19.270327+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "台湾新增 80MW、约 9 亿美元的 AI 数据中心,将搭载最新一代 GPU,为 GPU 与台湾服务器代工供应链增加需求;采购对象未披露,影响有限",
+      "article_title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 14:00:56 +0000",
+      "added_at": "2026-12-15T14:11:19.535349+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Equinix 资助 Amogy 氨裂解制氢发电试点,数据中心在土地与碳约束下开始储备氨这一氢载体路线;仍处示范阶段(2028 年运行、规模未披露、裂解耗能与催化剂问题未解),短期受益的仍是燃气轮机与天然气燃料电池等成熟现场电源",
+      "article_title": "Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore",
+      "article_url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 13:20:34 +0000",
+      "added_at": "2026-12-15T14:11:20.309247+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Grip Robotics 获 300 万美元做有机垃圾塑料分拣机器人,用低价工业臂+可更换夹爪+车队共享学习切入湿软缠绕物料抓取,利好价格敏感的通用机械臂与末端执行器耗材;仅两个瑞士客户,瓶颈在抓取成功率与夹爪寿命,早期观望",
+      "article_title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
+      "article_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 14:00:42 +0000",
+      "added_at": "2026-12-15T14:11:21.078763+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "垃圾分拣站点网络差、实时性要求高,视觉抓取推理需在现场边缘设备完成,Grip 这类场景机器人扩张将带动边缘推理硬件需求;规模尚小",
+      "article_title": "Grip Robotics raises $3M for AI-powered robots that pull plastic out of organic waste",
+      "article_url": "https://siliconangle.com/2026/12/15/grip-robotics-raises-3m-for-ai-powered-robots-that-pull-plastic-out-of-organic-waste/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 14:00:42 +0000",
+      "added_at": "2026-12-15T14:11:21.347337+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Freebuff 换用 DeepSeek V4 后以广告支撑的免费编程 agent 达百万注册、年化收入 700 万美元,说明开源模型越过'可用门槛'加推理成本下降可支撑广告模式:利好推理算力与开源模型托管层,对前沿实验室消费级定价权温和利空;盈利能力与 agentic ads 的用户/监管反应待观察",
+      "article_title": "After almost folding, Freebuff gets a second lease of life with $13.3M in funding",
+      "article_url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 14:00:39 +0000",
+      "added_at": "2026-12-15T14:11:21.894894+00:00"
     }
   ]
 }
