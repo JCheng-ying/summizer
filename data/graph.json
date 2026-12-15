@@ -2072,7 +2072,8 @@
         "internet / cloud",
         "hyperscaler (Google)",
         "search / cloud / frontier AI",
-        "AI models & cloud"
+        "AI models & cloud",
+        "search / cloud / AI models"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2084,9 +2085,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 88,
+      "mentions": 89,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T00:10:14.726936+00:00"
+      "last_seen": "2026-12-15T23:10:07.096046+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2400,16 +2401,17 @@
       "name": "Duke Energy",
       "type": "company",
       "sectors": [
-        "utility"
+        "utility",
+        "electric utility"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "DUK",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-25T14:11:31.943819+00:00"
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
     },
     "chevron": {
       "name": "Chevron",
@@ -6324,9 +6326,9 @@
       ],
       "hot": null,
       "ticker": "TMUS",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-09T06:06:06.638896+00:00",
-      "last_seen": "2026-12-09T16:10:17.009204+00:00"
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
     },
     "grain management": {
       "name": "Grain Management",
@@ -6981,9 +6983,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-10T05:12:46.233917+00:00",
-      "last_seen": "2026-12-09T18:10:35.033355+00:00"
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
     },
     "metr": {
       "name": "METR",
@@ -7389,9 +7391,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-11T06:19:45.925248+00:00",
-      "last_seen": "2026-12-14T15:10:58.593697+00:00"
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
     },
     "swiss quantum": {
       "name": "Swiss Quantum Technology",
@@ -8132,9 +8134,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T06:17:19.154358+00:00",
-      "last_seen": "2026-11-13T10:11:34.590052+00:00"
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
     },
     "ntt": {
       "name": "NTT, Inc.",
@@ -9292,9 +9294,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-14T00:09:37.686440+00:00",
-      "last_seen": "2026-12-07T14:13:20.523903+00:00"
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
     },
     "ucla": {
       "name": "UCLA",
@@ -16582,9 +16584,9 @@
       "sector_tags": [],
       "hot": "hot",
       "ticker": "BLK",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-23T18:11:07.129257+00:00",
-      "last_seen": "2026-12-15T15:11:22.506965+00:00"
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
     },
     "amd": {
       "name": "AMD",
@@ -19087,14 +19089,17 @@
       "name": "Sony Group Corporation",
       "type": "company",
       "sectors": [
-        "electronics / semiconductors"
+        "electronics / semiconductors",
+        "electronics / entertainment"
       ],
-      "sector_tags": [],
-      "hot": null,
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": "hot",
       "ticker": "SONY",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-29T15:56:09.136703+00:00",
-      "last_seen": "2026-11-29T15:56:09.136703+00:00"
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
     },
     "sakana ai": {
       "name": "Sakana AI",
@@ -23452,16 +23457,17 @@
       "name": "YouTube",
       "type": "company",
       "sectors": [
-        "video / music streaming platform"
+        "video / music streaming platform",
+        "video platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-05T19:09:58.086315+00:00",
-      "last_seen": "2026-12-05T19:09:58.086315+00:00"
+      "last_seen": "2026-12-15T23:10:07.096046+00:00"
     },
     "tidal": {
       "name": "Tidal",
@@ -28944,6 +28950,49 @@
       "mentions": 1,
       "first_seen": "2026-12-15T22:09:30.506622+00:00",
       "last_seen": "2026-12-15T22:09:30.506622+00:00"
+    },
+    "doppel": {
+      "name": "Doppel",
+      "type": "company",
+      "sectors": [
+        "social engineering defense / AI agent security"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T23:10:06.490655+00:00",
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
+    },
+    "9yards capital": {
+      "name": "9Yards Capital",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T23:10:06.490655+00:00",
+      "last_seen": "2026-12-15T23:10:06.490655+00:00"
+    },
+    "lyria 4": {
+      "name": "Lyria 4",
+      "type": "product",
+      "sectors": [
+        "AI music generation model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T23:10:07.096046+00:00",
+      "last_seen": "2026-12-15T23:10:07.096046+00:00"
     }
   },
   "edges": [
@@ -72897,6 +72946,171 @@
           "added_at": "2026-12-15T22:09:30.506622+00:00"
         }
       ]
+    },
+    {
+      "source": "9yards capital",
+      "target": "doppel",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Doppel 1.5 亿美元 D 轮(估值 12.5 亿美元),合伙人 David Fisher 出任董事会观察员",
+          "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+          "added_at": "2026-12-15T23:10:06.490655+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sony",
+      "target": "doppel",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "旗下 Sony Innovation Fund 作为新投资方参与 Doppel D 轮",
+          "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+          "added_at": "2026-12-15T23:10:06.490655+00:00"
+        }
+      ]
+    },
+    {
+      "source": "andreessen horowitz",
+      "target": "doppel",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东跟投 Doppel D 轮",
+          "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+          "added_at": "2026-12-15T23:10:06.490655+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bessemer venture partners",
+      "target": "doppel",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东跟投 Doppel D 轮",
+          "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+          "added_at": "2026-12-15T23:10:06.490655+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ntt docomo",
+      "target": "doppel",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "旗下 NTT Docomo Ventures 作为老股东跟投 Doppel D 轮",
+          "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+          "added_at": "2026-12-15T23:10:06.490655+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mitsubishi ufj financial mufg",
+      "target": "doppel",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "旗下 MUFG Innovation Partners 作为老股东跟投 Doppel D 轮",
+          "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+          "added_at": "2026-12-15T23:10:06.490655+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tmobile us",
+      "target": "doppel",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Doppel 点名的客户之一(公司自述)",
+          "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+          "added_at": "2026-12-15T23:10:06.490655+00:00"
+        }
+      ]
+    },
+    {
+      "source": "blackrock",
+      "target": "doppel",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Doppel 点名的客户之一(公司自述)",
+          "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+          "added_at": "2026-12-15T23:10:06.490655+00:00"
+        }
+      ]
+    },
+    {
+      "source": "duke energy",
+      "target": "doppel",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Doppel 点名的客户之一(公司自述)",
+          "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+          "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+          "added_at": "2026-12-15T23:10:06.490655+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "lyria 4",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google 发布音乐生成模型 Lyria 4,先生成带时间戳的歌曲计划再生成音频,支持局部编辑",
+          "article_title": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
+          "article_url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:24:50 +0000",
+          "added_at": "2026-12-15T23:10:07.096046+00:00"
+        }
+      ]
+    },
+    {
+      "source": "youtube",
+      "target": "lyria 4",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Lyria 4 在 YouTube Shorts 的 Dream Track 功能中推送;Google 称训练数据为其与 YouTube 有权使用的内容",
+          "article_title": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
+          "article_url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 22:24:50 +0000",
+          "added_at": "2026-12-15T23:10:07.096046+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -87506,6 +87720,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 15 Dec 2026 21:34:10 +0000",
       "added_at": "2026-12-15T22:09:31.110908+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Doppel 以 12.5 亿美元估值融资 1.5 亿美元(一年估值翻倍),把 AI agent 与员工一起纳入反钓鱼/反冒充测试对象(能力与客户数据为公司自述):agent 进入企业流程正在创造新的安全预算科目,利好直接以 agent 为防护对象的安全软件和有能力并购补齐的安全大厂,但估值热度可能跑在收入前面",
+      "article_title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+      "article_url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 22:51:35 +0000",
+      "added_at": "2026-12-15T23:10:06.796095+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 发布可局部编辑的音乐模型 Lyria 4(先规划后生成,Gemini API 每首 0.10 美元、编辑另计):解决的是专业创作可控性瓶颈,利好同时握有模型、数据来源与分发渠道的 Alphabet 及 SynthID 类溯源技术;版权诉讼仍悬而未决,独立 AI 音乐初创中间层承压",
+      "article_title": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
+      "article_url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 22:24:50 +0000",
+      "added_at": "2026-12-15T23:10:07.410836+00:00"
     }
   ]
 }
