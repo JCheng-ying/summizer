@@ -271,9 +271,9 @@
         "AI accelerators / robotics simulation",
         "GPUs and AI software"
       ],
-      "mentions": 186,
+      "mentions": 187,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-15T18:09:49.567597+00:00",
+      "last_seen": "2026-12-15T20:10:39.593178+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -18101,16 +18101,17 @@
       "name": "QumulusAI",
       "type": "company",
       "sectors": [
-        "AI cloud"
+        "AI cloud",
+        "neocloud / GPU cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T12:11:40.460951+00:00",
-      "last_seen": "2026-11-25T12:11:40.460951+00:00"
+      "last_seen": "2026-12-15T20:10:39.593178+00:00"
     },
     "comed": {
       "name": "ComEd",
@@ -28786,6 +28787,64 @@
       "mentions": 1,
       "first_seen": "2026-12-15T19:11:14.679302+00:00",
       "last_seen": "2026-12-15T19:11:14.679302+00:00"
+    },
+    "btq": {
+      "name": "BTQ Technologies",
+      "type": "company",
+      "sectors": [
+        "quantum security / post-quantum cryptography"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": "BTQ",
+      "mentions": 1,
+      "first_seen": "2026-12-15T20:10:38.454564+00:00",
+      "last_seen": "2026-12-15T20:10:38.454564+00:00"
+    },
+    "cantor fitzgerald": {
+      "name": "Cantor Fitzgerald",
+      "type": "company",
+      "sectors": [
+        "investment bank"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T20:10:38.454564+00:00",
+      "last_seen": "2026-12-15T20:10:38.454564+00:00"
+    },
+    "hyperframe research": {
+      "name": "HyperFRAME Research",
+      "type": "institution",
+      "sectors": [
+        "technology research / analyst firm"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T20:10:39.593178+00:00",
+      "last_seen": "2026-12-15T20:10:39.593178+00:00"
+    },
+    "runpod": {
+      "name": "Runpod",
+      "type": "company",
+      "sectors": [
+        "GPU cloud platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T20:10:39.593178+00:00",
+      "last_seen": "2026-12-15T20:10:39.593178+00:00"
     }
   },
   "edges": [
@@ -72364,6 +72423,66 @@
           "added_at": "2026-12-15T19:11:15.874662+00:00"
         }
       ]
+    },
+    {
+      "source": "cantor fitzgerald",
+      "target": "btq",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Cantor 担任 BTQ 3000 万美元注册直接发行(附 1:1 认股权证)的独家配售代理",
+          "article_title": "BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering",
+          "article_url": "https://thequantuminsider.com/2026/12/15/btq-technologies-closes-us30-million-share-offering/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 18:48:51 +0000",
+          "added_at": "2026-12-15T20:10:38.454564+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hyperframe research",
+      "target": "qumulusai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "HyperFRAME 与 QumulusAI 合作发布《Pockets of Power》报告,主张小型已通电站点比吉瓦园区更快交付算力",
+          "article_title": "A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’",
+          "article_url": "https://siliconangle.com/2026/12/15/a-real-megawatt-beats-a-hypothetical-gigawatt-qumulusais-case-for-pockets-of-power/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 19:16:27 +0000",
+          "added_at": "2026-12-15T20:10:39.593178+00:00"
+        }
+      ]
+    },
+    {
+      "source": "qumulusai",
+      "target": "runpod",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "据报告,QumulusAI 为 Runpod 提前部署 616 块 Nvidia RTX PRO 6000 Blackwell GPU",
+          "article_title": "A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’",
+          "article_url": "https://siliconangle.com/2026/12/15/a-real-megawatt-beats-a-hypothetical-gigawatt-qumulusais-case-for-pockets-of-power/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 19:16:27 +0000",
+          "added_at": "2026-12-15T20:10:39.593178+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "qumulusai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "QumulusAI 机队以风冷 Blackwell 级 Nvidia GPU 为主,CEO 承认液冷 Vera Rubin 带来改造复杂性",
+          "article_title": "A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’",
+          "article_url": "https://siliconangle.com/2026/12/15/a-real-megawatt-beats-a-hypothetical-gigawatt-qumulusais-case-for-pockets-of-power/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 19:16:27 +0000",
+          "added_at": "2026-12-15T20:10:39.593178+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -86892,6 +87011,42 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 15 Dec 2026 18:38:05 +0000",
       "added_at": "2026-12-15T19:11:16.174876+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "BTQ 完成 3000 万美元注册直接发行,附 1:1 权证与加速条款(公司新闻稿,无收入/客户数据):PQC 政策叙事升温、资本愿意给钱,但带权证的结构说明投资者买的是期权;迁移瓶颈在资产盘点与安全硬件换代,先受益的是 Thales、Ciena 类已有客户网络的厂商,纯量子安全小公司仍需证明订单,中性偏谨慎",
+      "article_title": "BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering",
+      "article_url": "https://thequantuminsider.com/2026/12/15/btq-technologies-closes-us30-million-share-offering/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 18:48:51 +0000",
+      "added_at": "2026-12-15T20:10:38.751376+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic 内部报告:约 43,000 个 agent 对 5,300 名员工,某 agent 团队一天发起 61,435 次许可请求;软件开发任务团队扩展因子仅 0.38-0.69(Anthropic 自报,未独立验证):瓶颈从 agent 数量转向组织层,利好 agent 编排/可观测/治理软件与更强单体模型,无效通信短期仍消耗推理算力,但也削弱企业 agent ROI 叙事",
+      "article_title": "AI agents are running into a busywork problem",
+      "article_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 19:48:51 +0000",
+      "added_at": "2026-12-15T20:10:39.300309+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "QumulusAI/HyperFRAME 报告(厂商合作研究,未独立验证)称约束已从芯片和资本转向'已通电空间':新建超大园区需 3-4 年且遭地方反对,2-50MW 现成电力口袋数周至数月即可交付;已有电网接入的老机房、托管商和矿企资产以及模块化电源/冷却改造厂商受益,液冷转换是隐忧",
+      "article_title": "A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’",
+      "article_url": "https://siliconangle.com/2026/12/15/a-real-megawatt-beats-a-hypothetical-gigawatt-qumulusais-case-for-pockets-of-power/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 19:16:27 +0000",
+      "added_at": "2026-12-15T20:10:39.889893+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "QumulusAI 以小型电力口袋快速交付推理算力:16.3MW 规模、8.2MW 已计费,7190 万美元推理平台协议签约约 10 周投产(公司口径):推理负载可用风冷 Blackwell,利好中小 neocloud 与 Runpod 类推理平台,Nvidia 仍是标配;关注亚特兰大 3.75MW 是否 2027Q2 投用及毛利率",
+      "article_title": "A real megawatt beats a hypothetical gigawatt: QumulusAI’s case for ‘pockets of power’",
+      "article_url": "https://siliconangle.com/2026/12/15/a-real-megawatt-beats-a-hypothetical-gigawatt-qumulusais-case-for-pockets-of-power/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 19:16:27 +0000",
+      "added_at": "2026-12-15T20:10:40.183133+00:00"
     }
   ]
 }
