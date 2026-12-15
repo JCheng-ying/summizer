@@ -1615,9 +1615,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-11-06T07:01:17.225697+00:00"
+      "last_seen": "2026-12-15T21:10:23.089056+00:00"
     },
     "boston dynamics": {
       "name": "Boston Dynamics",
@@ -2725,15 +2725,17 @@
     "1x": {
       "name": "1X Technologies",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "humanoid robotics"
+      ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T05:07:36.725415+00:00",
-      "last_seen": "2026-08-06T05:07:36.725415+00:00"
+      "last_seen": "2026-12-15T21:10:23.089056+00:00"
     },
     "agibot": {
       "name": "AgiBot",
@@ -10710,9 +10712,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-12-09T02:09:42.249609+00:00"
+      "last_seen": "2026-12-15T21:10:23.639630+00:00"
     },
     "khosla ventures": {
       "name": "Khosla Ventures",
@@ -12126,9 +12128,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-17T17:11:17.535512+00:00",
-      "last_seen": "2026-12-15T14:11:21.618671+00:00"
+      "last_seen": "2026-12-15T21:10:23.089056+00:00"
     },
     "netflix": {
       "name": "Netflix",
@@ -18505,16 +18507,17 @@
       "name": "University of Maryland",
       "type": "institution",
       "sectors": [
-        "RoboScout team; autonomous triage"
+        "RoboScout team; autonomous triage",
+        "university"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T17:12:12.617463+00:00",
-      "last_seen": "2026-11-25T17:12:12.617463+00:00"
+      "last_seen": "2026-12-15T21:10:23.639630+00:00"
     },
     "battelle": {
       "name": "Battelle",
@@ -26820,9 +26823,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-11T08:10:13.009615+00:00",
-      "last_seen": "2026-12-11T08:10:13.009615+00:00"
+      "last_seen": "2026-12-15T21:10:23.639630+00:00"
     },
     "poke": {
       "name": "Poke",
@@ -28845,6 +28848,81 @@
       "mentions": 1,
       "first_seen": "2026-12-15T20:10:39.593178+00:00",
       "last_seen": "2026-12-15T20:10:39.593178+00:00"
+    },
+    "tuesday labs": {
+      "name": "Tuesday Labs",
+      "type": "company",
+      "sectors": [
+        "home humanoid robot"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T21:10:23.089056+00:00",
+      "last_seen": "2026-12-15T21:10:23.089056+00:00"
+    },
+    "sunday": {
+      "name": "Sunday Robotics",
+      "type": "company",
+      "sectors": [
+        "home robot"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T21:10:23.089056+00:00",
+      "last_seen": "2026-12-15T21:10:23.089056+00:00"
+    },
+    "all purpose": {
+      "name": "All Purpose",
+      "type": "company",
+      "sectors": [
+        "AI agent swarm orchestration"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T21:10:23.639630+00:00",
+      "last_seen": "2026-12-15T21:10:23.639630+00:00"
+    },
+    "ion stoica": {
+      "name": "Ion Stoica",
+      "type": "person",
+      "sectors": [
+        "Databricks co-founder"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T21:10:23.639630+00:00",
+      "last_seen": "2026-12-15T21:10:23.639630+00:00"
+    },
+    "nikesh arora": {
+      "name": "Nikesh Arora",
+      "type": "person",
+      "sectors": [
+        "Palo Alto Networks CEO"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T21:10:23.639630+00:00",
+      "last_seen": "2026-12-15T21:10:23.639630+00:00"
     }
   },
   "edges": [
@@ -72483,6 +72561,141 @@
           "added_at": "2026-12-15T20:10:39.593178+00:00"
         }
       ]
+    },
+    {
+      "source": "y combinator",
+      "target": "tuesday labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Tuesday Labs(原名 Adagy)出自 Y Combinator 2024 冬季批次,后从遥操作软件转型做家用机器人",
+          "article_title": "Will a cuter robot get physical AI into homes faster?",
+          "article_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 20:28:45 +0000",
+          "added_at": "2026-12-15T21:10:23.089056+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tuesday labs",
+      "target": "sunday",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家都在推可爱造型的家用机器人;Sunday 本月在约 20 户家庭内测,Tuesday 计划明年中在员工家中内测",
+          "article_title": "Will a cuter robot get physical AI into homes faster?",
+          "article_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 20:28:45 +0000",
+          "added_at": "2026-12-15T21:10:23.089056+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tuesday labs",
+      "target": "1x",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "同为家用人形机器人;1X 的 Neo 去年收订金但截至 5 月未交付,Tuesday Voxel 售价 2 万美元、2028 年交付",
+          "article_title": "Will a cuter robot get physical AI into homes faster?",
+          "article_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 20:28:45 +0000",
+          "added_at": "2026-12-15T21:10:23.089056+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tuesday labs",
+      "target": "figure ai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "同在家用人形赛道;Figure 公布家庭任务实验,最好的铺床任务成功率仅 67%",
+          "article_title": "Will a cuter robot get physical AI into homes faster?",
+          "article_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 20:28:45 +0000",
+          "added_at": "2026-12-15T21:10:23.089056+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nea",
+      "target": "all purpose",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "NEA 领投 All Purpose A 轮(三轮共 1.8 亿美元、估值超 10 亿美元);CEO Andrew Schoen 本人是 NEA 合伙人",
+          "article_title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 21:06:12 +0000",
+          "added_at": "2026-12-15T21:10:23.639630+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mozilla ventures",
+      "target": "all purpose",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Mozilla Ventures 参投 All Purpose 1.8 亿美元融资",
+          "article_title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 21:06:12 +0000",
+          "added_at": "2026-12-15T21:10:23.639630+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ion stoica",
+      "target": "all purpose",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Databricks 联合创始人 Ion Stoica 个人参投 All Purpose",
+          "article_title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 21:06:12 +0000",
+          "added_at": "2026-12-15T21:10:23.639630+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nikesh arora",
+      "target": "all purpose",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Palo Alto Networks CEO Nikesh Arora 个人参投 All Purpose",
+          "article_title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 21:06:12 +0000",
+          "added_at": "2026-12-15T21:10:23.639630+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university of maryland",
+      "target": "all purpose",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "All Purpose CTO Furong Huang 是马里兰大学计算机科学教授",
+          "article_title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 21:06:12 +0000",
+          "added_at": "2026-12-15T21:10:23.639630+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -87047,6 +87260,33 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 15 Dec 2026 19:16:27 +0000",
       "added_at": "2026-12-15T20:10:40.183133+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Air Security 披露 AI-Hulud 蠕虫通过篡改 Agents.md/Claude.md 等 agent 配置文件传播,已波及 50 个账号 385 个仓库(安全厂商自报,未独立验证):瓶颈是指令文件缺少扫描、凭证隔离与版本回滚,利好 Wiz/Palo Alto 类代码与云安全平台、agent 运行时权限公司及 GitHub 类托管平台,不改变 agentic coding 采用趋势,中性偏利好",
+      "article_title": "A new kind of cyberattack is targeting coding agents",
+      "article_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 20:49:47 +0000",
+      "added_at": "2026-12-15T21:10:22.829116+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Tuesday Labs 用皮克斯式角色设计吸引用户,但 Voxel 尚不能做家务,2 万美元、2028 年交付;1X Neo 未交付、Figure 最好家庭任务成功率 67%、Sunday 不公布成功率:家用机器人瓶颈在任务成功率而非硬件,受益层是 GR00T/Generalist 类机器人基础模型与能采集家庭数据的部署方,本体厂商偏谨慎",
+      "article_title": "Will a cuter robot get physical AI into homes faster?",
+      "article_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 20:28:45 +0000",
+      "added_at": "2026-12-15T21:10:23.367480+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "All Purpose 三轮融资 1.8 亿美元、估值超 10 亿美元(NEA 领投且 CEO 为 NEA 合伙人,尚无公开产品与收入),做 agent 集群的模型/工具/harness 组合、记忆与通信协议优化:呼应多 agent 协调税瓶颈,利好算力层、Databricks/LangChain 类编排与数据平台及 agent 监督安全层,估值更多是对方向的定价",
+      "article_title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+      "article_url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 21:06:12 +0000",
+      "added_at": "2026-12-15T21:10:23.913141+00:00"
     }
   ]
 }
