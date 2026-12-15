@@ -269,11 +269,12 @@
         "AI chips / models",
         "AI accelerators / quantum-classical software",
         "AI accelerators / robotics simulation",
-        "GPUs and AI software"
+        "GPUs and AI software",
+        "GPU / AI infrastructure"
       ],
-      "mentions": 187,
+      "mentions": 188,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-15T20:10:39.593178+00:00",
+      "last_seen": "2026-12-15T22:09:30.506622+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -495,7 +496,8 @@
         "e-commerce / cloud / satellite internet",
         "e-commerce / cloud / devices",
         "cloud / Amazon Leo LEO constellation",
-        "cloud computing, e-commerce"
+        "cloud computing, e-commerce",
+        "cloud / AI models"
       ],
       "sector_tags": [
         "AI板块",
@@ -507,9 +509,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 65,
+      "mentions": 66,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-14T16:10:51.733561+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -3022,9 +3024,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-10T01:10:14.386613+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "servicenow": {
       "name": "ServiceNow",
@@ -3037,9 +3039,9 @@
       ],
       "hot": "hot",
       "ticker": "NOW",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-09T18:10:34.771426+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "nist": {
       "name": "NIST",
@@ -6909,16 +6911,17 @@
         "GPU cloud / neocloud",
         "GPU cloud",
         "neocloud",
-        "AI cloud / neocloud"
+        "AI cloud / neocloud",
+        "GPU neocloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-10T05:12:45.984045+00:00",
-      "last_seen": "2026-12-09T17:11:59.514360+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "orbital compute": {
       "name": "Orbital Compute",
@@ -9141,9 +9144,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T21:09:37.045387+00:00",
-      "last_seen": "2026-11-13T21:09:37.045387+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "rippling": {
       "name": "Rippling",
@@ -12280,24 +12283,8 @@
       "name": "TypeSafe",
       "type": "company",
       "sectors": [
-        "decision models (Jev)"
-      ],
-      "sector_tags": [
-        "AI板块"
-      ],
-      "hot": null,
-      "ticker": null,
-      "mentions": 2,
-      "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-12-09T22:10:06.003755+00:00"
-    },
-    "vercel": {
-      "name": "Vercel",
-      "type": "company",
-      "sectors": [
-        "developer platform / AI model router",
-        "frontend cloud / developer platform",
-        "developer platform"
+        "decision models (Jev)",
+        "decision model (Jev)"
       ],
       "sector_tags": [
         "AI板块"
@@ -12306,7 +12293,25 @@
       "ticker": null,
       "mentions": 3,
       "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-12-15T14:11:21.618671+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
+    },
+    "vercel": {
+      "name": "Vercel",
+      "type": "company",
+      "sectors": [
+        "developer platform / AI model router",
+        "frontend cloud / developer platform",
+        "developer platform",
+        "AI gateway / developer platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 4,
+      "first_seen": "2026-11-17T19:10:21.770682+00:00",
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "openrouter": {
       "name": "OpenRouter",
@@ -12322,9 +12327,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-12-12T18:10:45.564122+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "sqwish": {
       "name": "Sqwish",
@@ -16705,9 +16710,9 @@
       ],
       "hot": "hot",
       "ticker": "CRWD",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-23T22:12:37.614249+00:00",
-      "last_seen": "2026-12-01T23:10:58.364276+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "zscaler": {
       "name": "Zscaler",
@@ -19032,9 +19037,9 @@
       ],
       "hot": null,
       "ticker": "SAP",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-29T15:55:54.143166+00:00",
-      "last_seen": "2026-12-09T18:10:34.771426+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "altair semiconductor": {
       "name": "Altair Semiconductor",
@@ -21373,16 +21378,17 @@
       "type": "company",
       "sectors": [
         "AI inference platform",
-        "multi-cloud AI inference & training platform"
+        "multi-cloud AI inference & training platform",
+        "inference cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-02T16:11:53.547262+00:00",
-      "last_seen": "2026-12-04T02:09:33.794545+00:00"
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     },
     "realsenseid": {
       "name": "RealSenseID",
@@ -28923,6 +28929,21 @@
       "mentions": 1,
       "first_seen": "2026-12-15T21:10:23.639630+00:00",
       "last_seen": "2026-12-15T21:10:23.639630+00:00"
+    },
+    "docusign": {
+      "name": "Docusign",
+      "type": "company",
+      "sectors": [
+        "e-signature / agreement software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "DOCU",
+      "mentions": 1,
+      "first_seen": "2026-12-15T22:09:30.506622+00:00",
+      "last_seen": "2026-12-15T22:09:30.506622+00:00"
     }
   },
   "edges": [
@@ -72696,6 +72717,186 @@
           "added_at": "2026-12-15T21:10:23.639630+00:00"
         }
       ]
+    },
+    {
+      "source": "nvidia",
+      "target": "typesafe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Nvidia 发布开放权重、可后训练的 8B 决策模型 Nemotron 3.5 Decision,挑战 TypeSafe 定义品类的闭源 Jev",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "typesafe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Amazon 也推出小型开放权重决策模型,追赶 Jev",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "hugging face",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nemotron 3.5 Decision 开放权重,可从 Hugging Face 免费下载",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "openrouter",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nemotron 3.5 Decision 上架 OpenRouter",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "baseten",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nemotron 3.5 Decision 可在 Baseten 上托管",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "lambda",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nemotron 3.5 Decision 可在 Lambda 等 neocloud 上托管",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vercel",
+      "target": "typesafe",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "截至 11 月决策模型(主要是 Jev)占 Vercel AI 网关全部模型请求的四分之一",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "crowdstrike",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Nvidia 称 CrowdStrike 已在使用 Nemotron 3.5 Decision(厂商自述)",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sap",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Nvidia 称 SAP 已在使用 Nemotron 3.5 Decision(厂商自述)",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "servicenow",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Nvidia 称 ServiceNow 已在使用 Nemotron 3.5 Decision(厂商自述)",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "harvey",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Nvidia 称 Harvey 已在使用 Nemotron 3.5 Decision(厂商自述)",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
+    },
+    {
+      "source": "docusign",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Nvidia 称 Docusign 已在使用 Nemotron 3.5 Decision(厂商自述)",
+          "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+          "added_at": "2026-12-15T22:09:30.506622+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -87287,6 +87488,24 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 15 Dec 2026 21:06:12 +0000",
       "added_at": "2026-12-15T21:10:23.913141+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 发布开放权重、可后训练、针对自家硬件调优的 8B 决策模型 Nemotron 3.5 Decision 挑战 Jev(决策模型占 Vercel 网关四分之一请求;性能与客户名单为厂商自述):瓶颈是置信度在客户场景的校准,开放权重让客户用自有数据后训练,利好 Nvidia GPU 需求与 OpenRouter/Baseten/Lambda 类推理路由平台,对 TypeSafe 等闭源先行者构成压力",
+      "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+      "added_at": "2026-12-15T22:09:30.809633+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "8B 参数、窄任务、可自行后训练的决策模型规格接近端侧可运行量级,若出现端侧判断、低置信度转发云端的方案将成为 edge AI 自然落地形态;原文未提端侧部署,属推测,只能观望",
+      "article_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "article_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 21:34:10 +0000",
+      "added_at": "2026-12-15T22:09:31.110908+00:00"
     }
   ]
 }
