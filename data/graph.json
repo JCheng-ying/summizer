@@ -435,9 +435,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 53,
+      "mentions": 54,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T08:10:06.450206+00:00"
+      "last_seen": "2026-12-15T13:12:24.149138+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -528,7 +528,8 @@
         "social media / open-weight models",
         "social media / AI models",
         "AI / hyperscaler",
-        "social media / frontier AI"
+        "social media / frontier AI",
+        "social platforms / AI agent Muse"
       ],
       "sector_tags": [
         "AI板块",
@@ -537,9 +538,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 34,
+      "mentions": 35,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T00:10:14.726936+00:00"
+      "last_seen": "2026-12-15T13:12:25.674223+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -4830,9 +4831,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 17,
+      "mentions": 18,
       "first_seen": "2026-11-02T01:41:24.097297+00:00",
-      "last_seen": "2026-12-14T14:10:22.664447+00:00"
+      "last_seen": "2026-12-15T13:12:24.149138+00:00"
     },
     "krafton": {
       "name": "Krafton",
@@ -5624,16 +5625,18 @@
       "name": "Ionic Digital",
       "type": "company",
       "sectors": [
-        "data center site operator"
+        "data center site operator",
+        "bitcoin miner pivoting to AI data centers"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-06T07:01:17.225697+00:00",
-      "last_seen": "2026-11-06T07:01:17.225697+00:00"
+      "last_seen": "2026-12-15T13:12:24.149138+00:00"
     },
     "caterpillar": {
       "name": "Caterpillar",
@@ -11282,7 +11285,8 @@
         "telecom equipment / 5G base stations",
         "network infrastructure",
         "telecom equipment / AI-RAN",
-        "network equipment / AI-RAN"
+        "network equipment / AI-RAN",
+        "telecom equipment"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -11291,9 +11295,9 @@
       ],
       "hot": "hot",
       "ticker": "NOK",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-17T14:12:01.977494+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-15T13:12:24.149138+00:00"
     },
     "qmill": {
       "name": "QMill",
@@ -12404,7 +12408,8 @@
         "AI servers / PCs",
         "servers / OEM",
         "AI servers / infrastructure",
-        "PCs, servers and storage"
+        "PCs, servers and storage",
+        "servers"
       ],
       "sector_tags": [
         "AI板块",
@@ -12412,9 +12417,9 @@
       ],
       "hot": "hot",
       "ticker": "DELL",
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-11-17T20:10:44.140530+00:00",
-      "last_seen": "2026-12-14T17:11:59.460967+00:00"
+      "last_seen": "2026-12-15T13:12:24.149138+00:00"
     },
     "lumi ai factory": {
       "name": "LUMI AI Factory",
@@ -18777,16 +18782,17 @@
       "type": "institution",
       "sectors": [
         "military / defense HPC",
-        "military"
+        "military",
+        "defense"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-26T15:43:08.919154+00:00",
-      "last_seen": "2026-12-09T23:09:50.282712+00:00"
+      "last_seen": "2026-12-15T13:12:21.865430+00:00"
     },
     "rbc signals": {
       "name": "RBC Signals",
@@ -20150,16 +20156,17 @@
       "name": "NVision Imaging Technologies",
       "type": "company",
       "sectors": [
-        "molecular spin-qubit quantum computing"
+        "molecular spin-qubit quantum computing",
+        "molecular quantum sensing / spin qubits"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T14:12:22.361559+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-15T13:12:22.391156+00:00"
     },
     "qilimanjaro quantum tech": {
       "name": "Qilimanjaro Quantum Tech",
@@ -24375,9 +24382,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-08T00:11:27.984776+00:00",
-      "last_seen": "2026-12-11T08:10:13.009615+00:00"
+      "last_seen": "2026-12-15T13:12:25.674223+00:00"
     },
     "jeff bezos": {
       "name": "Jeff Bezos",
@@ -28016,6 +28023,212 @@
       "mentions": 1,
       "first_seen": "2026-12-15T11:09:18.831685+00:00",
       "last_seen": "2026-12-15T11:09:18.831685+00:00"
+    },
+    "terra quantum": {
+      "name": "Terra Quantum",
+      "type": "company",
+      "sectors": [
+        "quantum software / post-quantum cybersecurity"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:21.865430+00:00",
+      "last_seen": "2026-12-15T13:12:21.865430+00:00"
+    },
+    "axiom intelligence acquisition 1": {
+      "name": "Axiom Intelligence Acquisition Corp 1",
+      "type": "company",
+      "sectors": [
+        "SPAC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:21.865430+00:00",
+      "last_seen": "2026-12-15T13:12:21.865430+00:00"
+    },
+    "ferroq ag": {
+      "name": "FerroQ AG",
+      "type": "company",
+      "sectors": [
+        "low-power semiconductor (NC-FET)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:21.865430+00:00",
+      "last_seen": "2026-12-15T13:12:21.865430+00:00"
+    },
+    "nano ops": {
+      "name": "Nano OPS Inc.",
+      "type": "company",
+      "sectors": [
+        "semiconductor / nanoelectronics R&D"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:21.865430+00:00",
+      "last_seen": "2026-12-15T13:12:21.865430+00:00"
+    },
+    "tq tx ag": {
+      "name": "TQ Tx AG",
+      "type": "company",
+      "sectors": [
+        "quantum-inspired drug discovery"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:21.865430+00:00",
+      "last_seen": "2026-12-15T13:12:21.865430+00:00"
+    },
+    "melita": {
+      "name": "Melita",
+      "type": "company",
+      "sectors": [
+        "telecom operator (Malta)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:21.865430+00:00",
+      "last_seen": "2026-12-15T13:12:21.865430+00:00"
+    },
+    "ulm university": {
+      "name": "Ulm University",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:22.391156+00:00",
+      "last_seen": "2026-12-15T13:12:22.391156+00:00"
+    },
+    "atomionics": {
+      "name": "Atomionics",
+      "type": "company",
+      "sectors": [
+        "cold-atom quantum gravimetry / AI subsurface mapping"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:22.926968+00:00",
+      "last_seen": "2026-12-15T13:12:22.926968+00:00"
+    },
+    "dtu space": {
+      "name": "DTU Space",
+      "type": "institution",
+      "sectors": [
+        "space research / airborne gravimetry"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:22.926968+00:00",
+      "last_seen": "2026-12-15T13:12:22.926968+00:00"
+    },
+    "aker": {
+      "name": "Aker",
+      "type": "company",
+      "sectors": [
+        "industrial investment group"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:24.149138+00:00",
+      "last_seen": "2026-12-15T13:12:24.149138+00:00"
+    },
+    "neuralwatt": {
+      "name": "Neuralwatt",
+      "type": "company",
+      "sectors": [
+        "GPU power management software for AI inference"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:26.452762+00:00",
+      "last_seen": "2026-12-15T13:12:26.452762+00:00"
+    },
+    "mercury computing": {
+      "name": "Mercury Computing",
+      "type": "company",
+      "sectors": [
+        "computing"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:26.452762+00:00",
+      "last_seen": "2026-12-15T13:12:26.452762+00:00"
+    },
+    "blue bear capital": {
+      "name": "Blue Bear Capital",
+      "type": "company",
+      "sectors": [
+        "climate / energy VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:26.452762+00:00",
+      "last_seen": "2026-12-15T13:12:26.452762+00:00"
+    },
+    "powerhouse ventures": {
+      "name": "Powerhouse Ventures",
+      "type": "company",
+      "sectors": [
+        "climate VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:26.452762+00:00",
+      "last_seen": "2026-12-15T13:12:26.452762+00:00"
+    },
+    "translink capital": {
+      "name": "Translink Capital",
+      "type": "company",
+      "sectors": [
+        "VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T13:12:26.452762+00:00",
+      "last_seen": "2026-12-15T13:12:26.452762+00:00"
     }
   },
   "edges": [
@@ -34469,6 +34682,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Sun, 22 Nov 2026 11:00:43 +0000",
           "added_at": "2026-11-22T11:10:14.679720+00:00"
+        },
+        {
+          "description": "Microsoft 是 Nscale 主要客户",
+          "article_title": "Nscale and Ionic Digital briefly explored merger",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 12:44:46 +0000",
+          "added_at": "2026-12-15T13:12:24.149138+00:00"
         }
       ]
     },
@@ -34484,6 +34705,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 05 Nov 2026 15:29:27 +0000",
           "added_at": "2026-11-06T07:01:17.225697+00:00"
+        },
+        {
+          "description": "Ionic 的德州 Barstow 站点将出租给 Nscale,再由 Nscale 向 Microsoft 提供容量;双方曾短暂探讨借壳合并,未谈成",
+          "article_title": "Nscale and Ionic Digital briefly explored merger",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 12:44:46 +0000",
+          "added_at": "2026-12-15T13:12:24.149138+00:00"
         }
       ]
     },
@@ -67853,6 +68082,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 11 Dec 2026 07:41:20 +0000",
           "added_at": "2026-12-11T08:10:13.009615+00:00"
+        },
+        {
+          "description": "Meta 用 WhatsApp Business API 政策挡住 Instinct 等第三方 agent,同时推广自家 Muse;英国 CMA 在调查期间命令 Meta 允许第三方 agent 接入",
+          "article_title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "article_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 12:41:58 +0000",
+          "added_at": "2026-12-15T13:12:25.674223+00:00"
         }
       ]
     },
@@ -70411,6 +70648,231 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 15 Dec 2026 10:30:37 +0000",
           "added_at": "2026-12-15T11:09:18.831685+00:00"
+        }
+      ]
+    },
+    {
+      "source": "axiom intelligence acquisition 1",
+      "target": "terra quantum",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "SPAC 合并:已向 SEC 秘密提交注册声明草案,估值约 35 亿美元,预计 2027 年初完成",
+          "article_title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 12:35:11 +0000",
+          "added_at": "2026-12-15T13:12:21.865430+00:00"
+        }
+      ]
+    },
+    {
+      "source": "terra quantum",
+      "target": "ferroq ag",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "全资半导体子公司,开发负电容场效应晶体管以降低芯片功耗",
+          "article_title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 12:35:11 +0000",
+          "added_at": "2026-12-15T13:12:21.865430+00:00"
+        }
+      ]
+    },
+    {
+      "source": "terra quantum",
+      "target": "tq tx ag",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "新设全资药物发现子公司,结合分子模型与量子启发算法",
+          "article_title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 12:35:11 +0000",
+          "added_at": "2026-12-15T13:12:21.865430+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ferroq ag",
+      "target": "nano ops",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Terra Quantum 与 FerroQ 协议分阶段收购 Nano OPS,条款未披露,需期权行使与监管审批",
+          "article_title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 12:35:11 +0000",
+          "added_at": "2026-12-15T13:12:21.865430+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us air force",
+      "target": "terra quantum",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据公司称,美国空军用其平台测试国防网络的后量子密码",
+          "article_title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 12:35:11 +0000",
+          "added_at": "2026-12-15T13:12:21.865430+00:00"
+        }
+      ]
+    },
+    {
+      "source": "melita",
+      "target": "terra quantum",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据公司称,Melita 用其 QKD 技术保护两个主数据中心之间的链路",
+          "article_title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
+          "article_url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 12:35:11 +0000",
+          "added_at": "2026-12-15T13:12:21.865430+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvision imaging",
+      "target": "ulm university",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "合作论文展示室温下光学读出单个定制卡宾分子的电子自旋",
+          "article_title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
+          "article_url": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 12:32:03 +0000",
+          "added_at": "2026-12-15T13:12:22.391156+00:00"
+        }
+      ]
+    },
+    {
+      "source": "atomionics",
+      "target": "dtu space",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "签署三年期 MoU,合作开发并测试无人机载量子重力仪 GRAVIO",
+          "article_title": "Atomionics and DTU Space Sign MoU to Advance Drone-Based Quantum Gravimetry",
+          "article_url": "https://thequantuminsider.com/2026/12/15/atomionics-and-dtu-space-sign-mou-to-advance-drone-based-quantum-gravimetry/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 12:16:15 +0000",
+          "added_at": "2026-12-15T13:12:22.926968+00:00"
+        }
+      ]
+    },
+    {
+      "source": "aker",
+      "target": "nscale",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Aker 是 Nscale 投资方之一",
+          "article_title": "Nscale and Ionic Digital briefly explored merger",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 12:44:46 +0000",
+          "added_at": "2026-12-15T13:12:24.149138+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nokia",
+      "target": "nscale",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Nokia 是 Nscale 投资方之一",
+          "article_title": "Nscale and Ionic Digital briefly explored merger",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 12:44:46 +0000",
+          "added_at": "2026-12-15T13:12:24.149138+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dell",
+      "target": "nscale",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Dell 是 Nscale 投资方之一",
+          "article_title": "Nscale and Ionic Digital briefly explored merger",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 12:44:46 +0000",
+          "added_at": "2026-12-15T13:12:24.149138+00:00"
+        }
+      ]
+    },
+    {
+      "source": "neuralwatt",
+      "target": "mercury computing",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 Mercury Computing 及一家美国大型电力公司试点功耗管理软件,整组服务器用电减少 23.3%(公司自述)",
+          "article_title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "article_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+          "added_at": "2026-12-15T13:12:26.452762+00:00"
+        }
+      ]
+    },
+    {
+      "source": "blue bear capital",
+      "target": "neuralwatt",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Neuralwatt 700 万美元种子轮",
+          "article_title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "article_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+          "added_at": "2026-12-15T13:12:26.452762+00:00"
+        }
+      ]
+    },
+    {
+      "source": "powerhouse ventures",
+      "target": "neuralwatt",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 700 万美元种子轮",
+          "article_title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "article_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+          "added_at": "2026-12-15T13:12:26.452762+00:00"
+        }
+      ]
+    },
+    {
+      "source": "translink capital",
+      "target": "neuralwatt",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 700 万美元种子轮",
+          "article_title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "article_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+          "added_at": "2026-12-15T13:12:26.452762+00:00"
         }
       ]
     }
@@ -84644,6 +85106,78 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 15 Dec 2026 12:00:11 +0000",
       "added_at": "2026-12-15T12:09:46.449856+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Terra Quantum 拟以约 35 亿美元估值经 SPAC 上市,核心卖点是不依赖量子硬件成熟的 PQC 迁移与量子启发算法,PQC 有 NSA 指令驱动的确定性需求;但估值相当部分是在给'量子'标签下的经典技术定价,数据来自公司新闻稿,双层股权削弱公众股东话语权,需等公开注册声明披露实际收入结构",
+      "article_title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
+      "article_url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 12:35:11 +0000",
+      "added_at": "2026-12-15T13:12:22.126323+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "NVision(公司新闻稿,未经独立验证)首次在室温下读出单个定制分子的自旋,开辟'可设计'的分子量子传感路线,瞄准芯片故障定位与无卫星导航;但单分子对比度 5–7%、避光半衰期约 191 天,仍是实验室成果,近期受益者更可能是已有产品的金刚石 NV 与量子导航厂商",
+      "article_title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
+      "article_url": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 12:32:03 +0000",
+      "added_at": "2026-12-15T13:12:22.662833+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Atomionics 与 DTU Space 签 MoU 推进无人机载冷原子重力测量(公司新闻稿,矿山 95% 吻合度为自述),量子传感在矿产勘探这类'钻探成本高、愿为精度付钱'的场景落地;瓶颈是运动平台抗干扰与小型化,仍处 MoU 阶段,只能观望",
+      "article_title": "Atomionics and DTU Space Sign MoU to Advance Drone-Based Quantum Gravimetry",
+      "article_url": "https://thequantuminsider.com/2026/12/15/atomionics-and-dtu-space-sign-mou-to-advance-drone-based-quantum-gravimetry/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 12:16:15 +0000",
+      "added_at": "2026-12-15T13:12:23.196004+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nscale 在 IPO 推迟、项目融资未落地之际被银行家提出借壳 Ionic Digital 上市(未谈成),高杠杆 neocloud 的资本通道持续收窄,对 AI 板块融资链最脆弱的一环偏利空,但不代表算力需求走弱",
+      "article_title": "Nscale and Ionic Digital briefly explored merger",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 12:44:46 +0000",
+      "added_at": "2026-12-15T13:12:24.438123+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Nscale 仍需租用 Ionic 已通电的 Barstow 矿场为 Microsoft 供货,说明电力接入与已通电土地在这条链上议价能力最强,利好手握电力接入的前加密矿企转型方",
+      "article_title": "Nscale and Ionic Digital briefly explored merger",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 12:44:46 +0000",
+      "added_at": "2026-12-15T13:12:24.702933+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "英国 CMA 在反垄断调查期间临时命令 Meta 允许第三方 AI agent 进入 WhatsApp,平台用渠道给自家 agent 铺路的空间被监管压缩:利好独立应用层 agent 的分发与推理调用量,对 Meta 边际利空;仅为临时措施,需看 Meta 是否给予与 Muse 对等的权限",
+      "article_title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "article_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 12:41:58 +0000",
+      "added_at": "2026-12-15T13:12:25.949836+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Neuralwatt 用每 100 毫秒调整 GPU 功耗的软件在推理负载上省电(试点节电 23.3%,'容量翻倍'为公司外推估计),利好推理服务商单位经济与调度/功耗管理软件层,GPU 采购不受影响",
+      "article_title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "article_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "added_at": "2026-12-15T13:12:26.725614+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "推理功耗优化若规模化可边际缓解新增发电与并网的紧迫性,对能源板块中性偏轻微利空;但需求增长远快于此类优化能省下的部分,超大规模厂商仍在抢燃气轮机,短期不改变能源层的确定性",
+      "article_title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "article_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+      "added_at": "2026-12-15T13:12:26.993520+00:00"
     }
   ]
 }
