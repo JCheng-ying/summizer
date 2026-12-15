@@ -271,9 +271,9 @@
         "AI accelerators / robotics simulation",
         "GPUs and AI software"
       ],
-      "mentions": 184,
+      "mentions": 185,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-15T16:09:36.648729+00:00",
+      "last_seen": "2026-12-15T17:10:19.604694+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -639,9 +639,9 @@
       ],
       "hot": "hot",
       "ticker": "TSM",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-14T14:10:20.604335+00:00"
+      "last_seen": "2026-12-15T17:10:19.604694+00:00"
     },
     "coreweave": {
       "name": "CoreWeave",
@@ -1949,7 +1949,8 @@
       "sectors": [
         "chip IP licensing",
         "CPU IP / data center chips",
-        "CPU IP"
+        "CPU IP",
+        "CPU IP licensing"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1957,9 +1958,9 @@
       ],
       "hot": "hot",
       "ticker": "ARM",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-01T20:10:11.413540+00:00"
+      "last_seen": "2026-12-15T17:10:19.604694+00:00"
     },
     "advanced micro devices": {
       "name": "Advanced Micro Devices, Inc.",
@@ -5896,16 +5897,18 @@
       "name": "Rivian",
       "type": "company",
       "sectors": [
-        "electric vehicles / autonomy"
+        "electric vehicles / autonomy",
+        "EV / autonomy compute"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": "RIVN",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-09T06:05:59.960286+00:00",
-      "last_seen": "2026-11-09T06:05:59.960286+00:00"
+      "last_seen": "2026-12-15T17:10:19.604694+00:00"
     },
     "third dimension": {
       "name": "Third Dimension",
@@ -15331,16 +15334,19 @@
       "name": "KT Corporation",
       "type": "company",
       "sectors": [
-        "telecom / quantum communications"
+        "telecom / quantum communications",
+        "telecom / data centers"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "edge AI板块",
+        "AI板块"
       ],
       "hot": null,
-      "ticker": null,
-      "mentions": 1,
+      "ticker": "KT",
+      "mentions": 2,
       "first_seen": "2026-11-20T13:10:36.877954+00:00",
-      "last_seen": "2026-11-20T13:10:36.877954+00:00"
+      "last_seen": "2026-12-15T17:10:20.988163+00:00"
     },
     "lg electronics": {
       "name": "LG Electronics",
@@ -17867,9 +17873,9 @@
       ],
       "hot": "hot",
       "ticker": "DLR",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-25T09:11:19.252647+00:00",
-      "last_seen": "2026-12-11T17:12:47.932131+00:00"
+      "last_seen": "2026-12-15T17:10:21.871637+00:00"
     },
     "global switch": {
       "name": "Global Switch",
@@ -28620,6 +28626,36 @@
       "mentions": 1,
       "first_seen": "2026-12-15T15:11:23.042273+00:00",
       "last_seen": "2026-12-15T15:11:23.042273+00:00"
+    },
+    "keppel": {
+      "name": "Keppel",
+      "type": "company",
+      "sectors": [
+        "data center developer / infrastructure"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T17:10:20.988163+00:00",
+      "last_seen": "2026-12-15T17:10:20.988163+00:00"
+    },
+    "apg asset management": {
+      "name": "APG Asset Management",
+      "type": "institution",
+      "sectors": [
+        "pension asset manager"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T17:10:21.871637+00:00",
+      "last_seen": "2026-12-15T17:10:21.871637+00:00"
     }
   },
   "edges": [
@@ -71867,6 +71903,81 @@
           "added_at": "2026-12-15T16:09:36.648729+00:00"
         }
       ]
+    },
+    {
+      "source": "taiwan semiconductor manufacturing tsmc",
+      "target": "rivian",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Rivian 自研 RAP1 自动驾驶芯片采用 TSMC 5nm 工艺制造,已进入量产",
+          "article_title": "Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip",
+          "article_url": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 17:00:48 +0000",
+          "added_at": "2026-12-15T17:10:19.604694+00:00"
+        }
+      ]
+    },
+    {
+      "source": "arm plc",
+      "target": "rivian",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "RAP1 基于 Armv9 架构,集成 14 个 Cortex-A720AE 汽车增强 CPU 核心",
+          "article_title": "Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip",
+          "article_url": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 17:00:48 +0000",
+          "added_at": "2026-12-15T17:10:19.604694+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "rivian",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Rivian 此前的 Gen 2 自动驾驶计算系统基于 Nvidia;公司称 RAP1 每瓦性能比其高约 2.5 倍,正在替代",
+          "article_title": "Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip",
+          "article_url": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 17:00:48 +0000",
+          "added_at": "2026-12-15T17:10:19.604694+00:00"
+        }
+      ]
+    },
+    {
+      "source": "keppel",
+      "target": "kt",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "KT 旗下 KT Cloud 将从 Keppel 租用位于安山的一座 60MW 数据中心",
+          "article_title": "Korea's KT looks to convert 3,500 telephone exchanges into AI Edge sites",
+          "article_url": "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 16:35:39 +0000",
+          "added_at": "2026-12-15T17:10:20.988163+00:00"
+        }
+      ]
+    },
+    {
+      "source": "apg asset management",
+      "target": "digital realty",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "APG 代表荷兰养老基金 ABP 向 Digital Realty 永续私募资本策略投入 6 亿美元,该策略初始组合为 10 个已稳定、合计超 350MW 的北美数据中心,已募 14 亿美元基石股权",
+          "article_title": "Digital Realty closes out $1.4bn for North America strategy with $600m APG investment",
+          "article_url": "https://www.datacenterdynamics.com/en/news/digital-realty-closes-out-14bn-for-north-america-strategy-with-600m-apg-investment/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 16:27:46 +0000",
+          "added_at": "2026-12-15T17:10:21.871637+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -86287,6 +86398,51 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 15 Dec 2026 15:11:14 +0000",
       "added_at": "2026-12-15T16:09:36.914548+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Rivian 自研 RAP1 车规推理芯片量产,并以 STAR 推理卡把同一芯片搬进仿真机架,形成车端与仿真 1:1 验证闭环,解决长尾 edge case 验证瓶颈;车端 edge AI 芯片价值从车内延伸到机房(性能数据为公司自述)",
+      "article_title": "Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip",
+      "article_url": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 17:00:48 +0000",
+      "added_at": "2026-12-15T17:10:19.899313+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "车企自研推理芯片替代 Nvidia 车端方案,延续定制 ASIC 分化趋势,利好 TSMC 代工与 Arm 授权;仿真与数据闭环的存储、网络与训练集群仍确定性依赖 AI 基础设施",
+      "article_title": "Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip",
+      "article_url": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 17:00:48 +0000",
+      "added_at": "2026-12-15T17:10:20.194691+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "KT 计划把约 3,500 个已有供电和光纤的电话交换局以模块化方式改造为 AI Edge 节点,明年试点,解决边缘推理的站点瓶颈;利好模块化电源/冷却与风冷低功耗推理硬件",
+      "article_title": "Korea's KT looks to convert 3,500 telephone exchanges into AI Edge sites",
+      "article_url": "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 16:35:39 +0000",
+      "added_at": "2026-12-15T17:10:21.284106+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "KT 把机器人、自动驾驶、AI 眼镜列为 6G 边缘 AI 的目标终端,低延迟边缘算力是机器人大规模联网部署的前提之一,但属远期需求(6G 预计 2030 年商用)",
+      "article_title": "Korea's KT looks to convert 3,500 telephone exchanges into AI Edge sites",
+      "article_url": "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 16:35:39 +0000",
+      "added_at": "2026-12-15T17:10:21.576444+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "养老金 APG 投入 6 亿美元,Digital Realty 为已满租长约的北美数据中心募得 14 亿美元永续私募资本,回笼资金投向新开发,缓解 AI 数据中心扩张的资本瓶颈;利好有开发能力的头部运营商,长期资本仍只买已稳定资产",
+      "article_title": "Digital Realty closes out $1.4bn for North America strategy with $600m APG investment",
+      "article_url": "https://www.datacenterdynamics.com/en/news/digital-realty-closes-out-14bn-for-north-america-strategy-with-600m-apg-investment/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 16:27:46 +0000",
+      "added_at": "2026-12-15T17:10:22.168180+00:00"
     }
   ]
 }
