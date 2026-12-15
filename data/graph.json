@@ -1261,9 +1261,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-14T15:10:58.593697+00:00"
+      "last_seen": "2026-12-15T19:11:14.679302+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -1325,9 +1325,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 30,
+      "mentions": 31,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-15T02:09:25.261473+00:00"
+      "last_seen": "2026-12-15T19:11:14.679302+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -1529,9 +1529,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-08T14:12:08.066315+00:00"
+      "last_seen": "2026-12-15T19:11:14.075902+00:00"
     },
     "oxford quantum circuits oqc": {
       "name": "Oxford Quantum Circuits (OQC)",
@@ -4909,9 +4909,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 17,
+      "mentions": 19,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-12T21:10:56.008229+00:00"
+      "last_seen": "2026-12-15T19:11:15.277201+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -6862,9 +6862,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-10T05:12:45.723814+00:00",
-      "last_seen": "2026-11-10T05:12:45.723814+00:00"
+      "last_seen": "2026-12-15T19:11:15.874662+00:00"
     },
     "apollo global management": {
       "name": "Apollo Global Management",
@@ -6880,9 +6880,9 @@
       ],
       "hot": "hot",
       "ticker": "APO",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-10T05:12:45.723814+00:00",
-      "last_seen": "2026-12-15T15:11:22.506965+00:00"
+      "last_seen": "2026-12-15T19:11:15.874662+00:00"
     },
     "lumen": {
       "name": "Lumen Technologies",
@@ -6895,9 +6895,9 @@
       ],
       "hot": null,
       "ticker": "LUMN",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-10T05:12:45.723814+00:00",
-      "last_seen": "2026-11-10T05:12:45.723814+00:00"
+      "last_seen": "2026-12-15T19:11:15.874662+00:00"
     },
     "lambda": {
       "name": "Lambda",
@@ -7423,9 +7423,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-11-11T06:19:45.925248+00:00",
-      "last_seen": "2026-12-15T14:11:18.455952+00:00"
+      "last_seen": "2026-12-15T19:11:14.075902+00:00"
     },
     "applied digital": {
       "name": "Applied Digital",
@@ -15865,7 +15865,8 @@
         "US research funding agency",
         "US science funding agency",
         "US federal science agency",
-        "US federal research funding"
+        "US federal research funding",
+        "federal research funding"
       ],
       "sector_tags": [
         "AI板块",
@@ -15873,9 +15874,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-23T12:11:01.757369+00:00",
-      "last_seen": "2026-12-11T12:11:21.181994+00:00"
+      "last_seen": "2026-12-15T19:11:14.679302+00:00"
     },
     "qsecurity": {
       "name": "Q.security",
@@ -25083,9 +25084,9 @@
       ],
       "hot": null,
       "ticker": "ZPTA",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T13:11:31.386437+00:00",
-      "last_seen": "2026-12-08T13:11:31.386437+00:00"
+      "last_seen": "2026-12-15T19:11:15.277201+00:00"
     },
     "wakefield research": {
       "name": "Wakefield Research",
@@ -28695,6 +28696,96 @@
       "mentions": 1,
       "first_seen": "2026-12-15T18:09:49.567597+00:00",
       "last_seen": "2026-12-15T18:09:49.567597+00:00"
+    },
+    "duke university": {
+      "name": "Duke University",
+      "type": "institution",
+      "sectors": [
+        "trapped-ion quantum research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T19:11:14.679302+00:00",
+      "last_seen": "2026-12-15T19:11:14.679302+00:00"
+    },
+    "nc state university": {
+      "name": "NC State University",
+      "type": "institution",
+      "sectors": [
+        "quantum research / IBM quantum hub"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T19:11:14.679302+00:00",
+      "last_seen": "2026-12-15T19:11:14.679302+00:00"
+    },
+    "wake forest university": {
+      "name": "Wake Forest University",
+      "type": "institution",
+      "sectors": [
+        "silicon qubit research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T19:11:14.679302+00:00",
+      "last_seen": "2026-12-15T19:11:14.679302+00:00"
+    },
+    "quoherent": {
+      "name": "Quoherent",
+      "type": "company",
+      "sectors": [
+        "room-temperature quantum processors"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T19:11:14.679302+00:00",
+      "last_seen": "2026-12-15T19:11:14.679302+00:00"
+    },
+    "jll": {
+      "name": "JLL",
+      "type": "company",
+      "sectors": [
+        "commercial real estate services"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": "JLL",
+      "mentions": 1,
+      "first_seen": "2026-12-15T19:11:14.679302+00:00",
+      "last_seen": "2026-12-15T19:11:14.679302+00:00"
+    },
+    "qlocity": {
+      "name": "Qlocity",
+      "type": "company",
+      "sectors": [
+        "quantum campus development"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T19:11:14.679302+00:00",
+      "last_seen": "2026-12-15T19:11:14.679302+00:00"
     }
   },
   "edges": [
@@ -40922,6 +41013,14 @@
           "source_name": "The Quantum Insider",
           "published": "Fri, 20 Nov 2026 16:05:47 +0000",
           "added_at": "2026-11-22T02:15:56.564982+00:00"
+        },
+        {
+          "description": "美国商务部向 Atom Computing 提供 1 亿美元研发资助,新闻稿在宣布多伦多光子学办公室时复述",
+          "article_title": "Atom Computing Opens Toronto Office for Photonics Research",
+          "article_url": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 18:19:36 +0000",
+          "added_at": "2026-12-15T19:11:14.075902+00:00"
         }
       ]
     },
@@ -72130,6 +72229,141 @@
           "added_at": "2026-12-15T18:09:49.567597+00:00"
         }
       ]
+    },
+    {
+      "source": "atom computing",
+      "target": "darpa",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Atom Computing 称是唯一进入 DARPA 量子基准计划最后阶段的中性原子公司",
+          "article_title": "Atom Computing Opens Toronto Office for Photonics Research",
+          "article_url": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 18:19:36 +0000",
+          "added_at": "2026-12-15T19:11:14.075902+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national science foundation",
+      "target": "duke university",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "NSF 以 266 万美元资助 Duke 建造 2027 年交付的 96 qubit 离子阱计算机",
+          "article_title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
+          "article_url": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 18:14:37 +0000",
+          "added_at": "2026-12-15T19:11:14.679302+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibm",
+      "target": "nc state university",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "NC State 自 2018 年起托管 IBM 量子中心",
+          "article_title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
+          "article_url": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 18:14:37 +0000",
+          "added_at": "2026-12-15T19:11:14.679302+00:00"
+        }
+      ]
+    },
+    {
+      "source": "wake forest university",
+      "target": "quoherent",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Quoherent 由 Wake Forest 硅基 qubit 研究衍生,开发室温运行处理器",
+          "article_title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
+          "article_url": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 18:14:37 +0000",
+          "added_at": "2026-12-15T19:11:14.679302+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jll",
+      "target": "qlocity",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "JLL 与 Qlocity 4 月宣布东南部量子园区计划,北卡三角研究园被视为有力候选,选址未定",
+          "article_title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
+          "article_url": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 18:14:37 +0000",
+          "added_at": "2026-12-15T19:11:14.679302+00:00"
+        }
+      ]
+    },
+    {
+      "source": "duke university",
+      "target": "ionq",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "文章称 IonQ 部分起源于 Duke 的研究,但总部设在马里兰",
+          "article_title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
+          "article_url": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 18:14:37 +0000",
+          "added_at": "2026-12-15T19:11:14.679302+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zapata quantum",
+      "target": "darpa",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Zapata 称 Q-Day Clock 基于其参与 DARPA 量子基准计划的经验构建",
+          "article_title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
+          "article_url": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 18:09:23 +0000",
+          "added_at": "2026-12-15T19:11:15.277201+00:00"
+        }
+      ]
+    },
+    {
+      "source": "apollo global management",
+      "target": "brightspeed",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Brightspeed 由 Apollo 支持,申请第 11 章破产保护并获 25 亿美元新融资处理约 120 亿美元债务",
+          "article_title": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn loan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 18:38:05 +0000",
+          "added_at": "2026-12-15T19:11:15.874662+00:00"
+        }
+      ]
+    },
+    {
+      "source": "brightspeed",
+      "target": "lumen",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Brightspeed 以 75 亿美元从 Lumen 收购覆盖 20 个州的本地交换运营商业务",
+          "article_title": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn loan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 18:38:05 +0000",
+          "added_at": "2026-12-15T19:11:15.874662+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -86622,6 +86856,42 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 15 Dec 2026 09:15:21 +0000",
       "added_at": "2026-12-15T18:09:50.457958+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Atom Computing 在多伦多设光子学与光学研发据点(公司新闻稿,未经独立验证):中性原子规模化瓶颈从原子转向激光、光镊阵列与集成光子学,受益层是精密激光/光学元件和硅光代工,其次才是整机公司;办公室尚未有技术指标",
+      "article_title": "Atom Computing Opens Toronto Office for Photonics Research",
+      "article_url": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 18:19:36 +0000",
+      "added_at": "2026-12-15T19:11:14.381214+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "北卡把量子列为优先技术但未拨专项资金,州报告坦承缺锚定公司与州级设施,而伊利诺伊 5 亿、马里兰五年 10 亿美元在抢锚定项目:各州补贴向能多地落地的头部整机公司集中(IBM、IonQ),大学衍生公司仍处早期;关注 2027 年 JLL/Qlocity 园区选址",
+      "article_title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
+      "article_url": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 18:14:37 +0000",
+      "added_at": "2026-12-15T19:11:14.981197+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Zapata 发布 Q-Day Clock(公司新闻稿,方法未公开):估计 2030 年 7 月破解 secp256k1、2031 年 7 月破解 RSA-2048,强化量子威胁时间表叙事;PQC 迁移瓶颈在密码资产盘点与 HSM/安全芯片更换,受益层是迁移工具和 Thales、SEALSQ 类硬件,日期依赖厂商路线图只能当情景",
+      "article_title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
+      "article_url": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 18:09:23 +0000",
+      "added_at": "2026-12-15T19:11:15.580085+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Brightspeed 破产重组、新资金用于光纤建设,未提 AI:证实运营商自身无力投资局端机房电力改造,但重组可能让闲置站点更易转手给 Nvidia 类算力方,对推理下沉是资产可得性上升、运营商投资能力下降的混合信号",
+      "article_title": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn loan",
+      "article_url": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 18:38:05 +0000",
+      "added_at": "2026-12-15T19:11:16.174876+00:00"
     }
   ]
 }
