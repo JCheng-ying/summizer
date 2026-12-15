@@ -271,9 +271,9 @@
         "AI accelerators / robotics simulation",
         "GPUs and AI software"
       ],
-      "mentions": 181,
+      "mentions": 183,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-15T09:09:35.499316+00:00",
+      "last_seen": "2026-12-15T15:11:24.318014+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -538,9 +538,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 35,
+      "mentions": 36,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T13:12:25.674223+00:00"
+      "last_seen": "2026-12-15T15:11:24.318014+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -660,9 +660,9 @@
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 19,
+      "mentions": 20,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-11T17:12:45.743042+00:00"
+      "last_seen": "2026-12-15T15:11:24.318014+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -3046,9 +3046,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-09T05:41:43.641813+00:00",
-      "last_seen": "2026-12-04T14:11:00.823566+00:00"
+      "last_seen": "2026-12-15T15:11:22.506965+00:00"
     },
     "deepseek": {
       "name": "DeepSeek",
@@ -6421,9 +6421,9 @@
       ],
       "hot": "hot",
       "ticker": "EQIX",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-09T06:06:08.786657+00:00",
-      "last_seen": "2026-12-15T14:11:20.034564+00:00"
+      "last_seen": "2026-12-15T15:11:23.042273+00:00"
     },
     "tallgrass energy": {
       "name": "Tallgrass Energy",
@@ -6861,16 +6861,17 @@
       "sectors": [
         "private equity",
         "private credit / alternative asset manager",
-        "private credit / asset management"
+        "private credit / asset management",
+        "asset management"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "APO",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-10T05:12:45.723814+00:00",
-      "last_seen": "2026-11-26T02:37:34.827755+00:00"
+      "last_seen": "2026-12-15T15:11:22.506965+00:00"
     },
     "lumen": {
       "name": "Lumen Technologies",
@@ -10113,9 +10114,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-16T14:12:40.415551+00:00",
-      "last_seen": "2026-12-05T05:24:37.094915+00:00"
+      "last_seen": "2026-12-15T15:11:23.042273+00:00"
     },
     "cyrusone": {
       "name": "CyrusOne",
@@ -14560,9 +14561,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T17:12:47.595263+00:00",
-      "last_seen": "2026-11-19T17:12:47.595263+00:00"
+      "last_seen": "2026-12-15T15:11:23.042273+00:00"
     },
     "sinovation ventures": {
       "name": "Sinovation Ventures",
@@ -16554,9 +16555,9 @@
       "sector_tags": [],
       "hot": "hot",
       "ticker": "BLK",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-23T18:11:07.129257+00:00",
-      "last_seen": "2026-12-07T11:10:12.251110+00:00"
+      "last_seen": "2026-12-15T15:11:22.506965+00:00"
     },
     "amd": {
       "name": "AMD",
@@ -21294,9 +21295,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": "APTV",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T13:10:59.373785+00:00",
-      "last_seen": "2026-12-02T13:10:59.373785+00:00"
+      "last_seen": "2026-12-15T15:11:21.976304+00:00"
     },
     "hamamatsu photonics": {
       "name": "Hamamatsu Photonics",
@@ -23072,9 +23073,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-05T05:24:37.094915+00:00",
-      "last_seen": "2026-12-05T05:24:37.094915+00:00"
+      "last_seen": "2026-12-15T15:11:23.042273+00:00"
     },
     "pwc": {
       "name": "PwC",
@@ -28486,6 +28487,135 @@
       "mentions": 1,
       "first_seen": "2026-12-15T14:11:21.618671+00:00",
       "last_seen": "2026-12-15T14:11:21.618671+00:00"
+    },
+    "tarsbot": {
+      "name": "TARSBOT",
+      "type": "company",
+      "sectors": [
+        "industrial embodied AI robots / foundation model"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T15:11:21.976304+00:00",
+      "last_seen": "2026-12-15T15:11:21.976304+00:00"
+    },
+    "awe ai world engine": {
+      "name": "AWE (AI World Engine)",
+      "type": "product",
+      "sectors": [
+        "embodied AI foundation model"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T15:11:21.976304+00:00",
+      "last_seen": "2026-12-15T15:11:21.976304+00:00"
+    },
+    "redstone": {
+      "name": "RedStone",
+      "type": "company",
+      "sectors": [
+        "blockchain oracle / data infrastructure"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T15:11:22.506965+00:00",
+      "last_seen": "2026-12-15T15:11:22.506965+00:00"
+    },
+    "securitize": {
+      "name": "Securitize",
+      "type": "company",
+      "sectors": [
+        "tokenized assets"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "SECZ",
+      "mentions": 1,
+      "first_seen": "2026-12-15T15:11:22.506965+00:00",
+      "last_seen": "2026-12-15T15:11:22.506965+00:00"
+    },
+    "hamilton lane": {
+      "name": "Hamilton Lane",
+      "type": "company",
+      "sectors": [
+        "private markets asset management"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T15:11:22.506965+00:00",
+      "last_seen": "2026-12-15T15:11:22.506965+00:00"
+    },
+    "neuberger berman": {
+      "name": "Neuberger Berman",
+      "type": "company",
+      "sectors": [
+        "asset management"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T15:11:22.506965+00:00",
+      "last_seen": "2026-12-15T15:11:22.506965+00:00"
+    },
+    "omantel": {
+      "name": "Omantel",
+      "type": "company",
+      "sectors": [
+        "telecom operator / subsea cables (Oman)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T15:11:23.042273+00:00",
+      "last_seen": "2026-12-15T15:11:23.042273+00:00"
+    },
+    "oq alternative energy": {
+      "name": "OQ Alternative Energy",
+      "type": "company",
+      "sectors": [
+        "renewable energy (Oman)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T15:11:23.042273+00:00",
+      "last_seen": "2026-12-15T15:11:23.042273+00:00"
+    },
+    "ori industries": {
+      "name": "Ori Industries",
+      "type": "company",
+      "sectors": [
+        "AI cloud provider"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T15:11:23.042273+00:00",
+      "last_seen": "2026-12-15T15:11:23.042273+00:00"
     }
   },
   "edges": [
@@ -38306,6 +38436,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 25 Nov 2026 19:56:33 +0000",
           "added_at": "2026-11-26T02:37:38.588989+00:00"
+        },
+        {
+          "description": "43 亿美元投资级 DDTL 用于采购 59,688 块 NVIDIA GB300",
+          "article_title": "CoreWeave secures further $4.3 billion credit facility for GPU purchases",
+          "article_url": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 14:20:37 +0000",
+          "added_at": "2026-12-15T15:11:24.318014+00:00"
         }
       ]
     },
@@ -71470,6 +71608,216 @@
           "added_at": "2026-12-15T14:11:21.618671+00:00"
         }
       ]
+    },
+    {
+      "source": "aptiv",
+      "target": "tarsbot",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Aptiv 预计年底前在其智能工厂完成 100 台 TARSBOT A 系列工业具身机器人部署,覆盖 8 类工序 33 个场景,首批已在产线运行(厂商赞助文章口径)",
+          "article_title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+          "article_url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Tue, 15 Dec 2026 09:00:02 +0000",
+          "added_at": "2026-12-15T15:11:21.976304+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tarsbot",
+      "target": "awe ai world engine",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AWE 是 TARSBOT 自研的通用具身基础模型",
+          "article_title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+          "article_url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Tue, 15 Dec 2026 09:00:02 +0000",
+          "added_at": "2026-12-15T15:11:21.976304+00:00"
+        }
+      ]
+    },
+    {
+      "source": "redstone",
+      "target": "securitize",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "在以太坊测试网交付用 ML-DSA 后量子签名的代币化基金 NAV 预言机数据,延续 2025 年合推的 TSSO 架构",
+          "article_title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+          "article_url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 14:01:11 +0000",
+          "added_at": "2026-12-15T15:11:22.506965+00:00"
+        }
+      ]
+    },
+    {
+      "source": "securitize",
+      "target": "blackrock",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Securitize 代币化 BlackRock BUIDL 基金,其 NAV 数据纳入首批后量子签名数据源",
+          "article_title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+          "article_url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 14:01:11 +0000",
+          "added_at": "2026-12-15T15:11:22.506965+00:00"
+        }
+      ]
+    },
+    {
+      "source": "securitize",
+      "target": "apollo global management",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Securitize 代币化 Apollo ACRED 基金,纳入首批后量子签名数据源",
+          "article_title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+          "article_url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 14:01:11 +0000",
+          "added_at": "2026-12-15T15:11:22.506965+00:00"
+        }
+      ]
+    },
+    {
+      "source": "securitize",
+      "target": "hamilton lane",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Securitize 代币化 Hamilton Lane SCOPE 基金,纳入首批后量子签名数据源",
+          "article_title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+          "article_url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 14:01:11 +0000",
+          "added_at": "2026-12-15T15:11:22.506965+00:00"
+        }
+      ]
+    },
+    {
+      "source": "securitize",
+      "target": "neuberger berman",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Securitize 代币化 Neuberger HINC 基金,纳入首批后量子签名数据源",
+          "article_title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+          "article_url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 14:01:11 +0000",
+          "added_at": "2026-12-15T15:11:22.506965+00:00"
+        }
+      ]
+    },
+    {
+      "source": "omantel",
+      "target": "radiant",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Omantel 牵头、Radiant 共同投资与开发 Salalah 150MW AI 数据中心,合计投资超 15 亿美元,一期 50MW 2028 上半年投运",
+          "article_title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+          "article_url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 15:00:17 +0000",
+          "added_at": "2026-12-15T15:11:23.042273+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oq alternative energy",
+      "target": "omantel",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "OQAE 加入 Omantel 牵头的 Salalah AI 数据中心财团",
+          "article_title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+          "article_url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 15:00:17 +0000",
+          "added_at": "2026-12-15T15:11:23.042273+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oman investment authority",
+      "target": "omantel",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "阿曼投资局控股 Omantel",
+          "article_title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+          "article_url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 15:00:17 +0000",
+          "added_at": "2026-12-15T15:11:23.042273+00:00"
+        }
+      ]
+    },
+    {
+      "source": "radiant",
+      "target": "ori industries",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Radiant 今年早些时候收购 AI 云服务商 Ori Industries",
+          "article_title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+          "article_url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 15:00:17 +0000",
+          "added_at": "2026-12-15T15:11:23.042273+00:00"
+        }
+      ]
+    },
+    {
+      "source": "radiant",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Radiant 计划在 Salalah 项目部署 NVIDIA Vera Rubin",
+          "article_title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+          "article_url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 15:00:17 +0000",
+          "added_at": "2026-12-15T15:11:23.042273+00:00"
+        }
+      ]
+    },
+    {
+      "source": "omantel",
+      "target": "equinix",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Omantel 此前与 Equinix 合作在 Salalah 和 Muscat 开发设施",
+          "article_title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+          "article_url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 15:00:17 +0000",
+          "added_at": "2026-12-15T15:11:23.042273+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "coreweave",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "CoreWeave 以 take-or-pay 合同为 Meta 在佐治亚 Dalton 提供 GB300 算力;Meta 自 2025 年起已签 142 亿和 210 亿美元两份合同",
+          "article_title": "CoreWeave secures further $4.3 billion credit facility for GPU purchases",
+          "article_url": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 15 Dec 2026 14:20:37 +0000",
+          "added_at": "2026-12-15T15:11:24.318014+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -85836,6 +86184,51 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 15 Dec 2026 14:00:39 +0000",
       "added_at": "2026-12-15T14:11:21.894894+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "TARSBOT 赞助文章(利益相关,数据未经独立验证)称与 Aptiv 部署 100 台工业具身机器人、2027 年目标近万台,并提出评估正成为具身智能核心瓶颈:利好拿到真实产线部署数据的整机/集成商、仿真与评测认证工具以及触觉/力矩传感器;部署成效尚未披露,观望",
+      "article_title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "article_url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "source_name": "IEEE Spectrum - Robotics",
+      "published": "Tue, 15 Dec 2026 09:00:02 +0000",
+      "added_at": "2026-12-15T15:11:22.242050+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "RedStone 新闻稿(利益相关)称在以太坊测试网用 NIST ML-DSA 签名交付代币化基金 NAV 数据、无需改合约:量子威胁的资本市场兑现仍先落在防御侧,利好 PQC 软件/密码库、HSM 与签名基础设施;主网要等以太坊原生支持后量子验签,属迁移路径验证",
+      "article_title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
+      "article_url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 14:01:11 +0000",
+      "added_at": "2026-12-15T15:11:22.779897+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Omantel 与 Brookfield 旗下 Radiant 在 Salalah 建 150MW、超 15 亿美元 AI 数据中心并写明部署 Vera Rubin:中东'能源出口转算力出口'加入长期资本,利好 NVIDIA 下一代平台的主权需求及数据中心网络、液冷电源;一期 2028 年才投运,受 GPU 出口许可约束",
+      "article_title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+      "article_url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 15:00:17 +0000",
+      "added_at": "2026-12-15T15:11:23.318593+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "阿曼国有能源体系下的 OQ Alternative Energy 以财团成员身份进入 AI 数据中心项目,与台塑余电换股同一逻辑:有电方以股东身份入场;电力来源和规模未披露,推测成分较大",
+      "article_title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
+      "article_url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 15:00:17 +0000",
+      "added_at": "2026-12-15T15:11:23.585063+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "CoreWeave 以 Meta take-or-pay 合同为背书获 43 亿美元投资级 GPU 贷款(隐含收益率 7.4%,Fitch A-/Moody's Baa1),采购近 6 万块 GB300:GPU 资产包可被评为投资级,缓解 neocloud 融资成本瓶颈,利好 NVIDIA 与能签长约的超大规模客户;单一客户与 GPU 代际风险集中",
+      "article_title": "CoreWeave secures further $4.3 billion credit facility for GPU purchases",
+      "article_url": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 15 Dec 2026 14:20:37 +0000",
+      "added_at": "2026-12-15T15:11:24.591091+00:00"
     }
   ]
 }
