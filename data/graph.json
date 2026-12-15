@@ -271,9 +271,9 @@
         "AI accelerators / robotics simulation",
         "GPUs and AI software"
       ],
-      "mentions": 183,
+      "mentions": 184,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-15T15:11:24.318014+00:00",
+      "last_seen": "2026-12-15T16:09:36.648729+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -3344,15 +3344,17 @@
     "bytedance": {
       "name": "ByteDance",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "internet platform / AI models"
+      ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-15T05:50:17.048449+00:00",
-      "last_seen": "2026-08-15T05:50:17.048449+00:00"
+      "last_seen": "2026-12-15T16:09:36.648729+00:00"
     },
     "mit lincoln laboratory": {
       "name": "MIT Lincoln Laboratory",
@@ -3929,7 +3931,8 @@
         "cloud / AI chips (Zhenwu)",
         "cloud / e-commerce / AI chips",
         "cloud",
-        "AI models / cloud"
+        "AI models / cloud",
+        "e-commerce / cloud / AI models"
       ],
       "sector_tags": [
         "AI板块",
@@ -3937,9 +3940,9 @@
       ],
       "hot": "hot",
       "ticker": "BABA",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-12-03T04:09:36.183091+00:00"
+      "last_seen": "2026-12-15T16:09:36.648729+00:00"
     },
     "moonshot ai": {
       "name": "Moonshot AI",
@@ -14582,16 +14585,17 @@
       "name": "Tencent Cloud",
       "type": "company",
       "sectors": [
-        "cloud computing"
+        "cloud computing",
+        "cloud / internet platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T17:12:47.595263+00:00",
-      "last_seen": "2026-11-19T17:12:47.595263+00:00"
+      "last_seen": "2026-12-15T16:09:36.648729+00:00"
     },
     "twist bioscience": {
       "name": "Twist Bioscience",
@@ -71818,6 +71822,51 @@
           "added_at": "2026-12-15T15:11:24.318014+00:00"
         }
       ]
+    },
+    {
+      "source": "nvidia",
+      "target": "bytedance",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "据路透社,Nvidia 取消 12 月向中国少量发运 RTX Pro 5500 的计划,ByteDance、Alibaba、Tencent 三家合计已为该卡准备超 350 亿美元",
+          "article_title": "Nvidia reportedly pauses AI chip shipments to China",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 15:11:14 +0000",
+          "added_at": "2026-12-15T16:09:36.648729+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "alibaba",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "据路透社,Nvidia 取消向中国发运 RTX Pro 5500 并暂停 L20、RTX Pro 5000/6000D 等四款合规芯片对华出货,影响 Alibaba",
+          "article_title": "Nvidia reportedly pauses AI chip shipments to China",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 15:11:14 +0000",
+          "added_at": "2026-12-15T16:09:36.648729+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "tencent cloud",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "据路透社,Nvidia 取消向中国发运 RTX Pro 5500 并暂停四款合规芯片对华出货,影响 Tencent",
+          "article_title": "Nvidia reportedly pauses AI chip shipments to China",
+          "article_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 15:11:14 +0000",
+          "added_at": "2026-12-15T16:09:36.648729+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -86229,6 +86278,15 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 15 Dec 2026 14:20:37 +0000",
       "added_at": "2026-12-15T15:11:24.591091+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "据路透社匿名消息,Nvidia 在调查压力下主动暂停 L20、RTX Pro 5000/6000D 等法规允许的对华出货,并取消 ByteDance/Alibaba/Tencent 合计备款超 350 亿美元的 RTX Pro 5500:瓶颈是合规置信度而非需求,短期对 Nvidia 偏利空,推测利好 Huawei 昇腾等国产替代链;全球算力需求总量不变,长期中性",
+      "article_title": "Nvidia reportedly pauses AI chip shipments to China",
+      "article_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 15:11:14 +0000",
+      "added_at": "2026-12-15T16:09:36.914548+00:00"
     }
   ]
 }
