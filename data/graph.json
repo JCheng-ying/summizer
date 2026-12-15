@@ -1421,9 +1421,9 @@
       ],
       "hot": "cold",
       "ticker": "IQMX",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-08T09:11:08.638460+00:00"
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
     },
     "pasqal": {
       "name": "Pasqal",
@@ -6247,16 +6247,17 @@
         "UK innovation agency / ProQure procurement",
         "government innovation agency",
         "UK innovation agency (ProQure)",
-        "UK government innovation agency"
+        "UK government innovation agency",
+        "UK innovation agency / ProQure contracting authority"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-12-09T13:10:20.382141+00:00"
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
     },
     "arizona electric power cooperative": {
       "name": "Arizona Electric Power Cooperative",
@@ -11298,16 +11299,17 @@
       "name": "QMill",
       "type": "company",
       "sectors": [
-        "quantum algorithms / quantum-powered key exchange (Finland)"
+        "quantum algorithms / quantum-powered key exchange (Finland)",
+        "quantum software / quantum-safe cryptography and optimization"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T14:12:01.977494+00:00",
-      "last_seen": "2026-11-17T14:12:01.977494+00:00"
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
     },
     "artilux": {
       "name": "Artilux",
@@ -11571,7 +11573,8 @@
         "AI servers & networking",
         "AI servers / networking",
         "enterprise servers / private cloud / AI infrastructure",
-        "HPC / AI infrastructure"
+        "HPC / AI infrastructure",
+        "HPC / servers"
       ],
       "sector_tags": [
         "AI板块",
@@ -11579,9 +11582,9 @@
       ],
       "hot": "hot",
       "ticker": "HPE",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-11-17T15:11:12.258072+00:00",
-      "last_seen": "2026-12-11T17:12:47.389773+00:00"
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
     },
     "lux": {
       "name": "Lux",
@@ -19453,16 +19456,17 @@
       "type": "company",
       "sectors": [
         "quantum error correction",
-        "quantum error correction decoding"
+        "quantum error correction decoding",
+        "quantum error correction / decoding"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-30T23:06:03.162474+00:00",
-      "last_seen": "2026-12-07T14:13:17.992882+00:00"
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
     },
     "planet first partners": {
       "name": "Planet First Partners",
@@ -23185,16 +23189,17 @@
         "UK national quantum computing testbed",
         "UK national quantum lab",
         "UK national quantum testbed",
-        "national quantum testbed"
+        "national quantum testbed",
+        "UK national quantum testbed evaluator"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-07T14:13:18.751059+00:00"
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
     },
     "epcc": {
       "name": "EPCC",
@@ -23202,7 +23207,8 @@
       "sectors": [
         "UK national supercomputing centre (University of Edinburgh)",
         "supercomputing centre (University of Edinburgh)",
-        "HPC centre, University of Edinburgh"
+        "HPC centre, University of Edinburgh",
+        "UK national supercomputing centre"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -23210,9 +23216,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-05T11:10:05.371379+00:00",
-      "last_seen": "2026-12-07T14:13:17.992882+00:00"
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
     },
     "archi home": {
       "name": "Archi Home",
@@ -23373,16 +23379,17 @@
       "sectors": [
         "university / QEC research",
         "university (Quantum Software Lab)",
-        "university research"
+        "university research",
+        "university / QLDPC code research"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-05T16:11:59.672461+00:00",
-      "last_seen": "2026-12-14T15:10:58.051675+00:00"
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
     },
     "logos research": {
       "name": "Logos Research",
@@ -27917,6 +27924,51 @@
       "mentions": 1,
       "first_seen": "2026-12-15T09:09:35.499316+00:00",
       "last_seen": "2026-12-15T09:09:35.499316+00:00"
+    },
+    "zurich instruments": {
+      "name": "Zurich Instruments",
+      "type": "company",
+      "sectors": [
+        "quantum control electronics"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T10:09:32.310855+00:00",
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
+    },
+    "qmatter": {
+      "name": "QMatter",
+      "type": "company",
+      "sectors": [
+        "quantum software / life and materials science applications"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T10:09:32.310855+00:00",
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
+    },
+    "semiqon": {
+      "name": "SemiQon",
+      "type": "company",
+      "sectors": [
+        "cryogenic electronics"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T10:09:32.310855+00:00",
+      "last_seen": "2026-12-15T10:09:32.310855+00:00"
     }
   },
   "edges": [
@@ -70119,6 +70171,156 @@
           "added_at": "2026-12-15T09:09:35.499316+00:00"
         }
       ]
+    },
+    {
+      "source": "innovate uk",
+      "target": "iqm quantum computers",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Innovate UK 作为 ProQure 第一阶段的签约方和出资方,向 IQM 牵头的 FabriQ 联合体授予约 1400 万英镑、为期两年的合同",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iqm quantum computers",
+      "target": "hewlett packard enterprise",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "FabriQ 联合体成员,HPE 负责 HPC 与量子处理器的集成",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iqm quantum computers",
+      "target": "riverlane",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "FabriQ 联合体成员,Riverlane 提供量子纠错技术",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iqm quantum computers",
+      "target": "university of edinburgh",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "FabriQ 联合体成员,爱丁堡大学负责 QLDPC 码工程",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iqm quantum computers",
+      "target": "epcc",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "150 比特超导测试平台部署在 EPCC,由其托管运行并接入超算基础设施",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zurich instruments",
+      "target": "iqm quantum computers",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "FabriQ 联合体中 Zurich Instruments 提供控制电子设备并负责集成",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
+    },
+    {
+      "source": "semiqon",
+      "target": "iqm quantum computers",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "FabriQ 联合体中 SemiQon 贡献低温电子学",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iqm quantum computers",
+      "target": "qmatter",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "FabriQ 联合体成员,QMatter 以量子压缩技术支持生命科学和材料科学应用",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iqm quantum computers",
+      "target": "qmill",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "FabriQ 联合体成员,QMill 支持抗量子密码与工业优化应用",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national quantum computing centre",
+      "target": "iqm quantum computers",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "NQCC 将对 FabriQ 150 比特测试平台进行独立评估",
+          "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+          "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+          "added_at": "2026-12-15T10:09:32.310855+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -84269,6 +84471,24 @@
       "source_name": "The Quantum Insider",
       "published": "Tue, 15 Dec 2026 08:28:26 +0000",
       "added_at": "2026-12-15T09:09:36.028797+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(IQM 公司新闻稿,未经独立验证)IQM 牵头九方联合体拿下英国 ProQure 第一阶段约 1400 万英镑合同,建 150 比特可纠错超导测试平台并在爱丁堡设纠错研发中心;分工对应实时纠错、控制/低温电子学、量子-HPC 协同三大瓶颈,利好处理器厂商、Riverlane 等纠错层和控制电子层,但金额分到各家不大,关键看两年后 NQCC 评估和最高 7500 万英镑第二阶段",
+      "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+      "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+      "added_at": "2026-12-15T10:09:32.576592+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "FabriQ 测试平台接入 EPCC 超算、由 HPE 负责量子-HPC 集成,纠错解码越往前走越依赖经典算力,对 HPC/GPU 算力基础设施层是小的边际支撑",
+      "article_title": "IQM to Lead £14 Million UK Quantum Computing Consortium",
+      "article_url": "https://thequantuminsider.com/2026/12/15/iqm-lead-14-million-uk-quantum-consortium/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 15 Dec 2026 08:50:25 +0000",
+      "added_at": "2026-12-15T10:09:32.843473+00:00"
     }
   ]
 }
