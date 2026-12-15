@@ -1322,9 +1322,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 29,
+      "mentions": 30,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+      "last_seen": "2026-12-15T02:09:25.261473+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -8029,9 +8029,9 @@
       ],
       "hot": "hot",
       "ticker": "CSCO",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-13T06:17:15.584969+00:00",
-      "last_seen": "2026-12-14T21:09:41.400364+00:00"
+      "last_seen": "2026-12-15T02:09:25.261473+00:00"
     },
     "hitachi": {
       "name": "Hitachi",
@@ -12205,7 +12205,8 @@
       "sectors": [
         "electrical equipment / grid automation",
         "energy management",
-        "data center power & liquid cooling"
+        "data center power & liquid cooling",
+        "power & cooling infrastructure"
       ],
       "sector_tags": [
         "能源板块",
@@ -12213,9 +12214,9 @@
       ],
       "hot": "hot",
       "ticker": "SU.PA",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T18:11:18.047543+00:00",
-      "last_seen": "2026-11-25T09:11:17.083501+00:00"
+      "last_seen": "2026-12-15T02:09:25.261473+00:00"
     },
     "vals": {
       "name": "Vals",
@@ -27796,6 +27797,49 @@
       "mentions": 1,
       "first_seen": "2026-12-15T00:10:14.726936+00:00",
       "last_seen": "2026-12-15T00:10:14.726936+00:00"
+    },
+    "netbox labs": {
+      "name": "NetBox Labs",
+      "type": "company",
+      "sectors": [
+        "data center network source-of-truth software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T02:09:25.261473+00:00",
+      "last_seen": "2026-12-15T02:09:25.261473+00:00"
+    },
+    "lead edge capital": {
+      "name": "Lead Edge Capital",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T02:09:25.261473+00:00",
+      "last_seen": "2026-12-15T02:09:25.261473+00:00"
+    },
+    "grafana labs": {
+      "name": "Grafana Labs",
+      "type": "company",
+      "sectors": [
+        "observability software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T02:09:25.261473+00:00",
+      "last_seen": "2026-12-15T02:09:25.261473+00:00"
     }
   },
   "edges": [
@@ -69773,6 +69817,81 @@
           "added_at": "2026-12-15T01:09:19.244602+00:00"
         }
       ]
+    },
+    {
+      "source": "lead edge capital",
+      "target": "netbox labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Lead Edge Capital 领投 NetBox Labs 8500 万美元 C 轮融资",
+          "article_title": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants",
+          "article_url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 01:29:20 +0000",
+          "added_at": "2026-12-15T02:09:25.261473+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cisco systems",
+      "target": "netbox labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Cisco 风投部门参投 NetBox Labs 8500 万美元 C 轮",
+          "article_title": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants",
+          "article_url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 01:29:20 +0000",
+          "added_at": "2026-12-15T02:09:25.261473+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibm",
+      "target": "netbox labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "IBM 风投部门参投 NetBox Labs 8500 万美元 C 轮",
+          "article_title": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants",
+          "article_url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 01:29:20 +0000",
+          "added_at": "2026-12-15T02:09:25.261473+00:00"
+        }
+      ]
+    },
+    {
+      "source": "grafana labs",
+      "target": "netbox labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Grafana Labs 风投部门参投 NetBox Labs 8500 万美元 C 轮",
+          "article_title": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants",
+          "article_url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 01:29:20 +0000",
+          "added_at": "2026-12-15T02:09:25.261473+00:00"
+        }
+      ]
+    },
+    {
+      "source": "schneider electric",
+      "target": "netbox labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Schneider Electric 风投部门参投 NetBox Labs 8500 万美元 C 轮",
+          "article_title": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants",
+          "article_url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 01:29:20 +0000",
+          "added_at": "2026-12-15T02:09:25.261473+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -83869,6 +83988,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 15 Dec 2026 00:46:47 +0000",
       "added_at": "2026-12-15T01:09:19.922472+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "NetBox Labs 获 8500 万美元 C 轮(Cisco、IBM、Grafana、Schneider 参投),自称 ARR 近 18 个月增长近 400%、90% 领先 neocloud 在用(公司口径未经验证);AI 数据中心网络规模膨胀让'运维可见性'成为继硬件供给、工程交付之后的第三层瓶颈,利好网络硬件与网络运维/可观测性软件层,但 ARR 绝对值未披露、neocloud 支出下调,偏观望",
+      "article_title": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants",
+      "article_url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 01:29:20 +0000",
+      "added_at": "2026-12-15T02:09:25.600087+00:00"
     }
   ]
 }
