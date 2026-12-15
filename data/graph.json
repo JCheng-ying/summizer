@@ -27969,6 +27969,53 @@
       "mentions": 1,
       "first_seen": "2026-12-15T10:09:32.310855+00:00",
       "last_seen": "2026-12-15T10:09:32.310855+00:00"
+    },
+    "huma therapeutics": {
+      "name": "Huma Therapeutics",
+      "type": "company",
+      "sectors": [
+        "regulated AI healthcare operating system (HumaOS)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T11:09:18.831685+00:00",
+      "last_seen": "2026-12-15T11:09:18.831685+00:00"
+    },
+    "narvo": {
+      "name": "Narvo",
+      "type": "company",
+      "sectors": [
+        "physical AI / robotics control models for regulated environments"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T11:09:18.831685+00:00",
+      "last_seen": "2026-12-15T11:09:18.831685+00:00"
+    },
+    "abu dhabi global market": {
+      "name": "Abu Dhabi Global Market",
+      "type": "institution",
+      "sectors": [
+        "Abu Dhabi financial free zone"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-15T11:09:18.831685+00:00",
+      "last_seen": "2026-12-15T11:09:18.831685+00:00"
     }
   },
   "edges": [
@@ -70321,6 +70368,51 @@
           "added_at": "2026-12-15T10:09:32.310855+00:00"
         }
       ]
+    },
+    {
+      "source": "huma therapeutics",
+      "target": "narvo",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Huma 对阿联酋 physical AI 初创公司 Narvo 进行了一笔规模可观(金额未披露)的投资",
+          "article_title": "AI health unicorn Huma pivots to physical AI with robotics startup Narvo",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 10:30:37 +0000",
+          "added_at": "2026-12-15T11:09:18.831685+00:00"
+        }
+      ]
+    },
+    {
+      "source": "narvo",
+      "target": "huma therapeutics",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Narvo 将以 HumaOS 作为一系列新机器人应用的底层软件,面向医疗和公共服务等强监管行业",
+          "article_title": "AI health unicorn Huma pivots to physical AI with robotics startup Narvo",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 10:30:37 +0000",
+          "added_at": "2026-12-15T11:09:18.831685+00:00"
+        }
+      ]
+    },
+    {
+      "source": "huma therapeutics",
+      "target": "abu dhabi global market",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Huma 计划在阿布扎比国际金融中心(ADGM)设立新的全球总部",
+          "article_title": "AI health unicorn Huma pivots to physical AI with robotics startup Narvo",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 10:30:37 +0000",
+          "added_at": "2026-12-15T11:09:18.831685+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -84489,6 +84581,24 @@
       "source_name": "The Quantum Insider",
       "published": "Tue, 15 Dec 2026 08:50:25 +0000",
       "added_at": "2026-12-15T10:09:32.843473+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "(信息主要来自两家公司 CEO 表述,未经独立验证)Huma 投资阿联酋 physical AI 公司 Narvo,让其以已获 FDA/欧盟认证的 HumaOS 为底层,试图用可复用的合规与数据主权平台缩短医疗、公共服务机器人的落地周期;瓶颈在认证而非机械本身,但金额与具体产品均未披露,只能观望",
+      "article_title": "AI health unicorn Huma pivots to physical AI with robotics startup Narvo",
+      "article_url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 10:30:37 +0000",
+      "added_at": "2026-12-15T11:09:19.100305+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Huma 把全球总部搬到阿布扎比 ADGM,呼应 du、HUMAIN 等海湾主权 AI 线索,主权需求正从算力层延伸到应用与 physical AI 层;本地数据中心和推理算力是更确定的受益层",
+      "article_title": "AI health unicorn Huma pivots to physical AI with robotics startup Narvo",
+      "article_url": "https://siliconangle.com/2026/12/15/ai-health-unicorn-huma-pivots-to-physical-ai-with-robotics-startup-narvo/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 10:30:37 +0000",
+      "added_at": "2026-12-15T11:09:19.384489+00:00"
     }
   ]
 }
