@@ -1286,9 +1286,9 @@
       ],
       "hot": "hot",
       "ticker": "RGTI",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-11T04:01:07.928588+00:00"
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
     },
     "dwave quantum": {
       "name": "D-Wave Quantum",
@@ -1297,16 +1297,17 @@
         "quantum computing",
         "quantum annealing / gate-model",
         "quantum annealing",
-        "quantum annealing and gate-model computing"
+        "quantum annealing and gate-model computing",
+        "quantum annealing / gate-model quantum computing"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "hot",
       "ticker": "QBTS",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-14T15:10:58.593697+00:00"
+      "last_seen": "2026-12-16T14:12:40.478594+00:00"
     },
     "ibm": {
       "name": "IBM",
@@ -1334,9 +1335,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 31,
+      "mentions": 32,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-15T19:11:14.679302+00:00"
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -1473,16 +1474,17 @@
       "sectors": [
         "dilution refrigerators",
         "cryogenic systems / dilution refrigerators",
-        "dilution refrigerators / cryogenics"
+        "dilution refrigerators / cryogenics",
+        "cryogenic systems"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-03T12:10:01.461873+00:00"
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
     },
     "oxford instruments": {
       "name": "Oxford Instruments",
@@ -1577,15 +1579,17 @@
     "quantum circuits": {
       "name": "Quantum Circuits, Inc.",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "superconducting dual-rail qubits"
+      ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-08-06T04:45:56.401807+00:00"
+      "last_seen": "2026-12-16T14:12:40.478594+00:00"
     },
     "tesla": {
       "name": "Tesla, Inc.",
@@ -7242,16 +7246,17 @@
       "name": "PhotonDelta",
       "type": "institution",
       "sectors": [
-        "integrated photonics programme"
+        "integrated photonics programme",
+        "Dutch integrated photonics ecosystem"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-11T06:19:42.857993+00:00",
-      "last_seen": "2026-11-11T06:19:42.857993+00:00"
+      "last_seen": "2026-12-16T14:12:42.113959+00:00"
     },
     "imec": {
       "name": "imec",
@@ -11425,16 +11430,17 @@
       "type": "company",
       "sectors": [
         "quantum/deep-physics venture fund",
-        "quantum technology VC fund"
+        "quantum technology VC fund",
+        "quantum VC"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T14:12:03.245205+00:00",
-      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
     },
     "bpifrance": {
       "name": "Bpifrance",
@@ -12490,16 +12496,17 @@
       "type": "institution",
       "sectors": [
         "Finnish research center",
-        "Finnish state-owned research / quantum chip foundry"
+        "Finnish state-owned research / quantum chip foundry",
+        "Finnish state research centre"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T21:11:20.539427+00:00",
-      "last_seen": "2026-12-04T11:10:56.950434+00:00"
+      "last_seen": "2026-12-16T14:12:41.023680+00:00"
     },
     "hammerspace": {
       "name": "Hammerspace",
@@ -13080,7 +13087,8 @@
         "secure semiconductors / PKI / post-quantum hardware",
         "post-quantum security semiconductors",
         "post-quantum cryptography chips",
-        "secure semiconductors / post-quantum cryptography"
+        "secure semiconductors / post-quantum cryptography",
+        "post-quantum secure semiconductors"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -13088,9 +13096,9 @@
       ],
       "hot": null,
       "ticker": "LAES",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-18T14:10:55.683267+00:00",
-      "last_seen": "2026-12-11T13:12:10.725641+00:00"
+      "last_seen": "2026-12-16T14:12:39.173518+00:00"
     },
     "quintessencelabs": {
       "name": "QuintessenceLabs",
@@ -15892,9 +15900,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-23T12:11:01.757369+00:00",
-      "last_seen": "2026-12-15T19:11:14.679302+00:00"
+      "last_seen": "2026-12-16T14:12:40.478594+00:00"
     },
     "qsecurity": {
       "name": "Q.security",
@@ -28023,16 +28031,17 @@
       "name": "SemiQon",
       "type": "company",
       "sectors": [
-        "cryogenic electronics"
+        "cryogenic electronics",
+        "silicon cryogenic quantum hardware"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-15T10:09:32.310855+00:00",
-      "last_seen": "2026-12-15T10:09:32.310855+00:00"
+      "last_seen": "2026-12-16T14:12:41.023680+00:00"
     },
     "huma therapeutics": {
       "name": "Huma Therapeutics",
@@ -29335,6 +29344,237 @@
       "mentions": 1,
       "first_seen": "2026-12-16T13:09:35.245982+00:00",
       "last_seen": "2026-12-16T13:09:35.245982+00:00"
+    },
+    "heights capital management": {
+      "name": "Heights Capital Management",
+      "type": "institution",
+      "sectors": [
+        "investment firm"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:39.173518+00:00",
+      "last_seen": "2026-12-16T14:12:39.173518+00:00"
+    },
+    "quantumct": {
+      "name": "QuantumCT",
+      "type": "institution",
+      "sectors": [
+        "Connecticut public-private quantum partnership"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:40.478594+00:00",
+      "last_seen": "2026-12-16T14:12:40.478594+00:00"
+    },
+    "yale university": {
+      "name": "Yale University",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:40.478594+00:00",
+      "last_seen": "2026-12-16T14:12:40.478594+00:00"
+    },
+    "university of connecticut": {
+      "name": "University of Connecticut",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:40.478594+00:00",
+      "last_seen": "2026-12-16T14:12:40.478594+00:00"
+    },
+    "qphox": {
+      "name": "QphoX",
+      "type": "company",
+      "sectors": [
+        "quantum transducers / optical interconnect"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:41.568182+00:00",
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
+    },
+    "wind capital": {
+      "name": "Wind Capital",
+      "type": "institution",
+      "sectors": [
+        "deep-tech VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:41.568182+00:00",
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
+    },
+    "santander climate fund": {
+      "name": "Santander Climate Fund",
+      "type": "institution",
+      "sectors": [
+        "climate fund"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:41.568182+00:00",
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
+    },
+    "imecxpand": {
+      "name": "imec.xpand",
+      "type": "institution",
+      "sectors": [
+        "deep-tech VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:41.568182+00:00",
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
+    },
+    "ground state ventures": {
+      "name": "Ground State Ventures",
+      "type": "institution",
+      "sectors": [
+        "quantum VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:41.568182+00:00",
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
+    },
+    "air force research laboratory": {
+      "name": "Air Force Research Laboratory",
+      "type": "institution",
+      "sectors": [
+        "US defense research"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:41.568182+00:00",
+      "last_seen": "2026-12-16T14:12:41.568182+00:00"
+    },
+    "memstera": {
+      "name": "MemStera",
+      "type": "company",
+      "sectors": [
+        "photonic non-volatile memory"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:42.113959+00:00",
+      "last_seen": "2026-12-16T14:12:42.113959+00:00"
+    },
+    "positron ventures": {
+      "name": "Positron Ventures",
+      "type": "institution",
+      "sectors": [
+        "deep-tech VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:42.113959+00:00",
+      "last_seen": "2026-12-16T14:12:42.113959+00:00"
+    },
+    "photonventures": {
+      "name": "PhotonVentures",
+      "type": "institution",
+      "sectors": [
+        "photonics VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:42.113959+00:00",
+      "last_seen": "2026-12-16T14:12:42.113959+00:00"
+    },
+    "oost nl": {
+      "name": "Oost NL",
+      "type": "institution",
+      "sectors": [
+        "regional development agency"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:42.113959+00:00",
+      "last_seen": "2026-12-16T14:12:42.113959+00:00"
+    },
+    "akhetonics": {
+      "name": "Akhetonics",
+      "type": "company",
+      "sectors": [
+        "photonic AI processors"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:42.113959+00:00",
+      "last_seen": "2026-12-16T14:12:42.113959+00:00"
+    },
+    "ligentec": {
+      "name": "Ligentec",
+      "type": "company",
+      "sectors": [
+        "photonic foundry"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:42.113959+00:00",
+      "last_seen": "2026-12-16T14:12:42.113959+00:00"
+    },
+    "eindhoven university of": {
+      "name": "Eindhoven University of Technology",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T14:12:42.113959+00:00",
+      "last_seen": "2026-12-16T14:12:42.113959+00:00"
     }
   },
   "edges": [
@@ -31490,6 +31730,14 @@
           "source_name": "D-Wave Quantum Inc.",
           "published": "2026-01-07",
           "added_at": "2026-08-06T04:45:56.401807+00:00"
+        },
+        {
+          "description": "D-Wave 于 2026 年 1 月收购 Quantum Circuits,其双轨超导技术成为 17 比特门模型系统的基础",
+          "article_title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+          "article_url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:14:07 +0000",
+          "added_at": "2026-12-16T14:12:40.478594+00:00"
         }
       ]
     },
@@ -74093,6 +74341,351 @@
           "added_at": "2026-12-16T13:09:35.245982+00:00"
         }
       ]
+    },
+    {
+      "source": "heights capital management",
+      "target": "sealsq",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Heights Capital Management 关联方领投 SEALSQ 1.5 亿美元注册直接发行(每股 3 美元、5000 万股),D 类权证行权价同时由 9.25 美元下调至 5.60 美元",
+          "article_title": "SEALSQ Agrees to $150 Million Registered Direct Offering",
+          "article_url": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:26:02 +0000",
+          "added_at": "2026-12-16T14:12:39.173518+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantumct",
+      "target": "dwave quantum",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "QuantumCT 以 1500 万美元购买 D-Wave 门模型量子计算机,成为其首个门模型系统客户,系统部署在纽黑文并由 D-Wave 维护",
+          "article_title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+          "article_url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:14:07 +0000",
+          "added_at": "2026-12-16T14:12:40.478594+00:00"
+        }
+      ]
+    },
+    {
+      "source": "yale university",
+      "target": "quantumct",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "耶鲁大学是 QuantumCT 的支持方之一",
+          "article_title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+          "article_url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:14:07 +0000",
+          "added_at": "2026-12-16T14:12:40.478594+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university of connecticut",
+      "target": "quantumct",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "康涅狄格大学是 QuantumCT 的支持方之一",
+          "article_title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+          "article_url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:14:07 +0000",
+          "added_at": "2026-12-16T14:12:40.478594+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dwave quantum",
+      "target": "yale university",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "D-Wave 作为产业伙伴参与耶鲁牵头的 ERASE 项目(擦除比特与动态电路)",
+          "article_title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+          "article_url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:14:07 +0000",
+          "added_at": "2026-12-16T14:12:40.478594+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national science foundation",
+      "target": "dwave quantum",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "NSF 通过 NQVL 第二阶段向 D-Wave 提供 160 万美元资助,支持其参与 ERASE 项目",
+          "article_title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+          "article_url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:14:07 +0000",
+          "added_at": "2026-12-16T14:12:40.478594+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vtt",
+      "target": "semiqon",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "VTT 授予 SemiQon 其专利固态芯片级电制冷技术及相关专有知识的独家商业化权利,并持续合作解决量子计算扩展中的制冷瓶颈",
+          "article_title": "SemiQon Secures Exclusive Rights to VTT’s Chip-Scale Cooling Technology",
+          "article_url": "https://thequantuminsider.com/2026/12/16/semiqon-exclusive-rights-vtt-chip-scale-cooling-technology/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:07:08 +0000",
+          "added_at": "2026-12-16T14:12:41.023680+00:00"
+        }
+      ]
+    },
+    {
+      "source": "wind capital",
+      "target": "qphox",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Wind Capital 联合领投 QphoX 2500 万欧元 A 轮",
+          "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-16T14:12:41.568182+00:00"
+        }
+      ]
+    },
+    {
+      "source": "santander climate fund",
+      "target": "qphox",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Santander Climate Fund 联合领投 QphoX 2500 万欧元 A 轮",
+          "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-16T14:12:41.568182+00:00"
+        }
+      ]
+    },
+    {
+      "source": "imecxpand",
+      "target": "qphox",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "imec.xpand 作为新的主要投资方参与 QphoX A 轮",
+          "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-16T14:12:41.568182+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ground state ventures",
+      "target": "qphox",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东 Ground State Ventures 参与 QphoX A 轮",
+          "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-16T14:12:41.568182+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantonation",
+      "target": "qphox",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Quantonation 参与 QphoX A 轮",
+          "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-16T14:12:41.568182+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibm",
+      "target": "qphox",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "IBM 正在使用 QphoX 的量子转换器技术",
+          "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-16T14:12:41.568182+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rigetti computing",
+      "target": "qphox",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "QphoX 通过与 Rigetti 的合作,让美国空军研究实验室使用其转换器技术",
+          "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-16T14:12:41.568182+00:00"
+        }
+      ]
+    },
+    {
+      "source": "air force research laboratory",
+      "target": "qphox",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "AFRL 通过 Rigetti 合作使用 QphoX 的量子转换器",
+          "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-16T14:12:41.568182+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bluefors",
+      "target": "qphox",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "QphoX 与 Bluefors 合作演示用光纤替代同轴线的光学控制产品",
+          "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+          "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+          "added_at": "2026-12-16T14:12:41.568182+00:00"
+        }
+      ]
+    },
+    {
+      "source": "positron ventures",
+      "target": "memstera",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Positron Ventures 领投 MemStera 250 万欧元种子前轮",
+          "article_title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+          "article_url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+          "added_at": "2026-12-16T14:12:42.113959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "photonventures",
+      "target": "memstera",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "PhotonVentures 参与 MemStera 种子前轮",
+          "article_title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+          "article_url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+          "added_at": "2026-12-16T14:12:42.113959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "photondelta",
+      "target": "memstera",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "PhotonDelta 参与 MemStera 种子前轮",
+          "article_title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+          "article_url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+          "added_at": "2026-12-16T14:12:42.113959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oost nl",
+      "target": "memstera",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Oost NL 通过格尔德兰创新与能源基金投资 MemStera",
+          "article_title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+          "article_url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+          "added_at": "2026-12-16T14:12:42.113959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "akhetonics",
+      "target": "memstera",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Akhetonics 已下单试点,把 MemStera 光子存储集成进下一代光子芯片设计",
+          "article_title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+          "article_url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+          "added_at": "2026-12-16T14:12:42.113959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ligentec",
+      "target": "memstera",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "可支持规模化速度的片上激光器原型在 Ligentec 制造",
+          "article_title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+          "article_url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+          "added_at": "2026-12-16T14:12:42.113959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eindhoven university of",
+      "target": "memstera",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "MemStera 技术源自埃因霍温理工大学的全光开关研究,Yuqing Jiao 独立担任其顾问",
+          "article_title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+          "article_url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+          "added_at": "2026-12-16T14:12:42.113959+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -88882,6 +89475,87 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 16 Dec 2026 12:06:21 +0000",
       "added_at": "2026-12-16T13:09:35.507493+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(公司新闻稿)SEALSQ 以每股 3 美元折价募资 1.5 亿美元并把 D 类权证行权价从 9.25 下调到 5.60 美元,主要为并购储备弹药;说明资本仍愿为量子安全叙事输血、融资窗口未关,但稀释和权证重新定价显示市场对小市值 PQC 标的估值已明显回落,整体中性",
+      "article_title": "SEALSQ Agrees to $150 Million Registered Direct Offering",
+      "article_url": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:26:02 +0000",
+      "added_at": "2026-12-16T14:12:39.439667+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(公司新闻稿)Xanadu 发布 PennyLane 2.0 公测,容错程序编译从数小时降到约 3 分钟并集成 Backline 调用 GPU/FPGA 实时解码;量子软件栈提前为容错时代布局,利好掌握开发者生态的软件框架和实时解码层,但开源框架难直接变现",
+      "article_title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:19:28 +0000",
+      "added_at": "2026-12-16T14:12:39.935564+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "PennyLane 2.0 通过 Backline 把量子纠错解码接到 GPU/FPGA 上,延续'无论哪种量子路线胜出都需要经典加速算力'的逻辑,对 NVIDIA 等 GPU 生态是小量级但确定性的增量需求",
+      "article_title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+      "article_url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:19:28 +0000",
+      "added_at": "2026-12-16T14:12:40.211518+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(公司新闻稿)D-Wave 首台 17 比特双轨门模型系统投入运行,并以 1500 万美元卖给康涅狄格州 QuantumCT,双平台叙事拿到第一张收据;买家是区域产业政策采购,纠错开销仍是瓶颈,利好 D-Wave 自身及超导供应链(制冷、微波控制、材料),但离 2032 年 100 逻辑比特目标还很远",
+      "article_title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+      "article_url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:14:07 +0000",
+      "added_at": "2026-12-16T14:12:40.751533+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(公司新闻稿)SemiQon 拿到 VTT 芯片级固态电制冷独家商业化权,瞄准稀释制冷机体积大、依赖氦-3 的瓶颈;利好低温硬件'卖铲子'层和硅基量子路线,但仍是实验室演示,未披露制冷功率等指标",
+      "article_title": "SemiQon Secures Exclusive Rights to VTT’s Chip-Scale Cooling Technology",
+      "article_url": "https://thequantuminsider.com/2026/12/16/semiqon-exclusive-rights-vtt-chip-scale-cooling-technology/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:07:08 +0000",
+      "added_at": "2026-12-16T14:12:41.299713+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(公司新闻稿)QphoX 获 2500 万欧元 A 轮,微波-光量子转换器已被 IBM 和 AFRL 使用,光学控制产品用光纤替代同轴线;超导路线的工程瓶颈正在转向'进出制冷机的线'和跨机互联,利好互联/布线器件和低温平台层,跨机纠缠保真度尚未公开",
+      "article_title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+      "article_url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 13:05:00 +0000",
+      "added_at": "2026-12-16T14:12:41.844452+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "(公司新闻稿)MemStera 获 250 万欧元种子前轮做光读写、磁存储的非易失光子内存,Akhetonics 已下单试点;瞄准'内存墙'和光电转换瓶颈,是 AI 硬件的远期期权,'比 HBM 快 1000 倍'未经验证,近期确定性受益方仍是 HBM 三大厂和先进封装",
+      "article_title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+      "article_url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 12:55:19 +0000",
+      "added_at": "2026-12-16T14:12:42.388893+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "(发布方自评)Metacognition 发布家用机器人多任务/安全基准 HERA,称 Gemini 4 Carbon 完成率不到一半、37.5% 测试违反安全规则;家用机器人瓶颈在可信的判断与约束层,利好机器人中间件/确定性安全控制层(如 Zeos)及评测基础设施,整机厂需借此证明能进家门",
+      "article_title": "Metacognition puts robotic AI to the test with a new multitasking benchmark",
+      "article_url": "https://siliconangle.com/2026/12/16/metacognition-puts-robotic-ai-to-the-test-with-a-new-multitasking-benchmark/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 14:00:02 +0000",
+      "added_at": "2026-12-16T14:12:44.279855+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "HERA 量化了基础模型在长时序多任务和安全约束上的短板,且基准跑在 Nvidia Isaac Sim 上,仿真评测标准化继续强化 NVIDIA Omniverse/Isaac 生态和 GPU 仿真算力需求",
+      "article_title": "Metacognition puts robotic AI to the test with a new multitasking benchmark",
+      "article_url": "https://siliconangle.com/2026/12/16/metacognition-puts-robotic-ai-to-the-test-with-a-new-multitasking-benchmark/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 14:00:02 +0000",
+      "added_at": "2026-12-16T14:12:44.547827+00:00"
     }
   ]
 }
