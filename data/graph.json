@@ -2101,9 +2101,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 94,
+      "mentions": 95,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T22:09:50.165855+00:00"
+      "last_seen": "2026-12-16T23:09:38.855059+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -10125,9 +10125,9 @@
       ],
       "hot": "hot",
       "ticker": "PANW",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-16T13:10:09.267246+00:00",
-      "last_seen": "2026-11-23T22:12:38.615695+00:00"
+      "last_seen": "2026-12-16T23:09:38.855059+00:00"
     },
     "asrock rack": {
       "name": "ASRock Rack",
@@ -14843,9 +14843,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T23:10:58.511586+00:00",
-      "last_seen": "2026-11-19T23:10:58.511586+00:00"
+      "last_seen": "2026-12-16T23:09:38.855059+00:00"
     },
     "endor labs": {
       "name": "Endor Labs",
@@ -16747,9 +16747,9 @@
       ],
       "hot": "hot",
       "ticker": "CRWD",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-23T22:12:37.614249+00:00",
-      "last_seen": "2026-12-15T22:09:30.506622+00:00"
+      "last_seen": "2026-12-16T23:09:38.855059+00:00"
     },
     "zscaler": {
       "name": "Zscaler",
@@ -30087,9 +30087,39 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-16T22:09:50.165855+00:00",
-      "last_seen": "2026-12-16T22:09:50.165855+00:00"
+      "last_seen": "2026-12-16T23:09:38.855059+00:00"
+    },
+    "chainguard": {
+      "name": "Chainguard",
+      "type": "company",
+      "sectors": [
+        "software supply chain security"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T23:09:38.855059+00:00",
+      "last_seen": "2026-12-16T23:09:38.855059+00:00"
+    },
+    "phonic": {
+      "name": "Phonic",
+      "type": "company",
+      "sectors": [
+        "voice AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T23:09:38.855059+00:00",
+      "last_seen": "2026-12-16T23:09:38.855059+00:00"
     }
   },
   "edges": [
@@ -76144,6 +76174,81 @@
           "added_at": "2026-12-16T22:09:50.165855+00:00"
         }
       ]
+    },
+    {
+      "source": "wiz",
+      "target": "titanium",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Google 旗下 Wiz 在 AI 渗透测试工具 Red Agent 中测试 Titanium,一例 15 分钟找到免登录进入目标云环境的路径",
+          "article_title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+          "article_url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 22:29:55 +0000",
+          "added_at": "2026-12-16T23:09:38.855059+00:00"
+        }
+      ]
+    },
+    {
+      "source": "chainguard",
+      "target": "titanium",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Chainguard 在其漏洞猎捕服务中测试 Titanium,CEO 称是用过最好的模型",
+          "article_title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+          "article_url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 22:29:55 +0000",
+          "added_at": "2026-12-16T23:09:38.855059+00:00"
+        }
+      ]
+    },
+    {
+      "source": "crowdstrike",
+      "target": "titanium",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "CrowdStrike 是测试过 Titanium 的公司之一",
+          "article_title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+          "article_url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 22:29:55 +0000",
+          "added_at": "2026-12-16T23:09:38.855059+00:00"
+        }
+      ]
+    },
+    {
+      "source": "palo alto networks",
+      "target": "titanium",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Palo Alto Networks 是测试过 Titanium 的公司之一",
+          "article_title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+          "article_url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 22:29:55 +0000",
+          "added_at": "2026-12-16T23:09:38.855059+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "phonic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Gemini Live Duplex 1 在 Artificial Analysis 语音到语音指数上以 91 分略超 Phonic 1.1 的 90 分",
+          "article_title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+          "article_url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 22:29:55 +0000",
+          "added_at": "2026-12-16T23:09:38.855059+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -91347,6 +91452,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 16 Dec 2026 22:01:11 +0000",
       "added_at": "2026-12-16T22:09:50.443589+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Titanium 公布定价(每百万 token 输入 6/输出 30 美元,Neon 两倍)且 ExploitBench PLUS 成绩经基准作者独立验证,专用安全模型的准入开始按风险溢价定价;但修补侧三家差距很小,瓶颈转向修补与供应链安全层,其余实战数据仍为 Google 口径",
+      "article_title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+      "article_url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 22:29:55 +0000",
+      "added_at": "2026-12-16T23:09:39.147402+00:00"
     }
   ]
 }
