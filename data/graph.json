@@ -918,16 +918,17 @@
       "name": "Rocket Lab",
       "type": "company",
       "sectors": [
-        "launch services / spacecraft manufacturing"
+        "launch services / spacecraft manufacturing",
+        "launch / satellite manufacturing"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "RKLB",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-17T23:11:57.629500+00:00"
+      "last_seen": "2026-12-16T13:09:35.245982+00:00"
     },
     "boeing": {
       "name": "Boeing",
@@ -1036,16 +1037,17 @@
       "name": "Iridium Communications",
       "type": "company",
       "sectors": [
-        "satellite communications"
+        "satellite communications",
+        "satellite operator / L-band"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "IRDM",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-29T15:56:09.136703+00:00"
+      "last_seen": "2026-12-16T13:09:35.245982+00:00"
     },
     "intuitive machines": {
       "name": "Intuitive Machines",
@@ -1075,9 +1077,9 @@
       ],
       "hot": "hot",
       "ticker": "VSAT",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-26T02:37:36.421572+00:00"
+      "last_seen": "2026-12-16T13:09:35.245982+00:00"
     },
     "redwire space": {
       "name": "Redwire Space",
@@ -29303,6 +29305,36 @@
       "mentions": 1,
       "first_seen": "2026-12-16T11:11:23.671393+00:00",
       "last_seen": "2026-12-16T11:11:23.671393+00:00"
+    },
+    "space42": {
+      "name": "Space42",
+      "type": "company",
+      "sectors": [
+        "UAE satellite operator"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T13:09:35.245982+00:00",
+      "last_seen": "2026-12-16T13:09:35.245982+00:00"
+    },
+    "equatys": {
+      "name": "Equatys",
+      "type": "company",
+      "sectors": [
+        "neutral D2D / MSS space tower JV"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T13:09:35.245982+00:00",
+      "last_seen": "2026-12-16T13:09:35.245982+00:00"
     }
   },
   "edges": [
@@ -74001,6 +74033,66 @@
           "added_at": "2026-12-16T11:11:23.671393+00:00"
         }
       ]
+    },
+    {
+      "source": "viasat",
+      "target": "rocket lab",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Viasat 授予 Rocket Lab 5.91 亿美元合同,为 Equatys 建造 160 个 Flatellite 卫星平台并提供 InterMission 地面软件,另有约 10 亿美元潜在追加订购",
+          "article_title": "Rocket Lab secures $591m Viasat contract to build satellites for Equatys",
+          "article_url": "https://www.datacenterdynamics.com/en/news/rocket-lab-secures-591m-viasat-contract-to-build-satellites-for-equatys/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 12:06:21 +0000",
+          "added_at": "2026-12-16T13:09:35.245982+00:00"
+        }
+      ]
+    },
+    {
+      "source": "viasat",
+      "target": "equatys",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Viasat 与 Space42 合资成立 Equatys,并担任其总技术承包商(合同最高 26 亿美元),负责载荷、总装集成测试和地面系统",
+          "article_title": "Rocket Lab secures $591m Viasat contract to build satellites for Equatys",
+          "article_url": "https://www.datacenterdynamics.com/en/news/rocket-lab-secures-591m-viasat-contract-to-build-satellites-for-equatys/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 12:06:21 +0000",
+          "added_at": "2026-12-16T13:09:35.245982+00:00"
+        }
+      ]
+    },
+    {
+      "source": "space42",
+      "target": "equatys",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Space42 与 Viasat 合资成立中立'太空铁塔'公司 Equatys,提供 D2D 和 MSS 共享基础设施",
+          "article_title": "Rocket Lab secures $591m Viasat contract to build satellites for Equatys",
+          "article_url": "https://www.datacenterdynamics.com/en/news/rocket-lab-secures-591m-viasat-contract-to-build-satellites-for-equatys/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 12:06:21 +0000",
+          "added_at": "2026-12-16T13:09:35.245982+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rocket lab",
+      "target": "iridium communications",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Rocket Lab 8 月同意以 80 亿美元收购 Iridium,获得物联网、D2D、PNT 业务和 L 波段频谱",
+          "article_title": "Rocket Lab secures $591m Viasat contract to build satellites for Equatys",
+          "article_url": "https://www.datacenterdynamics.com/en/news/rocket-lab-secures-591m-viasat-contract-to-build-satellites-for-equatys/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 12:06:21 +0000",
+          "added_at": "2026-12-16T13:09:35.245982+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -88781,6 +88873,15 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 16 Dec 2026 10:56:15 +0000",
       "added_at": "2026-12-16T11:11:24.219910+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "Rocket Lab 拿下 Viasat 5.91 亿美元合同为 Equatys 造 160 个 Flatellite 平台(另有约 10 亿美元追加选项),D2D 走向中立'太空铁塔'共享模式,瓶颈在大面积相控阵和高功率卫星的批量制造,利好标准化卫星平台厂商与相控阵/射频载荷供应链;运营商签约情况尚未披露",
+      "article_title": "Rocket Lab secures $591m Viasat contract to build satellites for Equatys",
+      "article_url": "https://www.datacenterdynamics.com/en/news/rocket-lab-secures-591m-viasat-contract-to-build-satellites-for-equatys/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 12:06:21 +0000",
+      "added_at": "2026-12-16T13:09:35.507493+00:00"
     }
   ]
 }
