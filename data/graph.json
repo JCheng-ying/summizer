@@ -569,9 +569,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 103,
+      "mentions": 104,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T17:11:54.455964+00:00"
+      "last_seen": "2026-12-16T18:11:43.675009+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -10245,16 +10245,17 @@
         "asset management / infrastructure",
         "asset management / infrastructure investment",
         "investment bank / infrastructure investor",
-        "financial services / investment"
+        "financial services / investment",
+        "data centers / cloud (Australia)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-16T14:12:41.691201+00:00",
-      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+      "last_seen": "2026-12-16T18:11:43.675009+00:00"
     },
     "swi stoneweg icona": {
       "name": "SWI Stoneweg Icona Group",
@@ -12304,9 +12305,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-17T18:11:18.536127+00:00",
-      "last_seen": "2026-12-08T13:11:30.860705+00:00"
+      "last_seen": "2026-12-16T18:11:42.051074+00:00"
     },
     "typesafe": {
       "name": "TypeSafe",
@@ -15943,9 +15944,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T13:11:50.812944+00:00",
-      "last_seen": "2026-11-23T13:11:50.812944+00:00"
+      "last_seen": "2026-12-16T18:11:42.583600+00:00"
     },
     "new york life ventures": {
       "name": "New York Life Ventures",
@@ -18659,9 +18660,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-26T02:37:38.588989+00:00",
-      "last_seen": "2026-12-11T08:10:13.009615+00:00"
+      "last_seen": "2026-12-16T18:11:44.490731+00:00"
     },
     "vast data": {
       "name": "Vast Data",
@@ -22676,9 +22677,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-04T00:09:40.472848+00:00",
-      "last_seen": "2026-12-04T00:09:40.472848+00:00"
+      "last_seen": "2026-12-16T18:11:44.490731+00:00"
     },
     "sands capital": {
       "name": "Sands Capital",
@@ -27395,9 +27396,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-11T17:12:48.740910+00:00",
-      "last_seen": "2026-12-12T18:10:45.564122+00:00"
+      "last_seen": "2026-12-16T18:11:42.583600+00:00"
     },
     "sea limited": {
       "name": "Sea Limited",
@@ -29941,6 +29942,106 @@
       "mentions": 1,
       "first_seen": "2026-12-16T17:11:57.944994+00:00",
       "last_seen": "2026-12-16T17:11:57.944994+00:00"
+    },
+    "mesa quantum": {
+      "name": "Mesa Quantum",
+      "type": "company",
+      "sectors": [
+        "chip-scale quantum sensing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T18:11:42.051074+00:00",
+      "last_seen": "2026-12-16T18:11:42.051074+00:00"
+    },
+    "qvcsel": {
+      "name": "Q-VCSEL",
+      "type": "product",
+      "sectors": [
+        "quantum-optimized VCSEL for atomic clocks / magnetometers"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T18:11:42.051074+00:00",
+      "last_seen": "2026-12-16T18:11:42.051074+00:00"
+    },
+    "perimeter compute": {
+      "name": "Perimeter Compute",
+      "type": "company",
+      "sectors": [
+        "edge AI cloud / inference hubs in office buildings"
+      ],
+      "sector_tags": [
+        "edge AI板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T18:11:42.583600+00:00",
+      "last_seen": "2026-12-16T18:11:42.583600+00:00"
+    },
+    "prelude ventures": {
+      "name": "Prelude Ventures",
+      "type": "company",
+      "sectors": [
+        "climate tech VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T18:11:42.583600+00:00",
+      "last_seen": "2026-12-16T18:11:42.583600+00:00"
+    },
+    "ic3 superwest": {
+      "name": "IC3 SuperWest",
+      "type": "product",
+      "sectors": [
+        "55MW data center in Sydney"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T18:11:43.675009+00:00",
+      "last_seen": "2026-12-16T18:11:43.675009+00:00"
+    },
+    "zellic": {
+      "name": "Zellic",
+      "type": "company",
+      "sectors": [
+        "security audits / crypto security"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T18:11:44.490731+00:00",
+      "last_seen": "2026-12-16T18:11:44.490731+00:00"
+    },
+    "v12": {
+      "name": "V12",
+      "type": "product",
+      "sectors": [
+        "autonomous application-security agent"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T18:11:44.490731+00:00",
+      "last_seen": "2026-12-16T18:11:44.490731+00:00"
     }
   },
   "edges": [
@@ -62309,6 +62410,14 @@
           "source_name": "SiliconANGLE",
           "published": "Thu, 03 Dec 2026 23:46:33 +0000",
           "added_at": "2026-12-04T00:09:40.472848+00:00"
+        },
+        {
+          "description": "不到两个月前 Cognition 收购保护 AI agent 所写代码安全的 Corridor Security",
+          "article_title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "article_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 18:00:00 +0000",
+          "added_at": "2026-12-16T18:11:44.490731+00:00"
         }
       ]
     },
@@ -75714,6 +75823,141 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 16 Dec 2026 16:06:46 +0000",
           "added_at": "2026-12-16T17:11:57.944994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of defense",
+      "target": "mesa quantum",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "战争部研究与工程副部长办公室 OUSW(R&E) 授予 Mesa Quantum 210 万美元 Direct-to-Phase-II SBIR,30 个月开发量子优化 VCSEL",
+          "article_title": "Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs",
+          "article_url": "https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 17:27:21 +0000",
+          "added_at": "2026-12-16T18:11:42.051074+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mesa quantum",
+      "target": "qvcsel",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Mesa Quantum 开发 Q-VCSEL,用于其原子钟、陀螺仪和磁力计产品线",
+          "article_title": "Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs",
+          "article_url": "https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 17:27:21 +0000",
+          "added_at": "2026-12-16T18:11:42.051074+00:00"
+        }
+      ]
+    },
+    {
+      "source": "prelude ventures",
+      "target": "perimeter compute",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Prelude Ventures 领投 Perimeter Compute 4100 万美元种子轮",
+          "article_title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 17:40:26 +0000",
+          "added_at": "2026-12-16T18:11:42.583600+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jane street",
+      "target": "perimeter compute",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Jane Street 参投 Perimeter Compute 4100 万美元种子轮",
+          "article_title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 17:40:26 +0000",
+          "added_at": "2026-12-16T18:11:42.583600+00:00"
+        }
+      ]
+    },
+    {
+      "source": "castle island ventures",
+      "target": "perimeter compute",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Castle Island Ventures 参投 Perimeter Compute 种子轮",
+          "article_title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 17:40:26 +0000",
+          "added_at": "2026-12-16T18:11:42.583600+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "macquarie",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Anthropic 与 Macquarie Technology 签 15 年租约,独租悉尼 55MW IC3 SuperWest,合同价值超 30 亿澳元",
+          "article_title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 17:20:40 +0000",
+          "added_at": "2026-12-16T18:11:43.675009+00:00"
+        }
+      ]
+    },
+    {
+      "source": "macquarie",
+      "target": "ic3 superwest",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Macquarie Technology 投资约 11 亿澳元分三期建设 IC3 SuperWest,预计 2028 财年末全面投运",
+          "article_title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 17:20:40 +0000",
+          "added_at": "2026-12-16T18:11:43.675009+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cognition ai",
+      "target": "zellic",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Cognition 收购以加密货币安全审计著称的 Zellic,条款未披露",
+          "article_title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "article_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 18:00:00 +0000",
+          "added_at": "2026-12-16T18:11:44.490731+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cognition ai",
+      "target": "v12",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "收购 Zellic 同时纳入其此前拆分的自主应用安全 agent V12",
+          "article_title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "article_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 18:00:00 +0000",
+          "added_at": "2026-12-16T18:11:44.490731+00:00"
         }
       ]
     }
@@ -90784,6 +91028,78 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 16 Dec 2026 16:06:46 +0000",
       "added_at": "2026-12-16T17:11:58.503075+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(公司新闻稿,利益相关)Mesa Quantum 获 210 万美元国防 SBIR 开发量子级 VCSEL;量子传感规模化瓶颈在专用激光器等核心元件,国防需求先行买单,金额小,需看后续 Phase III 采购",
+      "article_title": "Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs",
+      "article_url": "https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 17:27:21 +0000",
+      "added_at": "2026-12-16T18:11:42.316215+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Perimeter Compute 获 4100 万美元种子轮,利用城市写字楼富余电力和闲置楼面部署推理枢纽;绕开并网排队解决上线时间瓶颈,但功率密度和散热受限,'跑前沿模型'说法待验证",
+      "article_title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+      "article_url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 17:40:26 +0000",
+      "added_at": "2026-12-16T18:11:42.857606+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "推理与训练对基础设施要求分化,分布式城市推理节点利好低密度风冷推理硬件和模块化电源冷却设备",
+      "article_title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+      "article_url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 17:40:26 +0000",
+      "added_at": "2026-12-16T18:11:43.127696+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "不新增发电,而是提高既有楼宇配电资产利用率,对电网是缓解,对发电设备商属间接、有限影响",
+      "article_title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+      "article_url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 17:40:26 +0000",
+      "added_at": "2026-12-16T18:11:43.397533+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic 以超 30 亿澳元 15 年长约独租悉尼 55MW 存量数据中心;GW 级新建项目受社区阻力时,已获许可在建的存量设施成稀缺资产,利好 Macquarie Technology、NEXTDC 等运营商,首期仅 19MW",
+      "article_title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 17:20:40 +0000",
+      "added_at": "2026-12-16T18:11:43.949288+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "55MW 新增负荷落在悉尼电网,输配电与储能升级是长期背景,属间接受益",
+      "article_title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 17:20:40 +0000",
+      "added_at": "2026-12-16T18:11:44.217737+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Cognition 两个月内第二笔安全收购(Zellic),推出 Devin Red Team;AI 降低攻击成本快于防御,编程 agent 天然擅长'修复'环节,利好发现+修复闭环平台与推理算力,'安全最紧迫'系卖方判断",
+      "article_title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "article_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "added_at": "2026-12-16T18:11:44.765459+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 支付 10 亿美元 COPPA 和解并允许 K-12 学校关闭搜索 AI;'AI 与产品不可拆'被证伪,未成年人场景用户授权成瓶颈,对 AI 应用层温和利空,基础设施层基本不受影响,利好年龄验证/家长控制合规服务",
+      "article_title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "article_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 16 Dec 2026 17:39:53 +0000",
+      "added_at": "2026-12-16T18:11:45.272064+00:00"
     }
   ]
 }
