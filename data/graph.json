@@ -270,11 +270,12 @@
         "AI accelerators / quantum-classical software",
         "AI accelerators / robotics simulation",
         "GPUs and AI software",
-        "GPU / AI infrastructure"
+        "GPU / AI infrastructure",
+        "GPUs / AI computing"
       ],
-      "mentions": 189,
+      "mentions": 191,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-16T11:11:23.671393+00:00",
+      "last_seen": "2026-12-16T15:11:04.386934+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -1717,15 +1718,17 @@
     "unitree": {
       "name": "Unitree Robotics",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "legged and humanoid robots"
+      ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-08-06T04:57:08.306288+00:00"
+      "last_seen": "2026-12-16T15:11:03.034637+00:00"
     },
     "symbotic": {
       "name": "Symbotic Inc.",
@@ -7203,16 +7206,17 @@
       "name": "Seagate Space",
       "type": "company",
       "sectors": [
-        "offshore launch platform"
+        "offshore launch platform",
+        "mobile offshore launch platforms"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-11T06:19:37.005411+00:00",
-      "last_seen": "2026-11-11T06:19:37.005411+00:00"
+      "last_seen": "2026-12-16T15:11:03.841870+00:00"
     },
     "ark invest": {
       "name": "ARK Invest",
@@ -11679,16 +11683,17 @@
       "name": "Verda",
       "type": "company",
       "sectors": [
-        "AI cloud"
+        "AI cloud",
+        "neocloud GPU cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T15:11:12.987413+00:00",
-      "last_seen": "2026-11-17T15:11:12.987413+00:00"
+      "last_seen": "2026-12-16T15:11:04.386934+00:00"
     },
     "ai gigafactory northern": {
       "name": "AI Gigafactory Northern",
@@ -29575,6 +29580,170 @@
       "mentions": 1,
       "first_seen": "2026-12-16T14:12:42.113959+00:00",
       "last_seen": "2026-12-16T14:12:42.113959+00:00"
+    },
+    "university of hong kong": {
+      "name": "University of Hong Kong",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:03.034637+00:00",
+      "last_seen": "2026-12-16T15:11:03.034637+00:00"
+    },
+    "kinetix": {
+      "name": "Kinetix",
+      "type": "company",
+      "sectors": [
+        "embodied AI / humanoid whole-body control"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:03.034637+00:00",
+      "last_seen": "2026-12-16T15:11:03.034637+00:00"
+    },
+    "leap": {
+      "name": "LEAP",
+      "type": "company",
+      "sectors": [
+        "transportable launch vehicles / space logistics"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:03.841870+00:00",
+      "last_seen": "2026-12-16T15:11:03.841870+00:00"
+    },
+    "macrocosmos": {
+      "name": "Macrocosmos",
+      "type": "company",
+      "sectors": [
+        "decentralized AI training"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:04.386934+00:00",
+      "last_seen": "2026-12-16T15:11:04.386934+00:00"
+    },
+    "americanfortress": {
+      "name": "AmericanFortress",
+      "type": "company",
+      "sectors": [
+        "quantum-resistant crypto wallet privacy protocol"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:05.202296+00:00",
+      "last_seen": "2026-12-16T15:11:05.202296+00:00"
+    },
+    "decom switzerland ag": {
+      "name": "Decom Switzerland AG",
+      "type": "institution",
+      "sectors": [
+        "investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:05.202296+00:00",
+      "last_seen": "2026-12-16T15:11:05.202296+00:00"
+    },
+    "cicada": {
+      "name": "Cicada",
+      "type": "institution",
+      "sectors": [
+        "investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:05.202296+00:00",
+      "last_seen": "2026-12-16T15:11:05.202296+00:00"
+    },
+    "0g foundation": {
+      "name": "0G Foundation",
+      "type": "institution",
+      "sectors": [
+        "crypto foundation / investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:05.202296+00:00",
+      "last_seen": "2026-12-16T15:11:05.202296+00:00"
+    },
+    "selini capital": {
+      "name": "Selini Capital",
+      "type": "institution",
+      "sectors": [
+        "crypto investment firm"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:05.202296+00:00",
+      "last_seen": "2026-12-16T15:11:05.202296+00:00"
+    },
+    "moon pursuit capital": {
+      "name": "Moon Pursuit Capital",
+      "type": "institution",
+      "sectors": [
+        "crypto VC"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:05.202296+00:00",
+      "last_seen": "2026-12-16T15:11:05.202296+00:00"
+    },
+    "sarson funds": {
+      "name": "Sarson Funds",
+      "type": "institution",
+      "sectors": [
+        "crypto investment firm"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:05.202296+00:00",
+      "last_seen": "2026-12-16T15:11:05.202296+00:00"
+    },
+    "sava fund": {
+      "name": "SAVA Fund",
+      "type": "institution",
+      "sectors": [
+        "investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T15:11:05.202296+00:00",
+      "last_seen": "2026-12-16T15:11:05.202296+00:00"
     }
   },
   "edges": [
@@ -74686,6 +74855,201 @@
           "added_at": "2026-12-16T14:12:42.113959+00:00"
         }
       ]
+    },
+    {
+      "source": "university of hong kong",
+      "target": "kinetix",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "港大多媒体实验室与 Kinetix 联合开发 SMASH 人形乒乓球系统,首次只靠机载相机完成人形机器人打乒乓球",
+          "article_title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+          "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Wed, 16 Dec 2026 15:00:02 +0000",
+          "added_at": "2026-12-16T15:11:03.034637+00:00"
+        }
+      ]
+    },
+    {
+      "source": "unitree",
+      "target": "university of hong kong",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SMASH 系统以 Unitree G1 小型人形机器人为实验平台",
+          "article_title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+          "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Wed, 16 Dec 2026 15:00:02 +0000",
+          "added_at": "2026-12-16T15:11:03.034637+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "university of hong kong",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SMASH 使用机载 Nvidia Jetson Orin 模块完成球的三维定位,感知到动作闭环低于 20 毫秒",
+          "article_title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+          "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Wed, 16 Dec 2026 15:00:02 +0000",
+          "added_at": "2026-12-16T15:11:03.034637+00:00"
+        }
+      ]
+    },
+    {
+      "source": "seagate space",
+      "target": "leap",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方签署 MoU,把 LEAP 的 Bighorn 运载器与 Seagate Space 的 Gateway 移动海上发射平台整合,面向高超音速试验、点对点和国家安全任务",
+          "article_title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+          "article_url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+          "source_name": "SpaceNews",
+          "published": "Wed, 16 Dec 2026 15:00:00 +0000",
+          "added_at": "2026-12-16T15:11:03.841870+00:00"
+        }
+      ]
+    },
+    {
+      "source": "macrocosmos",
+      "target": "verda",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Macrocosmos 用 IOTA 框架只调用 Verda 的非高峰闲置 GPU,约 10 天、1.2 万 GPU 小时训练出 Nemotron Nano 3 30B-A3B 模型",
+          "article_title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
+          "article_url": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 15:00:25 +0000",
+          "added_at": "2026-12-16T15:11:04.386934+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "macrocosmos",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "试点训练的是 Nvidia 开放模型 Nemotron Nano 3 30B-A3B,运行在五种 Nvidia GPU 上(RTX PRO 6000 到 HGX B300)",
+          "article_title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
+          "article_url": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 15:00:25 +0000",
+          "added_at": "2026-12-16T15:11:04.386934+00:00"
+        }
+      ]
+    },
+    {
+      "source": "decom switzerland ag",
+      "target": "americanfortress",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "作为新投资方参与 AmericanFortress 融资,累计 1035 万美元、估值 1.5 亿美元",
+          "article_title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
+          "article_url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 15:00:18 +0000",
+          "added_at": "2026-12-16T15:11:05.202296+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cicada",
+      "target": "americanfortress",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "作为新投资方参与 AmericanFortress 融资",
+          "article_title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
+          "article_url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 15:00:18 +0000",
+          "added_at": "2026-12-16T15:11:05.202296+00:00"
+        }
+      ]
+    },
+    {
+      "source": "0g foundation",
+      "target": "americanfortress",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "AmericanFortress 既有投资方",
+          "article_title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
+          "article_url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 15:00:18 +0000",
+          "added_at": "2026-12-16T15:11:05.202296+00:00"
+        }
+      ]
+    },
+    {
+      "source": "selini capital",
+      "target": "americanfortress",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "AmericanFortress 既有投资方",
+          "article_title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
+          "article_url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 15:00:18 +0000",
+          "added_at": "2026-12-16T15:11:05.202296+00:00"
+        }
+      ]
+    },
+    {
+      "source": "moon pursuit capital",
+      "target": "americanfortress",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "AmericanFortress 既有投资方",
+          "article_title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
+          "article_url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 15:00:18 +0000",
+          "added_at": "2026-12-16T15:11:05.202296+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sarson funds",
+      "target": "americanfortress",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "AmericanFortress 既有投资方",
+          "article_title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
+          "article_url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 15:00:18 +0000",
+          "added_at": "2026-12-16T15:11:05.202296+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sava fund",
+      "target": "americanfortress",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "AmericanFortress 既有投资方",
+          "article_title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
+          "article_url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 15:00:18 +0000",
+          "added_at": "2026-12-16T15:11:05.202296+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -89556,6 +89920,60 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 16 Dec 2026 14:00:02 +0000",
       "added_at": "2026-12-16T14:12:44.547827+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "港大与 Kinetix 的 SMASH 让 Unitree G1 只靠不到 2500 美元的机载立体相机打乒乓球,替代数万美元的动捕房间;解决'部署依赖外部感知设施'的瓶颈,利好机载传感器、低价研究平台整机厂和全身控制算法层,但仍是学术演示、对手为业余水平",
+      "article_title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "source_name": "IEEE Spectrum - Robotics",
+      "published": "Wed, 16 Dec 2026 15:00:02 +0000",
+      "added_at": "2026-12-16T15:11:03.300621+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "SMASH 在机载 Jetson Orin 上实现低于 20 毫秒的感知-动作闭环,说明感知和决策正从外部设施搬到机身,单台机器人对边缘 AI 芯片和低延迟推理的需求上升",
+      "article_title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "article_url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "source_name": "IEEE Spectrum - Robotics",
+      "published": "Wed, 16 Dec 2026 15:00:02 +0000",
+      "added_at": "2026-12-16T15:11:03.567895+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "(公司新闻稿)Seagate Space 与 LEAP 签 MoU 整合 Bighorn 运载器与 Gateway 海上发射平台,是 Seagate 继 Kratos 后第二个合作方;瓶颈在陆上靶场排期与试验空域,利好有国防试验订单的承包商和多用户海上发射基础设施,但平台未建成、Bighorn 未首飞,仅为框架协议",
+      "article_title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+      "article_url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+      "source_name": "SpaceNews",
+      "published": "Wed, 16 Dec 2026 15:00:00 +0000",
+      "added_at": "2026-12-16T15:11:04.115506+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "(公司发布,质量结论未经验证)Macrocosmos 用 IOTA 框架在 Verda 非高峰闲置、异构 GPU 上训练 30B MoE 模型,扛住近千次节点进出;瓶颈在集中式集群预留与电力接入,利好有闲置算力的 neocloud、容错调度编排软件和 Nvidia 存量卡生态,但规模仅 1.2 万 GPU 小时",
+      "article_title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
+      "article_url": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 15:00:25 +0000",
+      "added_at": "2026-12-16T15:11:04.670321+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "非高峰'填谷'式训练若规模化可平滑数据中心负载曲线,相当于需求侧灵活性,呼应 IEA 所说数据中心用电增速远超电网;目前只是潜在机制,原文无电力节省量化数据",
+      "article_title": "British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
+      "article_url": "https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 15:00:25 +0000",
+      "added_at": "2026-12-16T15:11:04.936288+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "(融资报道,产品说法未经审计)AmericanFortress 以 1.5 亿美元估值累计融资 1035 万美元,主打不迁移币即可抗量子的钱包层零知识证明;瓶颈是后量子迁移成本与市场恐慌而非量子硬件,确定性受益仍是 PQC 芯片/HSM/密钥管理层,中间层方案需等独立审计和 1 月底 Bitcoin Core 提案",
+      "article_title": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin",
+      "article_url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 15:00:18 +0000",
+      "added_at": "2026-12-16T15:11:05.477989+00:00"
     }
   ]
 }
