@@ -10792,9 +10792,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T00:10:19.451376+00:00",
-      "last_seen": "2026-12-09T22:10:06.003755+00:00"
+      "last_seen": "2026-12-16T03:09:23.377765+00:00"
     },
     "madrona ventures": {
       "name": "Madrona Ventures",
@@ -29061,6 +29061,73 @@
       "mentions": 1,
       "first_seen": "2026-12-16T00:10:37.162595+00:00",
       "last_seen": "2026-12-16T00:10:37.162595+00:00"
+    },
+    "aurascape": {
+      "name": "Aurascape",
+      "type": "company",
+      "sectors": [
+        "enterprise AI security / shadow AI discovery"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T03:09:23.377765+00:00",
+      "last_seen": "2026-12-16T03:09:23.377765+00:00"
+    },
+    "seligman ventures": {
+      "name": "Seligman Ventures",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T03:09:23.377765+00:00",
+      "last_seen": "2026-12-16T03:09:23.377765+00:00"
+    },
+    "mayfield": {
+      "name": "Mayfield",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T03:09:23.377765+00:00",
+      "last_seen": "2026-12-16T03:09:23.377765+00:00"
+    },
+    "celesta": {
+      "name": "Celesta",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T03:09:23.377765+00:00",
+      "last_seen": "2026-12-16T03:09:23.377765+00:00"
+    },
+    "crosspoint capital": {
+      "name": "CrossPoint Capital",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T03:09:23.377765+00:00",
+      "last_seen": "2026-12-16T03:09:23.377765+00:00"
     }
   },
   "edges": [
@@ -73419,6 +73486,81 @@
           "added_at": "2026-12-16T00:10:37.162595+00:00"
         }
       ]
+    },
+    {
+      "source": "seligman ventures",
+      "target": "aurascape",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "与 Mayfield 共同领投 Aurascape 5500 万美元 B 轮融资",
+          "article_title": "Aurascape nabs $55M to secure enterprise AI applications",
+          "article_url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 02:15:46 +0000",
+          "added_at": "2026-12-16T03:09:23.377765+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mayfield",
+      "target": "aurascape",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "与 Seligman Ventures 共同领投 Aurascape 5500 万美元 B 轮融资",
+          "article_title": "Aurascape nabs $55M to secure enterprise AI applications",
+          "article_url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 02:15:46 +0000",
+          "added_at": "2026-12-16T03:09:23.377765+00:00"
+        }
+      ]
+    },
+    {
+      "source": "menlo ventures",
+      "target": "aurascape",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 Aurascape 5500 万美元 B 轮融资",
+          "article_title": "Aurascape nabs $55M to secure enterprise AI applications",
+          "article_url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 02:15:46 +0000",
+          "added_at": "2026-12-16T03:09:23.377765+00:00"
+        }
+      ]
+    },
+    {
+      "source": "celesta",
+      "target": "aurascape",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 Aurascape 5500 万美元 B 轮融资",
+          "article_title": "Aurascape nabs $55M to secure enterprise AI applications",
+          "article_url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 02:15:46 +0000",
+          "added_at": "2026-12-16T03:09:23.377765+00:00"
+        }
+      ]
+    },
+    {
+      "source": "crosspoint capital",
+      "target": "aurascape",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 Aurascape 5500 万美元 B 轮融资",
+          "article_title": "Aurascape nabs $55M to secure enterprise AI applications",
+          "article_url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 02:15:46 +0000",
+          "added_at": "2026-12-16T03:09:23.377765+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -88073,6 +88215,15 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 15 Dec 2026 23:35:21 +0000",
       "added_at": "2026-12-16T00:10:37.476194+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Aurascape 完成 5500 万美元 B 轮(公司自述,未经独立验证),资本继续押注 AI 资产盘点与提示词层数据防泄漏,企业\"看不见、管不住\"影子 AI 的瓶颈被解决得越好,企业开放给 AI 的场景越多;平台型安全厂商(Palo Alto、Zscaler、Netskope、Cloudflare)最易收编这一层,但赛道拥挤、同质化风险上升",
+      "article_title": "Aurascape nabs $55M to secure enterprise AI applications",
+      "article_url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 02:15:46 +0000",
+      "added_at": "2026-12-16T03:09:23.677891+00:00"
     }
   ]
 }
