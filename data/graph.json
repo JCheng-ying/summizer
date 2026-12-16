@@ -437,9 +437,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 54,
+      "mentions": 55,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T13:12:24.149138+00:00"
+      "last_seen": "2026-12-16T17:11:54.455964+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -512,9 +512,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 68,
+      "mentions": 70,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T16:10:15.142332+00:00"
+      "last_seen": "2026-12-16T17:11:56.911781+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -569,9 +569,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 102,
+      "mentions": 103,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T16:10:15.142332+00:00"
+      "last_seen": "2026-12-16T17:11:54.455964+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -592,9 +592,9 @@
       ],
       "hot": "hot",
       "ticker": "AVGO",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-10T01:10:15.707258+00:00"
+      "last_seen": "2026-12-16T17:11:54.455964+00:00"
     },
     "oracle": {
       "name": "Oracle Corporation",
@@ -613,9 +613,9 @@
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 18,
+      "mentions": 19,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T16:10:15.142332+00:00"
+      "last_seen": "2026-12-16T17:11:57.944994+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -646,9 +646,9 @@
       ],
       "hot": "hot",
       "ticker": "TSM",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T17:10:19.604694+00:00"
+      "last_seen": "2026-12-16T17:11:56.067412+00:00"
     },
     "coreweave": {
       "name": "CoreWeave",
@@ -886,9 +886,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 41,
+      "mentions": 42,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-15T00:10:14.726936+00:00"
+      "last_seen": "2026-12-16T17:11:56.067412+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -927,9 +927,9 @@
       ],
       "hot": "hot",
       "ticker": "RKLB",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-16T13:09:35.245982+00:00"
+      "last_seen": "2026-12-16T17:11:55.005193+00:00"
     },
     "boeing": {
       "name": "Boeing",
@@ -1039,16 +1039,17 @@
       "type": "company",
       "sectors": [
         "satellite communications",
-        "satellite operator / L-band"
+        "satellite operator / L-band",
+        "satellite communications / L-band MSS"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "IRDM",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-16T13:09:35.245982+00:00"
+      "last_seen": "2026-12-16T17:11:55.005193+00:00"
     },
     "intuitive machines": {
       "name": "Intuitive Machines",
@@ -1078,9 +1079,9 @@
       ],
       "hot": "hot",
       "ticker": "VSAT",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-16T13:09:35.245982+00:00"
+      "last_seen": "2026-12-16T17:11:55.005193+00:00"
     },
     "redwire space": {
       "name": "Redwire Space",
@@ -2100,9 +2101,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 91,
+      "mentions": 93,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T16:10:13.401098+00:00"
+      "last_seen": "2026-12-16T17:11:57.944994+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2395,9 +2396,9 @@
       ],
       "hot": "hot",
       "ticker": "AEP",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-01T11:11:23.281228+00:00"
+      "last_seen": "2026-12-16T17:11:57.944994+00:00"
     },
     "southern": {
       "name": "Southern Company",
@@ -2503,9 +2504,9 @@
       ],
       "hot": "hot",
       "ticker": "BE",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-01T21:11:00.713062+00:00"
+      "last_seen": "2026-12-16T17:11:57.944994+00:00"
     },
     "oklo": {
       "name": "Oklo Inc",
@@ -4749,9 +4750,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-10-25T06:05:12.258254+00:00",
-      "last_seen": "2026-12-16T16:10:13.401098+00:00"
+      "last_seen": "2026-12-16T17:11:57.944994+00:00"
     },
     "generative bionics": {
       "name": "Generative Bionics",
@@ -4864,9 +4865,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 18,
+      "mentions": 19,
       "first_seen": "2026-11-02T01:41:24.097297+00:00",
-      "last_seen": "2026-12-15T13:12:24.149138+00:00"
+      "last_seen": "2026-12-16T17:11:54.455964+00:00"
     },
     "krafton": {
       "name": "Krafton",
@@ -5537,9 +5538,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-06T07:01:16.658721+00:00",
-      "last_seen": "2026-12-07T17:11:15.249240+00:00"
+      "last_seen": "2026-12-16T17:11:57.944994+00:00"
     },
     "zutacore": {
       "name": "ZutaCore",
@@ -5662,7 +5663,8 @@
       "type": "company",
       "sectors": [
         "data center site operator",
-        "bitcoin miner pivoting to AI data centers"
+        "bitcoin miner pivoting to AI data centers",
+        "bitcoin mining / data centers"
       ],
       "sector_tags": [
         "AI板块",
@@ -5670,9 +5672,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-06T07:01:17.225697+00:00",
-      "last_seen": "2026-12-15T13:12:24.149138+00:00"
+      "last_seen": "2026-12-16T17:11:54.455964+00:00"
     },
     "caterpillar": {
       "name": "Caterpillar",
@@ -22273,7 +22275,8 @@
       "type": "product",
       "sectors": [
         "semiconductor fab project (Texas)",
-        "chip foundry"
+        "chip foundry",
+        "SpaceX chip fab project in Grimes County, Texas"
       ],
       "sector_tags": [
         "AI板块",
@@ -22281,9 +22284,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-03T16:11:30.518112+00:00",
-      "last_seen": "2026-12-09T00:10:37.959355+00:00"
+      "last_seen": "2026-12-16T17:11:56.067412+00:00"
     },
     "mitsubishi chemical": {
       "name": "Mitsubishi Chemical",
@@ -23011,9 +23014,9 @@
       ],
       "hot": "hot",
       "ticker": "STM",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-04T17:10:31.644320+00:00",
-      "last_seen": "2026-12-14T11:09:46.235211+00:00"
+      "last_seen": "2026-12-16T17:11:56.911781+00:00"
     },
     "picadvanced": {
       "name": "PICadvanced",
@@ -29838,6 +29841,106 @@
       "mentions": 1,
       "first_seen": "2026-12-16T16:10:15.142332+00:00",
       "last_seen": "2026-12-16T16:10:15.142332+00:00"
+    },
+    "renesas electronics": {
+      "name": "Renesas Electronics",
+      "type": "company",
+      "sectors": [
+        "MCUs / analog / power semiconductors"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T17:11:52.908946+00:00",
+      "last_seen": "2026-12-16T17:11:52.908946+00:00"
+    },
+    "sharp": {
+      "name": "Sharp Corporation",
+      "type": "company",
+      "sectors": [
+        "consumer electronics / devices"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T17:11:52.908946+00:00",
+      "last_seen": "2026-12-16T17:11:52.908946+00:00"
+    },
+    "globalstar": {
+      "name": "Globalstar",
+      "type": "company",
+      "sectors": [
+        "satellite communications / D2D"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T17:11:55.005193+00:00",
+      "last_seen": "2026-12-16T17:11:55.005193+00:00"
+    },
+    "state of texas": {
+      "name": "State of Texas",
+      "type": "institution",
+      "sectors": [
+        "US state government"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T17:11:56.067412+00:00",
+      "last_seen": "2026-12-16T17:11:56.067412+00:00"
+    },
+    "almae": {
+      "name": "Almae Technologies",
+      "type": "company",
+      "sectors": [
+        "InP lasers"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T17:11:56.911781+00:00",
+      "last_seen": "2026-12-16T17:11:56.911781+00:00"
+    },
+    "st lumiere": {
+      "name": "ST Lumiere",
+      "type": "technology",
+      "sectors": [
+        "cloud optical interconnect semiconductor platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T17:11:56.911781+00:00",
+      "last_seen": "2026-12-16T17:11:56.911781+00:00"
+    },
+    "arpae": {
+      "name": "ARPA-E",
+      "type": "institution",
+      "sectors": [
+        "DOE advanced energy research agency"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T17:11:57.944994+00:00",
+      "last_seen": "2026-12-16T17:11:57.944994+00:00"
     }
   },
   "edges": [
@@ -32980,6 +33083,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 01 Dec 2026 10:55:51 +0000",
           "added_at": "2026-12-01T11:11:23.281228+00:00"
+        },
+        {
+          "description": "AEP 702MW 怀俄明燃料电池项目采用 Bloom 技术",
+          "article_title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:06:46 +0000",
+          "added_at": "2026-12-16T17:11:57.944994+00:00"
         }
       ]
     },
@@ -33019,6 +33130,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 01 Dec 2026 10:55:51 +0000",
           "added_at": "2026-12-01T11:11:23.281228+00:00"
+        },
+        {
+          "description": "Oracle 计划在 Project Jupiter 园区部署最高 2.45GW Bloom 燃料电池作为主电源",
+          "article_title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:06:46 +0000",
+          "added_at": "2026-12-16T17:11:57.944994+00:00"
         }
       ]
     },
@@ -36315,6 +36434,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 15 Dec 2026 12:44:46 +0000",
           "added_at": "2026-12-15T13:12:24.149138+00:00"
+        },
+        {
+          "description": "Microsoft 是 Nscale 的主要客户",
+          "article_title": "Nscale in talks with Google for possible equity investment - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-in-talks-with-google-for-possible-equity-investment-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:41:40 +0000",
+          "added_at": "2026-12-16T17:11:54.455964+00:00"
         }
       ]
     },
@@ -36400,6 +36527,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 14 Dec 2026 13:56:34 +0000",
           "added_at": "2026-12-14T14:10:22.664447+00:00"
+        },
+        {
+          "description": "Nscale 西弗吉尼亚园区原定租给 Anthropic,目前因资金未到位暂停",
+          "article_title": "Nscale in talks with Google for possible equity investment - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-in-talks-with-google-for-possible-equity-investment-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:41:40 +0000",
+          "added_at": "2026-12-16T17:11:54.455964+00:00"
         }
       ]
     },
@@ -37705,6 +37840,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 01 Dec 2026 10:55:51 +0000",
           "added_at": "2026-12-01T11:11:23.281228+00:00"
+        },
+        {
+          "description": "NTT Data 与 Bloom 签署 900MW 燃料电池部署协议",
+          "article_title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:06:46 +0000",
+          "added_at": "2026-12-16T17:11:57.944994+00:00"
         }
       ]
     },
@@ -74565,6 +74708,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 16 Dec 2026 12:06:21 +0000",
           "added_at": "2026-12-16T13:09:35.245982+00:00"
+        },
+        {
+          "description": "Viasat 授予 Rocket Lab 5.91 亿美元合同,为 Equatys 建造 160 个卫星平台",
+          "article_title": "FCC approves Rocket Lab's $8bn deal to buy Iridium",
+          "article_url": "https://www.datacenterdynamics.com/en/news/fcc-approves-rocket-labs-8bn-deal-to-buy-iridium/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:35:04 +0000",
+          "added_at": "2026-12-16T17:11:55.005193+00:00"
         }
       ]
     },
@@ -74610,6 +74761,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 16 Dec 2026 12:06:21 +0000",
           "added_at": "2026-12-16T13:09:35.245982+00:00"
+        },
+        {
+          "description": "Rocket Lab 以 80 亿美元收购 Iridium,获得 8MHz L 波段 D2D 频谱、66 颗运营卫星星座及地面设施,已获 FCC 批准",
+          "article_title": "FCC approves Rocket Lab's $8bn deal to buy Iridium",
+          "article_url": "https://www.datacenterdynamics.com/en/news/fcc-approves-rocket-labs-8bn-deal-to-buy-iridium/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:35:04 +0000",
+          "added_at": "2026-12-16T17:11:55.005193+00:00"
         }
       ]
     },
@@ -75345,6 +75504,216 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 16 Dec 2026 16:00:10 +0000",
           "added_at": "2026-12-16T16:10:15.142332+00:00"
+        }
+      ]
+    },
+    {
+      "source": "renesas electronics",
+      "target": "sharp",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Renesas 以 850 亿日元(约 5.25 亿美元)收购 Sharp 龟山第二工厂的土地、建筑和设施,2027 年 4 月交割,用于量产功率半导体",
+          "article_title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
+          "article_url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 17:00:43 +0000",
+          "added_at": "2026-12-16T17:11:52.908946+00:00"
+        }
+      ]
+    },
+    {
+      "source": "renesas electronics",
+      "target": "sharp",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "交易后双方将探讨下一代技术开发上的潜在合作",
+          "article_title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
+          "article_url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 17:00:43 +0000",
+          "added_at": "2026-12-16T17:11:52.908946+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "nscale",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "据路透社报道,Google 与 Nscale 洽谈潜在股权投资,条件是 Nscale 采购 Google TPU(尚未达成)",
+          "article_title": "Nscale in talks with Google for possible equity investment - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-in-talks-with-google-for-possible-equity-investment-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:41:40 +0000",
+          "added_at": "2026-12-16T17:11:54.455964+00:00"
+        }
+      ]
+    },
+    {
+      "source": "broadcom",
+      "target": "nscale",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "据报道 Broadcom 曾接触 Nscale 探讨潜在业务关系,细节未披露",
+          "article_title": "Nscale in talks with Google for possible equity investment - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscale-in-talks-with-google-for-possible-equity-investment-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:41:40 +0000",
+          "added_at": "2026-12-16T17:11:54.455964+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "globalstar",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Amazon Leo 以 115 亿美元收购 Globalstar,今年已获 FCC 批准",
+          "article_title": "FCC approves Rocket Lab's $8bn deal to buy Iridium",
+          "article_url": "https://www.datacenterdynamics.com/en/news/fcc-approves-rocket-labs-8bn-deal-to-buy-iridium/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:35:04 +0000",
+          "added_at": "2026-12-16T17:11:55.005193+00:00"
+        }
+      ]
+    },
+    {
+      "source": "state of texas",
+      "target": "taiwan semiconductor manufacturing tsmc",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "德州向 TSMC Brazos County 226 亿美元园区提供约 3149 万美元 TEF 拨款和 2.3 亿美元 TSIF 拨款",
+          "article_title": "TSMC to invest $22.6bn in chip manufacturing hub in Brazos County, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:23:44 +0000",
+          "added_at": "2026-12-16T17:11:56.067412+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "terafab",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "SpaceX 计划在 Grimes County 建设 168 亿美元的 TeraFab,与 TSMC 新园区所在的 Brazos County 相邻",
+          "article_title": "TSMC to invest $22.6bn in chip manufacturing hub in Brazos County, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:23:44 +0000",
+          "added_at": "2026-12-16T17:11:56.067412+00:00"
+        }
+      ]
+    },
+    {
+      "source": "taiwan semiconductor manufacturing tsmc",
+      "target": "spacex",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Musk 确认曾与 TSMC 讨论 TeraFab,称 TSMC 最多可转租部分 Terafab",
+          "article_title": "TSMC to invest $22.6bn in chip manufacturing hub in Brazos County, Texas",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:23:44 +0000",
+          "added_at": "2026-12-16T17:11:56.067412+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stmicroelectronics",
+      "target": "almae",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "ST 收购 Almae 的 InP 激光技术和制造产能,金额未披露,将在法国 Tours 工厂扩产",
+          "article_title": "STMicrolectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical interconnect supply deal with AWS",
+          "article_url": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:22:57 +0000",
+          "added_at": "2026-12-16T17:11:56.911781+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stmicroelectronics",
+      "target": "amazoncom",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ST 与 AWS 签署数十亿美元协议,为 AI 数据中心云光互联供应激光产品",
+          "article_title": "STMicrolectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical interconnect supply deal with AWS",
+          "article_url": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:22:57 +0000",
+          "added_at": "2026-12-16T17:11:56.911781+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "stmicroelectronics",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "ST 向 AWS 发行最多 1360 万股认股权证(约 1.5%,约 5.55 亿美元),归属与激光产品采购付款挂钩",
+          "article_title": "STMicrolectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical interconnect supply deal with AWS",
+          "article_url": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:22:57 +0000",
+          "added_at": "2026-12-16T17:11:56.911781+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stmicroelectronics",
+      "target": "st lumiere",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "ST 发布 ST Lumiere 云光互联半导体技术平台",
+          "article_title": "STMicrolectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical interconnect supply deal with AWS",
+          "article_url": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:22:57 +0000",
+          "added_at": "2026-12-16T17:11:56.911781+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of energy",
+      "target": "arpae",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "ARPA-E 隶属 DOE,宣布最高 3000 万美元 SOLIDD 固体碳燃料电池资助计划",
+          "article_title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:06:46 +0000",
+          "added_at": "2026-12-16T17:11:57.944994+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "american electric power",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Google 与 AEP 签署 20 年 PPA,承购怀俄明州 702MW 采用 Bloom 技术的燃料电池项目电力",
+          "article_title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 16:06:46 +0000",
+          "added_at": "2026-12-16T17:11:57.944994+00:00"
         }
       ]
     }
@@ -90316,6 +90685,105 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 16 Dec 2026 16:00:10 +0000",
       "added_at": "2026-12-16T16:10:15.961140+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Renesas 收购 Sharp 龟山工厂扩产 300mm 功率半导体,明确瞄准 AI 数据中心需求;电进数据中心后的高效功率转换成为新瓶颈,利好功率器件和数据中心电源链,但器件类型和量产时间未公布",
+      "article_title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
+      "article_url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 17:00:43 +0000",
+      "added_at": "2026-12-16T17:11:53.181555+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "功率半导体和数据中心模拟芯片属于 AI 基础设施配套层,Renesas 扩产是间接利好;产能 2027 年 4 月交割后还需翻新认证,兑现较晚",
+      "article_title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
+      "article_url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 17:00:43 +0000",
+      "added_at": "2026-12-16T17:11:53.448476+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Renesas 考虑在新厂同时生产汽车和工业设备芯片,对车载/工业端侧设备有一定支撑,但公告仅为'考虑中'",
+      "article_title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
+      "article_url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 17:00:43 +0000",
+      "added_at": "2026-12-16T17:11:53.721844+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "(单一匿名信源)Google 拟以股权投资换取 Nscale 采购 TPU;neocloud 的瓶颈是资本而非需求,能以芯片换股权补位的 Google/Broadcom 等基础设施层更确定,缺乏背书的 neocloud 风险上升",
+      "article_title": "Nscale in talks with Google for possible equity investment - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nscale-in-talks-with-google-for-possible-equity-investment-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 16:41:40 +0000",
+      "added_at": "2026-12-16T17:11:54.731962+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "FCC 批准 Rocket Lab 80 亿美元收购 Iridium,D2D 频谱成为太空经济真正稀缺资源;Rocket Lab 变成发射+制造+运营+频谱的垂直一体化公司,利好握有频谱的运营商与卫星制造链,需关注交割与融资安排",
+      "article_title": "FCC approves Rocket Lab's $8bn deal to buy Iridium",
+      "article_url": "https://www.datacenterdynamics.com/en/news/fcc-approves-rocket-labs-8bn-deal-to-buy-iridium/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 16:35:04 +0000",
+      "added_at": "2026-12-16T17:11:55.284180+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "D2D 和卫星物联网让偏远终端不依赖地面基站联网,对端侧设备连接是间接支撑,目前尚无具体订单",
+      "article_title": "FCC approves Rocket Lab's $8bn deal to buy Iridium",
+      "article_url": "https://www.datacenterdynamics.com/en/news/fcc-approves-rocket-labs-8bn-deal-to-buy-iridium/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 16:35:04 +0000",
+      "added_at": "2026-12-16T17:11:55.558128+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "TSMC 正式宣布 226 亿美元德州 Brazos County 园区并获州补贴,与 SpaceX TeraFab 相邻形成先进制程集群;利好 TSMC、其 AI 芯片客户及半导体设备材料链,但制程与时间表未公开",
+      "article_title": "TSMC to invest $22.6bn in chip manufacturing hub in Brazos County, Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 16:23:44 +0000",
+      "added_at": "2026-12-16T17:11:56.350391+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "晶圆厂与数据中心同为高耗能高耗水负荷,德州电力需求再添大型工业用户,利好当地发电与输配电基础设施",
+      "article_title": "TSMC to invest $22.6bn in chip manufacturing hub in Brazos County, Texas",
+      "article_url": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 16:23:44 +0000",
+      "added_at": "2026-12-16T17:11:56.634907+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "ST 获 AWS 数十亿美元激光供应协议并收购 Almae InP 激光产能,AWS 以认股权证锁定供应;光互联瓶颈落在激光光源产能,利好 InP 激光器与硅光平台厂商,协议金额未披露",
+      "article_title": "STMicrolectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical interconnect supply deal with AWS",
+      "article_url": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 16:22:57 +0000",
+      "added_at": "2026-12-16T17:11:57.194413+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "ARPA-E 拨款最高 3000 万美元研发固体碳燃料电池;数据中心瓶颈在并网排队,燃料电池已成表后主电源选项,短期利好 Bloom 等已商业化 SOFC 厂商,固体碳路线仍在实验室阶段",
+      "article_title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 16:06:46 +0000",
+      "added_at": "2026-12-16T17:11:58.233297+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "政策继续为 AI 数据中心表后发电储备技术路线,属缓解电力约束的间接支撑",
+      "article_title": "US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 16:06:46 +0000",
+      "added_at": "2026-12-16T17:11:58.503075+00:00"
     }
   ]
 }
