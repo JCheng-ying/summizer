@@ -463,9 +463,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 78,
+      "mentions": 79,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T04:09:26.451999+00:00"
+      "last_seen": "2026-12-16T20:10:06.516123+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -569,9 +569,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 104,
+      "mentions": 105,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T18:11:43.675009+00:00"
+      "last_seen": "2026-12-16T20:10:06.516123+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -3067,16 +3067,17 @@
       "sectors": [
         "standards agency",
         "standards / quantum research",
-        "standards body"
+        "standards body",
+        "standards"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-09T05:41:43.641813+00:00",
-      "last_seen": "2026-12-15T15:11:22.506965+00:00"
+      "last_seen": "2026-12-16T20:10:06.516123+00:00"
     },
     "deepseek": {
       "name": "DeepSeek",
@@ -5809,9 +5810,9 @@
       ],
       "hot": "hot",
       "ticker": "BX",
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-11-06T07:01:18.116586+00:00",
-      "last_seen": "2026-12-14T13:09:51.186759+00:00"
+      "last_seen": "2026-12-16T20:10:05.948526+00:00"
     },
     "martin uav": {
       "name": "Martin UAV",
@@ -6632,9 +6633,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-09T06:06:12.402871+00:00",
-      "last_seen": "2026-12-08T00:11:30.054754+00:00"
+      "last_seen": "2026-12-16T20:10:05.948526+00:00"
     },
     "marvell": {
       "name": "Marvell Technology",
@@ -8343,17 +8344,19 @@
         "aerospace & defense",
         "aerospace / defense",
         "defense / IT / sovereign cloud",
-        "defense & aerospace"
+        "defense & aerospace",
+        "data security / HSM"
       ],
       "sector_tags": [
         "太空经济板块",
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-13T10:11:33.875226+00:00",
-      "last_seen": "2026-11-30T23:06:03.995113+00:00"
+      "last_seen": "2026-12-16T20:10:06.516123+00:00"
     },
     "leonardo": {
       "name": "Leonardo",
@@ -8453,9 +8456,9 @@
       ],
       "hot": "hot",
       "ticker": "GS",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-13T10:11:34.590052+00:00",
-      "last_seen": "2026-12-14T21:09:41.400364+00:00"
+      "last_seen": "2026-12-16T20:10:05.948526+00:00"
     },
     "quinbrook infrastructure partners": {
       "name": "Quinbrook Infrastructure Partners",
@@ -10790,9 +10793,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-12-16T00:10:37.162595+00:00"
+      "last_seen": "2026-12-16T20:10:05.948526+00:00"
     },
     "noeri": {
       "name": "Noeri",
@@ -13364,16 +13367,17 @@
       "name": "Kyndryl",
       "type": "company",
       "sectors": [
-        "IT infrastructure services / data centers"
+        "IT infrastructure services / data centers",
+        "IT infrastructure services"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": "KD",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T16:11:37.528779+00:00",
-      "last_seen": "2026-11-18T16:11:37.528779+00:00"
+      "last_seen": "2026-12-16T20:10:06.516123+00:00"
     },
     "elementl power": {
       "name": "Elementl Power",
@@ -23607,7 +23611,8 @@
       "name": "National Security Agency",
       "type": "institution",
       "sectors": [
-        "US signals intelligence / cybersecurity agency"
+        "US signals intelligence / cybersecurity agency",
+        "signals intelligence"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -23615,9 +23620,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-07T02:10:29.592844+00:00",
-      "last_seen": "2026-12-08T20:10:48.037164+00:00"
+      "last_seen": "2026-12-16T20:10:06.516123+00:00"
     },
     "qinetiq": {
       "name": "QinetiQ",
@@ -30042,6 +30047,34 @@
       "mentions": 1,
       "first_seen": "2026-12-16T18:11:44.490731+00:00",
       "last_seen": "2026-12-16T18:11:44.490731+00:00"
+    },
+    "cyera": {
+      "name": "Cyera",
+      "type": "company",
+      "sectors": [
+        "AI agent data security"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T20:10:05.948526+00:00",
+      "last_seen": "2026-12-16T20:10:05.948526+00:00"
+    },
+    "cyberstarts": {
+      "name": "Cyberstarts",
+      "type": "company",
+      "sectors": [
+        "cybersecurity venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T20:10:05.948526+00:00",
+      "last_seen": "2026-12-16T20:10:05.948526+00:00"
     }
   },
   "edges": [
@@ -75960,6 +75993,111 @@
           "added_at": "2026-12-16T18:11:44.490731+00:00"
         }
       ]
+    },
+    {
+      "source": "cyberstarts",
+      "target": "cyera",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Cyera 10 亿美元融资,估值 200 亿美元",
+          "article_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "article_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 19:13:34 +0000",
+          "added_at": "2026-12-16T20:10:05.948526+00:00"
+        }
+      ]
+    },
+    {
+      "source": "goldman sachs",
+      "target": "cyera",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Cyera 10 亿美元融资",
+          "article_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "article_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 19:13:34 +0000",
+          "added_at": "2026-12-16T20:10:05.948526+00:00"
+        }
+      ]
+    },
+    {
+      "source": "accel",
+      "target": "cyera",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Cyera 10 亿美元融资",
+          "article_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "article_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 19:13:34 +0000",
+          "added_at": "2026-12-16T20:10:05.948526+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sequoia capital",
+      "target": "cyera",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Cyera 10 亿美元融资",
+          "article_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "article_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 19:13:34 +0000",
+          "added_at": "2026-12-16T20:10:05.948526+00:00"
+        }
+      ]
+    },
+    {
+      "source": "blackstone",
+      "target": "cyera",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Cyera 10 亿美元融资",
+          "article_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "article_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 19:13:34 +0000",
+          "added_at": "2026-12-16T20:10:05.948526+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "national security agency",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Anthropic 用未发布模型发现经典密码学数学弱点后私下告知美国政府,未公开技术细节",
+          "article_title": "People are freaking out over encryption. Is this Y2K all over again – or worse?",
+          "article_url": "https://siliconangle.com/2026/12/16/people-are-freaking-out-over-encryption-is-this-y2k-all-over-again-or-worse/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 19:47:31 +0000",
+          "added_at": "2026-12-16T20:10:06.516123+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "national security agency",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "OpenAI 研究人员发现现有密码学数学弱点后私下告知美国政府,未公开技术细节",
+          "article_title": "People are freaking out over encryption. Is this Y2K all over again – or worse?",
+          "article_url": "https://siliconangle.com/2026/12/16/people-are-freaking-out-over-encryption-is-this-y2k-all-over-again-or-worse/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 19:47:31 +0000",
+          "added_at": "2026-12-16T20:10:06.516123+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -91100,6 +91238,33 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 16 Dec 2026 17:39:53 +0000",
       "added_at": "2026-12-16T18:11:45.272064+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Cyera 以 200 亿美元估值融资 10 亿美元做 Agent 数据层运行时控制,Agent 安全层成熟降低企业部署门槛、间接扩大推理需求;但半年估值翻近一倍、资金拥挤,产品指标未经独立验证",
+      "article_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "article_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 16 Dec 2026 19:13:34 +0000",
+      "added_at": "2026-12-16T20:10:06.234245+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "AI 实验室披露与 NSA 加速令让 PQC 迁移从远期风险变成当期预算,印证市场对实用量子机时间表的提前预期;但当期拿到订单的是密码学发现、HSM/密钥管理与集成服务层,而非量子硬件",
+      "article_title": "People are freaking out over encryption. Is this Y2K all over again – or worse?",
+      "article_url": "https://siliconangle.com/2026/12/16/people-are-freaking-out-over-encryption-is-this-y2k-all-over-again-or-worse/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 19:47:31 +0000",
+      "added_at": "2026-12-16T20:10:06.798459+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "前沿模型开始成为发现密码学弱点的工具,AI 实验室国家安全地位上升,同时伴随更多研究与使用限制的监管约束",
+      "article_title": "People are freaking out over encryption. Is this Y2K all over again – or worse?",
+      "article_url": "https://siliconangle.com/2026/12/16/people-are-freaking-out-over-encryption-is-this-y2k-all-over-again-or-worse/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 19:47:31 +0000",
+      "added_at": "2026-12-16T20:10:07.069663+00:00"
     }
   ]
 }
