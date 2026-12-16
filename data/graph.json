@@ -272,9 +272,9 @@
         "GPUs and AI software",
         "GPU / AI infrastructure"
       ],
-      "mentions": 188,
+      "mentions": 189,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-15T22:09:30.506622+00:00",
+      "last_seen": "2026-12-16T11:11:23.671393+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -498,7 +498,8 @@
         "e-commerce / cloud / devices",
         "cloud / Amazon Leo LEO constellation",
         "cloud computing, e-commerce",
-        "cloud / AI models"
+        "cloud / AI models",
+        "hyperscaler / AWS"
       ],
       "sector_tags": [
         "AI板块",
@@ -510,9 +511,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 66,
+      "mentions": 67,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T22:09:30.506622+00:00"
+      "last_seen": "2026-12-16T11:11:22.863004+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -6443,9 +6444,9 @@
       ],
       "hot": "hot",
       "ticker": "EQIX",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-09T06:06:08.786657+00:00",
-      "last_seen": "2026-12-15T15:11:23.042273+00:00"
+      "last_seen": "2026-12-16T11:11:23.671393+00:00"
     },
     "tallgrass energy": {
       "name": "Tallgrass Energy",
@@ -15111,16 +15112,17 @@
       "name": "Silicon Quantum Computing",
       "type": "company",
       "sectors": [
-        "silicon quantum computing hardware"
+        "silicon quantum computing hardware",
+        "silicon spin qubits / atomic-precision manufacturing"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-20T10:10:31.739098+00:00",
-      "last_seen": "2026-11-20T10:10:31.739098+00:00"
+      "last_seen": "2026-12-16T11:11:21.554070+00:00"
     },
     "allstate": {
       "name": "Allstate",
@@ -18825,16 +18827,18 @@
       "sectors": [
         "military / defense HPC",
         "military",
-        "defense"
+        "defense",
+        "defense / research funding"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-26T15:43:08.919154+00:00",
-      "last_seen": "2026-12-15T13:12:21.865430+00:00"
+      "last_seen": "2026-12-16T11:11:22.326812+00:00"
     },
     "rbc signals": {
       "name": "RBC Signals",
@@ -23929,16 +23933,17 @@
       "type": "company",
       "sectors": [
         "quantum cryogenic infrastructure (ColdCloud)",
-        "dilution refrigerators / cryogenic infrastructure"
+        "dilution refrigerators / cryogenic infrastructure",
+        "cryogenics / dilution refrigerators"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-07T15:11:44.113279+00:00",
-      "last_seen": "2026-12-15T09:09:35.499316+00:00"
+      "last_seen": "2026-12-16T11:11:21.554070+00:00"
     },
     "nord quantique": {
       "name": "Nord Quantique",
@@ -29194,6 +29199,110 @@
       "mentions": 1,
       "first_seen": "2026-12-16T10:09:57.890027+00:00",
       "last_seen": "2026-12-16T10:09:57.890027+00:00"
+    },
+    "air force office of scientific research": {
+      "name": "Air Force Office of Scientific Research",
+      "type": "institution",
+      "sectors": [
+        "defense basic research funding"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T11:11:22.326812+00:00",
+      "last_seen": "2026-12-16T11:11:22.326812+00:00"
+    },
+    "laboratory for physical sciences": {
+      "name": "Laboratory for Physical Sciences",
+      "type": "institution",
+      "sectors": [
+        "government quantum research lab"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T11:11:22.326812+00:00",
+      "last_seen": "2026-12-16T11:11:22.326812+00:00"
+    },
+    "singapore economic development board": {
+      "name": "Singapore Economic Development Board",
+      "type": "institution",
+      "sectors": [
+        "government investment promotion"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T11:11:22.863004+00:00",
+      "last_seen": "2026-12-16T11:11:22.863004+00:00"
+    },
+    "edpr": {
+      "name": "EDPR",
+      "type": "company",
+      "sectors": [
+        "renewable energy developer"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T11:11:22.863004+00:00",
+      "last_seen": "2026-12-16T11:11:22.863004+00:00"
+    },
+    "sembcorp": {
+      "name": "Sembcorp",
+      "type": "company",
+      "sectors": [
+        "energy / renewables"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T11:11:22.863004+00:00",
+      "last_seen": "2026-12-16T11:11:22.863004+00:00"
+    },
+    "upcloud": {
+      "name": "UpCloud",
+      "type": "company",
+      "sectors": [
+        "European cloud / GPU cloud"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T11:11:23.671393+00:00",
+      "last_seen": "2026-12-16T11:11:23.671393+00:00"
+    },
+    "kolo": {
+      "name": "Kolo",
+      "type": "company",
+      "sectors": [
+        "Nordic data center operator"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T11:11:23.671393+00:00",
+      "last_seen": "2026-12-16T11:11:23.671393+00:00"
     }
   },
   "edges": [
@@ -73757,6 +73866,141 @@
           "added_at": "2026-12-16T10:09:58.912791+00:00"
         }
       ]
+    },
+    {
+      "source": "silicon quantum computing",
+      "target": "maybell quantum",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "SQC 与 Maybell 签多年合作,2027 年在悉尼设施部署 ColdCloud 集中式低温制冷平台,随 QPU 研发模块化扩容",
+          "article_title": "SQC Partners with Maybell Quantum on Cryogenic Cooling Infrastructure",
+          "article_url": "https://thequantuminsider.com/2026/12/16/sqc-maybell-quantum-cryogenic-cooling-infrastructure/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 09:46:36 +0000",
+          "added_at": "2026-12-16T11:11:21.554070+00:00"
+        }
+      ]
+    },
+    {
+      "source": "air force office of scientific research",
+      "target": "laboratory for physical sciences",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "AFOSR 与 LPS 联合发布 INQS 新一轮资助,最多八个项目、单项最高 150 万美元,寻找面向容错量子计算的全新 qubit 设计",
+          "article_title": "US Air Force Opens Search for Fundamentally New Qubit Designs",
+          "article_url": "https://thequantuminsider.com/2026/12/16/us-air-force-opens-search-for-fundamentally-new-qubit-designs/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 09:35:57 +0000",
+          "added_at": "2026-12-16T11:11:22.326812+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us air force",
+      "target": "air force office of scientific research",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AFOSR 是美国空军的科学研究资助机构,负责本轮新型 qubit 资助",
+          "article_title": "US Air Force Opens Search for Fundamentally New Qubit Designs",
+          "article_url": "https://thequantuminsider.com/2026/12/16/us-air-force-opens-search-for-fundamentally-new-qubit-designs/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 09:35:57 +0000",
+          "added_at": "2026-12-16T11:11:22.326812+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "singapore economic development board",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AWS 与新加坡 EDB 签不具约束力 MoU,在新加坡建立 100MW 数据中心容量并合作推动 AI 采用与人才培养",
+          "article_title": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 10:58:21 +0000",
+          "added_at": "2026-12-16T11:11:22.863004+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "edpr",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "AWS 是 EDPR 在新加坡 62MW 太阳能项目的主要购电方",
+          "article_title": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 10:58:21 +0000",
+          "added_at": "2026-12-16T11:11:22.863004+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "sembcorp",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "AWS 是 Sembcorp 在新加坡 17.6MW 太阳能项目的主要购电方",
+          "article_title": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+          "article_url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 10:58:21 +0000",
+          "added_at": "2026-12-16T11:11:22.863004+00:00"
+        }
+      ]
+    },
+    {
+      "source": "upcloud",
+      "target": "kolo",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "UpCloud 在 Kolo 的 SE3 Piteå 数据中心开设节点,水电供电、最多 65% 时间自然冷却",
+          "article_title": "UpCloud pledges €45m investment in Swedish cloud capacity",
+          "article_url": "https://www.datacenterdynamics.com/en/news/upcloud-pledges-45m-investment-in-swedish-cloud-capacity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 10:56:15 +0000",
+          "added_at": "2026-12-16T11:11:23.671393+00:00"
+        }
+      ]
+    },
+    {
+      "source": "upcloud",
+      "target": "equinix",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "UpCloud 斯德哥尔摩节点 2027 年 1 月上线,托管在 Equinix SK2 数据中心,余热接入区域供热",
+          "article_title": "UpCloud pledges €45m investment in Swedish cloud capacity",
+          "article_url": "https://www.datacenterdynamics.com/en/news/upcloud-pledges-45m-investment-in-swedish-cloud-capacity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 10:56:15 +0000",
+          "added_at": "2026-12-16T11:11:23.671393+00:00"
+        }
+      ]
+    },
+    {
+      "source": "upcloud",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "UpCloud 在 Piteå 部署 Nvidia RTX Pro 6000 和 B200 GPU,第一阶段容量几乎售罄",
+          "article_title": "UpCloud pledges €45m investment in Swedish cloud capacity",
+          "article_url": "https://www.datacenterdynamics.com/en/news/upcloud-pledges-45m-investment-in-swedish-cloud-capacity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 10:56:15 +0000",
+          "added_at": "2026-12-16T11:11:23.671393+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -88483,6 +88727,60 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 16 Dec 2026 09:49:32 +0000",
       "added_at": "2026-12-16T10:09:59.465114+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "新闻稿(双方利益相关):SQC 2027 年在悉尼部署 Maybell ColdCloud 集中供冷,说明制冷正从'一台处理器一台稀释制冷机'走向数据中心式按节点分配,利好低温制冷平台和低温电子学/布线环节;未披露制冷功率等数据,未经独立验证",
+      "article_title": "SQC Partners with Maybell Quantum on Cryogenic Cooling Infrastructure",
+      "article_url": "https://thequantuminsider.com/2026/12/16/sqc-maybell-quantum-cryogenic-cooling-infrastructure/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 09:46:36 +0000",
+      "added_at": "2026-12-16T11:11:21.823459+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "美国空军 INQS 新一轮资助从改进现有 qubit 转向寻找全新 qubit(极性分子、分子离子、高熵合金超导、Majorana、二维材料)及异构 qubit 架构,说明政府层面对技术路线尚无共识;规模小(最多 8 项、单项≤150 万美元),主要利好材料/纳米加工与制冷、控制电子学等通用实验基础设施,属方向性信号",
+      "article_title": "US Air Force Opens Search for Fundamentally New Qubit Designs",
+      "article_url": "https://thequantuminsider.com/2026/12/16/us-air-force-opens-search-for-fundamentally-new-qubit-designs/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 09:35:57 +0000",
+      "added_at": "2026-12-16T11:11:22.596749+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AWS 与新加坡 EDB 签 100MW 数据中心容量 MoU(不具约束力),在新加坡配额制下单家拿到的容量超过以往整轮分配,确认东南亚 AI 算力需求仍在扩张,手握配额的数据中心运营商资产更稀缺",
+      "article_title": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+      "article_url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 10:58:21 +0000",
+      "added_at": "2026-12-16T11:11:23.136099+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "新加坡数据中心扩张受土地、电力配额和 PUE/WUE 能效门槛约束,AWS 依靠再生水冷却和本地太阳能 PPA 支撑审批,利好热带高效散热/电源设备及本地稀缺的绿电供给方",
+      "article_title": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+      "article_url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 10:58:21 +0000",
+      "added_at": "2026-12-16T11:11:23.401984+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "芬兰 UpCloud 投 4,500 万欧元扩瑞典 GPU 云、首期 B200 容量几乎售罄,欧洲本土'主权云'需求接得住,但规模小;算力层仍落到 Nvidia,轻资产云厂商依赖托管商存量容量",
+      "article_title": "UpCloud pledges €45m investment in Swedish cloud capacity",
+      "article_url": "https://www.datacenterdynamics.com/en/news/upcloud-pledges-45m-investment-in-swedish-cloud-capacity/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 10:56:15 +0000",
+      "added_at": "2026-12-16T11:11:23.955394+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "瑞典电网暂停大负荷并网期间,UpCloud 租用已有电力的 Kolo/Equinix 机房绕开瓶颈,印证存量并网容量被重新定价;水电+自然冷却+余热回收是北欧数据中心的具体能源优势",
+      "article_title": "UpCloud pledges €45m investment in Swedish cloud capacity",
+      "article_url": "https://www.datacenterdynamics.com/en/news/upcloud-pledges-45m-investment-in-swedish-cloud-capacity/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 10:56:15 +0000",
+      "added_at": "2026-12-16T11:11:24.219910+00:00"
     }
   ]
 }
