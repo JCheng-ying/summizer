@@ -567,9 +567,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 100,
+      "mentions": 101,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T04:09:26.451999+00:00"
+      "last_seen": "2026-12-16T10:09:58.912791+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1258,7 +1258,8 @@
         "trapped-ion quantum computing",
         "trapped-ion quantum computing, quantum networking & QKD",
         "trapped-ion quantum computing, networking",
-        "trapped-ion quantum computing / quantum sensing"
+        "trapped-ion quantum computing / quantum sensing",
+        "trapped-ion quantum computing / quantum networking"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1266,9 +1267,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-15T19:11:14.679302+00:00"
+      "last_seen": "2026-12-16T10:09:57.890027+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -2088,9 +2089,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 89,
+      "mentions": 90,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T23:10:07.096046+00:00"
+      "last_seen": "2026-12-16T10:09:58.912791+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -5582,7 +5583,8 @@
       "type": "company",
       "sectors": [
         "data center developer",
-        "data center developer (ex-bitcoin miner)"
+        "data center developer (ex-bitcoin miner)",
+        "data center developer / former bitcoin miner"
       ],
       "sector_tags": [
         "AI板块",
@@ -5590,9 +5592,9 @@
       ],
       "hot": null,
       "ticker": "WULF",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-06T07:01:16.950330+00:00",
-      "last_seen": "2026-11-20T12:10:34.960334+00:00"
+      "last_seen": "2026-12-16T10:09:58.912791+00:00"
     },
     "fluor": {
       "name": "Fluor",
@@ -18700,16 +18702,17 @@
       "sectors": [
         "photonic quantum / single-photon sources",
         "deterministic photonic quantum computing",
-        "photonic quantum computing / deterministic photon sources"
+        "photonic quantum computing / deterministic photon sources",
+        "photonic quantum computing / photon sources"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-26T15:43:05.242255+00:00",
-      "last_seen": "2026-12-02T11:10:08.263480+00:00"
+      "last_seen": "2026-12-16T10:09:57.890027+00:00"
     },
     "equal1": {
       "name": "Equal1",
@@ -29133,6 +29136,64 @@
       "mentions": 1,
       "first_seen": "2026-12-16T03:09:23.377765+00:00",
       "last_seen": "2026-12-16T03:09:23.377765+00:00"
+    },
+    "single quantum": {
+      "name": "Single Quantum",
+      "type": "company",
+      "sectors": [
+        "single-photon detectors"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T10:09:57.890027+00:00",
+      "last_seen": "2026-12-16T10:09:57.890027+00:00"
+    },
+    "siphotonic": {
+      "name": "SiPhotonIC",
+      "type": "company",
+      "sectors": [
+        "photonic integrated circuits"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T10:09:57.890027+00:00",
+      "last_seen": "2026-12-16T10:09:57.890027+00:00"
+    },
+    "symbion": {
+      "name": "Symbion",
+      "type": "company",
+      "sectors": [
+        "science park / facility provider"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T10:09:57.890027+00:00",
+      "last_seen": "2026-12-16T10:09:57.890027+00:00"
+    },
+    "innovation fund denmark": {
+      "name": "Innovation Fund Denmark",
+      "type": "institution",
+      "sectors": [
+        "public research funding"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T10:09:57.890027+00:00",
+      "last_seen": "2026-12-16T10:09:57.890027+00:00"
     }
   },
   "edges": [
@@ -60326,6 +60387,14 @@
           "source_name": "The Quantum Insider",
           "published": "Thu, 03 Dec 2026 09:49:50 +0000",
           "added_at": "2026-12-03T11:10:19.180394+00:00"
+        },
+        {
+          "description": "Google 为 Anthropic 在 TeraWulf 肯塔基园区的 190 亿美元租金支付提供担保",
+          "article_title": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 09:49:32 +0000",
+          "added_at": "2026-12-16T10:09:58.912791+00:00"
         }
       ]
     },
@@ -73596,6 +73665,96 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 16 Dec 2026 02:15:46 +0000",
           "added_at": "2026-12-16T03:09:23.377765+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sparrow quantum",
+      "target": "single quantum",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Sparrow 牵头、Single Quantum 提供单光子探测技术,共同建设哥本哈根光量子测试与集成中心 OPTIC",
+          "article_title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
+          "article_url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 09:26:38 +0000",
+          "added_at": "2026-12-16T10:09:57.890027+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sparrow quantum",
+      "target": "siphotonic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "SiPhotonIC 为 OPTIC 首批试运行提供光子集成电路",
+          "article_title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
+          "article_url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 09:26:38 +0000",
+          "added_at": "2026-12-16T10:09:57.890027+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sparrow quantum",
+      "target": "symbion",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Symbion 为 OPTIC 提供场地和基础设施",
+          "article_title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
+          "article_url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 09:26:38 +0000",
+          "added_at": "2026-12-16T10:09:57.890027+00:00"
+        }
+      ]
+    },
+    {
+      "source": "innovation fund denmark",
+      "target": "sparrow quantum",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "丹麦创新基金为 OPTIC 项目提供 3,890 万丹麦克朗(约 520 万欧元)资助,总预算约 1,070 万欧元",
+          "article_title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
+          "article_url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 09:26:38 +0000",
+          "added_at": "2026-12-16T10:09:57.890027+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ionq",
+      "target": "sparrow quantum",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "IonQ 书面支持 OPTIC,称其为元件供应商和系统开发商提供共享的集成测试环境(仅为支持表态)",
+          "article_title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
+          "article_url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 16 Dec 2026 09:26:38 +0000",
+          "added_at": "2026-12-16T10:09:57.890027+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "terawulf",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Anthropic 以约 190 亿美元、20 年租约租用 Justified 园区,并据报道承担 TeraWulf 52.5 亿美元票据中超过 8.6% 的利息部分",
+          "article_title": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 09:49:32 +0000",
+          "added_at": "2026-12-16T10:09:58.912791+00:00"
         }
       ]
     }
@@ -88297,6 +88456,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 16 Dec 2026 08:00:00 +0000",
       "added_at": "2026-12-16T08:09:34.855968+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "新闻稿(Sparrow 利益相关):欧洲集资 1,070 万欧元建光量子公共测试与集成中心,说明光量子瓶颈从单件性能转向多厂商元件的集成与测试标准,利好探测器、光子集成电路代工和量子控制等'卖铲子'环节,但 2029 年才开放,属早期信号",
+      "article_title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
+      "article_url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 16 Dec 2026 09:26:38 +0000",
+      "added_at": "2026-12-16T10:09:58.158067+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic 为 TeraWulf 52.5 亿美元票据补贴 8.6% 以上的利息(票据预期收益率近 11%),算力项目得以推进,但说明 AI 基础设施融资收紧、需求方开始自担利率风险,对 Anthropic 财务稳健性要打折看",
+      "article_title": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 09:49:32 +0000",
+      "added_at": "2026-12-16T10:09:59.186471+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "铝厂旧址 480MW 园区融资打通,手握存量电网接入的'矿工转 AI'开发商仍是稀缺资源持有者,EPC 和电气设备订单继续确认,但开发商资金成本明显上升",
+      "article_title": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 09:49:32 +0000",
+      "added_at": "2026-12-16T10:09:59.465114+00:00"
     }
   ]
 }
