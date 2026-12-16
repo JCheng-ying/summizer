@@ -461,9 +461,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 75,
+      "mentions": 77,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T01:09:19.244602+00:00"
+      "last_seen": "2026-12-16T00:10:37.162595+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -564,9 +564,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 98,
+      "mentions": 99,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T14:11:21.618671+00:00"
+      "last_seen": "2026-12-16T00:10:37.162595+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -7140,9 +7140,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-10T05:12:47.804011+00:00",
-      "last_seen": "2026-12-04T00:09:40.472848+00:00"
+      "last_seen": "2026-12-16T00:10:36.558986+00:00"
     },
     "anduril": {
       "name": "Anduril",
@@ -7767,9 +7767,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-12-08T23:11:34.109586+00:00"
+      "last_seen": "2026-12-16T00:10:37.162595+00:00"
     },
     "founders fund": {
       "name": "Founders Fund",
@@ -7795,9 +7795,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-11-12T04:06:43.553496+00:00"
+      "last_seen": "2026-12-16T00:10:37.162595+00:00"
     },
     "capitalg": {
       "name": "CapitalG",
@@ -9192,9 +9192,9 @@
       ],
       "hot": "hot",
       "ticker": "CRM",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-13T21:09:37.045387+00:00",
-      "last_seen": "2026-12-09T18:10:34.771426+00:00"
+      "last_seen": "2026-12-16T00:10:36.558986+00:00"
     },
     "mirendil": {
       "name": "Mirendil",
@@ -10717,9 +10717,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-12-15T21:10:23.639630+00:00"
+      "last_seen": "2026-12-16T00:10:36.558986+00:00"
     },
     "khosla ventures": {
       "name": "Khosla Ventures",
@@ -10764,9 +10764,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-12-08T14:12:09.122165+00:00"
+      "last_seen": "2026-12-16T00:10:37.162595+00:00"
     },
     "noeri": {
       "name": "Noeri",
@@ -11822,9 +11822,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T15:11:14.452924+00:00",
-      "last_seen": "2026-12-02T00:11:16.502510+00:00"
+      "last_seen": "2026-12-16T00:10:37.162595+00:00"
     },
     "gv": {
       "name": "GV",
@@ -20895,9 +20895,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T00:11:16.502510+00:00",
-      "last_seen": "2026-12-02T00:11:16.502510+00:00"
+      "last_seen": "2026-12-16T00:10:37.162595+00:00"
     },
     "sofi": {
       "name": "SoFi Technologies",
@@ -23129,16 +23129,17 @@
       "name": "Goodfire",
       "type": "company",
       "sectors": [
-        "AI interpretability"
+        "AI interpretability",
+        "AI interpretability / safety auditing"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-05T05:24:40.213739+00:00",
-      "last_seen": "2026-12-05T05:24:40.213739+00:00"
+      "last_seen": "2026-12-16T00:10:36.558986+00:00"
     },
     "transluce": {
       "name": "Transluce",
@@ -24337,9 +24338,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-07T23:10:20.758844+00:00",
-      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+      "last_seen": "2026-12-16T00:10:36.558986+00:00"
     },
     "hrt ventures": {
       "name": "HRT Ventures",
@@ -28993,6 +28994,73 @@
       "mentions": 1,
       "first_seen": "2026-12-15T23:10:07.096046+00:00",
       "last_seen": "2026-12-15T23:10:07.096046+00:00"
+    },
+    "zanbato": {
+      "name": "Zanbato",
+      "type": "institution",
+      "sectors": [
+        "investor"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T00:10:36.558986+00:00",
+      "last_seen": "2026-12-16T00:10:36.558986+00:00"
+    },
+    "sound ventures": {
+      "name": "Sound Ventures",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T00:10:36.558986+00:00",
+      "last_seen": "2026-12-16T00:10:36.558986+00:00"
+    },
+    "juniper ventures": {
+      "name": "Juniper Ventures",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T00:10:36.558986+00:00",
+      "last_seen": "2026-12-16T00:10:36.558986+00:00"
+    },
+    "menlo park ventures": {
+      "name": "Menlo Park Ventures",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T00:10:36.558986+00:00",
+      "last_seen": "2026-12-16T00:10:36.558986+00:00"
+    },
+    "irregular": {
+      "name": "Irregular",
+      "type": "company",
+      "sectors": [
+        "AI model cybersecurity evaluation / red teaming"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T00:10:37.162595+00:00",
+      "last_seen": "2026-12-16T00:10:37.162595+00:00"
     }
   },
   "edges": [
@@ -73111,6 +73179,246 @@
           "added_at": "2026-12-15T23:10:07.096046+00:00"
         }
       ]
+    },
+    {
+      "source": "nea",
+      "target": "goodfire",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Goodfire 2 亿美元 C 轮,据 Semafor 估值 21 亿美元",
+          "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+          "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+          "added_at": "2026-12-16T00:10:36.558986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zanbato",
+      "target": "goodfire",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Goodfire C 轮",
+          "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+          "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+          "added_at": "2026-12-16T00:10:36.558986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "battery ventures",
+      "target": "goodfire",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Goodfire C 轮",
+          "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+          "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+          "added_at": "2026-12-16T00:10:36.558986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sound ventures",
+      "target": "goodfire",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Goodfire C 轮",
+          "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+          "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+          "added_at": "2026-12-16T00:10:36.558986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lightspeed venture partners",
+      "target": "goodfire",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东,参与 Goodfire C 轮",
+          "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+          "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+          "added_at": "2026-12-16T00:10:36.558986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "juniper ventures",
+      "target": "goodfire",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东,参与 Goodfire C 轮",
+          "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+          "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+          "added_at": "2026-12-16T00:10:36.558986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "menlo park ventures",
+      "target": "goodfire",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东,参与 Goodfire C 轮",
+          "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+          "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+          "added_at": "2026-12-16T00:10:36.558986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "salesforce",
+      "target": "goodfire",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "老股东,参与 Goodfire C 轮",
+          "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+          "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+          "added_at": "2026-12-16T00:10:36.558986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "goodfire",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "OpenAI 11 月为新安全流程聘请 Goodfire 作为嵌入式审计方之一",
+          "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+          "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+          "added_at": "2026-12-16T00:10:36.558986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "greenoaks",
+      "target": "irregular",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Irregular 2 亿美元 B 轮,估值 15 亿美元",
+          "article_title": "AI safety specialist Irregular closes $200M investment",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 23:35:21 +0000",
+          "added_at": "2026-12-16T00:10:37.162595+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thrive capital",
+      "target": "irregular",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Irregular B 轮",
+          "article_title": "AI safety specialist Irregular closes $200M investment",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 23:35:21 +0000",
+          "added_at": "2026-12-16T00:10:37.162595+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sequoia capital",
+      "target": "irregular",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Irregular B 轮",
+          "article_title": "AI safety specialist Irregular closes $200M investment",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 23:35:21 +0000",
+          "added_at": "2026-12-16T00:10:37.162595+00:00"
+        }
+      ]
+    },
+    {
+      "source": "redpoint ventures",
+      "target": "irregular",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Irregular B 轮",
+          "article_title": "AI safety specialist Irregular closes $200M investment",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 23:35:21 +0000",
+          "added_at": "2026-12-16T00:10:37.162595+00:00"
+        }
+      ]
+    },
+    {
+      "source": "swish ventures",
+      "target": "irregular",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Irregular B 轮",
+          "article_title": "AI safety specialist Irregular closes $200M investment",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 23:35:21 +0000",
+          "added_at": "2026-12-16T00:10:37.162595+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "irregular",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "使用 Irregular 搭建的测试环境评估新模型的网络安全能力",
+          "article_title": "AI safety specialist Irregular closes $200M investment",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 23:35:21 +0000",
+          "added_at": "2026-12-16T00:10:37.162595+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "irregular",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "使用 Irregular 搭建的测试环境评估新模型的网络安全能力",
+          "article_title": "AI safety specialist Irregular closes $200M investment",
+          "article_url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 15 Dec 2026 23:35:21 +0000",
+          "added_at": "2026-12-16T00:10:37.162595+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -87738,6 +88046,33 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 15 Dec 2026 22:24:50 +0000",
       "added_at": "2026-12-15T23:10:07.410836+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Allstate 在 SEC 文件中承认 11 月 18 日起的大规模停机源于其认为的 AI 驱动网络攻击,同期 Athene、MetLife、Principal Financial 也遭攻击:AI 攻击已成真实经营成本,利好缩短检测响应时间的安全平台、防御方自动化渗透测试和事件响应/网络保险;但真实停机增多会推高对开源攻击工具与 agent 能力的监管压力,对模型和应用层是潜在利空",
+      "article_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "article_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 23:48:41 +0000",
+      "added_at": "2026-12-16T00:10:36.263140+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "可解释性公司 Goodfire 获 NEA 领投 2 亿美元 C 轮、估值 21 亿美元,并是 OpenAI 嵌入式审计方之一:'证明模型可控'正成为前沿实验室的瓶颈,可解释性/模型内部监控形成新的中间层,同时利好能把可解释性内化的模型公司和算力层;但客户高度集中于少数实验室,估值远跑在收入前面",
+      "article_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+      "article_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 15 Dec 2026 23:35:00 +0000",
+      "added_at": "2026-12-16T00:10:36.866658+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Irregular 以 15 亿美元估值融资 2 亿美元,为 Anthropic、OpenAI 做真实环境网络攻击能力评估,其绊线实验中 GPT-6 Sol 与 Claude Opus 5 三次尝试即绕过监控:发布前能力评估成为瓶颈,利好独立红队/评估机构、被倒逼加快修复的安全厂商及评估所需算力;强制评估若入法,对模型层是合规成本",
+      "article_title": "AI safety specialist Irregular closes $200M investment",
+      "article_url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 15 Dec 2026 23:35:21 +0000",
+      "added_at": "2026-12-16T00:10:37.476194+00:00"
     }
   ]
 }
