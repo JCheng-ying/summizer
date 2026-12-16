@@ -463,9 +463,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 79,
+      "mentions": 80,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T20:10:06.516123+00:00"
+      "last_seen": "2026-12-16T22:09:50.165855+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -569,9 +569,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 105,
+      "mentions": 106,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T20:10:06.516123+00:00"
+      "last_seen": "2026-12-16T22:09:50.165855+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -2101,9 +2101,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 93,
+      "mentions": 94,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T17:11:57.944994+00:00"
+      "last_seen": "2026-12-16T22:09:50.165855+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -30075,6 +30075,21 @@
       "mentions": 1,
       "first_seen": "2026-12-16T20:10:05.948526+00:00",
       "last_seen": "2026-12-16T20:10:05.948526+00:00"
+    },
+    "titanium": {
+      "name": "Titanium",
+      "type": "product",
+      "sectors": [
+        "cybersecurity frontier model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T22:09:50.165855+00:00",
+      "last_seen": "2026-12-16T22:09:50.165855+00:00"
     }
   },
   "edges": [
@@ -37052,6 +37067,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 19 Nov 2026 18:09:11 +0000",
           "added_at": "2026-11-19T19:10:06.322789+00:00"
+        },
+        {
+          "description": "Google 自称 Titanium 在多项网络安全基准上超过 Anthropic 的 Claude Fable(厂商自报)",
+          "article_title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "article_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 22:01:11 +0000",
+          "added_at": "2026-12-16T22:09:50.165855+00:00"
         }
       ]
     },
@@ -37099,6 +37122,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 10 Dec 2026 11:41:08 +0000",
           "added_at": "2026-12-11T04:01:08.478501+00:00"
+        },
+        {
+          "description": "Google 自称 Titanium 在 WebExploitBench、SRE Bench、SEC-bench Pro 上超过 OpenAI 的 GPT Astra(厂商自报)",
+          "article_title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "article_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 22:01:11 +0000",
+          "added_at": "2026-12-16T22:09:50.165855+00:00"
         }
       ]
     },
@@ -76098,6 +76129,21 @@
           "added_at": "2026-12-16T20:10:06.516123+00:00"
         }
       ]
+    },
+    {
+      "source": "alphabet",
+      "target": "titanium",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google 发布首个网络安全专用前沿模型 Titanium,先向少数合作方及新设的 Fairwind Beacon 层级开放",
+          "article_title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "article_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 22:01:11 +0000",
+          "added_at": "2026-12-16T22:09:50.165855+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -91292,6 +91338,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Wed, 16 Dec 2026 20:38:07 +0000",
       "added_at": "2026-12-16T21:09:58.365060+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google 推出网络安全专用前沿模型 Titanium 并按政府/红队/基础设施运营方分层授权,专用模型为头部实验室打开高单价刚需收入线,也利好承接修补与响应的安全平台;零日与基准成绩均为 Google 自报,未经独立验证,尚无价格与收入数据",
+      "article_title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "article_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 16 Dec 2026 22:01:11 +0000",
+      "added_at": "2026-12-16T22:09:50.443589+00:00"
     }
   ]
 }
