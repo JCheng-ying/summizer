@@ -512,9 +512,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 67,
+      "mentions": 68,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T11:11:22.863004+00:00"
+      "last_seen": "2026-12-16T16:10:15.142332+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -569,9 +569,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 101,
+      "mentions": 102,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T10:09:58.912791+00:00"
+      "last_seen": "2026-12-16T16:10:15.142332+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -613,9 +613,9 @@
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 17,
+      "mentions": 18,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T18:09:49.567597+00:00"
+      "last_seen": "2026-12-16T16:10:15.142332+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -1967,7 +1967,8 @@
         "chip IP licensing",
         "CPU IP / data center chips",
         "CPU IP",
-        "CPU IP licensing"
+        "CPU IP licensing",
+        "chip architecture IP"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1975,9 +1976,9 @@
       ],
       "hot": "hot",
       "ticker": "ARM",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-15T17:10:19.604694+00:00"
+      "last_seen": "2026-12-16T16:10:15.142332+00:00"
     },
     "advanced micro devices": {
       "name": "Advanced Micro Devices, Inc.",
@@ -2099,9 +2100,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 90,
+      "mentions": 91,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T10:09:58.912791+00:00"
+      "last_seen": "2026-12-16T16:10:13.401098+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -4738,7 +4739,8 @@
         "government research funding",
         "government",
         "government science funding",
-        "US energy department"
+        "US energy department",
+        "government / energy policy"
       ],
       "sector_tags": [
         "能源板块",
@@ -4747,9 +4749,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-10-25T06:05:12.258254+00:00",
-      "last_seen": "2026-12-08T23:11:33.325075+00:00"
+      "last_seen": "2026-12-16T16:10:13.401098+00:00"
     },
     "generative bionics": {
       "name": "Generative Bionics",
@@ -5405,16 +5407,18 @@
       "name": "Infineon Technologies",
       "type": "company",
       "sectors": [
-        "semiconductors"
+        "semiconductors",
+        "semiconductors / MCUs"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-06T07:01:15.798724+00:00",
-      "last_seen": "2026-11-06T07:01:15.798724+00:00"
+      "last_seen": "2026-12-16T16:10:15.142332+00:00"
     },
     "riken": {
       "name": "RIKEN",
@@ -7853,7 +7857,8 @@
       "name": "Tapestry",
       "type": "company",
       "sectors": [
-        "grid AI software (Google X)"
+        "grid AI software (Google X)",
+        "AI grid modeling (Google X moonshot)"
       ],
       "sector_tags": [
         "能源板块",
@@ -7861,24 +7866,25 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-12T04:06:44.074553+00:00",
-      "last_seen": "2026-11-12T04:06:44.074553+00:00"
+      "last_seen": "2026-12-16T16:10:13.401098+00:00"
     },
     "pjm interconnection": {
       "name": "PJM Interconnection",
       "type": "institution",
       "sectors": [
-        "US grid operator (RTO)"
+        "US grid operator (RTO)",
+        "regional transmission organization"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-12T04:06:44.074553+00:00",
-      "last_seen": "2026-11-12T04:06:44.074553+00:00"
+      "last_seen": "2026-12-16T16:10:13.401098+00:00"
     },
     "kraft": {
       "name": "Kraft Group",
@@ -20742,16 +20748,17 @@
       "name": "NXP Semiconductors",
       "type": "company",
       "sectors": [
-        "semiconductors"
+        "semiconductors",
+        "automotive and embedded semiconductors"
       ],
       "sector_tags": [
         "edge AI板块"
       ],
       "hot": null,
       "ticker": "NXPI",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-01T20:10:11.413540+00:00",
-      "last_seen": "2026-12-04T17:10:31.644320+00:00"
+      "last_seen": "2026-12-16T16:10:15.142332+00:00"
     },
     "foxconn": {
       "name": "Foxconn",
@@ -29744,6 +29751,93 @@
       "mentions": 1,
       "first_seen": "2026-12-16T15:11:05.202296+00:00",
       "last_seen": "2026-12-16T15:11:05.202296+00:00"
+    },
+    "gridcare": {
+      "name": "GridCARE",
+      "type": "company",
+      "sectors": [
+        "AI grid capacity analytics"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T16:10:13.401098+00:00",
+      "last_seen": "2026-12-16T16:10:13.401098+00:00"
+    },
+    "gridstrong": {
+      "name": "GridStrong",
+      "type": "company",
+      "sectors": [
+        "grid interconnection model testing software"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T16:10:13.401098+00:00",
+      "last_seen": "2026-12-16T16:10:13.401098+00:00"
+    },
+    "new york university": {
+      "name": "New York University",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T16:10:13.401098+00:00",
+      "last_seen": "2026-12-16T16:10:13.401098+00:00"
+    },
+    "portland general electric": {
+      "name": "Portland General Electric",
+      "type": "company",
+      "sectors": [
+        "electric utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T16:10:13.401098+00:00",
+      "last_seen": "2026-12-16T16:10:13.401098+00:00"
+    },
+    "model hardware standard": {
+      "name": "Model Hardware Standard",
+      "type": "technology",
+      "sectors": [
+        "open protocol for AI agents controlling physical devices"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T16:10:15.142332+00:00",
+      "last_seen": "2026-12-16T16:10:15.142332+00:00"
+    },
+    "hhmi janelia research campus": {
+      "name": "HHMI Janelia Research Campus",
+      "type": "institution",
+      "sectors": [
+        "biomedical research institute"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-16T16:10:15.142332+00:00",
+      "last_seen": "2026-12-16T16:10:15.142332+00:00"
     }
   },
   "edges": [
@@ -40141,6 +40235,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 11 Nov 2026 16:21:44 +0000",
           "added_at": "2026-11-12T04:06:44.074553+00:00"
+        },
+        {
+          "description": "Tapestry 是 Google X 的 moonshot 项目",
+          "article_title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 15:34:49 +0000",
+          "added_at": "2026-12-16T16:10:13.401098+00:00"
         }
       ]
     },
@@ -75050,6 +75152,201 @@
           "added_at": "2026-12-16T15:11:05.202296+00:00"
         }
       ]
+    },
+    {
+      "source": "us department of energy",
+      "target": "gridcare",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DOE 电力办公室向 GridCARE 拨款 800 万美元,用于 AI 加速并网技术",
+          "article_title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 15:34:49 +0000",
+          "added_at": "2026-12-16T16:10:13.401098+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of energy",
+      "target": "tapestry",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DOE 电力办公室向 Tapestry 拨款 580 万美元,用于 AI 加速并网技术",
+          "article_title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 15:34:49 +0000",
+          "added_at": "2026-12-16T16:10:13.401098+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of energy",
+      "target": "gridstrong",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DOE 电力办公室向 GridStrong 拨款 280 万美元,支持其自动化并网模型质量测试平台",
+          "article_title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 15:34:49 +0000",
+          "added_at": "2026-12-16T16:10:13.401098+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of energy",
+      "target": "new york university",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DOE 电力办公室向纽约大学拨款 250 万美元,用于并网技术研究",
+          "article_title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 15:34:49 +0000",
+          "added_at": "2026-12-16T16:10:13.401098+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gridcare",
+      "target": "portland general electric",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方完成示范项目,GridCARE 称在 2026 年释放 80MW 增量容量用于数据中心,到 2029 年共超过 400MW 通电",
+          "article_title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 15:34:49 +0000",
+          "added_at": "2026-12-16T16:10:13.401098+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tapestry",
+      "target": "pjm interconnection",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Tapestry 的 HyperQ AI 平台为 PJM 改革后首轮并网队列做场址控制初审",
+          "article_title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 16 Dec 2026 15:34:49 +0000",
+          "added_at": "2026-12-16T16:10:13.401098+00:00"
+        }
+      ]
+    },
+    {
+      "source": "arm plc",
+      "target": "anthropic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Arm 作为联合开发方加入 Anthropic 的 Model Hardware Standard,负责设备群网络编排和向低功耗嵌入式芯片延伸",
+          "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+          "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+          "added_at": "2026-12-16T16:10:15.142332+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "model hardware standard",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Anthropic 于 8 月推出开源 MHS,定位为物理设备版的 MCP",
+          "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+          "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+          "added_at": "2026-12-16T16:10:15.142332+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hhmi janelia research campus",
+      "target": "anthropic",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "MHS 源自 Anthropic 与 Janelia 研究园区的合作",
+          "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+          "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+          "added_at": "2026-12-16T16:10:15.142332+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infineon",
+      "target": "model hardware standard",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Infineon 在让自家芯片兼容 MHS",
+          "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+          "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+          "added_at": "2026-12-16T16:10:15.142332+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nxp semiconductors",
+      "target": "model hardware standard",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "NXP 探索把 MHS 嵌入其汽车设备的 AI 管理软件",
+          "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+          "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+          "added_at": "2026-12-16T16:10:15.142332+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "model hardware standard",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AWS 在开源 Agent 工具包 Strands Agents 中加入 MHS 支持",
+          "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+          "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+          "added_at": "2026-12-16T16:10:15.142332+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oracle",
+      "target": "model hardware standard",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Oracle 研究用 MHS 让云端 Agent 协调其数据中心内的机器人",
+          "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+          "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+          "added_at": "2026-12-16T16:10:15.142332+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -89974,6 +90271,51 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 16 Dec 2026 15:00:18 +0000",
       "added_at": "2026-12-16T15:11:05.477989+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "DOE 拨款 1910 万美元给 GridCARE、Tapestry、GridStrong 和纽约大学,用 AI 加速并网审查与挖掘现有电网余量;瓶颈在并网研究排队而非发电本身,利好电网侧 AI 软件、愿意释放容量的公用事业和排队中的数据中心,但金额小且工具多只覆盖流程前端,公司数据未经独立验证",
+      "article_title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 15:34:49 +0000",
+      "added_at": "2026-12-16T16:10:13.673433+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "缩短数据中心 time-to-power 让已采购算力更早产生收入,属间接利好;Alphabet 既支持 Tapestry 又是 PJM 区域大用电户,需跟踪 PJM 12 个月并网目标能否兑现",
+      "article_title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 16 Dec 2026 15:34:49 +0000",
+      "added_at": "2026-12-16T16:10:13.943911+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "(信息主要来自 Anthropic 博客)Arm 加入 MHS 并推动标准下沉到传感器级低功耗芯片,Infineon、NXP 在做兼容;物理 AI 的瓶颈是逐台定制集成,'原生支持 MHS'可能成为嵌入式芯片卖点,但标准仍在研究预览",
+      "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+      "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+      "added_at": "2026-12-16T16:10:15.418844+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "MHS 让 Agent 跨厂商发现和控制工厂机器人与摄像头,降低多厂商设备集成成本;前提是工业自动化厂商愿意开放接口,需关注正式开源时的签约名单",
+      "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+      "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+      "added_at": "2026-12-16T16:10:15.687015+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic 复制 MCP 的协议层打法,把 Claude 延伸到物理设备,AWS Strands Agents 与 Oracle 参与云端编排;面临 OpenAI、Google、NVIDIA 推竞争协议的变数",
+      "article_title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices",
+      "article_url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 16:00:10 +0000",
+      "added_at": "2026-12-16T16:10:15.961140+00:00"
     }
   ]
 }
