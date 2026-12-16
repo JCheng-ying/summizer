@@ -454,16 +454,17 @@
         "LLM developer",
         "frontier AI models / ChatGPT",
         "frontier LLM",
-        "AI lab"
+        "AI lab",
+        "foundation models / consumer AI agents"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 77,
+      "mentions": 78,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T00:10:37.162595+00:00"
+      "last_seen": "2026-12-16T04:09:26.451999+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -531,7 +532,8 @@
         "social media / AI models",
         "AI / hyperscaler",
         "social media / frontier AI",
-        "social platforms / AI agent Muse"
+        "social platforms / AI agent Muse",
+        "social platforms / consumer AI agents"
       ],
       "sector_tags": [
         "AI板块",
@@ -540,9 +542,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 36,
+      "mentions": 37,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T15:11:24.318014+00:00"
+      "last_seen": "2026-12-16T04:09:26.451999+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -557,16 +559,17 @@
         "AI lab",
         "AI foundation models",
         "LLM developer",
-        "frontier LLM"
+        "frontier LLM",
+        "foundation models / AI agents"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 99,
+      "mentions": 100,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T00:10:37.162595+00:00"
+      "last_seen": "2026-12-16T04:09:26.451999+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -24417,16 +24420,17 @@
       "name": "Instinct",
       "type": "company",
       "sectors": [
-        "consumer AI agent"
+        "consumer AI agent",
+        "consumer personal AI agent"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-08T00:11:27.984776+00:00",
-      "last_seen": "2026-12-15T13:12:25.674223+00:00"
+      "last_seen": "2026-12-16T04:09:26.451999+00:00"
     },
     "jeff bezos": {
       "name": "Jeff Bezos",
@@ -26803,16 +26807,17 @@
       "name": "Twin",
       "type": "company",
       "sectors": [
-        "AI agent"
+        "AI agent",
+        "consumer personal AI agent"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-11T08:10:13.009615+00:00",
-      "last_seen": "2026-12-11T08:10:13.009615+00:00"
+      "last_seen": "2026-12-16T04:09:26.451999+00:00"
     },
     "betaworks": {
       "name": "Betaworks",
@@ -32934,6 +32939,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 24 Nov 2026 21:33:29 +0000",
           "added_at": "2026-11-24T22:11:15.108060+00:00"
+        },
+        {
+          "description": "Muse 在印度与 OpenAI 的 agent Dots(含在 ChatGPT Plus 中)竞争",
+          "article_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "article_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 03:42:00 +0000",
+          "added_at": "2026-12-16T04:09:26.451999+00:00"
         }
       ]
     },
@@ -37911,6 +37924,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 08 Dec 2026 23:54:21 +0000",
           "added_at": "2026-12-09T00:10:39.247636+00:00"
+        },
+        {
+          "description": "Muse 在印度与已面向付费用户上线的 Anthropic Claude duet 竞争",
+          "article_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "article_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 03:42:00 +0000",
+          "added_at": "2026-12-16T04:09:26.451999+00:00"
         }
       ]
     },
@@ -69021,6 +69042,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 15 Dec 2026 12:41:58 +0000",
           "added_at": "2026-12-15T13:12:25.674223+00:00"
+        },
+        {
+          "description": "Meta 依据 WhatsApp 第三方 AI 聊天机器人政策迫使 Instinct 退出 WhatsApp,随后在印度推出自家 agent Muse,两者在个人 agent 市场直接竞争",
+          "article_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "article_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 03:42:00 +0000",
+          "added_at": "2026-12-16T04:09:26.451999+00:00"
         }
       ]
     },
@@ -69036,6 +69065,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 11 Dec 2026 07:41:20 +0000",
           "added_at": "2026-12-11T08:10:13.009615+00:00"
+        },
+        {
+          "description": "Twin 的 agent 与 Instinct 一同被切出 WhatsApp,文章将其列为 Muse 的竞争对手",
+          "article_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "article_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 16 Dec 2026 03:42:00 +0000",
+          "added_at": "2026-12-16T04:09:26.451999+00:00"
         }
       ]
     },
@@ -88224,6 +88261,15 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 16 Dec 2026 02:15:46 +0000",
       "added_at": "2026-12-16T03:09:23.677891+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Meta 在 WhatsApp 最大市场印度推出 Muse(此前刚把 Instinct 等第三方 agent 移出 WhatsApp),印度几亿潜在用户的 agent 推理需求最终落在算力层,本地数据中心与推理降本是确定受益方;但 Sensor Tower 估算 Muse 3500 万下载仅约 310 万美元净收入、64% 下载来自付费广告,消费级 agent 单位经济学尚未跑通,应用层需谨慎",
+      "article_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "article_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 16 Dec 2026 03:42:00 +0000",
+      "added_at": "2026-12-16T04:09:26.717831+00:00"
     }
   ]
 }
