@@ -1957,9 +1957,9 @@
       ],
       "hot": "hot",
       "ticker": "AAPL",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-14T17:11:59.460967+00:00"
+      "last_seen": "2026-12-17T03:10:00.842172+00:00"
     },
     "arm plc": {
       "name": "Arm Holdings plc",
@@ -2150,9 +2150,9 @@
       ],
       "hot": "hot",
       "ticker": "MU",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-08T14:12:09.122165+00:00"
+      "last_seen": "2026-12-17T03:10:00.842172+00:00"
     },
     "ambarella": {
       "name": "Ambarella, Inc.",
@@ -4934,9 +4934,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 19,
+      "mentions": 20,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-15T19:11:15.277201+00:00"
+      "last_seen": "2026-12-17T03:10:00.224804+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -29482,14 +29482,17 @@
       "name": "Ground State Ventures",
       "type": "institution",
       "sectors": [
-        "quantum VC"
+        "quantum VC",
+        "quantum-focused venture fund"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "量子计算板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-16T14:12:41.568182+00:00",
-      "last_seen": "2026-12-16T14:12:41.568182+00:00"
+      "last_seen": "2026-12-17T03:10:00.224804+00:00"
     },
     "air force research laboratory": {
       "name": "Air Force Research Laboratory",
@@ -30239,6 +30242,36 @@
       "mentions": 1,
       "first_seen": "2026-12-17T02:09:28.596097+00:00",
       "last_seen": "2026-12-17T02:09:28.596097+00:00"
+    },
+    "phiworks": {
+      "name": "PhiWorks",
+      "type": "company",
+      "sectors": [
+        "fault-tolerant quantum software kernel"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T03:10:00.224804+00:00",
+      "last_seen": "2026-12-17T03:10:00.224804+00:00"
+    },
+    "university of sydney": {
+      "name": "University of Technology Sydney",
+      "type": "institution",
+      "sectors": [
+        "university / quantum software research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T03:10:00.224804+00:00",
+      "last_seen": "2026-12-17T03:10:00.224804+00:00"
     }
   },
   "edges": [
@@ -76706,6 +76739,66 @@
           "added_at": "2026-12-17T02:09:28.596097+00:00"
         }
       ]
+    },
+    {
+      "source": "ground state ventures",
+      "target": "phiworks",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Ground State Ventures 领投 PhiWorks 200 万美元种子前轮,是该基金首笔澳大利亚投资(公司新闻稿)",
+          "article_title": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
+          "article_url": "https://thequantuminsider.com/2026/12/17/phiworks-raises-2-million-usd-in-pre-seed-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 01:08:00 +0000",
+          "added_at": "2026-12-17T03:10:00.224804+00:00"
+        }
+      ]
+    },
+    {
+      "source": "phiworks",
+      "target": "university of sydney",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "PhiWorks 是悉尼科技大学量子软件与信息中心的衍生公司",
+          "article_title": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
+          "article_url": "https://thequantuminsider.com/2026/12/17/phiworks-raises-2-million-usd-in-pre-seed-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 01:08:00 +0000",
+          "added_at": "2026-12-17T03:10:00.224804+00:00"
+        }
+      ]
+    },
+    {
+      "source": "darpa",
+      "target": "phiworks",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "PhiWorks 创始团队所在研究组曾为 DARPA 交付量子软件与服务合同(公司新闻稿)",
+          "article_title": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
+          "article_url": "https://thequantuminsider.com/2026/12/17/phiworks-raises-2-million-usd-in-pre-seed-round/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 01:08:00 +0000",
+          "added_at": "2026-12-17T03:10:00.224804+00:00"
+        }
+      ]
+    },
+    {
+      "source": "micron",
+      "target": "apple",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "苹果与美光签订 85 亿美元协议,由美光弗吉尼亚 Manassas 工厂以 1α 工艺为苹果基带芯片生产 LPDDR5X 内存,预计 2028 年起量产",
+          "article_title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
+          "article_url": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 02:23:52 +0000",
+          "added_at": "2026-12-17T03:10:00.842172+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -91972,6 +92065,33 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 17 Dec 2026 01:09:22 +0000",
       "added_at": "2026-12-17T02:09:28.871912+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "PhiWorks(UTS 衍生)获 Ground State Ventures 领投 200 万美元种子前轮,做跨硬件的容错量子编译/调度内核;说明资本开始为容错时代软件栈提前布局,但板块瓶颈仍在硬件规模与纠错,软件层价值兑现较晚,属弱结构性信号;技术领先性为公司新闻稿自述,未经独立验证",
+      "article_title": "PhiWorks Raises $2 Million USD in Pre-Seed Round",
+      "article_url": "https://thequantuminsider.com/2026/12/17/phiworks-raises-2-million-usd-in-pre-seed-round/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 01:08:00 +0000",
+      "added_at": "2026-12-17T03:10:00.535017+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "苹果与美光签 85 亿美元美国产 LPDDR5X 长约(2028 起量产),内存成为需提前锁定的战略资源;DRAM 晶圆产能是 AI 与消费电子共同瓶颈,利好握有产能的内存原厂及其扩产设备链,同时消费电子长约与 AI 推理侧 LPDDR 需求争夺同类产能",
+      "article_title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
+      "article_url": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 02:23:52 +0000",
+      "added_at": "2026-12-17T03:10:01.159273+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "苹果为未来 C3/C4 基带等端侧芯片提前锁定 LPDDR5X 供应,反映端侧算力对内存容量带宽需求的明确预期;但内存紧张抬高端侧设备 BOM 成本,议价力弱的二线厂商可能被挤压,edge AI 普及节奏或受内存价格拖累",
+      "article_title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
+      "article_url": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 02:23:52 +0000",
+      "added_at": "2026-12-17T03:10:01.467553+00:00"
     }
   ]
 }
