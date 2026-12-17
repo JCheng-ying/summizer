@@ -465,9 +465,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 83,
+      "mentions": 84,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T16:10:27.667640+00:00"
+      "last_seen": "2026-12-17T17:10:28.489739+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -546,9 +546,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 39,
+      "mentions": 40,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T15:11:21.859437+00:00"
+      "last_seen": "2026-12-17T17:10:28.489739+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -587,16 +587,17 @@
         "networking / custom silicon",
         "networking & custom AI chips",
         "custom ASIC / networking chips",
-        "custom AI ASIC & networking"
+        "custom AI ASIC & networking",
+        "custom AI ASIC / networking"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "AVGO",
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T17:11:54.455964+00:00"
+      "last_seen": "2026-12-17T17:10:28.489739+00:00"
     },
     "oracle": {
       "name": "Oracle Corporation",
@@ -1683,7 +1684,8 @@
       "sectors": [
         "industrial robots",
         "electrification / motors and drives",
-        "power equipment"
+        "power equipment",
+        "electrification equipment"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1691,9 +1693,9 @@
       ],
       "hot": "hot",
       "ticker": "ABBN",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-14T12:10:23.689801+00:00"
+      "last_seen": "2026-12-17T17:10:29.332803+00:00"
     },
     "fanuc": {
       "name": "Fanuc Corporation",
@@ -2113,9 +2115,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 98,
+      "mentions": 99,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T14:10:40.738526+00:00"
+      "last_seen": "2026-12-17T17:10:28.489739+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2484,9 +2486,9 @@
       ],
       "hot": "hot",
       "ticker": "VRT",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-14T12:10:23.689801+00:00"
+      "last_seen": "2026-12-17T17:10:29.332803+00:00"
     },
     "eaton": {
       "name": "Eaton Corporation",
@@ -2494,16 +2496,17 @@
       "sectors": [
         "power equipment",
         "power management",
-        "power management / grid"
+        "power management / grid",
+        "power management / data center electrical"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "ETN",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-14T12:10:23.689801+00:00"
+      "last_seen": "2026-12-17T17:10:29.332803+00:00"
     },
     "bloom energy": {
       "name": "Bloom Energy",
@@ -5426,17 +5429,19 @@
       "type": "company",
       "sectors": [
         "semiconductors",
-        "semiconductors / MCUs"
+        "semiconductors / MCUs",
+        "power semiconductors (SiC)"
       ],
       "sector_tags": [
         "量子计算板块",
-        "edge AI板块"
+        "edge AI板块",
+        "能源板块"
       ],
       "hot": null,
-      "ticker": null,
-      "mentions": 2,
+      "ticker": "IFX",
+      "mentions": 3,
       "first_seen": "2026-11-06T07:01:15.798724+00:00",
-      "last_seen": "2026-12-16T16:10:15.142332+00:00"
+      "last_seen": "2026-12-17T17:10:29.332803+00:00"
     },
     "riken": {
       "name": "RIKEN",
@@ -12042,16 +12047,17 @@
       "type": "company",
       "sectors": [
         "solid-state medium-voltage transformers",
-        "solid-state transformers"
+        "solid-state transformers",
+        "solid-state transformer startup"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T16:10:37.707122+00:00",
-      "last_seen": "2026-12-14T12:10:23.689801+00:00"
+      "last_seen": "2026-12-17T17:10:29.332803+00:00"
     },
     "vantage data centers": {
       "name": "Vantage Data Centers",
@@ -14338,16 +14344,17 @@
       "type": "company",
       "sectors": [
         "solid-state transformers",
-        "solid-state transformer"
+        "solid-state transformer",
+        "solid-state transformer startup"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-19T12:12:43.491454+00:00",
-      "last_seen": "2026-12-14T12:10:23.689801+00:00"
+      "last_seen": "2026-12-17T17:10:29.332803+00:00"
     },
     "chronoscale": {
       "name": "ChronoScale",
@@ -25666,16 +25673,17 @@
       "name": "Plaud",
       "type": "company",
       "sectors": [
-        "AI notetaking hardware"
+        "AI notetaking hardware",
+        "AI note-taking hardware"
       ],
       "sector_tags": [
         "edge AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T21:10:35.463255+00:00",
-      "last_seen": "2026-12-08T21:10:35.463255+00:00"
+      "last_seen": "2026-12-17T17:10:30.152424+00:00"
     },
     "white circle": {
       "name": "White Circle",
@@ -31327,6 +31335,22 @@
       "mentions": 1,
       "first_seen": "2026-12-17T16:10:25.895203+00:00",
       "last_seen": "2026-12-17T16:10:25.895203+00:00"
+    },
+    "pocket": {
+      "name": "Pocket",
+      "type": "company",
+      "sectors": [
+        "AI note-taking hardware / work agent"
+      ],
+      "sector_tags": [
+        "edge AI板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T17:10:30.152424+00:00",
+      "last_seen": "2026-12-17T17:10:30.152424+00:00"
     }
   },
   "edges": [
@@ -31946,6 +31970,14 @@
           "source_name": "Capacity",
           "published": "2025-10",
           "added_at": "2026-08-06T04:43:25.270278+00:00"
+        },
+        {
+          "description": "Broadcom 为 Google 制造 TPU 已超过十年,并锁定后续几代芯片",
+          "article_title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
+          "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:00:38 +0000",
+          "added_at": "2026-12-17T17:10:28.489739+00:00"
         }
       ]
     },
@@ -34735,6 +34767,14 @@
           "source_name": "Introl",
           "published": "2026-03-11",
           "added_at": "2026-08-06T04:59:53.197516+00:00"
+        },
+        {
+          "description": "双方都在推出面向数据中心的中压固态变压器",
+          "article_title": "Eaton launches NeoCore medium-voltage solid state transformer system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 16:20:29 +0000",
+          "added_at": "2026-12-17T17:10:29.332803+00:00"
         }
       ]
     },
@@ -39478,6 +39518,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 13 Nov 2026 17:00:43 +0000",
           "added_at": "2026-11-13T17:11:08.955963+00:00"
+        },
+        {
+          "description": "Broadcom 与 OpenAI 签约联合开发定制 AI 硬件",
+          "article_title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
+          "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:00:38 +0000",
+          "added_at": "2026-12-17T17:10:28.489739+00:00"
         }
       ]
     },
@@ -79096,6 +79144,96 @@
           "added_at": "2026-12-17T16:10:27.667640+00:00"
         }
       ]
+    },
+    {
+      "source": "broadcom",
+      "target": "meta platforms",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Broadcom 参与 Meta 自研 AI 加速器 MTIA 的开发",
+          "article_title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
+          "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:00:38 +0000",
+          "added_at": "2026-12-17T17:10:28.489739+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infineon",
+      "target": "eaton",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Infineon 为 Eaton 面向亚太的 SST 2.0 固态变压器平台供应碳化硅功率器件",
+          "article_title": "Eaton launches NeoCore medium-voltage solid state transformer system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 16:20:29 +0000",
+          "added_at": "2026-12-17T17:10:29.332803+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eaton",
+      "target": "abb",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "双方都在推出面向数据中心的中压固态变压器",
+          "article_title": "Eaton launches NeoCore medium-voltage solid state transformer system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 16:20:29 +0000",
+          "added_at": "2026-12-17T17:10:29.332803+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eaton",
+      "target": "dg matrix",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "DG Matrix 是中压固态变压器赛道的新玩家,与 Eaton NeoCore 竞争",
+          "article_title": "Eaton launches NeoCore medium-voltage solid state transformer system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 16:20:29 +0000",
+          "added_at": "2026-12-17T17:10:29.332803+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eaton",
+      "target": "heron power",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Heron Power 是中压固态变压器赛道的新玩家,与 Eaton NeoCore 竞争",
+          "article_title": "Eaton launches NeoCore medium-voltage solid state transformer system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 16:20:29 +0000",
+          "added_at": "2026-12-17T17:10:29.332803+00:00"
+        }
+      ]
+    },
+    {
+      "source": "pocket",
+      "target": "plaud",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两者都卖 AI 录音笔记设备,Plaud 走多形态路线,Pocket 坚持单一磁吸卡片形态并侧重工作流自动化",
+          "article_title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "article_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-17T17:10:30.152424+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -94821,6 +94959,51 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 17 Dec 2026 15:21:16 +0000",
       "added_at": "2026-12-17T16:10:27.949011+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性偏利好AI板块算力层:Reuters 称 SpaceX 与 Broadcom 合作设计、TSMC 代工自研 AI 芯片(2028年中投产、用于地面设施),Musk 否认;传闻未证实,但定制 ASIC 方向上受益的是 Broadcom/Marvell 设计服务与 TSMC 先进制程封装,Broadcom 已有约730亿美元 AI 订单积压",
+      "article_title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
+      "article_url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 17:00:38 +0000",
+      "added_at": "2026-12-17T17:10:28.777419+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块电力电子层(Eaton 产品发布,利益相关,指标未经独立验证):NeoCore 2MW/15kV 固态变压器获 UL 2877 第六版认证并商业化,可直接输出 800VDC;SST 进入多家同时出货阶段,SiC 功率器件(Infineon 等)是确定性更高的受益方,长期可靠性与成本溢价待验证",
+      "article_title": "Eaton launches NeoCore medium-voltage solid state transformer system",
+      "article_url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 16:20:29 +0000",
+      "added_at": "2026-12-17T17:10:29.610216+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接利好AI板块基础设施:中压直转 800VDC 减少转换级数与铜用量、并可平滑 AI 训练负载尖峰,缓解高密度 GPU 机柜的供电瓶颈",
+      "article_title": "Eaton launches NeoCore medium-voltage solid state transformer system",
+      "article_url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 16:20:29 +0000",
+      "added_at": "2026-12-17T17:10:29.881826+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "小幅利好edge AI板块(数据为公司自报,未经独立验证):Pocket 称售出60万台磁吸录音设备、年化收入2亿美元、软件占30-40%,AI 录音硬件已形成规模;瓶颈在留存与端侧转写/隐私,受益层在低功耗端侧 AI 芯片与音频 DSP",
+      "article_title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "article_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-17T17:10:30.429204+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利好AI板块应用层:Pocket 将在 CES 发布由线下笔记触发的工作 Agent,Agent 入口从聊天窗口延伸到线下数据,但其意图把上下文留在自有平台,对通用聊天机器人是竞争关系",
+      "article_title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "article_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-17T17:10:30.699706+00:00"
     }
   ]
 }
