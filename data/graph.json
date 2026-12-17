@@ -273,9 +273,9 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing"
       ],
-      "mentions": 197,
+      "mentions": 198,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-17T18:11:07.139976+00:00",
+      "last_seen": "2026-12-17T19:09:58.753927+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -571,9 +571,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 110,
+      "mentions": 111,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T16:10:27.667640+00:00"
+      "last_seen": "2026-12-17T19:09:58.753927+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -787,9 +787,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T18:11:05.583315+00:00"
+      "last_seen": "2026-12-17T19:09:58.753927+00:00"
     },
     "cohere": {
       "name": "Cohere",
@@ -2947,16 +2947,17 @@
       "sectors": [
         "frontier AI models",
         "AI lab / fine-tuning",
-        "AI research lab"
+        "AI research lab",
+        "AI lab"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T06:04:43.700727+00:00",
-      "last_seen": "2026-11-18T02:10:31.035863+00:00"
+      "last_seen": "2026-12-17T19:09:58.753927+00:00"
     },
     "safe superintelligence": {
       "name": "Safe Superintelligence Inc",
@@ -3110,16 +3111,17 @@
         "open-source LLMs",
         "open-weight foundation models",
         "foundation models",
-        "open-weight LLM"
+        "open-weight LLM",
+        "open-weight LLM (China)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-09T05:41:43.881750+00:00",
-      "last_seen": "2026-12-15T14:11:21.618671+00:00"
+      "last_seen": "2026-12-17T19:09:58.753927+00:00"
     },
     "stanford university": {
       "name": "Stanford University",
@@ -4004,16 +4006,17 @@
         "open-weight LLM (Kimi)",
         "open-source LLMs (Kimi)",
         "open-weight LLM developer",
-        "open-weight LLMs (Kimi)"
+        "open-weight LLMs (Kimi)",
+        "open-weight LLM (China)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-12-04T00:09:40.472848+00:00"
+      "last_seen": "2026-12-17T19:09:58.753927+00:00"
     },
     "zai": {
       "name": "Z.ai",
@@ -20651,9 +20654,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-01T18:12:53.568272+00:00",
-      "last_seen": "2026-12-01T18:12:54.083625+00:00"
+      "last_seen": "2026-12-17T19:09:58.753927+00:00"
     },
     "trainium3sr": {
       "name": "Trainium3SR",
@@ -20848,16 +20851,17 @@
       "name": "Artificial Analysis",
       "type": "institution",
       "sectors": [
-        "AI model benchmarking"
+        "AI model benchmarking",
+        "AI benchmarking"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-01T21:11:01.224495+00:00",
-      "last_seen": "2026-12-05T05:24:35.290521+00:00"
+      "last_seen": "2026-12-17T19:09:58.753927+00:00"
     },
     "ibew local 26": {
       "name": "IBEW Local 26",
@@ -32177,6 +32181,14 @@
           "source_name": "Mistral AI",
           "published": "2026-03-16",
           "added_at": "2026-08-06T04:43:25.270278+00:00"
+        },
+        {
+          "description": "Mistral Nano 与 Flash 5 均与 Nvidia 合作从零预训练,新架构侧重长序列/agent 的注意力机制",
+          "article_title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "article_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+          "added_at": "2026-12-17T19:09:58.753927+00:00"
         }
       ]
     },
@@ -79733,6 +79745,81 @@
           "added_at": "2026-12-17T18:11:07.139976+00:00"
         }
       ]
+    },
+    {
+      "source": "mistral ai",
+      "target": "deepseek",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Mistral 称 422B 的 Flash 5 与 DeepSeek V4.1 Flash 相当,并主张欧洲企业无需再用中国开源模型",
+          "article_title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "article_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+          "added_at": "2026-12-17T19:09:58.753927+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mistral ai",
+      "target": "moonshot ai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Flash 5 尚不及 Kimi K3.1,但体积仅为其七分之一",
+          "article_title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "article_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+          "added_at": "2026-12-17T19:09:58.753927+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mistral ai",
+      "target": "thinking machines",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Mistral 称 Nano 以六分之一参数明显超过 Inkling 2 Small(公司自述)",
+          "article_title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "article_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+          "added_at": "2026-12-17T19:09:58.753927+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mistral ai",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Mistral 称 Nano 性能与 Claude Haiku 5.5 相当(公司自述)",
+          "article_title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "article_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+          "added_at": "2026-12-17T19:09:58.753927+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mistral ai",
+      "target": "amazon ergo",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "据 Artificial Analysis 智能指数,Flash 5 超过 Amazon Ergo",
+          "article_title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "article_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+          "added_at": "2026-12-17T19:09:58.753927+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -95557,6 +95644,24 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 17 Dec 2026 17:15:58 +0000",
       "added_at": "2026-12-17T18:11:07.696246+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好AI板块(性能对比多为 Mistral 自述):Nano 单卡 H100、422B 的 Flash 5 两块 B200 即可运行,针对欧洲企业用开源模型的合规信任与本地部署成本两个瓶颈;与 Nvidia 合作预训练,本地推理需求扩散利好 Nvidia 与 Dell/HPE 等企业 AI 工厂集成层,模型层护城河仍薄",
+      "article_title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "article_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+      "added_at": "2026-12-17T19:09:59.024900+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "小幅间接利好edge AI板块:Nano 以约十分之一前沿模型规模达到 Haiku 级别,说明小模型能力在加速提升,但单块 H100 仍是数据中心级硬件,距端侧部署尚远,不宜高估",
+      "article_title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "article_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+      "added_at": "2026-12-17T19:09:59.302635+00:00"
     }
   ]
 }
