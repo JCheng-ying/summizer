@@ -456,16 +456,18 @@
         "frontier AI models / ChatGPT",
         "frontier LLM",
         "AI lab",
-        "foundation models / consumer AI agents"
+        "foundation models / consumer AI agents",
+        "与Retro合作的GPT-4b micro蛋白质设计模型"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "长寿生物医药板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 81,
+      "mentions": 82,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T01:09:41.706847+00:00"
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -1451,9 +1453,9 @@
       ],
       "hot": "cold",
       "ticker": "PSQL",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-07T16:11:20.040084+00:00"
+      "last_seen": "2026-12-17T10:11:02.002544+00:00"
     },
     "xanadu quantum": {
       "name": "Xanadu Quantum Technologies",
@@ -1521,15 +1523,17 @@
     "seeqc": {
       "name": "SEEQC",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "superconducting quantum chips and foundry"
+      ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-08-06T04:45:56.401807+00:00"
+      "last_seen": "2026-12-17T10:11:00.626499+00:00"
     },
     "atom computing": {
       "name": "Atom Computing",
@@ -2089,7 +2093,8 @@
         "hyperscaler (Google)",
         "search / cloud / frontier AI",
         "AI models & cloud",
-        "search / cloud / AI models"
+        "search / cloud / AI models",
+        "Calico的母公司"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2097,13 +2102,14 @@
         "量子计算板块",
         "太空经济板块",
         "机器人板块",
-        "能源板块"
+        "能源板块",
+        "长寿生物医药板块"
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 95,
+      "mentions": 96,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T23:09:38.855059+00:00"
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -7642,16 +7648,17 @@
       "name": "HUMAIN",
       "type": "company",
       "sectors": [
-        "AI company (Saudi Arabia)"
+        "AI company (Saudi Arabia)",
+        "Saudi full-stack AI and cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-11T06:19:53.680951+00:00",
-      "last_seen": "2026-11-14T07:09:38.755264+00:00"
+      "last_seen": "2026-12-17T10:11:02.002544+00:00"
     },
     "eon": {
       "name": "E.ON",
@@ -9451,12 +9458,14 @@
       "sectors": [
         "Saudi sovereign wealth fund"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-14T07:09:38.755264+00:00",
-      "last_seen": "2026-11-14T07:09:38.755264+00:00"
+      "last_seen": "2026-12-17T10:11:02.002544+00:00"
     },
     "saudi aramco": {
       "name": "Saudi Aramco",
@@ -11450,16 +11459,17 @@
       "sectors": [
         "quantum/deep-physics venture fund",
         "quantum technology VC fund",
-        "quantum VC"
+        "quantum VC",
+        "quantum-focused venture capital"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T14:12:03.245205+00:00",
-      "last_seen": "2026-12-16T14:12:41.568182+00:00"
+      "last_seen": "2026-12-17T10:11:01.453694+00:00"
     },
     "bpifrance": {
       "name": "Bpifrance",
@@ -11905,28 +11915,34 @@
       "name": "Eli Lilly",
       "type": "company",
       "sectors": [
-        "pharma"
+        "pharma",
+        "GLP-1/代谢药物,布局AI驱动的衰老药物"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
       "hot": "hot",
       "ticker": "LLY",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T15:11:14.452924+00:00",
-      "last_seen": "2026-11-17T15:11:14.452924+00:00"
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
     },
     "novartis": {
       "name": "Novartis",
       "type": "company",
       "sectors": [
         "pharma",
-        "pharmaceuticals"
+        "pharmaceuticals",
+        "与BioAge合作研究衰老与运动生理靶点"
       ],
-      "sector_tags": [],
-      "hot": null,
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "hot",
       "ticker": "NVS",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T15:11:14.452924+00:00",
-      "last_seen": "2026-12-08T15:11:20.104813+00:00"
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
     },
     "johnson johnson": {
       "name": "Johnson & Johnson",
@@ -15205,22 +15221,25 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-20T10:10:31.739098+00:00",
-      "last_seen": "2026-12-07T14:13:18.751059+00:00"
+      "last_seen": "2026-12-17T10:11:01.453694+00:00"
     },
     "novo nordisk": {
       "name": "Novo Nordisk",
       "type": "company",
       "sectors": [
-        "pharmaceuticals"
+        "pharmaceuticals",
+        "GLP-1药物,披露GLP-1抗衰老生物标志物数据"
       ],
-      "sector_tags": [],
-      "hot": null,
-      "ticker": null,
-      "mentions": 2,
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "hot",
+      "ticker": "NVO",
+      "mentions": 3,
       "first_seen": "2026-11-20T10:10:31.739098+00:00",
-      "last_seen": "2026-12-02T23:09:43.471777+00:00"
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
     },
     "quside": {
       "name": "Quside",
@@ -17930,9 +17949,9 @@
       ],
       "hot": "hot",
       "ticker": "DLR",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-25T09:11:19.252647+00:00",
-      "last_seen": "2026-12-15T17:10:21.871637+00:00"
+      "last_seen": "2026-12-17T10:11:01.453694+00:00"
     },
     "global switch": {
       "name": "Global Switch",
@@ -27045,14 +27064,17 @@
       "name": "AbbVie",
       "type": "company",
       "sectors": [
-        "biopharma"
+        "biopharma",
+        "与Calico合作开发衰老相关药物"
       ],
-      "sector_tags": [],
-      "hot": null,
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "hot",
       "ticker": "ABBV",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-11T12:11:21.181994+00:00",
-      "last_seen": "2026-12-11T12:11:21.181994+00:00"
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
     },
     "moderna": {
       "name": "Moderna",
@@ -30330,6 +30352,503 @@
       "mentions": 1,
       "first_seen": "2026-12-17T05:09:46.312046+00:00",
       "last_seen": "2026-12-17T05:09:46.312046+00:00"
+    },
+    "calico life sciences": {
+      "name": "Calico Life Sciences",
+      "type": "company",
+      "sectors": [
+        "Alphabet创立的衰老生物学研发公司"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "hot",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "altos labs": {
+      "name": "Altos Labs",
+      "type": "company",
+      "sectors": [
+        "细胞重编程/抗衰老研究(未披露临床候选药)"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "hot",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "retro biosciences": {
+      "name": "Retro Biosciences",
+      "type": "company",
+      "sectors": [
+        "自噬/重编程长寿药物,Alzheimer's一期试验"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "hot",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "newlimit": {
+      "name": "NewLimit",
+      "type": "company",
+      "sectors": [
+        "表观遗传重编程,2027年首个人体试验"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "hot",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "insilico medicine": {
+      "name": "Insilico Medicine",
+      "type": "company",
+      "sectors": [
+        "AI药物发现(港股3696.HK)"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "hot",
+      "ticker": "3696.HK",
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "bioage labs": {
+      "name": "BioAge Labs",
+      "type": "company",
+      "sectors": [
+        "代谢衰老靶点,NLRP3抑制剂BGE-102二期"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": "BIOA",
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "longeveron": {
+      "name": "Longeveron",
+      "type": "company",
+      "sectors": [
+        "Lomecel-B间充质细胞,衰弱症二期b"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": "LGVN",
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "life biosciences": {
+      "name": "Life Biosciences",
+      "type": "company",
+      "sectors": [
+        "OSK部分表观遗传重编程,ER-100一期"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "loyal": {
+      "name": "Loyal",
+      "type": "company",
+      "sectors": [
+        "犬类寿命延长药物(兽药路径)",
+        "dog longevity drugs"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 2,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T10:11:05.405744+00:00"
+    },
+    "juvenescence": {
+      "name": "Juvenescence",
+      "type": "company",
+      "sectors": [
+        "PAI-1抑制剂等抗衰老管线"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "cambrian bio": {
+      "name": "Cambrian Bio",
+      "type": "company",
+      "sectors": [
+        "代谢/衰老相关药物管线"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "rubedo life sciences": {
+      "name": "Rubedo Life Sciences",
+      "type": "company",
+      "sectors": [
+        "清除衰老细胞(senolytic)"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "rejuvenate bio": {
+      "name": "Rejuvenate Bio",
+      "type": "company",
+      "sectors": [
+        "基因疗法/重编程,宠物衰老疾病"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "merck animal health": {
+      "name": "Merck Animal Health",
+      "type": "company",
+      "sectors": [
+        "动物健康,与Rejuvenate Bio合作"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "infinite epigenetics": {
+      "name": "Infinite Epigenetics",
+      "type": "company",
+      "sectors": [
+        "表观遗传检测集团,TruDiagnostic母公司"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "trudiagnostic": {
+      "name": "TruDiagnostic",
+      "type": "company",
+      "sectors": [
+        "表观遗传生物年龄检测"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "tally health": {
+      "name": "Tally Health",
+      "type": "company",
+      "sectors": [
+        "家用表观遗传年龄检测(已被收购)"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "generation lab": {
+      "name": "Generation Lab",
+      "type": "company",
+      "sectors": [
+        "长寿诊断/器官系统年龄检测"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": "cold",
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "hevolution foundation": {
+      "name": "Hevolution Foundation",
+      "type": "institution",
+      "sectors": [
+        "沙特衰老科学资助基金会"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "sam altman": {
+      "name": "Sam Altman",
+      "type": "person",
+      "sectors": [
+        "Retro Biosciences投资人"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T08:45:20.015450+00:00",
+      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+    },
+    "great sky": {
+      "name": "Great Sky",
+      "type": "company",
+      "sectors": [
+        "superconducting neuromorphic computing"
+      ],
+      "sector_tags": [
+        "量子计算板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:00.626499+00:00",
+      "last_seen": "2026-12-17T10:11:00.626499+00:00"
+    },
+    "national security strategic investment fund nssif": {
+      "name": "National Security Strategic Investment Fund (NSSIF)",
+      "type": "institution",
+      "sectors": [
+        "UK government security investment fund"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:01.453694+00:00",
+      "last_seen": "2026-12-17T10:11:01.453694+00:00"
+    },
+    "kiutra": {
+      "name": "kiutra",
+      "type": "company",
+      "sectors": [
+        "helium-3-free magnetic cryogenic cooling for quantum computers"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:02.855695+00:00",
+      "last_seen": "2026-12-17T10:11:02.855695+00:00"
+    },
+    "attocube systems": {
+      "name": "attocube systems",
+      "type": "company",
+      "sectors": [
+        "precision instruments for quantum and semiconductor"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:02.855695+00:00",
+      "last_seen": "2026-12-17T10:11:02.855695+00:00"
+    },
+    "peter kraemer": {
+      "name": "Peter Kraemer",
+      "type": "person",
+      "sectors": [
+        "kiutra CCO, former attocube CEO"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:02.855695+00:00",
+      "last_seen": "2026-12-17T10:11:02.855695+00:00"
+    },
+    "matt kaeberlein": {
+      "name": "Matt Kaeberlein",
+      "type": "person",
+      "sectors": [
+        "geroscience, Dog Aging Project co-founder"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:05.405744+00:00",
+      "last_seen": "2026-12-17T10:11:05.405744+00:00"
+    },
+    "vivace longevity fund": {
+      "name": "Vivace Longevity Fund",
+      "type": "company",
+      "sectors": [
+        "longevity venture fund"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:05.405744+00:00",
+      "last_seen": "2026-12-17T10:11:05.405744+00:00"
+    },
+    "dog operating system dos": {
+      "name": "Dog Operating System (DOS)",
+      "type": "company",
+      "sectors": [
+        "companion animal health data platform"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:05.405744+00:00",
+      "last_seen": "2026-12-17T10:11:05.405744+00:00"
+    },
+    "triviumvet": {
+      "name": "TriviumVet",
+      "type": "company",
+      "sectors": [
+        "veterinary rapamycin formulation"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:05.405744+00:00",
+      "last_seen": "2026-12-17T10:11:05.405744+00:00"
+    },
+    "fda": {
+      "name": "FDA",
+      "type": "institution",
+      "sectors": [
+        "US drug regulator"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:05.405744+00:00",
+      "last_seen": "2026-12-17T10:11:05.405744+00:00"
+    },
+    "alliance for longevity initiatives a4li": {
+      "name": "Alliance for Longevity Initiatives (A4LI)",
+      "type": "institution",
+      "sectors": [
+        "longevity lobbying nonprofit"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:06.663477+00:00",
+      "last_seen": "2026-12-17T10:11:06.663477+00:00"
+    },
+    "congressional longevity science caucus": {
+      "name": "Congressional Longevity Science Caucus",
+      "type": "institution",
+      "sectors": [
+        "US House bipartisan caucus"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:06.663477+00:00",
+      "last_seen": "2026-12-17T10:11:06.663477+00:00"
+    },
+    "georgetown university": {
+      "name": "Georgetown University",
+      "type": "institution",
+      "sectors": [
+        "university"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T10:11:06.663477+00:00",
+      "last_seen": "2026-12-17T10:11:06.663477+00:00"
     }
   },
   "edges": [
@@ -76977,6 +77496,396 @@
           "added_at": "2026-12-17T05:09:46.312046+00:00"
         }
       ]
+    },
+    {
+      "source": "eli lilly",
+      "target": "insilico medicine",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Lilly获得Insilico临床前口服新药的全球独家许可,首付1.15亿美元,里程碑总额最高约27.5亿美元",
+          "article_title": "Eli Lilly expands Insilico pact with $2.75B AI drug discovery deal",
+          "article_url": "https://www.techtarget.com/pharmalifesciences/news/366640790/Eli-Lilly-expands-Insilico-pact-with-275B-AI-drug-discovery-deal",
+          "source_name": "TechTarget",
+          "published": "2026-03-30",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eli lilly",
+      "target": "insilico medicine",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Lilly作为基石投资者参与Insilico港股IPO,据称是其首次在生物科技IPO中做基石投资",
+          "article_title": "AI Drug Discovery Pioneer InSilico Medicine Launches Hong Kong IPO, With Backing From Lilly, Tencent",
+          "article_url": "https://pandaily.com/ai-drug-discovery-pioneer-in-silico-medicine-launches-hong-kong-ipo-with-backing-from-lilly-tencent",
+          "source_name": "Pandaily",
+          "published": "2025-12-18",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eli lilly",
+      "target": "bioage labs",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "BioAge与Lilly ExploR&D合作,针对其平台发现的新代谢衰老靶点开发治疗性抗体",
+          "article_title": "BioAge Labs Reports Third Quarter 2026 Financial Results and Provides Business Updates",
+          "article_url": "https://biospace.com/press-releases/bioage-labs-reports-third-quarter-2026-financial-results-and-provides-business-updates",
+          "source_name": "BioSpace",
+          "published": "2026-11-06",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "novartis",
+      "target": "bioage labs",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "BioAge与Novartis多年研究合作,聚焦衰老生物学与运动生理交叉的新靶点,2026年9月合同修订并扩大资助和范围",
+          "article_title": "BioAge Labs Reports Third Quarter 2026 Financial Results and Provides Business Updates",
+          "article_url": "https://biospace.com/press-releases/bioage-labs-reports-third-quarter-2026-financial-results-and-provides-business-updates",
+          "source_name": "BioSpace",
+          "published": "2026-11-06",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eli lilly",
+      "target": "newlimit",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Eli Lilly Ventures参与NewLimit 4.35亿美元C轮(Founders Fund领投),资金用于首个人体试验",
+          "article_title": "NewLimit's $435M megaround; Lilly's busy dealmaking week",
+          "article_url": "https://www.biopharmadive.com/news/newlimit-lilly-hanmi-haisco-praxis-cytomx-regeneron/821624/",
+          "source_name": "BioPharma Dive",
+          "published": "2026-06-03",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "retro biosciences",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "OpenAI与Retro合作开发GPT-4b micro,用于设计改良的山中因子(干细胞重编程)变体",
+          "article_title": "Accelerating life sciences research",
+          "article_url": "https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences",
+          "source_name": "OpenAI",
+          "published": "2025-08-22",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sam altman",
+      "target": "retro biosciences",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Retro Biosciences由Sam Altman支持(TechCrunch原文未给出金额)",
+          "article_title": "OpenAI is trying to extend human life, with help from a longevity startup",
+          "article_url": "https://techcrunch.com/2025/01/17/openai-is-trying-to-extend-human-life-with-help-from-a-longevity-startup",
+          "source_name": "TechCrunch",
+          "published": "2025-01-17",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "calico life sciences",
+      "target": "abbvie",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Calico官方称其ABBV-CLS-7262等项目由Calico与AbbVie合作开发",
+          "article_title": "Calico and AbbVie Share Update on Early-Stage Clinical Programs",
+          "article_url": "https://www.calicolabs.com/press/calico-and-abbvie-share-update-on-early-stage-clinical-programs",
+          "source_name": "Calico",
+          "published": "2021-02-03",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "calico life sciences",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Calico官方自述为Alphabet创立的研发公司",
+          "article_title": "Calico and AbbVie Share Update on Early-Stage Clinical Programs",
+          "article_url": "https://www.calicolabs.com/press/calico-and-abbvie-share-update-on-early-stage-clinical-programs",
+          "source_name": "Calico",
+          "published": "2021-02-03",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "merck animal health",
+      "target": "rejuvenate bio",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Rejuvenate Bio完成600万美元融资并与Merck Animal Health建立战略研发合作,面向伴侣动物的年龄相关疾病",
+          "article_title": "Lifespan Portfolio Company Rejuvenate Bio Closes $6 Million Financing and R&D Collaboration with Merck Animal Health",
+          "article_url": "https://aap.com.au/aapreleases/cision20260611ae81674/",
+          "source_name": "AAP/Cision",
+          "published": "2026-06-11",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infinite epigenetics",
+      "target": "tally health",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Infinite Epigenetics(TruDiagnostic母公司)以资产收购方式买下Tally Health,合并家用TallyAge检测与TruDiagnostic的CLIA认证实验室",
+          "article_title": "Infinite Epigenetics Acquires Tally Health to Accelerate the Future of Epigenetics-Driven Health and Longevity",
+          "article_url": "https://www.biospace.com/press-releases/infinite-epigenetics-acquires-tally-health-to-accelerate-the-future-of-epigenetics-driven-health-and-longevity",
+          "source_name": "BioSpace",
+          "published": "2026-04-29",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infinite epigenetics",
+      "target": "trudiagnostic",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Infinite Epigenetics是TruDiagnostic的母公司",
+          "article_title": "Infinite Epigenetics Acquires Tally Health to Accelerate the Future of Epigenetics-Driven Health and Longevity",
+          "article_url": "https://www.biospace.com/press-releases/infinite-epigenetics-acquires-tally-health-to-accelerate-the-future-of-epigenetics-driven-health-and-longevity",
+          "source_name": "BioSpace",
+          "published": "2026-04-29",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eli lilly",
+      "target": "novo nordisk",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家GLP-1巨头在ARDD 2026同时披露GLP-1药物(替尔泊肽/司美格鲁肽)减缓生物学衰老的早期数据,均为未经同行评审的初步结果",
+          "article_title": "Weight-loss drugs show signs of slowing biological aging, say drugmakers",
+          "article_url": "https://www.technologyreview.com/2026/10/06/1145836/weight-loss-drugs-glp1-lilly-novo-aging-clocks/",
+          "source_name": "MIT Technology Review",
+          "published": "2026-10-06",
+          "added_at": "2026-12-17T08:45:20.015450+00:00"
+        }
+      ]
+    },
+    {
+      "source": "great sky",
+      "target": "seeqc",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Great Sky 与 SEEQC 签订商业代工服务协议,利用其超导代工厂快速打样超导神经形态 AI 芯片,并探索用于量子纠错、量子比特校准和控制优化(公司新闻稿)",
+          "article_title": "SEEQC and Great Sky Partner on Superconducting Neuromorphic Chips",
+          "article_url": "https://thequantuminsider.com/2026/12/17/seeqc-great-sky-foundry-agreement-ai-chip-prototyping/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 09:31:23 +0000",
+          "added_at": "2026-12-17T10:11:00.626499+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantonation",
+      "target": "orca computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Quantonation 与 Moulton Goodies Limited 共同领投 ORCA 3,200 万英镑 B 轮融资",
+          "article_title": "ORCA Computing Raises £32 Million in Series B Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 09:07:09 +0000",
+          "added_at": "2026-12-17T10:11:01.453694+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national security strategic investment fund nssif",
+      "target": "orca computing",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英国 NSSIF 参与 ORCA 3,200 万英镑 B 轮融资",
+          "article_title": "ORCA Computing Raises £32 Million in Series B Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 09:07:09 +0000",
+          "added_at": "2026-12-17T10:11:01.453694+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital realty",
+      "target": "orca computing",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ORCA 10 月将 PT-3 光量子加速器部署在 Digital Realty 金丝雀码头创新实验室(DRIL)",
+          "article_title": "ORCA Computing Raises £32 Million in Series B Funding",
+          "article_url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 09:07:09 +0000",
+          "added_at": "2026-12-17T10:11:01.453694+00:00"
+        }
+      ]
+    },
+    {
+      "source": "pasqal",
+      "target": "humain",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方签署 MoU,拟将 Pasqal 已在沙特运行的 SA1 中性原子 QPU 接入 HUMAIN Cloud,HUMAIN ONE 接入 Pasqal 软件栈做 CPU/GPU/QPU 编排,并建立联合市场推广框架",
+          "article_title": "Pasqal and HUMAIN Plan Quantum Computing Integration into HUMAIN Cloud",
+          "article_url": "https://thequantuminsider.com/2026/12/17/pasqal-humain-mou-quantum-computing-integration-humain-cloud/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 08:42:21 +0000",
+          "added_at": "2026-12-17T10:11:02.002544+00:00"
+        }
+      ]
+    },
+    {
+      "source": "peter kraemer",
+      "target": "kiutra",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "kiutra 任命前 attocube systems CEO Peter Kraemer 为首席商务官,负责把 X-Type 模块化制冷系统的 beta 合作转为首批订单(公司新闻稿)",
+          "article_title": "Kiutra Appoints Peter Kraemer as Chief Commercial Officer",
+          "article_url": "https://thequantuminsider.com/2026/12/17/kiutra-appoints-peter-kraemer-chief-commercial-officer/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 08:00:00 +0000",
+          "added_at": "2026-12-17T10:11:02.855695+00:00"
+        }
+      ]
+    },
+    {
+      "source": "matt kaeberlein",
+      "target": "loyal",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Kaeberlein 是 Loyal 的首位科学顾问并持有股权",
+          "article_title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
+          "article_url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
+          "source_name": "Lifespan.io",
+          "published": "Tue, 08 Dec 2026 17:00:52 +0000",
+          "added_at": "2026-12-17T10:11:05.405744+00:00"
+        }
+      ]
+    },
+    {
+      "source": "matt kaeberlein",
+      "target": "vivace longevity fund",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Kaeberlein 担任长寿投资基金 Vivace Longevity Fund 的普通合伙人",
+          "article_title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
+          "article_url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
+          "source_name": "Lifespan.io",
+          "published": "Tue, 08 Dec 2026 17:00:52 +0000",
+          "added_at": "2026-12-17T10:11:05.405744+00:00"
+        }
+      ]
+    },
+    {
+      "source": "matt kaeberlein",
+      "target": "dog operating system dos",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Kaeberlein 与 Matt Katz 共同推进宠物健康数据平台 DOS",
+          "article_title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
+          "article_url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
+          "source_name": "Lifespan.io",
+          "published": "Tue, 08 Dec 2026 17:00:52 +0000",
+          "added_at": "2026-12-17T10:11:05.405744+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fda",
+      "target": "triviumvet",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "TriviumVet 的兽用雷帕霉素制剂经 FDA 有条件批准用于猫肥厚型心肌病(Kaeberlein 访谈所述)",
+          "article_title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
+          "article_url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
+          "source_name": "Lifespan.io",
+          "published": "Tue, 08 Dec 2026 17:00:52 +0000",
+          "added_at": "2026-12-17T10:11:05.405744+00:00"
+        }
+      ]
+    },
+    {
+      "source": "loyal",
+      "target": "fda",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Loyal 有几款犬类长寿药在走 FDA 兽药有条件批准通道,尚未上市",
+          "article_title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
+          "article_url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
+          "source_name": "Lifespan.io",
+          "published": "Tue, 08 Dec 2026 17:00:52 +0000",
+          "added_at": "2026-12-17T10:11:05.405744+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alliance for longevity initiatives a4li",
+      "target": "congressional longevity science caucus",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "A4LI 于 2023 年推动成立众议院两党长寿科学核心小组,由 Paul Tonko 和 Gus Bilirakis 牵头",
+          "article_title": "Dylan Livingston on Lobbying for Longevity",
+          "article_url": "https://lifespan.io/dylan-livingston-on-lobbying-for-longevity/",
+          "source_name": "Lifespan.io",
+          "published": "Wed, 02 Dec 2026 17:03:01 +0000",
+          "added_at": "2026-12-17T10:11:06.663477+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alliance for longevity initiatives a4li",
+      "target": "georgetown university",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "A4LI 年度华盛顿长寿大会与乔治城大学公共政策学院合作举办",
+          "article_title": "Dylan Livingston on Lobbying for Longevity",
+          "article_url": "https://lifespan.io/dylan-livingston-on-lobbying-for-longevity/",
+          "source_name": "Lifespan.io",
+          "published": "Wed, 02 Dec 2026 17:03:01 +0000",
+          "added_at": "2026-12-17T10:11:06.663477+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -92279,6 +93188,114 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 17 Dec 2026 04:53:24 +0000",
       "added_at": "2026-12-17T05:09:46.578941+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "SEEQC(公司新闻稿,未经独立验证)为Great Sky代工超导神经形态芯片,超导代工和低温产业链多了一类非量子客户,并探索用于量子纠错与校准,利好量子计算板块中超导制造与低温基础设施这一层",
+      "article_title": "SEEQC and Great Sky Partner on Superconducting Neuromorphic Chips",
+      "article_url": "https://thequantuminsider.com/2026/12/17/seeqc-great-sky-foundry-agreement-ai-chip-prototyping/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 09:31:23 +0000",
+      "added_at": "2026-12-17T10:11:00.898892+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "超导神经形态芯片瞄准AI算力能耗与数据搬运瓶颈,但仍在打样、无任何性能数据,需计入制冷功耗才能判断,对AI板块只是远期期权",
+      "article_title": "SEEQC and Great Sky Partner on Superconducting Neuromorphic Chips",
+      "article_url": "https://thequantuminsider.com/2026/12/17/seeqc-great-sky-foundry-agreement-ai-chip-prototyping/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 09:31:23 +0000",
+      "added_at": "2026-12-17T10:11:01.179680+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "ORCA(公司新闻稿,未经独立验证)完成3,200万英镑B轮,Quantonation领投、英国NSSIF跟投,任命量产背景的CTO,资本继续流向可部署进企业数据中心的光量子加速器,利好量子计算板块的工程化与光子器件供应链",
+      "article_title": "ORCA Computing Raises £32 Million in Series B Funding",
+      "article_url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 09:07:09 +0000",
+      "added_at": "2026-12-17T10:11:01.730920+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Pasqal与PIF旗下HUMAIN签MoU,拟将已在沙特运行的SA1中性原子QPU接入主权AI云并做CPU/GPU/QPU编排,给量子硬件开了主权云渠道,利好量子计算板块;但仅为无金额无约束的MoU",
+      "article_title": "Pasqal and HUMAIN Plan Quantum Computing Integration into HUMAIN Cloud",
+      "article_url": "https://thequantuminsider.com/2026/12/17/pasqal-humain-mou-quantum-computing-integration-humain-cloud/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 08:42:21 +0000",
+      "added_at": "2026-12-17T10:11:02.294526+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "kiutra(公司新闻稿,未经独立验证)称已有60多家客户,模块化、不依赖氦-3的X-Type制冷系统在多家量子硬件厂商beta测试、2027年首装;与Bluefors、Maybell等新闻一起显示低温制冷这一层正从科研仪器变成量子计算的关键基础设施,利好量子计算板块中解决制冷瓶颈的这一层",
+      "article_title": "Kiutra Appoints Peter Kraemer as Chief Commercial Officer",
+      "article_url": "https://thequantuminsider.com/2026/12/17/kiutra-appoints-peter-kraemer-chief-commercial-officer/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 08:00:00 +0000",
+      "added_at": "2026-12-17T10:11:03.170389+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "综述显示截至2026年初有193项试验测试131种针对衰老标志的药物,但多为早期且被监管框架限制为针对具体疾病,缺少替代终点;38%试验原定2026年结束,近期结果与'内在能力'终点能否被采用是板块关键信号,GLP-1等多适应症药物确定性最高",
+      "article_title": "Clinical Trials Targeting Hallmarks of Aging",
+      "article_url": "https://lifespan.io/clinical-trials-targeting-hallmarks-of-aging/",
+      "source_name": "Lifespan.io",
+      "published": "Wed, 09 Dec 2026 16:31:41 +0000",
+      "added_at": "2026-12-17T10:11:04.852442+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "延展判断:长寿药物缺少替代终点,若生物标志物越来越依赖多组学数据和机器学习,对AI驱动药物研发层有间接利好,但原文未直接提供证据",
+      "article_title": "Clinical Trials Targeting Hallmarks of Aging",
+      "article_url": "https://lifespan.io/clinical-trials-targeting-hallmarks-of-aging/",
+      "source_name": "Lifespan.io",
+      "published": "Wed, 09 Dec 2026 16:31:41 +0000",
+      "added_at": "2026-12-17T10:11:05.129973+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "Kaeberlein(Loyal股东、基金合伙人,有利益相关)指出FDA已对宠物长寿/衰老相关适应症开放有条件批准通道,TriviumVet已获批、Loyal有望明年上市,大药企成立内部衰老团队、未来5-10年或有并购,宠物药是长寿板块最早落地的一层",
+      "article_title": "Matt Kaeberlein on Dog Health, Right to Try, and Strategies",
+      "article_url": "https://lifespan.io/matt-kaeberlein-on-dog-health-right-to-try-and-strategies/",
+      "source_name": "Lifespan.io",
+      "published": "Tue, 08 Dec 2026 17:00:52 +0000",
+      "added_at": "2026-12-17T10:11:05.684518+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "A4LI推动'多疾病治疗认定'嵌入FDA再授权法案及蒙大拿/新罕布什尔Right to Try,若落地将利好已有多适应症数据的药企和跨多种慢病的biotech,但游说方有立场、联邦层面进展仍早",
+      "article_title": "Dylan Livingston on Lobbying for Longevity",
+      "article_url": "https://lifespan.io/dylan-livingston-on-lobbying-for-longevity/",
+      "source_name": "Lifespan.io",
+      "published": "Wed, 02 Dec 2026 17:03:01 +0000",
+      "added_at": "2026-12-17T10:11:06.944844+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Livingston指出AI公司上市热潮吸走高净值资金、对长寿一级融资形成虹吸,反映AI板块资金吸引力仍强;带AI药物发现平台或实验室自动化的biotech更易融资",
+      "article_title": "Dylan Livingston on Lobbying for Longevity",
+      "article_url": "https://lifespan.io/dylan-livingston-on-lobbying-for-longevity/",
+      "source_name": "Lifespan.io",
+      "published": "Wed, 02 Dec 2026 17:03:01 +0000",
+      "added_at": "2026-12-17T10:11:07.215744+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "RETFound微调的视网膜衰老时钟在7.1万名UK Biobank参与者中MAE 2.85年,视网膜年龄差与死亡、痴呆、心血管病等相关,利好长寿板块生物标志物与筛查这一层;但缺乏因果联系,离FDA替代终点仍远",
+      "article_title": "Another Aging Clock Based on Retinal Images",
+      "article_url": "https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images/",
+      "source_name": "Fight Aging!",
+      "published": "Mon, 14 Dec 2026 11:11:26 +0000",
+      "added_at": "2026-12-17T10:11:09.599709+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "眼科影像基础模型RETFound被微调用于衰老研究,是医疗AI应用层的小幅正面信号,不足以构成对算力层的判断",
+      "article_title": "Another Aging Clock Based on Retinal Images",
+      "article_url": "https://www.fightaging.org/archives/2026/12/another-aging-clock-based-on-retinal-images/",
+      "source_name": "Fight Aging!",
+      "published": "Mon, 14 Dec 2026 11:11:26 +0000",
+      "added_at": "2026-12-17T10:11:09.880215+00:00"
     }
   ]
 }
