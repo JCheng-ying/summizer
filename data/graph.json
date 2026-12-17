@@ -538,7 +538,8 @@
         "AI / hyperscaler",
         "social media / frontier AI",
         "social platforms / AI agent Muse",
-        "social platforms / consumer AI agents"
+        "social platforms / consumer AI agents",
+        "social media / foundation models"
       ],
       "sector_tags": [
         "AI板块",
@@ -547,9 +548,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 40,
+      "mentions": 41,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T17:10:28.489739+00:00"
+      "last_seen": "2026-12-17T22:10:24.807634+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -2106,7 +2107,8 @@
         "AI models & cloud",
         "search / cloud / AI models",
         "Calico的母公司",
-        "tech / cloud"
+        "tech / cloud",
+        "foundation models / search"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2119,9 +2121,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 100,
+      "mentions": 101,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T21:12:18.550374+00:00"
+      "last_seen": "2026-12-17T22:10:24.807634+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -31531,6 +31533,21 @@
       "mentions": 1,
       "first_seen": "2026-12-17T21:12:19.915972+00:00",
       "last_seen": "2026-12-17T21:12:19.915972+00:00"
+    },
+    "muse realtime voice": {
+      "name": "Muse Realtime Voice",
+      "type": "product",
+      "sectors": [
+        "real-time speech-to-speech model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T22:10:24.807634+00:00",
+      "last_seen": "2026-12-17T22:10:24.807634+00:00"
     }
   },
   "edges": [
@@ -80040,6 +80057,36 @@
           "added_at": "2026-12-17T21:12:19.915972+00:00"
         }
       ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "muse realtime voice",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Meta 发布实时语音模型 Muse Realtime Voice,通过 Meta Model API 提供,复杂请求可转交开发者指定的 LLM 后台处理",
+          "article_title": "Meta launches Muse Realtime Voice speech model",
+          "article_url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 21:23:50 +0000",
+          "added_at": "2026-12-17T22:10:24.807634+00:00"
+        }
+      ]
+    },
+    {
+      "source": "muse realtime voice",
+      "target": "alphabet",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "在 AA Speech-to-Speech Index 上得分 87,仅次于 Google 的 Gemini Live 1 和 Gemini Live Duplex,但后两者价格约为其两倍和五倍(Meta 自报数据)",
+          "article_title": "Meta launches Muse Realtime Voice speech model",
+          "article_url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 21:23:50 +0000",
+          "added_at": "2026-12-17T22:10:24.807634+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -95963,6 +96010,33 @@
       "source_name": "Fight Aging!",
       "published": "Thu, 17 Dec 2026 19:07:10 +0000",
       "added_at": "2026-12-17T21:12:22.491799+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Meta 发布轻前台+可替换重后台的实时语音模型 Muse Realtime Voice,以约为 Gemini Live 二分之一到五分之一的价格接近其分数;实时语音是低延迟高并发负载且后台还要调用大模型,利好推理算力与解决延迟瓶颈的推理服务层,独立语音应用层护城河承压",
+      "article_title": "Meta launches Muse Realtime Voice speech model",
+      "article_url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 21:23:50 +0000",
+      "added_at": "2026-12-17T22:10:25.088334+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Muse Realtime Voice 可调延迟、轻量前台的分层设计天然适合下沉到 AI 眼镜、耳机等终端,方向上利好端侧 SoC,但文章未说明可端侧运行,目前仅为推测",
+      "article_title": "Meta launches Muse Realtime Voice speech model",
+      "article_url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 21:23:50 +0000",
+      "added_at": "2026-12-17T22:10:25.366158+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "Cell Reports 研究发现衰老细胞与炎症型巨噬细胞形成双向闭环,senolytic navitoclax 和 CSF-1/MerTK 重极化巨噬细胞均可在小鼠中减轻肾纤维化;把衰老干预挂到 AKI 后预防 CKD 这一具体大适应症,利好 senolytics 与巨噬细胞调节管线,但仍处于小鼠和体外阶段",
+      "article_title": "Reversing a Feedback Loop of Kidney Senescence",
+      "article_url": "https://lifespan.io/reversing-a-feedback-loop-of-kidney-senescence/",
+      "source_name": "Lifespan.io",
+      "published": "Thu, 17 Dec 2026 21:15:19 +0000",
+      "added_at": "2026-12-17T22:10:25.870269+00:00"
     }
   ]
 }
