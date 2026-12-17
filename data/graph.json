@@ -273,9 +273,9 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing"
       ],
-      "mentions": 191,
+      "mentions": 192,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-16T15:11:04.386934+00:00",
+      "last_seen": "2026-12-17T05:09:46.312046+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -2915,9 +2915,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T05:07:37.450235+00:00",
-      "last_seen": "2026-12-11T04:01:13.985619+00:00"
+      "last_seen": "2026-12-17T05:09:46.312046+00:00"
     },
     "thinking machines": {
       "name": "Thinking Machines",
@@ -5923,9 +5923,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-09T06:05:59.960286+00:00",
-      "last_seen": "2026-11-17T17:11:17.535512+00:00"
+      "last_seen": "2026-12-17T05:09:46.312046+00:00"
     },
     "rivian": {
       "name": "Rivian",
@@ -8459,9 +8459,9 @@
       ],
       "hot": "hot",
       "ticker": "GS",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-13T10:11:34.590052+00:00",
-      "last_seen": "2026-12-16T20:10:05.948526+00:00"
+      "last_seen": "2026-12-17T05:09:46.312046+00:00"
     },
     "quinbrook infrastructure partners": {
       "name": "Quinbrook Infrastructure Partners",
@@ -15047,9 +15047,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-20T01:11:34.801951+00:00",
-      "last_seen": "2026-12-08T22:10:44.374724+00:00"
+      "last_seen": "2026-12-17T05:09:46.312046+00:00"
     },
     "brightai": {
       "name": "BrightAI",
@@ -30272,6 +30272,64 @@
       "mentions": 1,
       "first_seen": "2026-12-17T03:10:00.224804+00:00",
       "last_seen": "2026-12-17T03:10:00.224804+00:00"
+    },
+    "higgsfield": {
+      "name": "Higgsfield",
+      "type": "company",
+      "sectors": [
+        "AI video generation / multi-model creative workflow platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T05:09:46.312046+00:00",
+      "last_seen": "2026-12-17T05:09:46.312046+00:00"
+    },
+    "luma ai": {
+      "name": "Luma AI",
+      "type": "company",
+      "sectors": [
+        "AI video generation models"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T05:09:46.312046+00:00",
+      "last_seen": "2026-12-17T05:09:46.312046+00:00"
+    },
+    "kuaishou": {
+      "name": "Kuaishou",
+      "type": "company",
+      "sectors": [
+        "short video platform / Kling video model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T05:09:46.312046+00:00",
+      "last_seen": "2026-12-17T05:09:46.312046+00:00"
+    },
+    "tribe capital": {
+      "name": "Tribe Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T05:09:46.312046+00:00",
+      "last_seen": "2026-12-17T05:09:46.312046+00:00"
     }
   },
   "edges": [
@@ -76799,6 +76857,126 @@
           "added_at": "2026-12-17T03:10:00.842172+00:00"
         }
       ]
+    },
+    {
+      "source": "nvidia",
+      "target": "higgsfield",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Nvidia 是 Higgsfield 的投资方之一;Higgsfield 据报道正以约 150 亿美元估值扩展融资",
+          "article_title": "How Higgsfield built a fast-growing business around AI video",
+          "article_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+          "added_at": "2026-12-17T05:09:46.312046+00:00"
+        }
+      ]
+    },
+    {
+      "source": "goldman sachs",
+      "target": "higgsfield",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Goldman Sachs Alternatives 是 Higgsfield 的投资方之一",
+          "article_title": "How Higgsfield built a fast-growing business around AI video",
+          "article_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+          "added_at": "2026-12-17T05:09:46.312046+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dst global",
+      "target": "higgsfield",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DST Global 是 Higgsfield 的投资方之一",
+          "article_title": "How Higgsfield built a fast-growing business around AI video",
+          "article_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+          "added_at": "2026-12-17T05:09:46.312046+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tribe capital",
+      "target": "higgsfield",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Tribe Capital 是 Higgsfield 的投资方之一",
+          "article_title": "How Higgsfield built a fast-growing business around AI video",
+          "article_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+          "added_at": "2026-12-17T05:09:46.312046+00:00"
+        }
+      ]
+    },
+    {
+      "source": "higgsfield",
+      "target": "runway",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "文章将 Runway 列为 Higgsfield 在 AI 视频生成领域的竞争对手",
+          "article_title": "How Higgsfield built a fast-growing business around AI video",
+          "article_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+          "added_at": "2026-12-17T05:09:46.312046+00:00"
+        }
+      ]
+    },
+    {
+      "source": "higgsfield",
+      "target": "luma ai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "文章将 Luma AI 列为 Higgsfield 在 AI 视频生成领域的竞争对手",
+          "article_title": "How Higgsfield built a fast-growing business around AI video",
+          "article_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+          "added_at": "2026-12-17T05:09:46.312046+00:00"
+        }
+      ]
+    },
+    {
+      "source": "google deepmind",
+      "target": "higgsfield",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Higgsfield 平台接入 Google 的 Veo 3.1 视频模型,Veo 同时也是其竞争对手",
+          "article_title": "How Higgsfield built a fast-growing business around AI video",
+          "article_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+          "added_at": "2026-12-17T05:09:46.312046+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kuaishou",
+      "target": "higgsfield",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Higgsfield 平台接入快手的 Kling 3.0 视频模型,Kling 同时也是其竞争对手",
+          "article_title": "How Higgsfield built a fast-growing business around AI video",
+          "article_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+          "added_at": "2026-12-17T05:09:46.312046+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -92092,6 +92270,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 17 Dec 2026 02:23:52 +0000",
       "added_at": "2026-12-17T03:10:01.467553+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Higgsfield 据报以约 150 亿美元估值融资,自称一年内年化收入达 3.33 亿美元、企业客户占约六成、净收入留存超 280%(公司口径,未经独立验证);AI 视频商业化瓶颈在专业可控工作流而非模型本身,多模型聚合平台受益,同时每日 800 万次生成拉动视频推理算力需求,利好 GPU 与 Veo/Kling 等模型供应方;估值四个月近三倍、上游供应商兼竞争者是主要风险",
+      "article_title": "How Higgsfield built a fast-growing business around AI video",
+      "article_url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+      "added_at": "2026-12-17T05:09:46.578941+00:00"
     }
   ]
 }
