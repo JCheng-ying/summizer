@@ -273,9 +273,9 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing"
       ],
-      "mentions": 194,
+      "mentions": 197,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-17T15:11:23.535566+00:00",
+      "last_seen": "2026-12-17T18:11:07.139976+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -437,9 +437,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 56,
+      "mentions": 57,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T13:11:09.702331+00:00"
+      "last_seen": "2026-12-17T18:11:04.775367+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -514,9 +514,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 71,
+      "mentions": 72,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T15:11:22.704288+00:00"
+      "last_seen": "2026-12-17T18:11:04.775367+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -779,16 +779,17 @@
         "AI models",
         "European LLM developer",
         "foundation models",
-        "LLM developer"
+        "LLM developer",
+        "frontier AI lab (Europe)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-09T14:10:41.834663+00:00"
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
     },
     "cohere": {
       "name": "Cohere",
@@ -1939,7 +1940,8 @@
         "semiconductors / 5G",
         "mobile / PC SoCs",
         "edge AI chips",
-        "mobile / edge SoCs"
+        "mobile / edge SoCs",
+        "mobile SoC / NPU"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1947,9 +1949,9 @@
       ],
       "hot": "hot",
       "ticker": "QCOM",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-11-29T15:55:33.781850+00:00"
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
     },
     "apple": {
       "name": "Apple Inc.",
@@ -2058,9 +2060,9 @@
       ],
       "hot": "hot",
       "ticker": "005930.KS",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-17T14:10:39.634293+00:00"
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
     },
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -2214,7 +2216,8 @@
       "name": "Axelera AI B.V.",
       "type": "company",
       "sectors": [
-        "edge AI processing units (AIPU)"
+        "edge AI processing units (AIPU)",
+        "edge AI accelerator"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2222,15 +2225,16 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-07T15:11:46.731339+00:00"
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
     },
     "kneron": {
       "name": "Kneron, Inc.",
       "type": "company",
       "sectors": [
-        "edge NPUs"
+        "edge NPUs",
+        "edge NPU"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2238,9 +2242,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-15T18:09:49.567597+00:00"
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
     },
     "ceva": {
       "name": "CEVA, Inc.",
@@ -3060,9 +3064,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-15T22:09:30.506622+00:00"
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
     },
     "servicenow": {
       "name": "ServiceNow",
@@ -6562,16 +6566,17 @@
         "data center operator (Southeast Asia)",
         "neocloud",
         "data center operator",
-        "GPU cloud (Singapore)"
+        "GPU cloud (Singapore)",
+        "compute reseller (implicated in diversion)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 21,
+      "mentions": 22,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-17T15:11:23.535566+00:00"
+      "last_seen": "2026-12-17T18:11:06.595117+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -9627,16 +9632,17 @@
       "sectors": [
         "PC & devices",
         "PCs / printers",
-        "PCs / AI PCs"
+        "PCs / AI PCs",
+        "PCs / workstations"
       ],
       "sector_tags": [
         "edge AI板块"
       ],
       "hot": null,
       "ticker": "HPQ",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-14T18:10:00.752904+00:00",
-      "last_seen": "2026-12-01T17:11:41.236359+00:00"
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
     },
     "relay": {
       "name": "Relay",
@@ -11500,13 +11506,14 @@
         "French public investment bank"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T14:12:03.245205+00:00",
-      "last_seen": "2026-12-08T10:11:32.539686+00:00"
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
     },
     "quantum launchpad": {
       "name": "Quantum Launchpad",
@@ -12350,9 +12357,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-17T18:11:18.536127+00:00",
-      "last_seen": "2026-12-16T18:11:42.051074+00:00"
+      "last_seen": "2026-12-17T18:11:04.775367+00:00"
     },
     "typesafe": {
       "name": "TypeSafe",
@@ -14083,12 +14090,14 @@
         "bank",
         "banking"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-19T11:10:42.907541+00:00",
-      "last_seen": "2026-12-03T11:10:18.662987+00:00"
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
     },
     "ing": {
       "name": "ING",
@@ -14773,16 +14782,17 @@
       "name": "d-Matrix",
       "type": "company",
       "sectors": [
-        "AI inference accelerators / in-memory computing"
+        "AI inference accelerators / in-memory computing",
+        "inference accelerator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T20:11:33.025622+00:00",
-      "last_seen": "2026-11-19T20:11:33.025622+00:00"
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
     },
     "relativity space": {
       "name": "Relativity Space",
@@ -15598,9 +15608,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-22T02:15:58.667736+00:00",
-      "last_seen": "2026-11-22T02:15:58.667736+00:00"
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
     },
     "europa fusion": {
       "name": "Europa Fusion",
@@ -16361,14 +16371,17 @@
       "name": "HSBC",
       "type": "company",
       "sectors": [
-        "banking"
+        "banking",
+        "bank"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T15:12:31.554681+00:00",
-      "last_seen": "2026-11-23T15:12:31.554681+00:00"
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
     },
     "wells fargo": {
       "name": "Wells Fargo",
@@ -16678,7 +16691,8 @@
         "GPU / CPU",
         "semiconductors",
         "CPUs / AI accelerators",
-        "AI accelerators / CPUs"
+        "AI accelerators / CPUs",
+        "AI chips"
       ],
       "sector_tags": [
         "AI板块",
@@ -16686,9 +16700,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-23T18:11:07.905197+00:00",
-      "last_seen": "2026-12-17T13:11:12.065814+00:00"
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
     },
     "mext": {
       "name": "Mext",
@@ -16734,9 +16748,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-23T18:11:08.654605+00:00",
-      "last_seen": "2026-12-05T18:10:29.412518+00:00"
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
     },
     "cornell university": {
       "name": "Cornell University",
@@ -17975,9 +17989,9 @@
       ],
       "hot": "hot",
       "ticker": "DLR",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-25T09:11:19.252647+00:00",
-      "last_seen": "2026-12-17T10:11:01.453694+00:00"
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
     },
     "global switch": {
       "name": "Global Switch",
@@ -18912,9 +18926,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-26T15:43:08.919154+00:00",
-      "last_seen": "2026-12-17T15:11:20.220501+00:00"
+      "last_seen": "2026-12-17T18:11:04.775367+00:00"
     },
     "rbc signals": {
       "name": "RBC Signals",
@@ -23664,7 +23678,8 @@
       "type": "institution",
       "sectors": [
         "US signals intelligence / cybersecurity agency",
-        "signals intelligence"
+        "signals intelligence",
+        "intelligence"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -23672,9 +23687,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-07T02:10:29.592844+00:00",
-      "last_seen": "2026-12-16T20:10:06.516123+00:00"
+      "last_seen": "2026-12-17T18:11:04.775367+00:00"
     },
     "qinetiq": {
       "name": "QinetiQ",
@@ -26091,7 +26106,8 @@
       "name": "EcoDataCenter",
       "type": "company",
       "sectors": [
-        "Swedish data center developer"
+        "Swedish data center developer",
+        "colocation (Sweden)"
       ],
       "sector_tags": [
         "AI板块",
@@ -26099,9 +26115,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-09T14:10:41.834663+00:00",
-      "last_seen": "2026-12-09T14:10:41.834663+00:00"
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
     },
     "areim": {
       "name": "Areim",
@@ -31351,6 +31367,113 @@
       "mentions": 1,
       "first_seen": "2026-12-17T17:10:30.152424+00:00",
       "last_seen": "2026-12-17T17:10:30.152424+00:00"
+    },
+    "crédit agricole cib": {
+      "name": "Crédit Agricole CIB",
+      "type": "company",
+      "sectors": [
+        "bank"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T18:11:05.583315+00:00",
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
+    },
+    "natixis cib": {
+      "name": "Natixis CIB",
+      "type": "company",
+      "sectors": [
+        "bank"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T18:11:05.583315+00:00",
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
+    },
+    "la banque postale": {
+      "name": "La Banque Postale",
+      "type": "company",
+      "sectors": [
+        "bank"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T18:11:05.583315+00:00",
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
+    },
+    "eclairion": {
+      "name": "Eclairion",
+      "type": "company",
+      "sectors": [
+        "data center operator (France)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T18:11:05.583315+00:00",
+      "last_seen": "2026-12-17T18:11:05.583315+00:00"
+    },
+    "infinity": {
+      "name": "Infinity Inc.",
+      "type": "company",
+      "sectors": [
+        "AI compiler / infrastructure software"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T18:11:07.139976+00:00",
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
+    },
+    "ignition": {
+      "name": "Ignition",
+      "type": "product",
+      "sectors": [
+        "universal AI model compiler"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T18:11:07.139976+00:00",
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
+    },
+    "tenstorrent": {
+      "name": "Tenstorrent",
+      "type": "company",
+      "sectors": [
+        "AI accelerator (RISC-V)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T18:11:07.139976+00:00",
+      "last_seen": "2026-12-17T18:11:07.139976+00:00"
     }
   },
   "edges": [
@@ -39450,6 +39573,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 10 Dec 2026 21:20:03 +0000",
           "added_at": "2026-12-11T04:01:12.572374+00:00"
+        },
+        {
+          "description": "Megaspeed 涉嫌转运 Nvidia 芯片至中国,Huang 与其 CEO 的私人关系使 Nvidia 难以与违规指控切割",
+          "article_title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "article_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 17:42:57 +0000",
+          "added_at": "2026-12-17T18:11:06.595117+00:00"
         }
       ]
     },
@@ -52208,6 +52339,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 20 Nov 2026 11:48:33 +0000",
           "added_at": "2026-11-20T12:10:35.723580+00:00"
+        },
+        {
+          "description": "领投 Mistral 30亿欧元 D 轮,估值超210亿欧元",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
         }
       ]
     },
@@ -79234,6 +79373,366 @@
           "added_at": "2026-12-17T17:10:30.152424+00:00"
         }
       ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "us department of defense",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "五角大楼追加的500亿美元算力预算部分将经涉密网络流向 AWS 等云厂商;AWS 曾宣布投入500亿美元为美国政府扩建 AI 算力",
+          "article_title": "US Pentagon seeks $50bn additional budget for compute - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:40:30 +0000",
+          "added_at": "2026-12-17T18:11:04.775367+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "us department of defense",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "五角大楼追加算力预算部分将经涉密网络流向 Microsoft 等云厂商",
+          "article_title": "US Pentagon seeks $50bn additional budget for compute - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:40:30 +0000",
+          "added_at": "2026-12-17T18:11:04.775367+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of defense",
+      "target": "national security agency",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "部分资金可能用于为 NSA 等机构建设涉密 AI 数据中心,训练沙箱化模型",
+          "article_title": "US Pentagon seeks $50bn additional budget for compute - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:40:30 +0000",
+          "added_at": "2026-12-17T18:11:04.775367+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bpifrance",
+      "target": "mistral ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与2.29亿欧元算力债务融资,并通过 Bpifrance Assurance Export 代表法国政府为贷款方提供部分风险担保",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bnp paribas",
+      "target": "mistral ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Mistral 2.29亿欧元国家担保算力债务融资",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hsbc",
+      "target": "mistral ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Mistral 2.29亿欧元国家担保算力债务融资",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "crédit agricole cib",
+      "target": "mistral ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Mistral 2.29亿欧元国家担保算力债务融资",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "natixis cib",
+      "target": "mistral ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Mistral 2.29亿欧元国家担保算力债务融资",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "la banque postale",
+      "target": "mistral ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Mistral 2.29亿欧元国家担保算力债务融资",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eclairion",
+      "target": "mistral ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Mistral 的13,800块 GB300、44MW 集群部署在 Eclairion 拥有和运营的 Bruyères-le-Châtel 数据中心",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "mistral ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Mistral 以8.3亿美元债务购买 Nvidia Grace Blackwell 基础设施(13,800块 GB300)",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital realty",
+      "target": "mistral ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Mistral 租用 Digital Realty 巴黎南园区容量",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ecodatacenter",
+      "target": "mistral ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Mistral 在 EcoDataCenter 瑞典托管数据中心部署 AI 基础设施",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "scaleway",
+      "target": "mistral ai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Mistral 签约从 Scaleway 采购约18,000块 GB200 GPU 容量,进展不明",
+          "article_title": "Mistral AI secures €229m in state-backed debt funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+          "added_at": "2026-12-17T18:11:05.583315+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infinity",
+      "target": "ignition",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Infinity 发布通用 AI 模型编译器 Ignition,称可在数小时内让 Hugging Face 模型跑在新芯片上(公司自报)",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ignition",
+      "target": "dmatrix",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Ignition 支持 d-Matrix Corsair,公司称在其上跑 Qwen 3 每秒 token 数提升20倍(未经独立验证)",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ignition",
+      "target": "tenstorrent",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Ignition 覆盖 Tenstorrent Blackhole 芯片",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ignition",
+      "target": "axelera ai bv",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Ignition 覆盖 Axelera Metis 芯片",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ignition",
+      "target": "kneron",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Ignition 覆盖 Kneron KL730 端侧芯片",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ignition",
+      "target": "qualcomm incorporated",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Ignition 覆盖 Qualcomm Snapdragon",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ignition",
+      "target": "trainium",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Ignition 在 AWS Trainium2 上编译了173个模型(公司自报)",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ignition",
+      "target": "amd",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Ignition 在 AMD MI300X 上编译了190个模型(公司自报)",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infinity",
+      "target": "nvidia",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Ignition 主张降低对 Nvidia CUDA 软件生态的依赖,但同时支持 B300(3.2小时接入)",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ignition",
+      "target": "hp",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "公司称在 HP ZGX Fury 上运行 Nemotron 3 Super 并发请求数翻倍",
+          "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+          "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+          "added_at": "2026-12-17T18:11:07.139976+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -95004,6 +95503,60 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000",
       "added_at": "2026-12-17T17:10:30.699706+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好AI板块算力与涉密云层:据报道五角大楼寻求额外500亿美元 AI 算力预算(匿名信源,未获证实),瓶颈是施工产能和买不到的硬件;已有 secret 级云区域的 AWS/Microsoft 和 GPU 供应商最先受益,政府需求可部分对冲中国市场收缩",
+      "article_title": "US Pentagon seeks $50bn additional budget for compute - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 17:40:30 +0000",
+      "added_at": "2026-12-17T18:11:05.039605+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "间接利好能源板块:国防部和能源部开放政府土地建数据中心、表后供电园区成为模板,电力接入仍是选址硬约束",
+      "article_title": "US Pentagon seeks $50bn additional budget for compute - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 17:40:30 +0000",
+      "added_at": "2026-12-17T18:11:05.310963+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性偏利好AI板块:Mistral 获2.29亿欧元法国国家担保债务扩建 Les Ulis 算力,首个'战略项目担保'AI 算力融资;解决的是欧洲 AI 公司'银行敢不敢借钱买 GPU'的瓶颈,最终仍流向 Nvidia,并利好有电力容量的欧洲托管商",
+      "article_title": "Mistral AI secures €229m in state-backed debt funding",
+      "article_url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 17:20:39 +0000",
+      "added_at": "2026-12-17T18:11:05.865491+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利空AI板块中的 Nvidia、相对利好替代算力:参议院银行委员会两党要求 Nvidia 董事会1月公开就芯片走私作证,问责从 CEO 扩大到公司治理;瓶颈是政策与治理不确定性而非 GPU 供给,可能推动客户分散采购 AMD/TPU/Trainium 与跨硬件编译器",
+      "article_title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "article_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 17:42:57 +0000",
+      "added_at": "2026-12-17T18:11:06.870156+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利好AI板块中非 Nvidia 算力(Infinity 公司自报,数据未经独立验证):Ignition 宣称用 agent 自动为九款芯片生成编译器、把新芯片模型适配从数月压到数小时,针对的是替代芯片的软件迁移瓶颈;d-Matrix、Tenstorrent、Trainium/TPU 等软件生态薄弱方受益最大",
+      "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+      "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+      "added_at": "2026-12-17T18:11:07.419159+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "小幅利好edge AI板块(公司自报,未经独立验证):Ignition 覆盖 Qualcomm Snapdragon、Kneron KL730、Axelera Metis 等端侧芯片,自动编译可缓解端侧 NPU 硬件碎片化导致的模型适配慢问题",
+      "article_title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+      "article_url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 17:15:58 +0000",
+      "added_at": "2026-12-17T18:11:07.696246+00:00"
     }
   ]
 }
