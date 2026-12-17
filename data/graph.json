@@ -273,9 +273,9 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing"
       ],
-      "mentions": 193,
+      "mentions": 194,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-17T13:11:11.235325+00:00",
+      "last_seen": "2026-12-17T15:11:23.535566+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -514,9 +514,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 70,
+      "mentions": 71,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T17:11:56.911781+00:00"
+      "last_seen": "2026-12-17T15:11:22.704288+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -546,9 +546,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 38,
+      "mentions": 39,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T02:09:28.596097+00:00"
+      "last_seen": "2026-12-17T15:11:21.859437+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -2384,16 +2384,17 @@
       "name": "Talen Energy",
       "type": "company",
       "sectors": [
-        "independent power producer, nuclear"
+        "independent power producer, nuclear",
+        "power generation"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "TLN",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-14T16:10:51.733561+00:00"
+      "last_seen": "2026-12-17T15:11:22.704288+00:00"
     },
     "american electric power": {
       "name": "American Electric Power",
@@ -2551,15 +2552,17 @@
     "xenergy": {
       "name": "X-energy",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "SMR / high-temperature gas-cooled reactor"
+      ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "cold",
       "ticker": "XE",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-08-06T04:59:53.197516+00:00"
+      "last_seen": "2026-12-17T15:11:22.704288+00:00"
     },
     "kairos power": {
       "name": "Kairos Power",
@@ -6553,16 +6556,17 @@
         "Southeast Asia GPU cloud / reseller",
         "data center operator (Southeast Asia)",
         "neocloud",
-        "data center operator"
+        "data center operator",
+        "GPU cloud (Singapore)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 20,
+      "mentions": 21,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-11T04:01:12.572374+00:00"
+      "last_seen": "2026-12-17T15:11:23.535566+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -7896,16 +7900,17 @@
       "type": "institution",
       "sectors": [
         "US grid operator (RTO)",
-        "regional transmission organization"
+        "regional transmission organization",
+        "grid operator"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-12T04:06:44.074553+00:00",
-      "last_seen": "2026-12-16T16:10:13.401098+00:00"
+      "last_seen": "2026-12-17T15:11:22.704288+00:00"
     },
     "kraft": {
       "name": "Kraft Group",
@@ -15302,16 +15307,17 @@
       "name": "Entergy",
       "type": "company",
       "sectors": [
-        "electric utility"
+        "electric utility",
+        "regulated utility"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": "ETR",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-20T11:11:37.215462+00:00",
-      "last_seen": "2026-11-20T11:11:37.215462+00:00"
+      "last_seen": "2026-12-17T15:11:21.859437+00:00"
     },
     "sophia space": {
       "name": "Sophia Space",
@@ -18899,9 +18905,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-26T15:43:08.919154+00:00",
-      "last_seen": "2026-12-16T11:11:22.326812+00:00"
+      "last_seen": "2026-12-17T15:11:20.220501+00:00"
     },
     "rbc signals": {
       "name": "RBC Signals",
@@ -26398,16 +26404,18 @@
       "name": "Tract",
       "type": "company",
       "sectors": [
-        "data center land acquisition"
+        "data center land acquisition",
+        "powered-land data center campus developer"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-09T17:12:00.078064+00:00",
-      "last_seen": "2026-12-09T17:12:00.078064+00:00"
+      "last_seen": "2026-12-17T15:11:22.704288+00:00"
     },
     "hercules": {
       "name": "Hercules",
@@ -27805,9 +27813,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-14T17:11:57.973986+00:00",
-      "last_seen": "2026-12-14T17:11:57.973986+00:00"
+      "last_seen": "2026-12-17T15:11:21.036228+00:00"
     },
     "orbital chenguang": {
       "name": "Orbital Chenguang Technology",
@@ -31211,6 +31219,96 @@
       "mentions": 1,
       "first_seen": "2026-12-17T14:10:41.564761+00:00",
       "last_seen": "2026-12-17T14:10:41.564761+00:00"
+    },
+    "qusecure": {
+      "name": "QuSecure",
+      "type": "company",
+      "sectors": [
+        "post-quantum cryptography / crypto-agility"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T15:11:20.220501+00:00",
+      "last_seen": "2026-12-17T15:11:20.220501+00:00"
+    },
+    "peter shor": {
+      "name": "Peter Shor",
+      "type": "person",
+      "sectors": [
+        "quantum algorithms (MIT)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T15:11:20.220501+00:00",
+      "last_seen": "2026-12-17T15:11:20.220501+00:00"
+    },
+    "northern virginia electric cooperative novec": {
+      "name": "Northern Virginia Electric Cooperative (NOVEC)",
+      "type": "company",
+      "sectors": [
+        "electric cooperative / utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T15:11:21.036228+00:00",
+      "last_seen": "2026-12-17T15:11:21.036228+00:00"
+    },
+    "centrica": {
+      "name": "Centrica",
+      "type": "company",
+      "sectors": [
+        "utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T15:11:22.704288+00:00",
+      "last_seen": "2026-12-17T15:11:22.704288+00:00"
+    },
+    "doosan enerbility": {
+      "name": "Doosan Enerbility",
+      "type": "company",
+      "sectors": [
+        "nuclear / power equipment"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T15:11:22.704288+00:00",
+      "last_seen": "2026-12-17T15:11:22.704288+00:00"
+    },
+    "korea hydro nuclear power": {
+      "name": "Korea Hydro & Nuclear Power",
+      "type": "company",
+      "sectors": [
+        "nuclear utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T15:11:22.704288+00:00",
+      "last_seen": "2026-12-17T15:11:22.704288+00:00"
     }
   },
   "edges": [
@@ -34239,6 +34337,14 @@
           "source_name": "X-energy",
           "published": "2024-10-16",
           "added_at": "2026-08-06T04:59:53.197516+00:00"
+        },
+        {
+          "description": "Amazon 领投 X-energy 最新一轮融资,并出资印第安纳与华盛顿州两个960MW SMR站点、作为首个购电方",
+          "article_title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:21:02 +0000",
+          "added_at": "2026-12-17T15:11:22.704288+00:00"
         }
       ]
     },
@@ -51780,6 +51886,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 20 Nov 2026 10:44:04 +0000",
           "added_at": "2026-11-20T11:11:37.215462+00:00"
+        },
+        {
+          "description": "Entergy Louisiana 获批建设七座合计5.2GW、约150亿美元的燃气电厂为 Meta 5GW Hyperion 园区供电,Meta 承担全部成本并每年捐300万美元给账单援助项目",
+          "article_title": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+          "article_url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:43:48 +0000",
+          "added_at": "2026-12-17T15:11:21.859437+00:00"
         }
       ]
     },
@@ -61496,6 +61610,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 04 Dec 2026 00:35:52 +0000",
           "added_at": "2026-12-04T01:09:56.087432+00:00"
+        },
+        {
+          "description": "Lutnick 作证称 Nvidia 在 BIS 索要财务记录后于2025年6月切断对 Megaspeed 的芯片供应;BIS 于2024年底开始调查",
+          "article_title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "article_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 14:30:22 +0000",
+          "added_at": "2026-12-17T15:11:23.535566+00:00"
         }
       ]
     },
@@ -78783,6 +78905,141 @@
           "added_at": "2026-12-17T14:10:41.564761+00:00"
         }
       ]
+    },
+    {
+      "source": "peter shor",
+      "target": "qusecure",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Shor 加入 QuSecure 新成立的科学顾问委员会,就量子纠错、容错及破解现有密码所需资源的进展提供建议(公司新闻稿)",
+          "article_title": "Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates",
+          "article_url": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 14:21:47 +0000",
+          "added_at": "2026-12-17T15:11:20.220501+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us air force",
+      "target": "qusecure",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "QuSecure 称其 QuProtect R3 在美国空军部署中将后量子迁移时间缩短95%(厂商自述,未经独立验证)",
+          "article_title": "Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates",
+          "article_url": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 14:21:47 +0000",
+          "added_at": "2026-12-17T15:11:20.220501+00:00"
+        }
+      ]
+    },
+    {
+      "source": "northern virginia electric cooperative novec",
+      "target": "stack infrastructure",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "NOVEC 申请建设300MW变电站为 Stack 的144MW Brambleton Shreveport South 园区供电,被 Loudoun County 监事会以7-1-1否决;Stack 已起诉",
+          "article_title": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:46:45 +0000",
+          "added_at": "2026-12-17T15:11:21.036228+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tract",
+      "target": "xenergy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Tract 与 X-energy 战略合作,探索在西部数据中心园区联合许可与开发最多两座12机组、各960MW的 Xe-100 电站",
+          "article_title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:21:02 +0000",
+          "added_at": "2026-12-17T15:11:22.704288+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xenergy",
+      "target": "centrica",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "X-energy 与 Centrica 在英国规划6GW Xe-100",
+          "article_title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:21:02 +0000",
+          "added_at": "2026-12-17T15:11:22.704288+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xenergy",
+      "target": "talen energy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "X-energy 与 PJM、Talen 在宾夕法尼亚规划最多1.44GW",
+          "article_title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:21:02 +0000",
+          "added_at": "2026-12-17T15:11:22.704288+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xenergy",
+      "target": "pjm interconnection",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "X-energy 与 PJM、Talen 在宾夕法尼亚规划最多1.44GW",
+          "article_title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:21:02 +0000",
+          "added_at": "2026-12-17T15:11:22.704288+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xenergy",
+      "target": "doosan enerbility",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "X-energy 与 Doosan Enerbility、KHNP 合作加速美国SMR部署,目标动员最多500亿美元投资并扩大供应链产能",
+          "article_title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:21:02 +0000",
+          "added_at": "2026-12-17T15:11:22.704288+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xenergy",
+      "target": "korea hydro nuclear power",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "X-energy 与 KHNP、Doosan Enerbility 合作加速美国SMR部署",
+          "article_title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+          "article_url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:21:02 +0000",
+          "added_at": "2026-12-17T15:11:22.704288+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -94391,6 +94648,87 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 17 Dec 2026 14:00:34 +0000",
       "added_at": "2026-12-17T14:10:42.158054+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利好量子计算板块的量子安全方向(QuSecure 新闻稿,利益相关):2027年1月1日起新NSS采购须符合CNSA 2.0,PQC迁移有了硬截止日;破解RSA-2048所需物理比特估算从约2000万降至22,593,也说明容错量子计算门槛在下降",
+      "article_title": "Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates",
+      "article_url": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 14:21:47 +0000",
+      "added_at": "2026-12-17T15:11:20.489097+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "AI板块的新关联:文章称AI正在加速密码分析,前沿AI公司向政府披露的发现推动了NSA加速PQC迁移,Anthropic与OpenAI计划2027上半年完成迁移;对AI板块影响偏中性,主要是安全合规成本",
+      "article_title": "Peter Shor Joins QuSecure’s Scientific Advisory Board as PQC Migration Accelerates",
+      "article_url": "https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 14:21:47 +0000",
+      "added_at": "2026-12-17T15:11:20.764602+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块输配电设备:北弗吉尼亚瓶颈已变成变电站的社区许可,紧凑型/气体绝缘变电站和变压器在占地与视觉影响受限时更有价值;已获电力接入的存量园区议价能力上升",
+      "article_title": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:46:45 +0000",
+      "added_at": "2026-12-17T15:11:21.313513+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "轻度利空AI板块新项目节奏:Loudoun County 否决Stack园区配套变电站、且已有12个月审批暂停,单位算力交付时间与成本上升;不改变算力需求本身",
+      "article_title": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:46:45 +0000",
+      "added_at": "2026-12-17T15:11:21.586256+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块:路易斯安那批准为 Meta Hyperion 新建七座合计5.2GW燃气电厂(约150亿美元),燃气轮机、受监管公用事业与天然气上游直接受益;超大规模厂商全额出资把并网与电价政治风险提前化解",
+      "article_title": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+      "article_url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:43:48 +0000",
+      "added_at": "2026-12-17T15:11:22.143311+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好AI板块基础设施层:5GW 单体园区意味着多年持续的GPU、网络、液冷采购,Meta 资本开支意愿仍强;但每GW算力的能源前置成本在上升",
+      "article_title": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+      "article_url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:43:48 +0000",
+      "added_at": "2026-12-17T15:11:22.424004+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块核电链:Tract 拟在西部园区开发两座960MW Xe-100,SMR 需求方扩展到带电土地开发商;真正瓶颈在许可与TRISO/HALEU燃料;仅为探索阶段,X-energy 估值从119亿跌至约41亿美元,需观望",
+      "article_title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+      "article_url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:21:02 +0000",
+      "added_at": "2026-12-17T15:11:22.990457+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "长期间接利好AI板块:零碳基荷电源就近部署可改善超大规模数据中心长期电价,但SMR投运时间远,短期无实质贡献",
+      "article_title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+      "article_url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:21:02 +0000",
+      "added_at": "2026-12-17T15:11:23.263406+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利空AI板块(情绪与合规层面):参议院追问商务部在 Megaspeed 出口管制上的拖延,出口执法只会更严;Nvidia 中国收入近乎归零、合规成本上升,但美国及盟友算力需求不变",
+      "article_title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "article_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 14:30:22 +0000",
+      "added_at": "2026-12-17T15:11:23.817797+00:00"
     }
   ]
 }
