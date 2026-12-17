@@ -192,9 +192,9 @@
         "embodied AI foundation models",
         "robot foundation models"
       ],
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-08-27T06:38:16.951274+00:00",
+      "last_seen": "2026-12-17T00:10:50.711293+00:00",
       "sector_tags": [
         "机器人板块",
         "AI板块"
@@ -569,9 +569,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 106,
+      "mentions": 107,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T22:09:50.165855+00:00"
+      "last_seen": "2026-12-17T00:10:51.534958+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1252,9 +1252,9 @@
       ],
       "hot": "cold",
       "ticker": "9348.T",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-09T06:06:01.385594+00:00"
+      "last_seen": "2026-12-17T00:10:50.173245+00:00"
     },
     "ionq": {
       "name": "IonQ",
@@ -2995,9 +2995,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 22,
+      "mentions": 23,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-13T14:10:15.378538+00:00"
+      "last_seen": "2026-12-17T00:10:50.173245+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -4552,7 +4552,8 @@
       "name": "Physical Intelligence",
       "type": "company",
       "sectors": [
-        "robot foundation models"
+        "robot foundation models",
+        "robot foundation model"
       ],
       "sector_tags": [
         "机器人板块",
@@ -4560,9 +4561,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-10-15T05:35:20.148398+00:00",
-      "last_seen": "2026-10-15T05:35:20.148398+00:00"
+      "last_seen": "2026-12-17T00:10:50.711293+00:00"
     },
     "intuition": {
       "name": "Intuition Robotics",
@@ -5262,9 +5263,9 @@
       ],
       "hot": "hot",
       "ticker": "JPM",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-06T06:49:27.820350+00:00",
-      "last_seen": "2026-12-11T12:11:21.181994+00:00"
+      "last_seen": "2026-12-17T00:10:51.534958+00:00"
     },
     "jariet": {
       "name": "Jariet Technologies",
@@ -5369,9 +5370,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-06T06:49:28.119096+00:00",
-      "last_seen": "2026-12-02T05:09:26.355722+00:00"
+      "last_seen": "2026-12-17T00:10:50.173245+00:00"
     },
     "draco": {
       "name": "DRACO",
@@ -7107,16 +7108,17 @@
       "name": "Databricks",
       "type": "company",
       "sectors": [
-        "data / AI platform"
+        "data / AI platform",
+        "data and AI platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-10T05:12:47.511744+00:00",
-      "last_seen": "2026-12-05T18:10:29.412518+00:00"
+      "last_seen": "2026-12-17T00:10:51.534958+00:00"
     },
     "snowflake": {
       "name": "Snowflake",
@@ -7791,9 +7793,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-12-16T00:10:37.162595+00:00"
+      "last_seen": "2026-12-17T00:10:50.711293+00:00"
     },
     "founders fund": {
       "name": "Founders Fund",
@@ -7829,16 +7831,17 @@
       "sectors": [
         "Alphabet growth fund",
         "growth fund (Alphabet)",
-        "growth equity"
+        "growth equity",
+        "venture capital"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-12-04T02:09:33.794545+00:00"
+      "last_seen": "2026-12-17T00:10:50.711293+00:00"
     },
     "uk sovereign ai fund": {
       "name": "UK Sovereign AI Fund",
@@ -9261,9 +9264,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T22:09:22.018399+00:00",
-      "last_seen": "2026-11-13T22:09:22.018399+00:00"
+      "last_seen": "2026-12-17T00:10:51.534958+00:00"
     },
     "reflection ai": {
       "name": "Reflection AI",
@@ -10107,9 +10110,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-16T13:10:08.563022+00:00",
-      "last_seen": "2026-11-16T13:10:08.563022+00:00"
+      "last_seen": "2026-12-17T00:10:50.173245+00:00"
     },
     "palo alto networks": {
       "name": "Palo Alto Networks",
@@ -19530,9 +19533,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-30T23:06:02.618781+00:00",
-      "last_seen": "2026-11-30T23:06:02.618781+00:00"
+      "last_seen": "2026-12-17T00:10:50.173245+00:00"
     },
     "riverlane": {
       "name": "Riverlane",
@@ -20134,9 +20137,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T12:11:19.550045+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-17T00:10:50.711293+00:00"
     },
     "schaeffler": {
       "name": "Schaeffler",
@@ -22659,16 +22662,17 @@
       "name": "Avenir Growth Capital",
       "type": "company",
       "sectors": [
-        "growth equity"
+        "growth equity",
+        "venture capital"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-04T00:09:40.472848+00:00",
-      "last_seen": "2026-12-04T00:09:40.472848+00:00"
+      "last_seen": "2026-12-17T00:10:50.711293+00:00"
     },
     "corridor": {
       "name": "Corridor",
@@ -24480,9 +24484,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T00:11:28.913535+00:00",
-      "last_seen": "2026-12-08T00:11:28.913535+00:00"
+      "last_seen": "2026-12-17T00:10:50.711293+00:00"
     },
     "new glenn": {
       "name": "New Glenn",
@@ -30120,6 +30124,106 @@
       "mentions": 1,
       "first_seen": "2026-12-16T23:09:38.855059+00:00",
       "last_seen": "2026-12-16T23:09:38.855059+00:00"
+    },
+    "the exploration": {
+      "name": "The Exploration Company",
+      "type": "company",
+      "sectors": [
+        "cargo/crew capsule"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T00:10:50.173245+00:00",
+      "last_seen": "2026-12-17T00:10:50.173245+00:00"
+    },
+    "jaxa": {
+      "name": "JAXA",
+      "type": "institution",
+      "sectors": [
+        "Japanese space agency"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T00:10:50.173245+00:00",
+      "last_seen": "2026-12-17T00:10:50.173245+00:00"
+    },
+    "lux capital": {
+      "name": "Lux Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T00:10:50.711293+00:00",
+      "last_seen": "2026-12-17T00:10:50.711293+00:00"
+    },
+    "π1": {
+      "name": "π1",
+      "type": "product",
+      "sectors": [
+        "action-native multimodal robot model"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T00:10:50.711293+00:00",
+      "last_seen": "2026-12-17T00:10:50.711293+00:00"
+    },
+    "tpg": {
+      "name": "TPG",
+      "type": "company",
+      "sectors": [
+        "private equity"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T00:10:51.534958+00:00",
+      "last_seen": "2026-12-17T00:10:51.534958+00:00"
+    },
+    "t rowe price": {
+      "name": "T. Rowe Price",
+      "type": "company",
+      "sectors": [
+        "asset management"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T00:10:51.534958+00:00",
+      "last_seen": "2026-12-17T00:10:51.534958+00:00"
+    },
+    "unity ontology": {
+      "name": "Unity Ontology",
+      "type": "product",
+      "sectors": [
+        "enterprise business-semantics layer for AI agents"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T00:10:51.534958+00:00",
+      "last_seen": "2026-12-17T00:10:51.534958+00:00"
     }
   },
   "edges": [
@@ -76249,6 +76353,291 @@
           "added_at": "2026-12-16T23:09:38.855059+00:00"
         }
       ]
+    },
+    {
+      "source": "european space agency",
+      "target": "the exploration",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ESA 通过 ALADDIN 项目用 Ariane 6 发射 The Exploration Company 的 Nyx 货运舱前往国际空间站",
+          "article_title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 16 Dec 2026 23:45:12 +0000",
+          "added_at": "2026-12-17T00:10:50.173245+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european space agency",
+      "target": "arianespace",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ESA 以 Ariane 6 作为欧洲独立载人运输项目的参考运载火箭,2031 年再正式选型",
+          "article_title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 16 Dec 2026 23:45:12 +0000",
+          "added_at": "2026-12-17T00:10:50.173245+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european space agency",
+      "target": "jaxa",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ESA 与 JAXA 合作 Luna Bridge,2029 年两次发射把欧洲载荷送上月面",
+          "article_title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 16 Dec 2026 23:45:12 +0000",
+          "added_at": "2026-12-17T00:10:50.173245+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european space agency",
+      "target": "ispace",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Luna Bridge 两次任务都使用 ispace 制造的商业月球着陆器",
+          "article_title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 16 Dec 2026 23:45:12 +0000",
+          "added_at": "2026-12-17T00:10:50.173245+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european space agency",
+      "target": "nasa",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "ESA 继续为 Artemis 的 Orion 生产第七、第八个欧洲服务舱;NASA 单方面取消 Gateway 后 ESA 需为 I-Hab 等硬件寻找新用途",
+          "article_title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 16 Dec 2026 23:45:12 +0000",
+          "added_at": "2026-12-17T00:10:50.173245+00:00"
+        }
+      ]
+    },
+    {
+      "source": "avenir growth capital",
+      "target": "physical intelligence",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Avenir 与 Lux Capital 共同领投 Physical Intelligence 15 亿美元融资,估值 206 亿美元",
+          "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+          "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+          "added_at": "2026-12-17T00:10:50.711293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lux capital",
+      "target": "physical intelligence",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Lux Capital 共同领投 Physical Intelligence 15 亿美元融资",
+          "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+          "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+          "added_at": "2026-12-17T00:10:50.711293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jeff bezos",
+      "target": "physical intelligence",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Bezos 是 Physical Intelligence 此前约 20 亿美元融资的投资者之一",
+          "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+          "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+          "added_at": "2026-12-17T00:10:50.711293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thrive capital",
+      "target": "physical intelligence",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Thrive Capital 参与 Physical Intelligence 此前融资",
+          "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+          "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+          "added_at": "2026-12-17T00:10:50.711293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "capitalg",
+      "target": "physical intelligence",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "CapitalG 参与 Physical Intelligence 此前融资",
+          "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+          "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+          "added_at": "2026-12-17T00:10:50.711293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "physical intelligence",
+      "target": "π1",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Physical Intelligence 从零自研的 80 亿参数 action-native 多模态机器人模型 π1",
+          "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+          "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+          "added_at": "2026-12-17T00:10:50.711293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "physical intelligence",
+      "target": "skild ai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两者都在开发通用机器人大脑,Skild AI 同样有 Bezos 支持并在 1 月融资 14 亿美元",
+          "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+          "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+          "added_at": "2026-12-17T00:10:50.711293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "physical intelligence",
+      "target": "generalist",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Generalist AI 8 月融资 2 亿美元开发控制机械臂的通用算法,与 Physical Intelligence 竞争",
+          "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+          "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+          "added_at": "2026-12-17T00:10:50.711293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tpg",
+      "target": "databricks",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "TPG 领投 Databricks 40 亿美元融资,估值 2360 亿美元",
+          "article_title": "Databricks raises $4B following latest revenue growth milestone",
+          "article_url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:35:39 +0000",
+          "added_at": "2026-12-17T00:10:51.534958+00:00"
+        }
+      ]
+    },
+    {
+      "source": "t rowe price",
+      "target": "databricks",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "T. Rowe Price 共同领投 Databricks 40 亿美元融资",
+          "article_title": "Databricks raises $4B following latest revenue growth milestone",
+          "article_url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:35:39 +0000",
+          "added_at": "2026-12-17T00:10:51.534958+00:00"
+        }
+      ]
+    },
+    {
+      "source": "clearlake capital",
+      "target": "databricks",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Clearlake 共同领投 Databricks 40 亿美元融资",
+          "article_title": "Databricks raises $4B following latest revenue growth milestone",
+          "article_url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:35:39 +0000",
+          "added_at": "2026-12-17T00:10:51.534958+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jpmorgan",
+      "target": "databricks",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "J.P. Morgan 共同领投 Databricks 40 亿美元融资",
+          "article_title": "Databricks raises $4B following latest revenue growth milestone",
+          "article_url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:35:39 +0000",
+          "added_at": "2026-12-17T00:10:51.534958+00:00"
+        }
+      ]
+    },
+    {
+      "source": "databricks",
+      "target": "unity ontology",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Databricks 发布 Unity Ontology,为 AI agent 提供标准化业务术语定义,支持通过 MCP 读写",
+          "article_title": "Databricks raises $4B following latest revenue growth milestone",
+          "article_url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:35:39 +0000",
+          "added_at": "2026-12-17T00:10:51.534958+00:00"
+        }
+      ]
+    },
+    {
+      "source": "unity ontology",
+      "target": "anthropic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Unity Ontology 通过 MCP 连接支持 Claude 等独立聊天机器人向业务定义库贡献知识",
+          "article_title": "Databricks raises $4B following latest revenue growth milestone",
+          "article_url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 16 Dec 2026 23:35:39 +0000",
+          "added_at": "2026-12-17T00:10:51.534958+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -91461,6 +91850,42 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 16 Dec 2026 22:29:55 +0000",
       "added_at": "2026-12-16T23:09:39.147402+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "ESA IMM26 授权发展独立载人运输并研究欧洲主导的近地轨道空间站,分配 2.6 亿欧元、启动第 7/8 个欧洲服务舱生产和 Luna Bridge;为欧洲火箭、飞船和商业着陆器打开新的政府需求池,但载人运输仅获 1 亿欧元(约需求的 1%),大额开发预算最早 2028 年才落地,偏中长期利好",
+      "article_title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Wed, 16 Dec 2026 23:45:12 +0000",
+      "added_at": "2026-12-17T00:10:50.446147+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Physical Intelligence 以 206 亿美元估值融资 15 亿美元并发布从零自研的 80 亿参数动作原生模型 π1,通用机器人大脑若可用将降低本体厂商软件门槛;当前瓶颈是真实交互/遥操作数据,公司尚未商业化,基准成绩为公司口径",
+      "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+      "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+      "added_at": "2026-12-17T00:10:50.996745+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "π1 这类多模态动作模型需持续扩数据重训,物理 AI 成为新的算力训练负载,GPU 与数据采集/仿真基础设施是确定性受益层",
+      "article_title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+      "article_url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 23:42:35 +0000",
+      "added_at": "2026-12-17T00:10:51.267187+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Databricks 以 2360 亿美元估值融资 40 亿美元,ARR 超 80 亿美元、Q3 同比增速超 70%(公司口径),说明企业正为让 agent 理解自有数据的'上下文层'付费;利好数据平台层与底层云/算力,MCP 在企业侧渗透加深",
+      "article_title": "Databricks raises $4B following latest revenue growth milestone",
+      "article_url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 16 Dec 2026 23:35:39 +0000",
+      "added_at": "2026-12-17T00:10:51.813250+00:00"
     }
   ]
 }
