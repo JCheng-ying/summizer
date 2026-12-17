@@ -571,9 +571,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 108,
+      "mentions": 109,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T01:09:41.706847+00:00"
+      "last_seen": "2026-12-17T14:10:40.738526+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -648,9 +648,9 @@
       ],
       "hot": "hot",
       "ticker": "TSM",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T17:11:56.067412+00:00"
+      "last_seen": "2026-12-17T14:10:39.634293+00:00"
     },
     "coreweave": {
       "name": "CoreWeave",
@@ -1612,18 +1612,20 @@
         "EVs / autonomy / robotics",
         "EV / humanoid robotics / AI chips",
         "EVs, robotics, energy",
-        "EV / energy storage / humanoid robotics"
+        "EV / energy storage / humanoid robotics",
+        "EV / AI chips / robotics"
       ],
       "sector_tags": [
         "机器人板块",
         "能源板块",
-        "AI板块"
+        "AI板块",
+        "edge AI板块"
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-11T09:10:54.600222+00:00"
+      "last_seen": "2026-12-17T14:10:39.634293+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -2054,9 +2056,9 @@
       ],
       "hot": "hot",
       "ticker": "005930.KS",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-11T17:12:47.389773+00:00"
+      "last_seen": "2026-12-17T14:10:39.634293+00:00"
     },
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -2111,9 +2113,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 97,
+      "mentions": 98,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T13:11:11.235325+00:00"
+      "last_seen": "2026-12-17T14:10:40.738526+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -5611,7 +5613,8 @@
       "sectors": [
         "data center developer",
         "data center developer (ex-bitcoin miner)",
-        "data center developer / former bitcoin miner"
+        "data center developer / former bitcoin miner",
+        "bitcoin miner turned AI data center developer"
       ],
       "sector_tags": [
         "AI板块",
@@ -5619,9 +5622,9 @@
       ],
       "hot": null,
       "ticker": "WULF",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-06T07:01:16.950330+00:00",
-      "last_seen": "2026-12-16T10:09:58.912791+00:00"
+      "last_seen": "2026-12-17T14:10:40.738526+00:00"
     },
     "fluor": {
       "name": "Fluor",
@@ -5646,16 +5649,17 @@
         "AI cloud",
         "AI neocloud",
         "AI cloud / GPU infrastructure",
-        "neocloud"
+        "neocloud",
+        "GPU cloud / neocloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-06T07:01:16.950330+00:00",
-      "last_seen": "2026-11-26T20:35:43.600031+00:00"
+      "last_seen": "2026-12-17T14:10:40.738526+00:00"
     },
     "century aluminum": {
       "name": "Century Aluminum",
@@ -5821,9 +5825,9 @@
       ],
       "hot": "hot",
       "ticker": "BX",
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-11-06T07:01:18.116586+00:00",
-      "last_seen": "2026-12-16T20:10:05.948526+00:00"
+      "last_seen": "2026-12-17T14:10:38.807045+00:00"
     },
     "martin uav": {
       "name": "Martin UAV",
@@ -7819,9 +7823,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-12T04:06:43.553496+00:00",
-      "last_seen": "2026-12-04T00:09:40.472848+00:00"
+      "last_seen": "2026-12-17T14:10:41.564761+00:00"
     },
     "redpoint ventures": {
       "name": "Redpoint Ventures",
@@ -8508,7 +8512,8 @@
         "APAC hyperscale data centers",
         "data center developer",
         "APAC hyperscale data center operator",
-        "APAC data center operator"
+        "APAC data center operator",
+        "APAC hyperscale data center developer"
       ],
       "sector_tags": [
         "AI板块",
@@ -8516,24 +8521,25 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-13T10:11:35.296951+00:00",
-      "last_seen": "2026-12-07T17:11:15.249240+00:00"
+      "last_seen": "2026-12-17T14:10:38.807045+00:00"
     },
     "european energy": {
       "name": "European Energy",
       "type": "company",
       "sectors": [
-        "solar & wind project developer"
+        "solar & wind project developer",
+        "wind / solar / storage developer"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T10:11:35.296951+00:00",
-      "last_seen": "2026-11-13T10:11:35.296951+00:00"
+      "last_seen": "2026-12-17T14:10:38.807045+00:00"
     },
     "canadian pension plan cpp": {
       "name": "Canadian Pension Plan (CPP)",
@@ -8545,9 +8551,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-13T10:11:35.296951+00:00",
-      "last_seen": "2026-12-04T12:11:24.513229+00:00"
+      "last_seen": "2026-12-17T14:10:38.807045+00:00"
     },
     "lumina cloudinfra": {
       "name": "Lumina CloudInfra",
@@ -10796,9 +10802,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T00:10:18.947671+00:00",
-      "last_seen": "2026-12-08T00:11:28.913535+00:00"
+      "last_seen": "2026-12-17T14:10:41.564761+00:00"
     },
     "sequoia capital": {
       "name": "Sequoia Capital",
@@ -15388,9 +15394,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-20T12:10:34.960334+00:00",
-      "last_seen": "2026-11-20T12:10:34.960334+00:00"
+      "last_seen": "2026-12-17T14:10:40.738526+00:00"
     },
     "ohio power": {
       "name": "Ohio Power Company",
@@ -31159,6 +31165,52 @@
       "mentions": 1,
       "first_seen": "2026-12-17T13:11:12.065814+00:00",
       "last_seen": "2026-12-17T13:11:12.065814+00:00"
+    },
+    "workstream ai": {
+      "name": "Workstream AI",
+      "type": "company",
+      "sectors": [
+        "hourly workforce platform / robot training data"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T14:10:41.564761+00:00",
+      "last_seen": "2026-12-17T14:10:41.564761+00:00"
+    },
+    "ropedia": {
+      "name": "Ropedia",
+      "type": "company",
+      "sectors": [
+        "robot training data"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T14:10:41.564761+00:00",
+      "last_seen": "2026-12-17T14:10:41.564761+00:00"
+    },
+    "human archive": {
+      "name": "Human Archive",
+      "type": "company",
+      "sectors": [
+        "robot training data"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T14:10:41.564761+00:00",
+      "last_seen": "2026-12-17T14:10:41.564761+00:00"
     }
   },
   "edges": [
@@ -39916,6 +39968,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 09 Nov 2026 13:33:42 +0000",
           "added_at": "2026-11-10T05:12:45.984045+00:00"
+        },
+        {
+          "description": "Lake Mariner CB-3/4/5 通过 Fluidstack 租约支撑 Anthropic 的AI负载",
+          "article_title": "TeraWulf completes 168MW data center building at New York campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-17T14:10:40.738526+00:00"
         }
       ]
     },
@@ -42719,6 +42779,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 04 Dec 2026 11:45:21 +0000",
           "added_at": "2026-12-04T12:11:24.513229+00:00"
+        },
+        {
+          "description": "Blackstone 与 CPP 于2024年以161亿美元收购 AirTrunk",
+          "article_title": "AirTrunk signs 650MW renewable and storage deal with European Energy in Victoria, Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-650mw-renewable-and-storage-deal-with-european-energy-in-victoria-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:04:59 +0000",
+          "added_at": "2026-12-17T14:10:38.807045+00:00"
         }
       ]
     },
@@ -42742,6 +42810,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 04 Dec 2026 11:45:21 +0000",
           "added_at": "2026-12-04T12:11:24.513229+00:00"
+        },
+        {
+          "description": "CPP 与 Blackstone 于2024年以161亿美元收购 AirTrunk",
+          "article_title": "AirTrunk signs 650MW renewable and storage deal with European Energy in Victoria, Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-650mw-renewable-and-storage-deal-with-european-energy-in-victoria-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:04:59 +0000",
+          "added_at": "2026-12-17T14:10:38.807045+00:00"
         }
       ]
     },
@@ -51884,6 +51960,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 20 Nov 2026 11:59:57 +0000",
           "added_at": "2026-11-20T12:10:34.960334+00:00"
+        },
+        {
+          "description": "Google 为 Fluidstack 在 Lake Mariner 的租约提供信用支持",
+          "article_title": "TeraWulf completes 168MW data center building at New York campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-17T14:10:40.738526+00:00"
         }
       ]
     },
@@ -78564,6 +78648,141 @@
           "added_at": "2026-12-17T13:11:12.065814+00:00"
         }
       ]
+    },
+    {
+      "source": "airtrunk",
+      "target": "european energy",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "AirTrunk 作为锚定客户签下维多利亚州两个项目合计400MW发电+250MW储能的电量与证书,用于墨尔本 MELC 园区的可再生能源匹配;仍待最终谈判、审批与投资决策",
+          "article_title": "AirTrunk signs 650MW renewable and storage deal with European Energy in Victoria, Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-650mw-renewable-and-storage-deal-with-european-energy-in-victoria-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:04:59 +0000",
+          "added_at": "2026-12-17T14:10:38.807045+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tesla",
+      "target": "samsung electronics",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Tesla 与 Samsung 签八年165亿美元协议,在 Taylor 生产 AI6 芯片,仍是 Taylor 唯一公开客户;Samsung 现将得州投资增至1330亿美元、新增三座2nm及以下晶圆厂",
+          "article_title": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:00:42 +0000",
+          "added_at": "2026-12-17T14:10:39.634293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "samsung electronics",
+      "target": "taiwan semiconductor manufacturing tsmc",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Samsung 将 Taylor 制程从4nm升级到2nm以与台积电竞争;同周台积电宣布在得州 Brazos County 投资226亿美元",
+          "article_title": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 14:00:42 +0000",
+          "added_at": "2026-12-17T14:10:39.634293+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fluidstack",
+      "target": "terawulf",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Fluidstack 租用 Lake Mariner CB-3/4/5 合计378MW,10年初始租期加两次5年续约,支撑 Anthropic;CB-4 168MW 已于不到12个月内交付",
+          "article_title": "TeraWulf completes 168MW data center building at New York campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-17T14:10:40.738526+00:00"
+        }
+      ]
+    },
+    {
+      "source": "core42",
+      "target": "terawulf",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Core42 在 Lake Mariner CB-1/CB-2 合同租用约60MW",
+          "article_title": "TeraWulf completes 168MW data center building at New York campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-17T14:10:40.738526+00:00"
+        }
+      ]
+    },
+    {
+      "source": "workstream ai",
+      "target": "ropedia",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两者都在为机器人公司提供真实世界训练数据;Workstream 推出 Data Labs 采集25个行业的第一视角视频",
+          "article_title": "Workstream AI wants hourly workers to show robots how the job is done",
+          "article_url": "https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 14:00:34 +0000",
+          "added_at": "2026-12-17T14:10:41.564761+00:00"
+        }
+      ]
+    },
+    {
+      "source": "workstream ai",
+      "target": "human archive",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两者都在填补机器人真实操作数据缺口",
+          "article_title": "Workstream AI wants hourly workers to show robots how the job is done",
+          "article_url": "https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 14:00:34 +0000",
+          "added_at": "2026-12-17T14:10:41.564761+00:00"
+        }
+      ]
+    },
+    {
+      "source": "founders fund",
+      "target": "workstream ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Founders Fund 是 Workstream 投资方之一(公司累计融资1.2亿美元)",
+          "article_title": "Workstream AI wants hourly workers to show robots how the job is done",
+          "article_url": "https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 14:00:34 +0000",
+          "added_at": "2026-12-17T14:10:41.564761+00:00"
+        }
+      ]
+    },
+    {
+      "source": "coatue",
+      "target": "workstream ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Coatue 是 Workstream 投资方之一",
+          "article_title": "Workstream AI wants hourly workers to show robots how the job is done",
+          "article_url": "https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 14:00:34 +0000",
+          "added_at": "2026-12-17T14:10:41.564761+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -94091,6 +94310,87 @@
       "source_name": "DataCenterDynamics",
       "published": "Thu, 17 Dec 2026 12:08:56 +0000",
       "added_at": "2026-12-17T13:11:12.625837+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块:AirTrunk 以锚定客户身份签下维多利亚400MW风光+250MW储能,数据中心长期采购正在撬动新电源与储能项目融资;协议仍待FID,项目细节未披露",
+      "article_title": "AirTrunk signs 650MW renewable and storage deal with European Energy in Victoria, Australia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-650mw-renewable-and-storage-deal-with-european-energy-in-victoria-australia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:04:59 +0000",
+      "added_at": "2026-12-17T14:10:39.085904+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接利好AI板块:1GW级 MELC 园区的供电在提前锁定,澳大利亚成为亚太AI算力集中落点,但瓶颈在电源与并网",
+      "article_title": "AirTrunk signs 650MW renewable and storage deal with European Energy in Victoria, Australia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-650mw-renewable-and-storage-deal-with-european-energy-in-victoria-australia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:04:59 +0000",
+      "added_at": "2026-12-17T14:10:39.356922+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好AI板块上游算力供应链:Samsung 规划在得州新增三座2nm晶圆厂、投资增至1330亿美元,最确定受益的是EUV与刻蚀沉积设备;但 Taylor 多次推迟、仅 Tesla 一个公开客户,规划数字需打折看",
+      "article_title": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:00:42 +0000",
+      "added_at": "2026-12-17T14:10:39.913360+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "间接利好机器人板块:Taylor 为 Tesla 生产 AI6 芯片,美国本土先进制程产能扩张支撑机器人/自动驾驶芯片供给",
+      "article_title": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:00:42 +0000",
+      "added_at": "2026-12-17T14:10:40.181809+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "间接利好edge AI板块:端侧AI芯片(如 Tesla AI6)在美国本土2nm产能上有了更多代工选择,但良率与客户仍待验证",
+      "article_title": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 14:00:42 +0000",
+      "added_at": "2026-12-17T14:10:40.465356+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好AI板块基础设施层:TeraWulf 在12个月内按预算交付168MW CB-4 并已产生租金,证明转型矿企能按期交付大规模AI算力;风险在于378MW均依赖 Anthropic 单一最终客户",
+      "article_title": "TeraWulf completes 168MW data center building at New York campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 13:58:46 +0000",
+      "added_at": "2026-12-17T14:10:41.017172+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块:原发电厂/矿场的电力接入成为AI数据中心最稀缺资产,单栋168MW建筑也拉动变压器、开关柜、UPS等电气设备需求",
+      "article_title": "TeraWulf completes 168MW data center building at New York campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 13:58:46 +0000",
+      "added_at": "2026-12-17T14:10:41.292792+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "利好机器人板块(Workstream 公司自述,未经独立验证):Data Labs 计划从2027年1月起每月采集10万小时真实工作第一视角+手部3D数据,针对机器人基础模型的真实操作数据瓶颈;但仍缺力觉/触觉,客户与价格未披露",
+      "article_title": "Workstream AI wants hourly workers to show robots how the job is done",
+      "article_url": "https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 14:00:34 +0000",
+      "added_at": "2026-12-17T14:10:41.884386+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接利好AI板块:大规模第一视角视频数据的预处理与机器人基础模型训练会增加训练算力需求",
+      "article_title": "Workstream AI wants hourly workers to show robots how the job is done",
+      "article_url": "https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 14:00:34 +0000",
+      "added_at": "2026-12-17T14:10:42.158054+00:00"
     }
   ]
 }
