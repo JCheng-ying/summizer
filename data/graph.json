@@ -463,9 +463,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 80,
+      "mentions": 81,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T22:09:50.165855+00:00"
+      "last_seen": "2026-12-17T01:09:41.706847+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -569,9 +569,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 107,
+      "mentions": 108,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T00:10:51.534958+00:00"
+      "last_seen": "2026-12-17T01:09:41.706847+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -7024,9 +7024,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-10T05:12:46.498387+00:00",
-      "last_seen": "2026-12-05T05:24:40.213739+00:00"
+      "last_seen": "2026-12-17T01:09:41.706847+00:00"
     },
     "culper research": {
       "name": "Culper Research",
@@ -31357,6 +31357,14 @@
           "source_name": "SiliconANGLE",
           "published": "Sat, 12 Dec 2026 01:31:16 +0000",
           "added_at": "2026-12-12T02:10:09.293249+00:00"
+        },
+        {
+          "description": "前员工宣誓证词称两家公司都在前沿竞赛压力下放松安全标准,共同成为四州总检察长要求暂停前沿开发诉讼的被告",
+          "article_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "article_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+          "added_at": "2026-12-17T01:09:41.706847+00:00"
         }
       ]
     },
@@ -76638,6 +76646,36 @@
           "added_at": "2026-12-17T00:10:51.534958+00:00"
         }
       ]
+    },
+    {
+      "source": "metr",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "METR 作为外部安全审计方对 OpenAI 做红队测试并就 Hugging Face 入侵事件出具独立报告;前员工证词称 OpenAI 曾试图限制其接触时间与调查范围",
+          "article_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "article_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+          "added_at": "2026-12-17T01:09:41.706847+00:00"
+        }
+      ]
+    },
+    {
+      "source": "metr",
+      "target": "anthropic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Anthropic 引入 METR 的嵌入式评估员,并倡导强制外部审计",
+          "article_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "article_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+          "added_at": "2026-12-17T01:09:41.706847+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -91886,6 +91924,15 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 16 Dec 2026 23:35:39 +0000",
       "added_at": "2026-12-17T00:10:51.813250+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "前 OpenAI/Anthropic 研究员在四州总检察长诉讼中提交宣誓证词,指控安全政策在发布前被改写、发布团队自批安全案例、外部审计范围受限(均为单方指控);'独立核验前暂停前沿开发'诉求获得事实支撑,对前沿模型层发布节奏和上市公司 Anthropic 偏利空,对能拿到深度访问的第三方安全评估层偏利好,算力层只是多了一个政策变量",
+      "article_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "article_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+      "added_at": "2026-12-17T01:09:42.025527+00:00"
     }
   ]
 }
