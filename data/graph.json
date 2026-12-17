@@ -544,9 +544,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 37,
+      "mentions": 38,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T04:09:26.451999+00:00"
+      "last_seen": "2026-12-17T02:09:28.596097+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -30224,6 +30224,21 @@
       "mentions": 1,
       "first_seen": "2026-12-17T00:10:51.534958+00:00",
       "last_seen": "2026-12-17T00:10:51.534958+00:00"
+    },
+    "meta superintelligence labs": {
+      "name": "Meta Superintelligence Labs",
+      "type": "institution",
+      "sectors": [
+        "frontier AI research lab"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T02:09:28.596097+00:00",
+      "last_seen": "2026-12-17T02:09:28.596097+00:00"
     }
   },
   "edges": [
@@ -76676,6 +76691,21 @@
           "added_at": "2026-12-17T01:09:41.706847+00:00"
         }
       ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "meta superintelligence labs",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Meta Superintelligence Labs 为 Meta 消费级 agent Muse 开发了图像/视频生成模型 Muse Image 2 和 Muse Video 2",
+          "article_title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "article_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 01:09:22 +0000",
+          "added_at": "2026-12-17T02:09:28.596097+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -91933,6 +91963,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 17 Dec 2026 00:21:58 +0000",
       "added_at": "2026-12-17T01:09:42.025527+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Meta 在 Muse 中上线 MSL 开发的 Muse Video 2/Image 2,把视频生成免费推给海量社交用户;消费级视频生成推理成本远高于文本,放量后利好推理算力基础设施层,并推高内容审核/溯源需求;角色一致性等能力为 Meta 自述，未经独立验证",
+      "article_title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "article_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 01:09:22 +0000",
+      "added_at": "2026-12-17T02:09:28.871912+00:00"
     }
   ]
 }

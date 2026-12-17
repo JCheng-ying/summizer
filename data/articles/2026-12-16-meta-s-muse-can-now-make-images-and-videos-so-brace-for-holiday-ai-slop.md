@@ -1,0 +1,10 @@
+# Meta’s Muse can now make images and videos, so brace for holiday AI slop
+https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/
+
+这条消息表面上是一次功能更新，背后的问题是：当生成式图像和视频被直接塞进一个拥有数十亿用户分发渠道的消费级 agent 里，生成模型的竞争就不再只是比画质，而是比谁能把"生成—分享—再生成"这个循环做成用户留存的工具。
+
+文章指出，Zuckerberg 周三在社交媒体上宣布，Meta 的消费级 agent Muse 新增图像和视频生成能力，背后是 Meta Superintelligence Labs 开发的两个新模型 Muse Video 2 和 Muse Image 2。具体来说有三点：第一，用户在 Muse 应用里用提示词生成视频和图片，并可以继续用自然语言迭代修改，比如给画面里的人加一顶派对帽、把蒸汽换成彩纸；第二，单段视频最长 30 秒，但 Meta 称在合适的提示下可以把多段短视频串成更长的叙事，并通过上传参考图或参考视频保持角色和风格的一致性；第三，Meta 把它定位为"创意工作室"，面向小商家做广告、面向创作者做从表情包到较长叙事视频的内容，生成结果天然便于在 Meta 自家平台和消息渠道里分享。文章的判断是，这次更新本质上是在为用户持续使用 Muse 找新理由，并且语带讽刺地预计节日期间会出现一波 AI 垃圾内容。需要说明的是，角色一致性和长视频串联这些能力都是 Meta 自己的说法，文章没有给出独立测评。
+
+个人看法：Muse 这条线这几天推进得非常密集，同一天刚写过 [Muse 登陆 Meta 智能眼镜](2026-12-16-muse-arrives-on-meta-ai-glasses-in-the-us.md)，前一天是 [Muse 进入印度](2026-12-15-meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp.md),再往前是 [Muse Ember 1.1 的效率改进](2026-12-08-meta-launches-muse-ember-1-1-with-major-efficiency-improvements.md)。把这几篇放在一起看，Meta 的打法是同时扩三个维度：入口(手机、眼镜、可穿戴)、地域(印度)、能力(文本 agent 到多模态生成)。和 [Google 的 Nano Banana 3](2026-12-08-google-s-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with.md)、[Lyria 4](2026-12-15-google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any.md) 对照，两家都在把生成模型做成 agent 的一个功能而不是单独产品，差别在于 Meta 手里有社交分发，生成出来的内容直接回流到 Facebook、Instagram 和 WhatsApp。
+
+按"先找瓶颈"的思路看，消费级视频生成卡住的不是"能不能生成",而是两件事：第一是推理成本，视频生成每秒画面的算力消耗远高于文本，免费向海量用户开放意味着巨大的推理开销，这也解释了为什么 Meta 之前要专门做 Muse Ember 这种低成本模型；第二是一致性，30 秒上限和"串联短视频"的做法说明长时序一致性仍是技术短板，同一天还有 AI 电影创业公司 Koyal 拿到种子轮的消息，它的出发点也是现有视频模型只能生成几秒片段、跨镜头角色会漂移，说明这是整个视频生成赛道的共同短板。因此受益的层次会是：第一层仍然是推理算力，消费级视频生成一旦放量，Meta 的 GPU 采购和自研推理芯片(MTIA)、以及 [它正在租赁的 neocloud 算力](2026-12-03-meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-.md) 都会被进一步消耗，这挂在 AI板块的基础设施层；第二层是内容审核和溯源工具，AI 生成内容在社交平台上泛滥会把水印、检测和审核的需求推高；第三层才是广告变现，如果小商家真的用 Muse 批量做广告素材，Meta 广告系统的素材供给成本会下降。至于"创作者经济"能否因此扩张，目前只能观望。值得关注的是 Meta 后续会不会披露 Muse 的生成调用量或对广告收入的贡献，这才是判断这笔推理开销值不值的信号。
