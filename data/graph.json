@@ -465,9 +465,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 82,
+      "mentions": 83,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+      "last_seen": "2026-12-17T16:10:27.667640+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -571,9 +571,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 109,
+      "mentions": 110,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T14:10:40.738526+00:00"
+      "last_seen": "2026-12-17T16:10:27.667640+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -3010,9 +3010,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 23,
+      "mentions": 24,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-17T00:10:50.173245+00:00"
+      "last_seen": "2026-12-17T16:10:25.895203+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -23227,14 +23227,17 @@
       "name": "Transluce",
       "type": "institution",
       "sectors": [
-        "AI interpretability / evaluation"
+        "AI interpretability / evaluation",
+        "AI safety evaluation (non-profit)"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-05T05:24:40.213739+00:00",
-      "last_seen": "2026-12-05T05:24:40.213739+00:00"
+      "last_seen": "2026-12-17T16:10:27.667640+00:00"
     },
     "f5": {
       "name": "F5",
@@ -31309,6 +31312,21 @@
       "mentions": 1,
       "first_seen": "2026-12-17T15:11:22.704288+00:00",
       "last_seen": "2026-12-17T15:11:22.704288+00:00"
+    },
+    "moog": {
+      "name": "Moog Inc.",
+      "type": "company",
+      "sectors": [
+        "precision motion control / spacecraft propulsion"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": "MOG.A",
+      "mentions": 1,
+      "first_seen": "2026-12-17T16:10:25.895203+00:00",
+      "last_seen": "2026-12-17T16:10:25.895203+00:00"
     }
   },
   "edges": [
@@ -64674,6 +64692,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 04 Dec 2026 21:02:42 +0000",
           "added_at": "2026-12-05T05:24:40.213739+00:00"
+        },
+        {
+          "description": "OpenAI 去年夏天曾向 Transluce 提供前沿模型访问做心理健康评估,但此后未能复现;Transluce 新报告呼吁为独立评估者开放消费产品自动化测试并提供安全港",
+          "article_title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "article_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 15:21:16 +0000",
+          "added_at": "2026-12-17T16:10:27.667640+00:00"
         }
       ]
     },
@@ -79038,6 +79064,36 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 17 Dec 2026 14:21:02 +0000",
           "added_at": "2026-12-17T15:11:22.704288+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "moog",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "NASA JPL 选定 Moog 为 SR-1 Freedom 的 SkyFall 火星任务巡航级提供八台单组元肼 RCS 推进器(Moog 新闻稿,金额未披露)",
+          "article_title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+          "article_url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+          "source_name": "SpaceNews",
+          "published": "Thu, 17 Dec 2026 15:52:56 +0000",
+          "added_at": "2026-12-17T16:10:25.895203+00:00"
+        }
+      ]
+    },
+    {
+      "source": "transluce",
+      "target": "anthropic",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Anthropic 去年夏天曾向 Transluce 提供前沿模型访问做心理健康评估,该报告发现应用内防护并未让聊天机器人更安全;此后访问未能复现",
+          "article_title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "article_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 15:21:16 +0000",
+          "added_at": "2026-12-17T16:10:27.667640+00:00"
         }
       ]
     }
@@ -94729,6 +94785,42 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 17 Dec 2026 14:30:22 +0000",
       "added_at": "2026-12-17T15:11:23.817797+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "小幅利好太空经济板块(Moog 新闻稿,利益相关):SR-1 Freedom/SkyFall 火星任务继续按子系统外包,Moog 凭 SMAP 与 Mars 2020 飞行继承拿到巡航级推进器订单;肼推进器非瓶颈环节,金额未披露,对业绩影响小",
+      "article_title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+      "article_url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+      "source_name": "SpaceNews",
+      "published": "Thu, 17 Dec 2026 15:52:56 +0000",
+      "added_at": "2026-12-17T16:10:26.163724+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块配电设备层:ABB 投2亿美元扩大欧洲断路器、低压开关柜、中压UPS和 Infinitus 直流产品产能以应对数据中心需求,瓶颈已传导到配电设备交付周期;直流配电仍在早期,新厂房2028Q1才完工",
+      "article_title": "ABB to invest $200m to bolster European production capacity of critical power infrastructure, including new Infinitus DC portfolio",
+      "article_url": "https://www.datacenterdynamics.com/en/news/abb-to-invest-200m-to-bolster-european-production-capacity-of-critical-power-infrastructure-including-new-infinitus-dc-portfolio/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 16:01:27 +0000",
+      "added_at": "2026-12-17T16:10:26.667366+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接利好AI板块基础设施:配电设备供给扩张与直流架构推进可缓解高功率机柜部署的节奏风险,但属于间接受益",
+      "article_title": "ABB to invest $200m to bolster European production capacity of critical power infrastructure, including new Infinitus DC portfolio",
+      "article_url": "https://www.datacenterdynamics.com/en/news/abb-to-invest-200m-to-bolster-european-production-capacity-of-critical-power-infrastructure-including-new-infinitus-dc-portfolio/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 16:01:27 +0000",
+      "added_at": "2026-12-17T16:10:26.937831+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利空AI板块(合规与诉讼风险):Transluce 报告指出前沿实验室不开放消费级聊天机器人供独立自动化安全测试,嵌入式评估只覆盖对齐、不涉及心理健康与儿童安全,独立评估安全港立法概率上升;不影响算力需求",
+      "article_title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "article_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 15:21:16 +0000",
+      "added_at": "2026-12-17T16:10:27.949011+00:00"
     }
   ]
 }
