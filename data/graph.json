@@ -30918,6 +30918,149 @@
       "mentions": 1,
       "first_seen": "2026-12-17T11:09:34.254694+00:00",
       "last_seen": "2026-12-17T11:09:34.254694+00:00"
+    },
+    "bridge data centres": {
+      "name": "Bridge Data Centres",
+      "type": "company",
+      "sectors": [
+        "APAC hyperscale data center operator"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:53.433537+00:00",
+      "last_seen": "2026-12-17T12:09:53.433537+00:00"
+    },
+    "itochu": {
+      "name": "Itochu",
+      "type": "company",
+      "sectors": [
+        "Japanese trading house / real estate & data center development"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:53.433537+00:00",
+      "last_seen": "2026-12-17T12:09:53.433537+00:00"
+    },
+    "bain capital": {
+      "name": "Bain Capital",
+      "type": "institution",
+      "sectors": [
+        "private equity"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:53.433537+00:00",
+      "last_seen": "2026-12-17T12:09:53.433537+00:00"
+    },
+    "itochu technosolutions": {
+      "name": "Itochu Techno-Solutions",
+      "type": "company",
+      "sectors": [
+        "IT services / data center operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:53.433537+00:00",
+      "last_seen": "2026-12-17T12:09:53.433537+00:00"
+    },
+    "calcore": {
+      "name": "Calcore",
+      "type": "company",
+      "sectors": [
+        "energy-first modular AI data center developer (Europe)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:54.713579+00:00",
+      "last_seen": "2026-12-17T12:09:54.713579+00:00"
+    },
+    "serena": {
+      "name": "Serena",
+      "type": "institution",
+      "sectors": [
+        "European venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:54.713579+00:00",
+      "last_seen": "2026-12-17T12:09:54.713579+00:00"
+    },
+    "impala": {
+      "name": "Impala",
+      "type": "institution",
+      "sectors": [
+        "investment holding (energy infrastructure)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:54.713579+00:00",
+      "last_seen": "2026-12-17T12:09:54.713579+00:00"
+    },
+    "cleo ventures": {
+      "name": "Cleo Ventures",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:54.713579+00:00",
+      "last_seen": "2026-12-17T12:09:54.713579+00:00"
+    },
+    "crucible capital": {
+      "name": "Crucible Capital",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:54.713579+00:00",
+      "last_seen": "2026-12-17T12:09:54.713579+00:00"
+    },
+    "ovni capital": {
+      "name": "OVNI Capital",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T12:09:54.713579+00:00",
+      "last_seen": "2026-12-17T12:09:54.713579+00:00"
     }
   },
   "edges": [
@@ -78015,6 +78158,126 @@
           "added_at": "2026-12-17T11:09:34.254694+00:00"
         }
       ]
+    },
+    {
+      "source": "bridge data centres",
+      "target": "itochu",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "签署非约束性 MoU,共同探索在日本联合开发和持有数据中心,Bridge 计划五到十年内在日本开发数百兆瓦容量",
+          "article_title": "Bridge DC signs MoU with Itochu to develop data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 11:55:43 +0000",
+          "added_at": "2026-12-17T12:09:53.433537+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bain capital",
+      "target": "bridge data centres",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Bain Capital 持有并支持 Bridge Data Centres",
+          "article_title": "Bridge DC signs MoU with Itochu to develop data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 11:55:43 +0000",
+          "added_at": "2026-12-17T12:09:53.433537+00:00"
+        }
+      ]
+    },
+    {
+      "source": "itochu technosolutions",
+      "target": "itochu",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "伊藤忠旗下 IT 子公司,目前运营六座日本数据中心",
+          "article_title": "Bridge DC signs MoU with Itochu to develop data centers in Japan",
+          "article_url": "https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 11:55:43 +0000",
+          "added_at": "2026-12-17T12:09:53.433537+00:00"
+        }
+      ]
+    },
+    {
+      "source": "serena",
+      "target": "calcore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 Calcore 3100 万欧元种子轮,此前也参与了其 6 月 pre-seed 轮",
+          "article_title": "European data center startup Calcore secures €31m in pre-seed funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 11:07:05 +0000",
+          "added_at": "2026-12-17T12:09:54.713579+00:00"
+        }
+      ]
+    },
+    {
+      "source": "impala",
+      "target": "calcore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "共同领投 Calcore 3100 万欧元种子轮",
+          "article_title": "European data center startup Calcore secures €31m in pre-seed funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 11:07:05 +0000",
+          "added_at": "2026-12-17T12:09:54.713579+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cleo ventures",
+      "target": "calcore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Calcore 3100 万欧元种子轮",
+          "article_title": "European data center startup Calcore secures €31m in pre-seed funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 11:07:05 +0000",
+          "added_at": "2026-12-17T12:09:54.713579+00:00"
+        }
+      ]
+    },
+    {
+      "source": "crucible capital",
+      "target": "calcore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Calcore 3100 万欧元种子轮",
+          "article_title": "European data center startup Calcore secures €31m in pre-seed funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 11:07:05 +0000",
+          "added_at": "2026-12-17T12:09:54.713579+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ovni capital",
+      "target": "calcore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Calcore 3100 万欧元种子轮",
+          "article_title": "European data center startup Calcore secures €31m in pre-seed funding",
+          "article_url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 17 Dec 2026 11:07:05 +0000",
+          "added_at": "2026-12-17T12:09:54.713579+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -93434,6 +93697,42 @@
       "source_name": "The Quantum Insider",
       "published": "Thu, 17 Dec 2026 09:39:20 +0000",
       "added_at": "2026-12-17T11:09:34.524242+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好AI板块:Bridge DC 与伊藤忠签 MoU 计划五到十年在日本开发数百兆瓦数据中心,亚太AI/云算力容量继续扩张;非约束性 MoU,尚待具体选址落地",
+      "article_title": "Bridge DC signs MoU with Itochu to develop data centers in Japan",
+      "article_url": "https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 11:55:43 +0000",
+      "added_at": "2026-12-17T12:09:53.702618+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块:日本数据中心瓶颈在电网接入与土地,外资运营商需借助伊藤忠这类握有绿电PPA和地块的本地商社,新增负荷利好电力公司与输配电设备",
+      "article_title": "Bridge DC signs MoU with Itochu to develop data centers in Japan",
+      "article_url": "https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 11:55:43 +0000",
+      "added_at": "2026-12-17T12:09:53.976124+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块(公司口径,容量与18个月交付未经独立验证):Calcore 拿3100万欧元做'能源优先'AI工厂,利用退役电厂棕地、闲置电网接入点和弃电可再生能源,欧洲电网接入许可与电力资产被AI负荷重新定价",
+      "article_title": "European data center startup Calcore secures €31m in pre-seed funding",
+      "article_url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 11:07:05 +0000",
+      "added_at": "2026-12-17T12:09:54.990584+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好AI板块:Calcore 计划欧洲800MW、150kW机柜直接芯片液冷的模块化AI数据中心,增加欧洲本地算力容量并强化主权算力叙事;目前仅列出37MW项目,仍属早期",
+      "article_title": "European data center startup Calcore secures €31m in pre-seed funding",
+      "article_url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 17 Dec 2026 11:07:05 +0000",
+      "added_at": "2026-12-17T12:09:55.263317+00:00"
     }
   ]
 }
