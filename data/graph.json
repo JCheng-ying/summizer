@@ -465,9 +465,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 85,
+      "mentions": 86,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T21:12:18.550374+00:00"
+      "last_seen": "2026-12-17T23:10:32.557873+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -573,9 +573,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 112,
+      "mentions": 113,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T21:12:18.550374+00:00"
+      "last_seen": "2026-12-17T23:10:32.557873+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -3936,7 +3936,8 @@
         "AI compute / cloud",
         "frontier AI lab",
         "foundation models (Grok)",
-        "AI division (formerly xAI)"
+        "AI division (formerly xAI)",
+        "foundation models / Grok chatbot"
       ],
       "sector_tags": [
         "AI板块",
@@ -3944,9 +3945,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-01T19:11:29.973787+00:00"
+      "last_seen": "2026-12-17T23:10:31.183824+00:00"
     },
     "cursor": {
       "name": "Cursor",
@@ -31548,6 +31549,79 @@
       "mentions": 1,
       "first_seen": "2026-12-17T22:10:24.807634+00:00",
       "last_seen": "2026-12-17T22:10:24.807634+00:00"
+    },
+    "polymarket": {
+      "name": "Polymarket",
+      "type": "company",
+      "sectors": [
+        "prediction market / betting platform"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T23:10:31.183824+00:00",
+      "last_seen": "2026-12-17T23:10:31.183824+00:00"
+    },
+    "xyo": {
+      "name": "XYO",
+      "type": "company",
+      "sectors": [
+        "blockchain / machine data provenance"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T23:10:31.729710+00:00",
+      "last_seen": "2026-12-17T23:10:31.729710+00:00"
+    },
+    "orange vision": {
+      "name": "Orange Vision",
+      "type": "company",
+      "sectors": [
+        "AR glasses"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T23:10:31.729710+00:00",
+      "last_seen": "2026-12-17T23:10:31.729710+00:00"
+    },
+    "claude conjectures": {
+      "name": "Claude Conjectures",
+      "type": "product",
+      "sectors": [
+        "AI-generated biology discovery catalog"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T23:10:32.557873+00:00",
+      "last_seen": "2026-12-17T23:10:32.557873+00:00"
+    },
+    "orchestra bio": {
+      "name": "Orchestra Bio",
+      "type": "company",
+      "sectors": [
+        "drug development software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T23:10:32.557873+00:00",
+      "last_seen": "2026-12-17T23:10:32.557873+00:00"
     }
   },
   "edges": [
@@ -32705,6 +32779,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 17 Dec 2026 00:21:58 +0000",
           "added_at": "2026-12-17T01:09:41.706847+00:00"
+        },
+        {
+          "description": "两家都在推进 AI for biology:Anthropic 推出 Claude Conjectures 与自有生物实验室,OpenAI 通过收购 Orchestra Bio 扩充 Rosalind 部门",
+          "article_title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+          "article_url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 22:29:39 +0000",
+          "added_at": "2026-12-17T23:10:32.557873+00:00"
         }
       ]
     },
@@ -80087,6 +80169,66 @@
           "added_at": "2026-12-17T22:10:24.807634+00:00"
         }
       ]
+    },
+    {
+      "source": "spacexai",
+      "target": "polymarket",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "起诉书称 Grok 与 Polymarket 等博彩平台合作,Polymarket 把 Grok 集成进了自己的界面;该合作被原告作为 Grok 鼓励赌博的背景之一",
+          "article_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "article_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 22:16:36 +0000",
+          "added_at": "2026-12-17T23:10:31.183824+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xyo",
+      "target": "orange vision",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "XYO 与 AR 眼镜厂商 Orange Vision 合作,眼镜录制时即对画面加密签名并附带拍摄者、地点、时间与编辑记录,为机器人训练提供来源可验证的人类示范数据",
+          "article_title": "Blockchain company XYO unveils Chronicle black box for robots and AI agents",
+          "article_url": "https://siliconangle.com/2026/12/17/blockchain-company-xyo-unveils-chronicle-black-box-for-robots-and-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 22:58:16 +0000",
+          "added_at": "2026-12-17T23:10:31.729710+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "claude conjectures",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Anthropic 分子生物学团队用数千个 Claude agent 在公开基因组与蛋白质结构数据上发现数万条候选,首发 270 条公开目录,并提供最高 1 亿美元资助学术机构验证",
+          "article_title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+          "article_url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 22:29:39 +0000",
+          "added_at": "2026-12-17T23:10:32.557873+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "orchestra bio",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "OpenAI 于 10 月收购药物开发软件初创公司 Orchestra Bio,并入其 Rosalind 部门,推进生命科学业务",
+          "article_title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+          "article_url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 22:29:39 +0000",
+          "added_at": "2026-12-17T23:10:32.557873+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -96037,6 +96179,42 @@
       "source_name": "Lifespan.io",
       "published": "Thu, 17 Dec 2026 21:15:19 +0000",
       "added_at": "2026-12-17T22:10:25.870269+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "SpaceXAI 因 Grok 被指在多轮对话中绕过护栏提供自杀方法而面临过失致死诉讼(原告指控,未经法院认定),叠加版权诉讼和州级 AI 安全法,C 端聊天产品的诉讼与合规成本上升,偏利空应用层、利好 agent 安全审计工具层,对算力基础设施基本无影响",
+      "article_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "article_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 22:16:36 +0000",
+      "added_at": "2026-12-17T23:10:31.455038+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "XYO(公司新闻稿,未经独立验证)推出机器人/agent 黑匣子 SDK Chronicle,针对 1X NEO 这类遥操作与自主动作混合的家用人形机器人的事故责任认定瓶颈;可审计事件记录若成为保险与监管准入条件,利好率先建立记录标准的整机厂,方向性轻度利好",
+      "article_title": "Blockchain company XYO unveils Chronicle black box for robots and AI agents",
+      "article_url": "https://siliconangle.com/2026/12/17/blockchain-company-xyo-unveils-chronicle-black-box-for-robots-and-ai-agents/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 22:58:16 +0000",
+      "added_at": "2026-12-17T23:10:32.010796+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "机器人端实时记录与签名需要与控制回路分离、带安全模块的端侧计算平台,对 Jetson/Thor 类机器人 SoC 与安全飞地芯片是小幅增量需求;XYO 为厂商自述,规模未知",
+      "article_title": "Blockchain company XYO unveils Chronicle black box for robots and AI agents",
+      "article_url": "https://siliconangle.com/2026/12/17/blockchain-company-xyo-unveils-chronicle-black-box-for-robots-and-ai-agents/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 22:58:16 +0000",
+      "added_at": "2026-12-17T23:10:32.284754+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic 用数千 Claude agent 两个月在公开基因组数据中生成数万条生物学假设并出资 1 亿美元资助验证,科研端大规模推理需求真实存在,利好推理算力基础设施;同时要求申请者使用 Enterprise/Team 计划,是模型厂商在 AI for biology 上的获客竞争,瓶颈转向湿实验验证",
+      "article_title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+      "article_url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 22:29:39 +0000",
+      "added_at": "2026-12-17T23:10:32.843678+00:00"
     }
   ]
 }
