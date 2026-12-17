@@ -30849,6 +30849,75 @@
       "mentions": 1,
       "first_seen": "2026-12-17T10:11:06.663477+00:00",
       "last_seen": "2026-12-17T10:11:06.663477+00:00"
+    },
+    "quantum logic": {
+      "name": "Quantum Logic",
+      "type": "company",
+      "sectors": [
+        "cryogenic RF electronics for quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T11:09:34.254694+00:00",
+      "last_seen": "2026-12-17T11:09:34.254694+00:00"
+    },
+    "constructor capital": {
+      "name": "Constructor Capital",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T11:09:34.254694+00:00",
+      "last_seen": "2026-12-17T11:09:34.254694+00:00"
+    },
+    "qai ventures": {
+      "name": "QAI Ventures",
+      "type": "institution",
+      "sectors": [
+        "quantum/AI venture capital"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T11:09:34.254694+00:00",
+      "last_seen": "2026-12-17T11:09:34.254694+00:00"
+    },
+    "graduate ventures": {
+      "name": "Graduate Ventures",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T11:09:34.254694+00:00",
+      "last_seen": "2026-12-17T11:09:34.254694+00:00"
+    },
+    "bcgrowth equity": {
+      "name": "BCGrowth Equity",
+      "type": "institution",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T11:09:34.254694+00:00",
+      "last_seen": "2026-12-17T11:09:34.254694+00:00"
     }
   },
   "edges": [
@@ -77886,6 +77955,66 @@
           "added_at": "2026-12-17T10:11:06.663477+00:00"
         }
       ]
+    },
+    {
+      "source": "constructor capital",
+      "target": "quantum logic",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Quantum Logic 110 万欧元 pre-seed 轮,用于开发低温解复用器",
+          "article_title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
+          "article_url": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 09:39:20 +0000",
+          "added_at": "2026-12-17T11:09:34.254694+00:00"
+        }
+      ]
+    },
+    {
+      "source": "qai ventures",
+      "target": "quantum logic",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Quantum Logic 110 万欧元 pre-seed 轮",
+          "article_title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
+          "article_url": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 09:39:20 +0000",
+          "added_at": "2026-12-17T11:09:34.254694+00:00"
+        }
+      ]
+    },
+    {
+      "source": "graduate ventures",
+      "target": "quantum logic",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Quantum Logic 110 万欧元 pre-seed 轮",
+          "article_title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
+          "article_url": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 09:39:20 +0000",
+          "added_at": "2026-12-17T11:09:34.254694+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bcgrowth equity",
+      "target": "quantum logic",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 Quantum Logic 110 万欧元 pre-seed 轮",
+          "article_title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
+          "article_url": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 17 Dec 2026 09:39:20 +0000",
+          "added_at": "2026-12-17T11:09:34.254694+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -93296,6 +93425,15 @@
       "source_name": "Fight Aging!",
       "published": "Mon, 14 Dec 2026 11:11:26 +0000",
       "added_at": "2026-12-17T10:11:09.880215+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利好量子计算板块(公司新闻稿,指标未经独立验证):Quantum Logic 获 110 万欧元 pre-seed 开发一线顶百线的超导低温解复用器,直指超导路线'每 qubit 一根线'的布线热负载与每 qubit 约 5 万美元控制成本瓶颈,受益层次为制冷平台、控制/低温电子与代工;仍处早期,需观察样机数据",
+      "article_title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
+      "article_url": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 17 Dec 2026 09:39:20 +0000",
+      "added_at": "2026-12-17T11:09:34.524242+00:00"
     }
   ]
 }
