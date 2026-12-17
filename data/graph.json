@@ -273,9 +273,9 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing"
       ],
-      "mentions": 198,
+      "mentions": 199,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-17T19:09:58.753927+00:00",
+      "last_seen": "2026-12-17T21:12:19.361304+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -465,9 +465,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 84,
+      "mentions": 85,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T17:10:28.489739+00:00"
+      "last_seen": "2026-12-17T21:12:18.550374+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -502,7 +502,8 @@
         "cloud / Amazon Leo LEO constellation",
         "cloud computing, e-commerce",
         "cloud / AI models",
-        "hyperscaler / AWS"
+        "hyperscaler / AWS",
+        "cloud / Amazon Leo constellation"
       ],
       "sector_tags": [
         "AI板块",
@@ -514,9 +515,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 72,
+      "mentions": 73,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T18:11:04.775367+00:00"
+      "last_seen": "2026-12-17T21:12:17.989219+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -571,9 +572,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 111,
+      "mentions": 112,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T19:09:58.753927+00:00"
+      "last_seen": "2026-12-17T21:12:18.550374+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1404,7 +1405,8 @@
         "semiconductors",
         "semiconductors / foundry & advanced packaging",
         "semiconductors / foundry",
-        "semiconductors / server CPU"
+        "semiconductors / server CPU",
+        "chips"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1413,9 +1415,9 @@
       ],
       "hot": "hot",
       "ticker": "INTC",
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+      "last_seen": "2026-12-17T21:12:19.361304+00:00"
     },
     "arqit quantum": {
       "name": "Arqit Quantum",
@@ -2117,9 +2119,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 99,
+      "mentions": 100,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T17:10:28.489739+00:00"
+      "last_seen": "2026-12-17T21:12:18.550374+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2532,16 +2534,17 @@
       "name": "Oklo Inc",
       "type": "company",
       "sectors": [
-        "advanced nuclear"
+        "advanced nuclear",
+        "small modular nuclear reactors"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "OKLO",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-11-20T11:11:37.215462+00:00"
+      "last_seen": "2026-12-17T21:12:19.915972+00:00"
     },
     "nuscale power": {
       "name": "NuScale Power",
@@ -3010,7 +3013,8 @@
         "U.S. civil space agency",
         "space agency",
         "planetary exploration / rover autonomy",
-        "US space agency"
+        "US space agency",
+        "space agency / Stennis test stands"
       ],
       "sector_tags": [
         "机器人板块",
@@ -3018,9 +3022,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 24,
+      "mentions": 25,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-17T16:10:25.895203+00:00"
+      "last_seen": "2026-12-17T21:12:17.989219+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -3447,16 +3451,17 @@
       "type": "institution",
       "sectors": [
         "military space",
-        "military space / launch range"
+        "military space / launch range",
+        "military space / launch ranges"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-15T05:55:30.112336+00:00",
-      "last_seen": "2026-12-11T04:01:06.816114+00:00"
+      "last_seen": "2026-12-17T21:12:17.989219+00:00"
     },
     "kratos defense and security": {
       "name": "Kratos Defense and Security",
@@ -7479,7 +7484,8 @@
         "export controls / BIS",
         "CHIPS Act / export controls",
         "CHIPS Act funding / export control",
-        "export control licensing"
+        "export control licensing",
+        "export controls"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -7487,9 +7493,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-11-11T06:19:45.925248+00:00",
-      "last_seen": "2026-12-15T19:11:14.075902+00:00"
+      "last_seen": "2026-12-17T21:12:19.361304+00:00"
     },
     "applied digital": {
       "name": "Applied Digital",
@@ -10168,9 +10174,9 @@
       ],
       "hot": "hot",
       "ticker": "PANW",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-16T13:10:09.267246+00:00",
-      "last_seen": "2026-12-16T23:09:38.855059+00:00"
+      "last_seen": "2026-12-17T21:12:18.550374+00:00"
     },
     "asrock rack": {
       "name": "ASRock Rack",
@@ -14802,16 +14808,17 @@
       "type": "company",
       "sectors": [
         "reusable medium/heavy launch vehicles (Terran R)",
-        "reusable heavy-lift launch (Terran R)"
+        "reusable heavy-lift launch (Terran R)",
+        "medium-heavy launch vehicle"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-19T22:11:33.336118+00:00",
-      "last_seen": "2026-12-11T04:01:06.816114+00:00"
+      "last_seen": "2026-12-17T21:12:17.989219+00:00"
     },
     "boltz": {
       "name": "Boltz",
@@ -16703,9 +16710,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-23T18:11:07.905197+00:00",
-      "last_seen": "2026-12-17T18:11:07.139976+00:00"
+      "last_seen": "2026-12-17T21:12:19.361304+00:00"
     },
     "mext": {
       "name": "Mext",
@@ -27588,16 +27595,17 @@
       "name": "Mercor",
       "type": "company",
       "sectors": [
-        "AI data labeling / expert post-training data"
+        "AI data labeling / expert post-training data",
+        "AI data labeling / post-training data"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-12T21:10:55.348154+00:00",
-      "last_seen": "2026-12-12T21:10:55.348154+00:00"
+      "last_seen": "2026-12-17T21:12:18.550374+00:00"
     },
     "micro1": {
       "name": "Micro1",
@@ -31478,6 +31486,51 @@
       "mentions": 1,
       "first_seen": "2026-12-17T18:11:07.139976+00:00",
       "last_seen": "2026-12-17T18:11:07.139976+00:00"
+    },
+    "mandiant": {
+      "name": "Mandiant",
+      "type": "company",
+      "sectors": [
+        "cybersecurity incident response"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T21:12:18.550374+00:00",
+      "last_seen": "2026-12-17T21:12:18.550374+00:00"
+    },
+    "autofac": {
+      "name": "Autofac",
+      "type": "company",
+      "sectors": [
+        "automated fluid line manufacturing"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "机器人板块",
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T21:12:19.915972+00:00",
+      "last_seen": "2026-12-17T21:12:19.915972+00:00"
+    },
+    "root ventures": {
+      "name": "Root Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital (hard tech)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-17T21:12:19.915972+00:00",
+      "last_seen": "2026-12-17T21:12:19.915972+00:00"
     }
   },
   "edges": [
@@ -51502,6 +51555,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Thu, 19 Nov 2026 22:08:32 +0000",
           "added_at": "2026-11-19T22:11:33.336118+00:00"
+        },
+        {
+          "description": "Terran R 二级在 NASA Stennis 航天中心 A-2 试车台一次完成 420 秒任务工况循环,一级将运往该台测试",
+          "article_title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 17 Dec 2026 19:47:35 +0000",
+          "added_at": "2026-12-17T21:12:17.989219+00:00"
         }
       ]
     },
@@ -71144,6 +71205,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Fri, 11 Dec 2026 01:46:57 +0000",
           "added_at": "2026-12-11T04:01:06.816114+00:00"
+        },
+        {
+          "description": "Amazon 已确定 28 次 Terran R 发射用于 Amazon Leo,Relativity 共提供至少 70 次名额,首批预计 2028 年",
+          "article_title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 17 Dec 2026 19:47:35 +0000",
+          "added_at": "2026-12-17T21:12:17.989219+00:00"
         }
       ]
     },
@@ -71159,6 +71228,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Fri, 11 Dec 2026 01:46:57 +0000",
           "added_at": "2026-12-11T04:01:06.816114+00:00"
+        },
+        {
+          "description": "获太空军第 45 发射联队进入许可,计划在 LC-16 扩建第二个发射台 LC-16B",
+          "article_title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 17 Dec 2026 19:47:35 +0000",
+          "added_at": "2026-12-17T21:12:17.989219+00:00"
         }
       ]
     },
@@ -72804,6 +72881,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Sat, 12 Dec 2026 20:50:56 +0000",
           "added_at": "2026-12-12T21:10:55.348154+00:00"
+        },
+        {
+          "description": "据 Forbes,Google 因 11 月底网络攻击暂停与 Mercor 的合作",
+          "article_title": "Mercor acknowledges customers paused projects after security incident",
+          "article_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 20:58:38 +0000",
+          "added_at": "2026-12-17T21:12:18.550374+00:00"
         }
       ]
     },
@@ -79818,6 +79903,141 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 17 Dec 2026 18:29:37 +0000",
           "added_at": "2026-12-17T19:09:58.753927+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "mercor",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据 Forbes,Anthropic 在安全事件后暂停与 Mercor 合作,称无证据显示其模型或客户数据受损",
+          "article_title": "Mercor acknowledges customers paused projects after security incident",
+          "article_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 20:58:38 +0000",
+          "added_at": "2026-12-17T21:12:18.550374+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "mercor",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "OpenAI 是 Mercor 主要客户之一,Forbes 称 11 月底网络攻击可能也波及 OpenAI",
+          "article_title": "Mercor acknowledges customers paused projects after security incident",
+          "article_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 20:58:38 +0000",
+          "added_at": "2026-12-17T21:12:18.550374+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mercor",
+      "target": "palo alto networks",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Mercor 安全事件后与 Palo Alto Networks 合作加强安全并计划建立行业安全标准",
+          "article_title": "Mercor acknowledges customers paused projects after security incident",
+          "article_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 20:58:38 +0000",
+          "added_at": "2026-12-17T21:12:18.550374+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mercor",
+      "target": "mandiant",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Mercor 安全事件后与 Mandiant 合作进行安全响应",
+          "article_title": "Mercor acknowledges customers paused projects after security incident",
+          "article_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 20:58:38 +0000",
+          "added_at": "2026-12-17T21:12:18.550374+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of commerce",
+      "target": "nvidia",
+      "type": "regulation",
+      "evidence": [
+        {
+          "description": "Lutnick 称商务部正制定规则,要求 Nvidia 等芯片公司在软件中加入位置追踪,受管制芯片进入中国即自动'变砖'",
+          "article_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "article_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 19:55:41 +0000",
+          "added_at": "2026-12-17T21:12:19.361304+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of commerce",
+      "target": "amd",
+      "type": "regulation",
+      "evidence": [
+        {
+          "description": "拟议的芯片位置追踪与远程停用规则适用于所有销售受管制芯片的公司,包括 AMD",
+          "article_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "article_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 19:55:41 +0000",
+          "added_at": "2026-12-17T21:12:19.361304+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of commerce",
+      "target": "intel",
+      "type": "regulation",
+      "evidence": [
+        {
+          "description": "拟议的芯片位置追踪与远程停用规则适用于所有销售受管制芯片的公司,包括 Intel",
+          "article_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "article_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 19:55:41 +0000",
+          "added_at": "2026-12-17T21:12:19.361304+00:00"
+        }
+      ]
+    },
+    {
+      "source": "root ventures",
+      "target": "autofac",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Root Ventures 领投 Autofac 450 万美元种子轮",
+          "article_title": "Small pipes could be a big business—if Autofac can automate it",
+          "article_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 19:30:32 +0000",
+          "added_at": "2026-12-17T21:12:19.915972+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oklo",
+      "target": "autofac",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Oklo 与 Autofac 合作,将流体管路制造方法引入先进核能、建立国内关键管路供应来源以支撑 Aurora 电站部署",
+          "article_title": "Small pipes could be a big business—if Autofac can automate it",
+          "article_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 17 Dec 2026 19:30:32 +0000",
+          "added_at": "2026-12-17T21:12:19.915972+00:00"
         }
       ]
     }
@@ -95662,6 +95882,87 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 17 Dec 2026 18:29:37 +0000",
       "added_at": "2026-12-17T19:09:59.302635+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "利好太空经济板块:Terran R 二级 420 秒全时长热试+在轨重启一次通过、一级完成对接、LC-16A 发射台座就位、第二至四飞硬件排产,运力供给从纸面合同向机队式生产转化,受益层次为发射商、发射台/试车台等地面设施、发动机与结构件供应链;一级 13 台发动机热试仍是首飞前最大风险",
+      "article_title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Thu, 17 Dec 2026 19:47:35 +0000",
+      "added_at": "2026-12-17T21:12:18.269737+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "对AI板块中性偏结构性分化:Mercor 安全事件致 Google/Anthropic 等暂停项目,数据外包层除'站队/中立'外又暴露数据安全风险,客户集中的标注公司需加安全折价;受益层为 Palo Alto Networks、Mandiant 等安全厂商及能拿到安全认证的数据供应商,算力层逻辑不变",
+      "article_title": "Mercor acknowledges customers paused projects after security incident",
+      "article_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 20:58:38 +0000",
+      "added_at": "2026-12-17T21:12:18.837132+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利空美国GPU厂商海外业务(非利空算力需求):商务部拟要求受管制芯片内置位置追踪并在进入中国时自动变砖,执法成本转嫁给 Nvidia/AMD/Intel,误判成本高且会让海外主权AI与neocloud担忧被'一键停用',利好硬件信任根/安全固件/设备遥测厂商与非美国芯片路线;目前仅为听证会口头表态,规则文本待出",
+      "article_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "article_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 19:55:41 +0000",
+      "added_at": "2026-12-17T21:12:19.641845+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好能源板块:Oklo 明确需要多个国内关键管路供应源才能按计划部署 Aurora 电站,Autofac 针对核级管路这一不起眼但会卡住扩张的供应链瓶颈,先进核能的零部件供给更可信;仅种子轮、认证待明年初,仍需观望",
+      "article_title": "Small pipes could be a big business—if Autofac can automate it",
+      "article_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 19:30:32 +0000",
+      "added_at": "2026-12-17T21:12:20.195432+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "利好机器人板块(工业自动化/physical AI 落地):Autofac 瞄准占管路生产周期约 80% 的 X 光与清洁检测环节做自动化,受益层次为机器视觉与工业检测设备、工业机器人与产线集成商;自动化效果尚为创始人判断",
+      "article_title": "Small pipes could be a big business—if Autofac can automate it",
+      "article_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 19:30:32 +0000",
+      "added_at": "2026-12-17T21:12:20.467523+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "小幅利好太空经济板块:火箭发动机批量生产后管路等零部件产能成为约束,创始人来自 SpaceX/Blue Origin,Autofac 正与航空航天和国防买家接触,补的是航天供应链深处的制造瓶颈",
+      "article_title": "Small pipes could be a big business—if Autofac can automate it",
+      "article_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 17 Dec 2026 19:30:32 +0000",
+      "added_at": "2026-12-17T21:12:20.741350+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "小幅利好edge AI板块(厂商访谈,参数未经独立验证):Efinix 送样 Ti70 低功耗 FPGA 面向紧凑机器视觉,说明边缘侧需要贴近传感器的确定性低延迟、可重构算力而非缩小版 GPU,受益层为低功耗 FPGA/边缘 SoC(Efinix、Lattice、AMD Xilinx、Altera)与图像传感器生态",
+      "article_title": "The AI factory won’t fit in a robot. What Efinix sees at the edge",
+      "article_url": "https://siliconangle.com/2026/12/17/the-ai-factory-wont-fit-in-a-robot-what-efinix-sees-at-the-edge/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 20:27:37 +0000",
+      "added_at": "2026-12-17T21:12:21.470649+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "小幅利好机器人板块(厂商访谈):人形机器人灵巧手防滑需在可预测时间窗内完成传感-控制闭环,FPGA 在这一实时力控硬瓶颈上有优势;目前无客户与出货数据,仍需观望",
+      "article_title": "The AI factory won’t fit in a robot. What Efinix sees at the edge",
+      "article_url": "https://siliconangle.com/2026/12/17/the-ai-factory-wont-fit-in-a-robot-what-efinix-sees-at-the-edge/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 20:27:37 +0000",
+      "added_at": "2026-12-17T21:12:21.755609+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "方向性小幅利好长寿生物医药板块(生物标志物与诊断层):UK Biobank 20.5 万男性 15 年随访显示 CHIP 与全因死亡风险升高相关(HR 1.34),巩固其风险分层地位,利好高深度测序与液体活检平台;但仅为关联研究、mLOY 叠加无显著交互,干预手段尚无",
+      "article_title": "Clonal Hematopoiesis of Indeterminate Potential Correlates with Increased Mortality Risk",
+      "article_url": "https://www.fightaging.org/archives/2026/12/clonal-hematopoiesis-of-indeterminate-potential-correlates-with-increased-mortality-risk/",
+      "source_name": "Fight Aging!",
+      "published": "Thu, 17 Dec 2026 19:07:10 +0000",
+      "added_at": "2026-12-17T21:12:22.491799+00:00"
     }
   ]
 }
