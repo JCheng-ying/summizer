@@ -4007,7 +4007,8 @@
         "cloud / e-commerce / AI chips",
         "cloud",
         "AI models / cloud",
-        "e-commerce / cloud / AI models"
+        "e-commerce / cloud / AI models",
+        "cloud / Qwen models"
       ],
       "sector_tags": [
         "AI板块",
@@ -4015,9 +4016,9 @@
       ],
       "hot": "hot",
       "ticker": "BABA",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-12-15T16:09:36.648729+00:00"
+      "last_seen": "2026-12-18T18:09:50.857872+00:00"
     },
     "moonshot ai": {
       "name": "Moonshot AI",
@@ -32651,6 +32652,51 @@
       "mentions": 1,
       "first_seen": "2026-12-18T17:12:02.233203+00:00",
       "last_seen": "2026-12-18T17:12:02.233203+00:00"
+    },
+    "east china normal university": {
+      "name": "East China Normal University",
+      "type": "institution",
+      "sectors": [
+        "university (Shanghai)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T18:09:50.857872+00:00",
+      "last_seen": "2026-12-18T18:09:50.857872+00:00"
+    },
+    "shanghai artificial intelligence laboratory": {
+      "name": "Shanghai Artificial Intelligence Laboratory",
+      "type": "institution",
+      "sectors": [
+        "AI research lab (Shanghai)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T18:09:50.857872+00:00",
+      "last_seen": "2026-12-18T18:09:50.857872+00:00"
+    },
+    "mlexpert": {
+      "name": "MLExpert",
+      "type": "product",
+      "sectors": [
+        "open-source agent model that builds ML models (Qwen3.6-35B-A3B fine-tune)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T18:09:50.857872+00:00",
+      "last_seen": "2026-12-18T18:09:50.857872+00:00"
     }
   },
   "edges": [
@@ -82642,6 +82688,51 @@
           "added_at": "2026-12-18T17:12:02.233203+00:00"
         }
       ]
+    },
+    {
+      "source": "east china normal university",
+      "target": "shanghai artificial intelligence laboratory",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "两家机构研究者联合发布 MLExpert,自主构建机器学习模型的开源模型",
+          "article_title": "Researchers in China Describe MLExpert, a Model to Build Other Models",
+          "article_url": "https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-18T09:20:22.000-08:00",
+          "added_at": "2026-12-18T18:09:50.857872+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shanghai artificial intelligence laboratory",
+      "target": "mlexpert",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "MLExpert 由华东师大与上海人工智能实验室研究者开发,Apache 2.0 开源",
+          "article_title": "Researchers in China Describe MLExpert, a Model to Build Other Models",
+          "article_url": "https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-18T09:20:22.000-08:00",
+          "added_at": "2026-12-18T18:09:50.857872+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mlexpert",
+      "target": "alibaba",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "MLExpert 以 Alibaba 的 Qwen3.6-35B-A3B 为基座做监督微调和分窗口强化学习",
+          "article_title": "Researchers in China Describe MLExpert, a Model to Build Other Models",
+          "article_url": "https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-18T09:20:22.000-08:00",
+          "added_at": "2026-12-18T18:09:50.857872+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -99105,6 +99196,15 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 18 Dec 2026 16:25:13 +0000",
       "added_at": "2026-12-18T17:12:02.795629+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "MLExpert 用分窗口过程奖励把 35B-A3B 开源模型训到 Kaggle 任务 72.7% 奖牌率,追平大 20 倍模型(自建测试集,待复现);AI 自动做实验利好算力与实验/评估平台层,Qwen 开源生态位再获证明,但离递归改进前沿模型仍远",
+      "article_title": "Researchers in China Describe MLExpert, a Model to Build Other Models",
+      "article_url": "https://www.deeplearning.ai/the-batch/recursive-self-improvement-in-practice/",
+      "source_name": "DeepLearning.AI - The Batch (Research)",
+      "published": "2026-12-18T09:20:22.000-08:00",
+      "added_at": "2026-12-18T18:09:51.137599+00:00"
     }
   ]
 }
