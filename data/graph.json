@@ -517,9 +517,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 73,
+      "mentions": 74,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T21:12:17.989219+00:00"
+      "last_seen": "2026-12-18T13:12:15.072914+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -1675,16 +1675,19 @@
       "type": "company",
       "sectors": [
         "automotive manufacturing",
-        "automaker"
+        "automaker",
+        "automaker / physical AI"
       ],
       "sector_tags": [
-        "机器人板块"
+        "机器人板块",
+        "AI板块",
+        "能源板块"
       ],
       "hot": "hot",
       "ticker": "005380.KS",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-02T13:10:59.373785+00:00"
+      "last_seen": "2026-12-18T13:12:16.465489+00:00"
     },
     "abb": {
       "name": "ABB Ltd",
@@ -7524,9 +7527,9 @@
       ],
       "hot": null,
       "ticker": "APLD",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-11T06:19:46.422486+00:00",
-      "last_seen": "2026-12-14T17:11:57.177393+00:00"
+      "last_seen": "2026-12-18T13:12:13.478925+00:00"
     },
     "new york state digit": {
       "name": "New York State DIGIT",
@@ -27655,24 +27658,26 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-14T11:09:46.996615+00:00",
-      "last_seen": "2026-12-14T11:09:46.996615+00:00"
+      "last_seen": "2026-12-18T13:12:15.626113+00:00"
     },
     "anax": {
       "name": "Anax Technologies",
       "type": "company",
       "sectors": [
-        "data center power"
+        "data center power",
+        "turboexpander power from gas pipeline pressure"
       ],
       "sector_tags": [
-        "能源板块"
+        "能源板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-14T11:09:46.996615+00:00",
-      "last_seen": "2026-12-14T11:09:46.996615+00:00"
+      "last_seen": "2026-12-18T13:12:15.626113+00:00"
     },
     "national cyber security centre uk": {
       "name": "National Cyber Security Centre (UK)",
@@ -31916,6 +31921,191 @@
       "mentions": 1,
       "first_seen": "2026-12-18T12:09:36.415408+00:00",
       "last_seen": "2026-12-18T12:09:36.415408+00:00"
+    },
+    "polaris forge 2": {
+      "name": "Polaris Forge 2",
+      "type": "product",
+      "sectors": [
+        "AI data center campus (Harwood, North Dakota)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:13.478925+00:00",
+      "last_seen": "2026-12-18T13:12:13.478925+00:00"
+    },
+    "cdm smith": {
+      "name": "CDM Smith",
+      "type": "company",
+      "sectors": [
+        "water / environmental engineering and construction"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:15.072914+00:00",
+      "last_seen": "2026-12-18T13:12:15.072914+00:00"
+    },
+    "veolia": {
+      "name": "Veolia",
+      "type": "company",
+      "sectors": [
+        "water utility / treatment"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:15.072914+00:00",
+      "last_seen": "2026-12-18T13:12:15.072914+00:00"
+    },
+    "canton municipal utilities": {
+      "name": "Canton Municipal Utilities",
+      "type": "institution",
+      "sectors": [
+        "municipal water utility (Mississippi)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:15.072914+00:00",
+      "last_seen": "2026-12-18T13:12:15.072914+00:00"
+    },
+    "green revolution cooling": {
+      "name": "Green Revolution Cooling",
+      "type": "company",
+      "sectors": [
+        "single-phase immersion cooling"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:15.626113+00:00",
+      "last_seen": "2026-12-18T13:12:15.626113+00:00"
+    },
+    "magellan scientific": {
+      "name": "Magellan Scientific",
+      "type": "company",
+      "sectors": [
+        "data center operator"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:15.626113+00:00",
+      "last_seen": "2026-12-18T13:12:15.626113+00:00"
+    },
+    "pin oak energy": {
+      "name": "Pin Oak Energy",
+      "type": "company",
+      "sectors": [
+        "natural gas"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:15.626113+00:00",
+      "last_seen": "2026-12-18T13:12:15.626113+00:00"
+    },
+    "saemangeum development and investment agency": {
+      "name": "Saemangeum Development and Investment Agency",
+      "type": "institution",
+      "sectors": [
+        "South Korean regional development agency"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:16.465489+00:00",
+      "last_seen": "2026-12-18T13:12:16.465489+00:00"
+    },
+    "saemangeum ai valley": {
+      "name": "Saemangeum AI Valley",
+      "type": "product",
+      "sectors": [
+        "AI data center + solar + hydrogen + robot factory industrial park"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块",
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:16.465489+00:00",
+      "last_seen": "2026-12-18T13:12:16.465489+00:00"
+    },
+    "nautilus data": {
+      "name": "Nautilus Data Technologies",
+      "type": "company",
+      "sectors": [
+        "data center liquid cooling (EcoCore)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:17.577106+00:00",
+      "last_seen": "2026-12-18T13:12:17.577106+00:00"
+    },
+    "elah": {
+      "name": "Elah Holdings",
+      "type": "company",
+      "sectors": [
+        "holding company / data center operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:17.577106+00:00",
+      "last_seen": "2026-12-18T13:12:17.577106+00:00"
+    },
+    "tam digital infrastructure development": {
+      "name": "TAM Digital Infrastructure Development",
+      "type": "company",
+      "sectors": [
+        "data center operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T13:12:17.577106+00:00",
+      "last_seen": "2026-12-18T13:12:17.577106+00:00"
     }
   },
   "edges": [
@@ -73427,6 +73617,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 14 Dec 2026 11:02:32 +0000",
           "added_at": "2026-12-14T11:09:46.996615+00:00"
+        },
+        {
+          "description": "Anax 与 Sapphire Technologies 合作把透平膨胀机系统集成进模块化数据中心,典型装机最多 3MW",
+          "article_title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:27:27 +0000",
+          "added_at": "2026-12-18T13:12:15.626113+00:00"
         }
       ]
     },
@@ -81101,6 +81299,186 @@
           "source_name": "The Quantum Insider",
           "published": "Fri, 18 Dec 2026 10:50:24 +0000",
           "added_at": "2026-12-18T12:09:36.415408+00:00"
+        }
+      ]
+    },
+    {
+      "source": "applied digital",
+      "target": "polaris forge 2",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Applied Digital 的 Polaris Forge 2 园区再有 25MW 按期达到可交付状态,累计 50MW,满建 300MW、规划 1GW,租给一家未具名投资级超大规模厂商(15 年 200MW 租约 + 800MW 优先承租权)",
+          "article_title": "Applied Digital adds 25MW of capacity at North Dakota campuses",
+          "article_url": "https://www.datacenterdynamics.com/en/news/applied-digital-adds-25mw-of-capacity-at-north-dakota-campuses/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:58:10 +0000",
+          "added_at": "2026-12-18T13:12:13.478925+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "cdm smith",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Amazon 委托 CDM Smith 为密西西比坎顿 1GW 园区设计建造水处理设施,实现 100% 再生废水冷却、每年节省约 8,300 万加仑饮用水,2027 年秋完工",
+          "article_title": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:47:24 +0000",
+          "added_at": "2026-12-18T13:12:15.072914+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "veolia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Amazon 今年 4 月与 Veolia 合作,在密西西比用集装箱式自动处理系统把污水处理厂出水转为数据中心冷却水,首座设施预计 2027 年投运",
+          "article_title": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:47:24 +0000",
+          "added_at": "2026-12-18T13:12:15.072914+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "canton municipal utilities",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Amazon 1.54 亿美元当地水务投资的一部分,将使 Canton Municipal Utilities 供水能力提升 39% 以上",
+          "article_title": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:47:24 +0000",
+          "added_at": "2026-12-18T13:12:15.072914+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anax",
+      "target": "green revolution cooling",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Anax(本文称 Anax Power)与 GRC 合作,2027-2028 年在美加天然气调压站部署至少三个 2MW 浸没冷却模块化数据中心,用透平膨胀机回收管道压力能发电、服务器余热回加天然气",
+          "article_title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:27:27 +0000",
+          "added_at": "2026-12-18T13:12:15.626113+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anax",
+      "target": "magellan scientific",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Anax 首个商业透平膨胀机装置为 Pin Oak Energy 调压站旁的 Magellan Scientific 数据中心供电,2025 年初投运",
+          "article_title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:27:27 +0000",
+          "added_at": "2026-12-18T13:12:15.626113+00:00"
+        }
+      ]
+    },
+    {
+      "source": "magellan scientific",
+      "target": "pin oak energy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Magellan Scientific 数据中心位于 Pin Oak Energy 天然气调压站,使用 Anax 透平膨胀机回收的电力",
+          "article_title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:27:27 +0000",
+          "added_at": "2026-12-18T13:12:15.626113+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hyundai motor",
+      "target": "saemangeum development and investment agency",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Hyundai 与 SDIA、全罗北道、群山市签署投资协议,推进 10 万亿韩元(73.9 亿美元)AI 数据中心(2027 年 3 月开工、2029 年完工)和一期 200MW 光伏电站",
+          "article_title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
+          "article_url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:21:48 +0000",
+          "added_at": "2026-12-18T13:12:16.465489+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hyundai motor",
+      "target": "saemangeum ai valley",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Hyundai 开发 110 万平方米的新万金 AI Valley,包括服务自动驾驶/机器人/physical AI 训练的数据中心、GW 级光伏、电解水制氢厂和机器人制造工厂",
+          "article_title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
+          "article_url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:21:48 +0000",
+          "added_at": "2026-12-18T13:12:16.465489+00:00"
+        }
+      ]
+    },
+    {
+      "source": "elah",
+      "target": "nautilus data",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Elah 子公司 Poseidon Two 以 2,500 万美元(1,000 万现金 + 1,500 万卖方担保债务)收购 Nautilus 在 Stockton 的 6.5MW 漂浮驳船数据中心",
+          "article_title": "Nautilus sells floating barge data center in California",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:18:32 +0000",
+          "added_at": "2026-12-18T13:12:17.577106+00:00"
+        }
+      ]
+    },
+    {
+      "source": "elah",
+      "target": "nautilus data",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "交易后 Elah 成为 Nautilus 在 Stockton 及未来项目上的战略客户,采用其液冷技术",
+          "article_title": "Nautilus sells floating barge data center in California",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:18:32 +0000",
+          "added_at": "2026-12-18T13:12:17.577106+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tam digital infrastructure development",
+      "target": "elah",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "TAMDI 根据长期管理协议为 Elah 运营 Poseidon DC,并在申请额外电力和许可,计划把在线算力扩至约 12MW",
+          "article_title": "Nautilus sells floating barge data center in California",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 12:18:32 +0000",
+          "added_at": "2026-12-18T13:12:17.577106+00:00"
         }
       ]
     }
@@ -97224,6 +97602,114 @@
       "source_name": "The Quantum Insider",
       "published": "Fri, 18 Dec 2026 10:50:24 +0000",
       "added_at": "2026-12-18T12:09:36.689934+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Applied Digital Polaris Forge 2 第二个 25MW 数据厅按期交付(累计 50MW/满建 300MW),超大规模厂商长期租约在按节奏兑现,确认 AI 容量需求是真实合同驱动;瓶颈在交付速度而非需求",
+      "article_title": "Applied Digital adds 25MW of capacity at North Dakota campuses",
+      "article_url": "https://www.datacenterdynamics.com/en/news/applied-digital-adds-25mw-of-capacity-at-north-dakota-campuses/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:58:10 +0000",
+      "added_at": "2026-12-18T13:12:13.750778+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Applied Digital 按月交付 25MW 数据厅,每一步都依赖并网容量和变压器/UPS/开关柜等长交期电气设备,电气设备与电网接入层持续受益",
+      "article_title": "Applied Digital adds 25MW of capacity at North Dakota campuses",
+      "article_url": "https://www.datacenterdynamics.com/en/news/applied-digital-adds-25mw-of-capacity-at-north-dakota-campuses/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:58:10 +0000",
+      "added_at": "2026-12-18T13:12:14.024939+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Wired 称 Meta 2026 年 2.1GW 容量目标一度可能缺 847MW(后缩至约 300MW),Meta 否认并称已完成并开建 27 年容量:需求与资本开支(1300-1450 亿美元)未松动,但提示 GW 级容量目标存在兑现延期风险,对 AI 板块偏中性",
+      "article_title": "Meta denies reports it is behind data center target, claims to have achieved annual 2026 goal",
+      "article_url": "https://www.datacenterdynamics.com/en/news/meta-denies-reports-it-is-behind-data-center-target-claims-to-have-achieved-annual-2026-goal/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:55:30 +0000",
+      "added_at": "2026-12-18T13:12:14.529246+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Meta 容量兑现之争说明 AI 扩张的瓶颈是电力接入、设备交期和施工速度而非资金,燃气轮机、电网设备和为园区自建电厂的公用事业是解决瓶颈的那一层",
+      "article_title": "Meta denies reports it is behind data center target, claims to have achieved annual 2026 goal",
+      "article_url": "https://www.datacenterdynamics.com/en/news/meta-denies-reports-it-is-behind-data-center-target-claims-to-have-achieved-annual-2026-goal/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:55:30 +0000",
+      "added_at": "2026-12-18T13:12:14.805681+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Amazon 为坎顿 1GW 园区投 1.54 亿美元改造当地供水/污水系统并实现 100% 再生水冷却:水与电一样成为 GW 级园区的公共资源约束和社区许可门槛,水处理工程与水务运营商(CDM Smith、Veolia 等)和低耗水散热路线受益",
+      "article_title": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:47:24 +0000",
+      "added_at": "2026-12-18T13:12:15.355194+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Anax 与 GRC 合作在天然气调压站用透平膨胀机回收压力能为浸没冷却模块化数据中心供电(公司自述、未经独立验证):不燃烧、零耗水的回收型分布式发电,透平膨胀机等旋转设备厂商受益,但单站容量受限",
+      "article_title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
+      "article_url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:27:27 +0000",
+      "added_at": "2026-12-18T13:12:15.904901+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Anax/GRC 计划部署 2MW 级管道站点模块化数据中心,面向政府、军事和关键基础设施的主权 AI,脱离电网和水的边缘算力节点有了新的供电路线(规模小、尚处早期)",
+      "article_title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
+      "article_url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:27:27 +0000",
+      "added_at": "2026-12-18T13:12:16.180115+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Hyundai 新万金 AI 数据中心投资从 5.8 万亿增至 10 万亿韩元(73.9 亿美元)并引入全球投资者,自用于自动驾驶/机器人 physical AI 模型训练与验证,GPU、服务器与 HBM 链条受益(2029 年完工,规模和采购仍不确定)",
+      "article_title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
+      "article_url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:21:48 +0000",
+      "added_at": "2026-12-18T13:12:16.748504+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Hyundai 为自动驾驶和机器人研发自建 physical AI 训练算力,并在 AI Valley 规划机器人制造工厂:车企在补齐 physical AI 的算力瓶颈,机器人量产与基础模型能力获得长期配套",
+      "article_title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
+      "article_url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:21:48 +0000",
+      "added_at": "2026-12-18T13:12:17.022735+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Hyundai 新万金一期 200MW 光伏(2.54 亿美元)为 AI 数据中心供电、满建可超 1GW,并配套电解水制氢:AI 园区自建可再生电源闭环,光伏、储能与电解槽受益",
+      "article_title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
+      "article_url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:21:48 +0000",
+      "added_at": "2026-12-18T13:12:17.299359+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nautilus 以 2,500 万美元(远低于挂牌 4,500 万)出售漂浮驳船数据中心、转型专做 AI 液冷技术并换来运营商客户 Elah:与近期液冷并购潮一致,散热是数据中心真实瓶颈层,技术厂商价值取决于被采用速度(规模仅数 MW)",
+      "article_title": "Nautilus sells floating barge data center in California",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 12:18:32 +0000",
+      "added_at": "2026-12-18T13:12:17.861683+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "Gero 团队用随机动力学模型解释线虫晚年 DAF-2 降解使寿命翻倍:改变调控失稳而非逆转损伤即可重塑生存轨迹,为晚年干预与 AI 驱动的衰老建模/药物研发提供可检验框架(线虫模型,早期理论工作)",
+      "article_title": "Modeling the Landscape of Late Life Rejuvenation in Nematode Worms",
+      "article_url": "https://www.fightaging.org/archives/2026/12/modeling-the-landscape-of-late-life-rejuvenation-in-nematode-worms/",
+      "source_name": "Fight Aging!",
+      "published": "Fri, 18 Dec 2026 11:11:23 +0000",
+      "added_at": "2026-12-18T13:12:18.377855+00:00"
     }
   ]
 }
