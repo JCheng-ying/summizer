@@ -20352,16 +20352,17 @@
       "type": "company",
       "sectors": [
         "silicon spin-qubit quantum computing",
-        "silicon spin qubit quantum computers"
+        "silicon spin qubit quantum computers",
+        "silicon spin qubit quantum computing"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-01T14:12:22.361559+00:00",
-      "last_seen": "2026-12-14T11:09:46.235211+00:00"
+      "last_seen": "2026-12-18T10:09:55.348623+00:00"
     },
     "c12 quantum electronics": {
       "name": "C12 Quantum Electronics",
@@ -22161,16 +22162,17 @@
       "name": "CEA-Leti",
       "type": "institution",
       "sectors": [
-        "microelectronics research"
+        "microelectronics research",
+        "applied micro/nanotechnology research"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-03T11:10:18.662987+00:00",
-      "last_seen": "2026-12-03T11:10:18.662987+00:00"
+      "last_seen": "2026-12-18T10:09:55.348623+00:00"
     },
     "creotech quantum": {
       "name": "Creotech Quantum",
@@ -23100,7 +23102,8 @@
       "type": "company",
       "sectors": [
         "semiconductors / silicon photonics",
-        "semiconductors, foundry"
+        "semiconductors, foundry",
+        "semiconductor foundry / FD-SOI"
       ],
       "sector_tags": [
         "AI板块",
@@ -23109,9 +23112,9 @@
       ],
       "hot": "hot",
       "ticker": "STM",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-12-04T17:10:31.644320+00:00",
-      "last_seen": "2026-12-16T17:11:56.911781+00:00"
+      "last_seen": "2026-12-18T10:09:55.348623+00:00"
     },
     "picadvanced": {
       "name": "PICadvanced",
@@ -31804,6 +31807,36 @@
       "mentions": 1,
       "first_seen": "2026-12-18T03:09:47.056815+00:00",
       "last_seen": "2026-12-18T03:09:47.056815+00:00"
+    },
+    "croma": {
+      "name": "CROMA",
+      "type": "institution",
+      "sectors": [
+        "microelectronics research lab"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T10:09:55.348623+00:00",
+      "last_seen": "2026-12-18T10:09:55.348623+00:00"
+    },
+    "qsoi": {
+      "name": "QSOI",
+      "type": "technology",
+      "sectors": [
+        "28nm FD-SOI CMOS platform for silicon spin-qubit QPUs"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T10:09:55.348623+00:00",
+      "last_seen": "2026-12-18T10:09:55.348623+00:00"
     }
   },
   "edges": [
@@ -73292,6 +73325,14 @@
           "source_name": "The Quantum Insider",
           "published": "Mon, 14 Dec 2026 10:12:14 +0000",
           "added_at": "2026-12-14T11:09:46.235211+00:00"
+        },
+        {
+          "description": "ST 位于 Crolles 的产线制造了 Quobly 演示读出和单、双比特门的 QSOI 芯片",
+          "article_title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+          "article_url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 09:00:38 +0000",
+          "added_at": "2026-12-18T10:09:55.348623+00:00"
         }
       ]
     },
@@ -80846,6 +80887,66 @@
           "source_name": "SiliconANGLE",
           "published": "Fri, 18 Dec 2026 02:54:27 +0000",
           "added_at": "2026-12-18T03:09:47.056815+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quobly",
+      "target": "stmicroelectronics",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方在 IEDM 2026 联合发表论文,介绍基于 ST 商用 28nm FD-SOI 工艺、300mm 晶圆制造的 QSOI 量子处理器平台",
+          "article_title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+          "article_url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 09:00:38 +0000",
+          "added_at": "2026-12-18T10:09:55.348623+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quobly",
+      "target": "cealeti",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "CEA-Leti 是 QSOI 平台 IEDM 论文的合作作者",
+          "article_title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+          "article_url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 09:00:38 +0000",
+          "added_at": "2026-12-18T10:09:55.348623+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quobly",
+      "target": "croma",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "CROMA 是 QSOI 平台 IEDM 论文的合作作者",
+          "article_title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+          "article_url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 09:00:38 +0000",
+          "added_at": "2026-12-18T10:09:55.348623+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quobly",
+      "target": "qsoi",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "QSOI 是 Quobly 与 ST 共同开发的硅自旋比特与 CMOS 控制电路单片集成平台",
+          "article_title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+          "article_url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 09:00:38 +0000",
+          "added_at": "2026-12-18T10:09:55.348623+00:00"
         }
       ]
     }
@@ -96924,6 +97025,15 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 18 Dec 2026 02:54:27 +0000",
       "added_at": "2026-12-18T03:09:47.333376+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quobly 与 ST 公开 QSOI 平台:在商用 28nm FD-SOI/300mm 产线上把硅自旋比特与控制读出电路单片集成,并配套低温设计套件和超导互连路径,针对比特数扩展时的控制线与热预算瓶颈(新闻稿,无保真度数据,未经独立验证)",
+      "article_title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+      "article_url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 09:00:38 +0000",
+      "added_at": "2026-12-18T10:09:55.626127+00:00"
     }
   ]
 }
