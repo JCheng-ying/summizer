@@ -271,11 +271,12 @@
         "AI accelerators / robotics simulation",
         "GPUs and AI software",
         "GPU / AI infrastructure",
-        "GPUs / AI computing"
+        "GPUs / AI computing",
+        "AI GPUs / networking"
       ],
-      "mentions": 204,
+      "mentions": 208,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-18T14:11:07.636088+00:00",
+      "last_seen": "2026-12-18T17:12:00.977932+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -437,9 +438,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 57,
+      "mentions": 58,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T18:11:04.775367+00:00"
+      "last_seen": "2026-12-18T17:12:00.069157+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -6591,16 +6592,17 @@
         "neocloud",
         "data center operator",
         "GPU cloud (Singapore)",
-        "compute reseller (implicated in diversion)"
+        "compute reseller (implicated in diversion)",
+        "Singapore cloud provider (export-controls scandal)"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 22,
+      "mentions": 23,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-17T18:11:06.595117+00:00"
+      "last_seen": "2026-12-18T17:12:00.977932+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -7809,7 +7811,8 @@
       "sectors": [
         "neocloud / bitcoin mining",
         "neocloud",
-        "GPU cloud (neocloud)"
+        "GPU cloud (neocloud)",
+        "AI cloud / former bitcoin miner"
       ],
       "sector_tags": [
         "AI板块",
@@ -7817,9 +7820,9 @@
       ],
       "hot": null,
       "ticker": "IREN",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-12T04:06:42.206381+00:00",
-      "last_seen": "2026-12-05T05:24:42.903266+00:00"
+      "last_seen": "2026-12-18T17:12:00.069157+00:00"
     },
     "fractile": {
       "name": "Fractile",
@@ -10279,16 +10282,17 @@
       "name": "BC Hydro",
       "type": "company",
       "sectors": [
-        "electric utility (British Columbia)"
+        "electric utility (British Columbia)",
+        "British Columbia electric utility"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-16T14:12:41.197026+00:00",
-      "last_seen": "2026-11-16T14:12:41.197026+00:00"
+      "last_seen": "2026-12-18T17:12:00.069157+00:00"
     },
     "polarise": {
       "name": "Polarise",
@@ -16731,9 +16735,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-23T18:11:07.905197+00:00",
-      "last_seen": "2026-12-17T21:12:19.361304+00:00"
+      "last_seen": "2026-12-18T17:11:59.236130+00:00"
     },
     "mext": {
       "name": "Mext",
@@ -23050,16 +23054,17 @@
       "name": "Civo",
       "type": "company",
       "sectors": [
-        "UK cloud platform"
+        "UK cloud platform",
+        "UK cloud provider"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-04T12:11:28.833742+00:00",
-      "last_seen": "2026-12-04T12:11:28.833742+00:00"
+      "last_seen": "2026-12-18T17:11:59.236130+00:00"
     },
     "erock": {
       "name": "ERock",
@@ -32439,6 +32444,213 @@
       "mentions": 1,
       "first_seen": "2026-12-18T16:10:41.724651+00:00",
       "last_seen": "2026-12-18T16:10:41.724651+00:00"
+    },
+    "digital energy": {
+      "name": "Digital Energy",
+      "type": "company",
+      "sectors": [
+        "greenhouse-colocated AI data centers / heat reuse (Netherlands)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:11:57.684114+00:00",
+      "last_seen": "2026-12-18T17:11:57.684114+00:00"
+    },
+    "superheat": {
+      "name": "Superheat",
+      "type": "company",
+      "sectors": [
+        "home digital boiler / residential GPU compute"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:11:59.236130+00:00",
+      "last_seen": "2026-12-18T17:11:59.236130+00:00"
+    },
+    "heata": {
+      "name": "Heata",
+      "type": "company",
+      "sectors": [
+        "digital boiler (UK)"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:11:59.236130+00:00",
+      "last_seen": "2026-12-18T17:11:59.236130+00:00"
+    },
+    "qarnot": {
+      "name": "Qarnot",
+      "type": "company",
+      "sectors": [
+        "compute heating / heat networks (France)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:11:59.236130+00:00",
+      "last_seen": "2026-12-18T17:11:59.236130+00:00"
+    },
+    "thermify": {
+      "name": "Thermify",
+      "type": "company",
+      "sectors": [
+        "digital boiler"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:11:59.236130+00:00",
+      "last_seen": "2026-12-18T17:11:59.236130+00:00"
+    },
+    "uk power networks": {
+      "name": "UK Power Networks",
+      "type": "company",
+      "sectors": [
+        "UK electricity distribution network operator"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:11:59.236130+00:00",
+      "last_seen": "2026-12-18T17:11:59.236130+00:00"
+    },
+    "mirantis": {
+      "name": "Mirantis",
+      "type": "company",
+      "sectors": [
+        "Kubernetes / AI infrastructure software (k0rdent AI)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:12:00.069157+00:00",
+      "last_seen": "2026-12-18T17:12:00.069157+00:00"
+    },
+    "nostrum": {
+      "name": "Nostrum",
+      "type": "company",
+      "sectors": [
+        "Spanish data center developer"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:12:00.069157+00:00",
+      "last_seen": "2026-12-18T17:12:00.069157+00:00"
+    },
+    "lionsbot international": {
+      "name": "LionsBot International",
+      "type": "company",
+      "sectors": [
+        "autonomous commercial cleaning robots (Singapore)"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:12:02.233203+00:00",
+      "last_seen": "2026-12-18T17:12:02.233203+00:00"
+    },
+    "freudenberg": {
+      "name": "Freudenberg Group",
+      "type": "company",
+      "sectors": [
+        "German industrial conglomerate"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:12:02.233203+00:00",
+      "last_seen": "2026-12-18T17:12:02.233203+00:00"
+    },
+    "griffin labs": {
+      "name": "Griffin Labs",
+      "type": "company",
+      "sectors": [
+        "VLA models / humanoid and robotic arms for cleaning"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:12:02.233203+00:00",
+      "last_seen": "2026-12-18T17:12:02.233203+00:00"
+    },
+    "ikea": {
+      "name": "IKEA",
+      "type": "company",
+      "sectors": [
+        "retail"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:12:02.233203+00:00",
+      "last_seen": "2026-12-18T17:12:02.233203+00:00"
+    },
+    "carrefour": {
+      "name": "Carrefour",
+      "type": "company",
+      "sectors": [
+        "retail"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:12:02.233203+00:00",
+      "last_seen": "2026-12-18T17:12:02.233203+00:00"
+    },
+    "frankfurt airport": {
+      "name": "Frankfurt Airport",
+      "type": "institution",
+      "sectors": [
+        "airport"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T17:12:02.233203+00:00",
+      "last_seen": "2026-12-18T17:12:02.233203+00:00"
     }
   },
   "edges": [
@@ -41461,6 +41673,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 01 Dec 2026 15:10:22 +0000",
           "added_at": "2026-12-01T16:12:38.116165+00:00"
+        },
+        {
+          "description": "Megaspeed 被指走私 Nvidia 芯片入华,Nvidia 因此停止向区域云服务商销售 GPU、改为出租 Vera Rubin 并按每小时前 5 美元分成",
+          "article_title": "Nvidia begins to lay out terms for 'regional cloud providers'",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:11:37 +0000",
+          "added_at": "2026-12-18T17:12:00.977932+00:00"
         }
       ]
     },
@@ -42822,6 +43042,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 12 Nov 2026 21:27:10 +0000",
           "added_at": "2026-11-13T06:17:10.573039+00:00"
+        },
+        {
+          "description": "Microsoft 是 IREN 的主要客户",
+          "article_title": "Iren launches cloud service in Canada",
+          "article_url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:19:39 +0000",
+          "added_at": "2026-12-18T17:12:00.069157+00:00"
         }
       ]
     },
@@ -82189,6 +82417,231 @@
           "added_at": "2026-12-18T16:10:41.724651+00:00"
         }
       ]
+    },
+    {
+      "source": "digital energy",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Digital Energy 计划用 Nvidia Spectrum-XGS 把分布在温室的中型站点连成统一的主权算力平台(公司自述)",
+          "article_title": "GPUs in Greenhouses",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 17:00:53 +0000",
+          "added_at": "2026-12-18T17:11:57.684114+00:00"
+        }
+      ]
+    },
+    {
+      "source": "superheat",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Superheat I2C 家用数字锅炉搭载两块 Nvidia GeForce RTX 4090",
+          "article_title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:24:50 +0000",
+          "added_at": "2026-12-18T17:11:59.236130+00:00"
+        }
+      ]
+    },
+    {
+      "source": "superheat",
+      "target": "amd",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "I2C 搭载 AMD Ryzen CPU",
+          "article_title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:24:50 +0000",
+          "added_at": "2026-12-18T17:11:59.236130+00:00"
+        }
+      ]
+    },
+    {
+      "source": "heata",
+      "target": "civo",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Heata 的数字锅炉项目以英国云厂商 Civo 为合作方",
+          "article_title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:24:50 +0000",
+          "added_at": "2026-12-18T17:11:59.236130+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thermify",
+      "target": "uk power networks",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Thermify 与英国电网运营商 UKPN 开展试点",
+          "article_title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:24:50 +0000",
+          "added_at": "2026-12-18T17:11:59.236130+00:00"
+        }
+      ]
+    },
+    {
+      "source": "superheat",
+      "target": "qarnot",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "同属数字锅炉赛道,Qarnot 为早期进入者,已转向供热网络大型部署",
+          "article_title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+          "article_url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:24:50 +0000",
+          "added_at": "2026-12-18T17:11:59.236130+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iren",
+      "target": "mirantis",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "IREN 用 Mirantis 的 k0rdent AI 配置测试首个托管 Kubernetes 集群,借助内部 Mirantis 团队实现从数据中心到客户负载的整栈管理",
+          "article_title": "Iren launches cloud service in Canada",
+          "article_url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:19:39 +0000",
+          "added_at": "2026-12-18T17:12:00.069157+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iren",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Mackenzie 园区首批托管服务部署 Nvidia B300 GPU",
+          "article_title": "Iren launches cloud service in Canada",
+          "article_url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:19:39 +0000",
+          "added_at": "2026-12-18T17:12:00.069157+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bc hydro",
+      "target": "iren",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Mackenzie 80MW 园区经 IREN 自有变电站直连 BC Hydro 电网",
+          "article_title": "Iren launches cloud service in Canada",
+          "article_url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:19:39 +0000",
+          "added_at": "2026-12-18T17:12:00.069157+00:00"
+        }
+      ]
+    },
+    {
+      "source": "iren",
+      "target": "nostrum",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "IREN 收购西班牙数据中心开发商 Nostrum,进入欧洲",
+          "article_title": "Iren launches cloud service in Canada",
+          "article_url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 16:19:39 +0000",
+          "added_at": "2026-12-18T17:12:00.069157+00:00"
+        }
+      ]
+    },
+    {
+      "source": "freudenberg",
+      "target": "lionsbot international",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Freudenberg 支持 LionsBot 8440 万美元 B2 轮融资",
+          "article_title": "Cleaning robot maker LionsBot raises $84.4M to expand development",
+          "article_url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 16:25:13 +0000",
+          "added_at": "2026-12-18T17:12:02.233203+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lionsbot international",
+      "target": "griffin labs",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Griffin Labs 是 LionsBot 的 AI 子公司,开发 VLA 模型、人形机器人和机械臂(含马桶清洁机械臂)",
+          "article_title": "Cleaning robot maker LionsBot raises $84.4M to expand development",
+          "article_url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 16:25:13 +0000",
+          "added_at": "2026-12-18T17:12:02.233203+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ikea",
+      "target": "lionsbot international",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "IKEA 部署 LionsBot 清洁机器人",
+          "article_title": "Cleaning robot maker LionsBot raises $84.4M to expand development",
+          "article_url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 16:25:13 +0000",
+          "added_at": "2026-12-18T17:12:02.233203+00:00"
+        }
+      ]
+    },
+    {
+      "source": "carrefour",
+      "target": "lionsbot international",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Carrefour 部署 LionsBot 清洁机器人",
+          "article_title": "Cleaning robot maker LionsBot raises $84.4M to expand development",
+          "article_url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 16:25:13 +0000",
+          "added_at": "2026-12-18T17:12:02.233203+00:00"
+        }
+      ]
+    },
+    {
+      "source": "frankfurt airport",
+      "target": "lionsbot international",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "法兰克福机场部署 LionsBot 清洁机器人",
+          "article_title": "Cleaning robot maker LionsBot raises $84.4M to expand development",
+          "article_url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 16:25:13 +0000",
+          "added_at": "2026-12-18T17:12:02.233203+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -98562,6 +99015,96 @@
       "source_name": "TechCrunch - AI",
       "published": "Fri, 18 Dec 2026 16:00:00 +0000",
       "added_at": "2026-12-18T16:10:42.278115+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Digital Energy 把 AI 算力放进荷兰温室,复用温室电网接入并以 COP 6-8 的热泵把余热卖回,说明电网接入已成稀缺可交易资产,热泵/储能/液冷是绕开瓶颈的工具(公司自述,未经独立验证)",
+      "article_title": "GPUs in Greenhouses",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 17:00:53 +0000",
+      "added_at": "2026-12-18T17:11:57.953929+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "分布式中型推理站点通过 Spectrum-XGS 跨站互联,若成欧洲路线,网络/光互联比 GPU 更直接受益;当前站点仅 5-20MW,1GW/5GW 为目标",
+      "article_title": "GPUs in Greenhouses",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 17:00:53 +0000",
+      "added_at": "2026-12-18T17:11:58.227575+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Digital Energy 押注推理负载向城市化、小型化站点迁移,与集中式 GW 园区叙事相反,偏远期信号",
+      "article_title": "GPUs in Greenhouses",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 17:00:53 +0000",
+      "added_at": "2026-12-18T17:11:58.501947+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Superheat 推出约 1.5 万美元的家用数字锅炉 I2C(双 RTX 4090),本地跑大模型并出租算力,是家庭端边缘推理的需求信号,但回本经济性存疑(公司发布,未经独立验证),只能观望",
+      "article_title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+      "article_url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 16:24:50 +0000",
+      "added_at": "2026-12-18T17:11:59.518475+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "数字锅炉/SPAN 类方案尝试利用住宅闲置电力容量和热需求承载算力,与配电端有关,但赛道多家公司退出,信号偏弱",
+      "article_title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+      "article_url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 16:24:50 +0000",
+      "added_at": "2026-12-18T17:11:59.797086+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "IREN 上线首个 B300 托管 Kubernetes 集群,AI 云季度收入 2 亿美元环比 +182%,neocloud 从租卡转向交付可用集群,编排/运维软件层价值上升",
+      "article_title": "Iren launches cloud service in Canada",
+      "article_url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 16:19:39 +0000",
+      "added_at": "2026-12-18T17:12:00.406767+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "IREN 称锁定超 5GW 电力并自建变电站直连 BC Hydro,低价水电区域电力和电网设备继续被 AI 需求重估",
+      "article_title": "Iren launches cloud service in Canada",
+      "article_url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 16:19:39 +0000",
+      "added_at": "2026-12-18T17:12:00.698258+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nvidia 对非美国区域云服务商改为只租不卖 Vera Rubin,每 GPU 小时前 5 美元归 Nvidia、云商最多收 8 美元并需多年承诺;Nvidia 收入可见度提高但承担资产风险,美国超大规模云相对受益,海外独立云利润被压缩,AMD/ASIC 获得缝隙;细节未定",
+      "article_title": "Nvidia begins to lay out terms for 'regional cloud providers'",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 16:11:37 +0000",
+      "added_at": "2026-12-18T17:12:01.262432+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "LionsBot 获 Freudenberg 支持 8440 万美元 B2 轮,已在 40 国部署 8000+ 台清洁机器人,资金投向 Griffin Labs 的 VLA、人形与机械臂;产业资本仍看好有部署规模的服务机器人,瓶颈在从移动跨到操作",
+      "article_title": "Cleaning robot maker LionsBot raises $84.4M to expand development",
+      "article_url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 18 Dec 2026 16:25:13 +0000",
+      "added_at": "2026-12-18T17:12:02.518573+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "清洁机器人本地运行 VLA 模型需端侧算力(如 Jetson)及深度相机等感知硬件,出货量带动边缘 AI 芯片需求",
+      "article_title": "Cleaning robot maker LionsBot raises $84.4M to expand development",
+      "article_url": "https://siliconangle.com/2026/12/18/cleaning-robot-maker-lionsbot-raises-84-4m-to-expand-development/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 18 Dec 2026 16:25:13 +0000",
+      "added_at": "2026-12-18T17:12:02.795629+00:00"
     }
   ]
 }
