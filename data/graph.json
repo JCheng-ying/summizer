@@ -273,9 +273,9 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing"
       ],
-      "mentions": 203,
+      "mentions": 204,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-18T11:10:05.923131+00:00",
+      "last_seen": "2026-12-18T14:11:07.636088+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -11883,16 +11883,17 @@
       "name": "G42",
       "type": "company",
       "sectors": [
-        "AI / data centers"
+        "AI / data centers",
+        "UAE AI group"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T15:11:13.726976+00:00",
-      "last_seen": "2026-11-17T15:11:13.726976+00:00"
+      "last_seen": "2026-12-18T14:11:08.458980+00:00"
     },
     "isomorphic labs": {
       "name": "Isomorphic Labs",
@@ -11943,14 +11944,17 @@
       "name": "MGX",
       "type": "company",
       "sectors": [
-        "AI investment fund"
+        "AI investment fund",
+        "Abu Dhabi AI investment vehicle"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T15:11:14.452924+00:00",
-      "last_seen": "2026-11-17T15:11:14.452924+00:00"
+      "last_seen": "2026-12-18T14:11:08.458980+00:00"
     },
     "temasek": {
       "name": "Temasek",
@@ -32106,6 +32110,244 @@
       "mentions": 1,
       "first_seen": "2026-12-18T13:12:17.577106+00:00",
       "last_seen": "2026-12-18T13:12:17.577106+00:00"
+    },
+    "limestone networks": {
+      "name": "Limestone Networks",
+      "type": "company",
+      "sectors": [
+        "bare metal cloud / GPU computing / colocation"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:07.636088+00:00",
+      "last_seen": "2026-12-18T14:11:07.636088+00:00"
+    },
+    "overwatch capital": {
+      "name": "Overwatch Capital",
+      "type": "company",
+      "sectors": [
+        "data center development and investment platform (Texas)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:07.636088+00:00",
+      "last_seen": "2026-12-18T14:11:07.636088+00:00"
+    },
+    "chipx": {
+      "name": "CHIPX",
+      "type": "company",
+      "sectors": [
+        "semiconductor"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:07.636088+00:00",
+      "last_seen": "2026-12-18T14:11:07.636088+00:00"
+    },
+    "idemitsu kosan": {
+      "name": "Idemitsu Kosan",
+      "type": "company",
+      "sectors": [
+        "Japanese energy company"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:07.636088+00:00",
+      "last_seen": "2026-12-18T14:11:07.636088+00:00"
+    },
+    "khazna data centers": {
+      "name": "Khazna Data Centers",
+      "type": "company",
+      "sectors": [
+        "UAE data center operator"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:08.458980+00:00",
+      "last_seen": "2026-12-18T14:11:08.458980+00:00"
+    },
+    "e": {
+      "name": "e&",
+      "type": "company",
+      "sectors": [
+        "UAE telecom group"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:08.458980+00:00",
+      "last_seen": "2026-12-18T14:11:08.458980+00:00"
+    },
+    "silver lake": {
+      "name": "Silver Lake",
+      "type": "company",
+      "sectors": [
+        "private equity"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:08.458980+00:00",
+      "last_seen": "2026-12-18T14:11:08.458980+00:00"
+    },
+    "eni": {
+      "name": "Eni",
+      "type": "company",
+      "sectors": [
+        "Italian energy company"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "ENI",
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:08.458980+00:00",
+      "last_seen": "2026-12-18T14:11:08.458980+00:00"
+    },
+    "stargate uae": {
+      "name": "Stargate UAE",
+      "type": "product",
+      "sectors": [
+        "UAE AI data center campus"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:08.458980+00:00",
+      "last_seen": "2026-12-18T14:11:08.458980+00:00"
+    },
+    "abu dhabi commercial bank": {
+      "name": "Abu Dhabi Commercial Bank",
+      "type": "company",
+      "sectors": [
+        "bank"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:08.458980+00:00",
+      "last_seen": "2026-12-18T14:11:08.458980+00:00"
+    },
+    "first abu dhabi bank": {
+      "name": "First Abu Dhabi Bank",
+      "type": "company",
+      "sectors": [
+        "bank"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:08.458980+00:00",
+      "last_seen": "2026-12-18T14:11:08.458980+00:00"
+    },
+    "savitar enterprises": {
+      "name": "Savitar Enterprises",
+      "type": "company",
+      "sectors": [
+        "AI operating system / field services for energy and utilities"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:09.275395+00:00",
+      "last_seen": "2026-12-18T14:11:09.275395+00:00"
+    },
+    "rmb capitalworks": {
+      "name": "RMB Capitalworks",
+      "type": "company",
+      "sectors": [
+        "private equity (Rand Merchant Bank / Capitalworks JV)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:09.275395+00:00",
+      "last_seen": "2026-12-18T14:11:09.275395+00:00"
+    },
+    "paxon energy infrastructure": {
+      "name": "Paxon Energy & Infrastructure",
+      "type": "company",
+      "sectors": [
+        "field engineering, inspection, pipeline integrity"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:09.275395+00:00",
+      "last_seen": "2026-12-18T14:11:09.275395+00:00"
+    },
+    "epik solutions": {
+      "name": "Epik Solutions",
+      "type": "company",
+      "sectors": [
+        "workflow orchestration (View360)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:09.275395+00:00",
+      "last_seen": "2026-12-18T14:11:09.275395+00:00"
+    },
+    "sequantix": {
+      "name": "Sequantix",
+      "type": "company",
+      "sectors": [
+        "AI / analytics for infrastructure maintenance prioritization"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T14:11:09.275395+00:00",
+      "last_seen": "2026-12-18T14:11:09.275395+00:00"
     }
   },
   "edges": [
@@ -81481,6 +81723,246 @@
           "added_at": "2026-12-18T13:12:17.577106+00:00"
         }
       ]
+    },
+    {
+      "source": "limestone networks",
+      "target": "overwatch capital",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "两家成立合资公司开发运营 AI 基础设施,首个项目在 Overwatch 的 Plano Resilience DFW 园区,首期 12MW 液冷 GPU 容量(园区最终可达 80MW)",
+          "article_title": "Limestone & Overwatch Capital to deploy GPUs at Plano data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/limestone-overwatch-capital-to-deploy-gpus-at-plano-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 14:00:28 +0000",
+          "added_at": "2026-12-18T14:11:07.636088+00:00"
+        }
+      ]
+    },
+    {
+      "source": "limestone networks",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Limestone 计划在首期 12MW 中约 8MW 部署液冷 Nvidia Vera Rubin 系统,目标 2027 年 6 月可用",
+          "article_title": "Limestone & Overwatch Capital to deploy GPUs at Plano data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/limestone-overwatch-capital-to-deploy-gpus-at-plano-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 14:00:28 +0000",
+          "added_at": "2026-12-18T14:11:07.636088+00:00"
+        }
+      ]
+    },
+    {
+      "source": "overwatch capital",
+      "target": "chipx",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Overwatch 上月宣布与 CHIPX 合作,到 2028 年部署最多 340MW 数据中心容量,之后几年扩至 3GW 以上",
+          "article_title": "Limestone & Overwatch Capital to deploy GPUs at Plano data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/limestone-overwatch-capital-to-deploy-gpus-at-plano-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 14:00:28 +0000",
+          "added_at": "2026-12-18T14:11:07.636088+00:00"
+        }
+      ]
+    },
+    {
+      "source": "overwatch capital",
+      "target": "idemitsu kosan",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Overwatch 此前与日本能源公司 Idemitsu 合作在美国开发 1GW 数据中心",
+          "article_title": "Limestone & Overwatch Capital to deploy GPUs at Plano data center",
+          "article_url": "https://www.datacenterdynamics.com/en/news/limestone-overwatch-capital-to-deploy-gpus-at-plano-data-center/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 14:00:28 +0000",
+          "added_at": "2026-12-18T14:11:07.636088+00:00"
+        }
+      ]
+    },
+    {
+      "source": "g42",
+      "target": "khazna data centers",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "2021 年 10 月 Khazna 与 G42 和 e& 的数据中心业务合并,成为阿联酋最大数据中心运营商",
+          "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+          "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-18T14:11:08.458980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "e",
+      "target": "khazna data centers",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "e& 的数据中心业务曾于 2021 年并入 Khazna,近期 e& 退出其持股",
+          "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+          "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-18T14:11:08.458980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mgx",
+      "target": "khazna data centers",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "MGX 近期入股 Khazna",
+          "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+          "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-18T14:11:08.458980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "silver lake",
+      "target": "khazna data centers",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Silver Lake 近期与 MGX 一同入股 Khazna",
+          "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+          "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-18T14:11:08.458980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "khazna data centers",
+      "target": "eni",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Khazna 与 Eni 合作在米兰郊外开发 1GW 数据中心园区",
+          "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+          "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-18T14:11:08.458980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "khazna data centers",
+      "target": "stargate uae",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Khazna 为 Stargate UAE 提供基础设施层",
+          "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+          "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-18T14:11:08.458980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "abu dhabi commercial bank",
+      "target": "khazna data centers",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "ADCB 与 First Abu Dhabi Bank 此前为 Khazna 提供 26 亿美元融资额度",
+          "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+          "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-18T14:11:08.458980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "first abu dhabi bank",
+      "target": "khazna data centers",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "First Abu Dhabi Bank 与 ADCB 此前为 Khazna 提供 26 亿美元融资额度",
+          "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+          "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+          "added_at": "2026-12-18T14:11:08.458980+00:00"
+        }
+      ]
+    },
+    {
+      "source": "rmb capitalworks",
+      "target": "savitar enterprises",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "RMB Capitalworks 领投 Savitar 4,500 万美元融资,用于美国和中东扩张及印度工程团队(公司公告)",
+          "article_title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+          "article_url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 14:00:26 +0000",
+          "added_at": "2026-12-18T14:11:09.275395+00:00"
+        }
+      ]
+    },
+    {
+      "source": "savitar enterprises",
+      "target": "paxon energy infrastructure",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Paxon 是 Savitar 集团三大业务之一,提供现场工程、巡检和管道完整性服务",
+          "article_title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+          "article_url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 14:00:26 +0000",
+          "added_at": "2026-12-18T14:11:09.275395+00:00"
+        }
+      ]
+    },
+    {
+      "source": "savitar enterprises",
+      "target": "epik solutions",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Epik Solutions 是 Savitar 集团业务之一,以 View360 平台把现场数据转为核实记录",
+          "article_title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+          "article_url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 14:00:26 +0000",
+          "added_at": "2026-12-18T14:11:09.275395+00:00"
+        }
+      ]
+    },
+    {
+      "source": "savitar enterprises",
+      "target": "sequantix",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Sequantix 是 Savitar 集团业务之一,用 AI 模型帮助运营商确定维修优先级",
+          "article_title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+          "article_url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 14:00:26 +0000",
+          "added_at": "2026-12-18T14:11:09.275395+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -97710,6 +98192,78 @@
       "source_name": "Fight Aging!",
       "published": "Fri, 18 Dec 2026 11:11:23 +0000",
       "added_at": "2026-12-18T13:12:18.377855+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "Penn State 用语音转写中的可解释语言生物标志物+agentic AI 在一分钟内筛查早期认知衰退:长寿医学的瓶颈在廉价可规模化的测量,非侵入式早筛是药物研发与临床试验招募的前置基础设施(学术研究阶段,缺乏临床准确率数据)",
+      "article_title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "article_url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "source_name": "ScienceDaily - Robotics",
+      "published": "Fri, 18 Dec 2026 07:53:19 EST",
+      "added_at": "2026-12-18T14:11:07.101483+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "语音/语言模型与 AI 代理被用于自适应认知筛查,医疗多模态模型获得新的高价值场景(早期研究,距 FDA 认可诊断工具尚远)",
+      "article_title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "article_url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "source_name": "ScienceDaily - Robotics",
+      "published": "Fri, 18 Dec 2026 07:53:19 EST",
+      "added_at": "2026-12-18T14:11:07.363100+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Limestone 与 Overwatch 合资在 Plano 现有建筑改建 12MW 液冷 GPU 容量、其中约 8MW 部署 Nvidia Vera Rubin(2027 年 6 月):Vera Rubin 需求扩散到中型裸金属运营商,瓶颈从 GPU 采购转向带电可液冷的机房(规模小、交付尚早)",
+      "article_title": "Limestone & Overwatch Capital to deploy GPUs at Plano data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/limestone-overwatch-capital-to-deploy-gpus-at-plano-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 14:00:28 +0000",
+      "added_at": "2026-12-18T14:11:07.917798+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Overwatch 称'电力和执行力决定谁能交付 AI 容量',算力运营方与握有电力/场地的平台合资绑定,并与 Idemitsu、CHIPX 规划 GW 级园区:电力接入与液冷/电力设备层是受益方(GW 级规划尚未落地)",
+      "article_title": "Limestone & Overwatch Capital to deploy GPUs at Plano data center",
+      "article_url": "https://www.datacenterdynamics.com/en/news/limestone-overwatch-capital-to-deploy-gpus-at-plano-data-center/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 14:00:28 +0000",
+      "added_at": "2026-12-18T14:11:08.185815+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Khazna 完成 13 亿美元项目融资(阿布扎比 30-50MW 站点 + Ajman 100MW 园区),并为 Stargate UAE 提供基础设施层:海湾主权 AI 算力从愿景进入项目融资阶段,芯片与服务器采购更可能落地(租户与采购细节未披露)",
+      "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+      "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+      "added_at": "2026-12-18T14:11:08.734836+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Khazna 本土银行融资+与 Eni 合作开发米兰 1GW 园区:海湾资金瓶颈被国家资本打通,高温环境下的电力与液冷设备厂商(Vertiv、Schneider、ABB 等)和与数据中心直接合作的能源公司受益;米兰项目将检验电网接入",
+      "article_title": "Khazna closes $1.3bn financing for UAE data center build out",
+      "article_url": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 13:58:46 +0000",
+      "added_at": "2026-12-18T14:11:09.003853+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Savitar 获 4,500 万美元扩张面向公用事业的巡检+工作流+AI 维修优先级平台(增长与合同数字为公司自述、未经独立验证):电网资本开支周期下,'管好旧资产'的数据与运维层受益,公用事业与电网资产管理软件是解决瓶颈的那一层",
+      "article_title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+      "article_url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 18 Dec 2026 14:00:26 +0000",
+      "added_at": "2026-12-18T14:11:09.559436+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Savitar 的 AI 建立在自有现场服务队伍采集的数据之上,说明 AI 在能源行业先落地于规划/运维管理层,对算力拉动有限(公司公告、规模较小)",
+      "article_title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+      "article_url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 18 Dec 2026 14:00:26 +0000",
+      "added_at": "2026-12-18T14:11:09.838540+00:00"
     }
   ]
 }
