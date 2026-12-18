@@ -20401,16 +20401,17 @@
       "type": "company",
       "sectors": [
         "quantum software and fault-tolerant compilation",
-        "quantum software"
+        "quantum software",
+        "quantum software platform"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-01T14:12:22.921665+00:00",
-      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+      "last_seen": "2026-12-18T12:09:36.415408+00:00"
     },
     "bluecore energy": {
       "name": "Bluecore Energy",
@@ -31885,6 +31886,36 @@
       "mentions": 1,
       "first_seen": "2026-12-18T11:10:06.474209+00:00",
       "last_seen": "2026-12-18T11:10:06.474209+00:00"
+    },
+    "inserimex": {
+      "name": "Inserimex",
+      "type": "company",
+      "sectors": [
+        "Vietnam-based partner (business not specified)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T12:09:36.415408+00:00",
+      "last_seen": "2026-12-18T12:09:36.415408+00:00"
+    },
+    "vietnam national quantum programme": {
+      "name": "Vietnam National Quantum Programme",
+      "type": "institution",
+      "sectors": [
+        "national quantum strategy"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T12:09:36.415408+00:00",
+      "last_seen": "2026-12-18T12:09:36.415408+00:00"
     }
   },
   "edges": [
@@ -81042,6 +81073,36 @@
           "added_at": "2026-12-18T11:10:06.474209+00:00"
         }
       ]
+    },
+    {
+      "source": "classiq",
+      "target": "inserimex",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "两家公司在河内签署战略合作,目标是加速越南量子就绪、培养本地量子软件人才",
+          "article_title": "Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme",
+          "article_url": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 10:50:24 +0000",
+          "added_at": "2026-12-18T12:09:36.415408+00:00"
+        }
+      ]
+    },
+    {
+      "source": "classiq",
+      "target": "vietnam national quantum programme",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Classiq 与 Inserimex 和越南政府机构、学术及产业伙伴合作,支持越南国家量子计划推进(公司自述)",
+          "article_title": "Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme",
+          "article_url": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 10:50:24 +0000",
+          "added_at": "2026-12-18T12:09:36.415408+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -97154,6 +97215,15 @@
       "source_name": "DataCenterDynamics",
       "published": "Fri, 18 Dec 2026 10:31:09 +0000",
       "added_at": "2026-12-18T11:10:07.037887+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Classiq 与 Inserimex 签约支持越南国家量子计划(公司 LinkedIn 自述,利益相关、金额未披露):国家级量子需求向中等体量国家扩散,首先受益的是硬件中立的量子软件/人才培训层和云端硬件访问厂商,方向性小利好",
+      "article_title": "Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme",
+      "article_url": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 10:50:24 +0000",
+      "added_at": "2026-12-18T12:09:36.689934+00:00"
     }
   ]
 }
