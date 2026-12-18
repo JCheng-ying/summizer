@@ -467,9 +467,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 88,
+      "mentions": 89,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-18T03:09:47.056815+00:00"
+      "last_seen": "2026-12-18T16:10:41.724651+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -1350,9 +1350,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 33,
+      "mentions": 34,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-17T13:11:08.654390+00:00"
+      "last_seen": "2026-12-18T16:10:39.925886+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -1528,9 +1528,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-08T14:12:08.588134+00:00"
+      "last_seen": "2026-12-18T16:10:39.925886+00:00"
     },
     "seeqc": {
       "name": "SEEQC",
@@ -12726,9 +12726,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-17T21:11:21.777206+00:00",
-      "last_seen": "2026-12-14T15:10:58.051675+00:00"
+      "last_seen": "2026-12-18T16:10:40.476087+00:00"
     },
     "motiv space systems": {
       "name": "Motiv Space Systems",
@@ -21980,7 +21980,8 @@
       "type": "product",
       "sectors": [
         "real-time voice AI model",
-        "real-time voice multimodal model"
+        "real-time voice multimodal model",
+        "real-time voice model"
       ],
       "sector_tags": [
         "AI板块",
@@ -21988,9 +21989,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-03T04:09:36.183091+00:00",
-      "last_seen": "2026-12-18T02:10:15.583486+00:00"
+      "last_seen": "2026-12-18T16:10:41.724651+00:00"
     },
     "gemini 4 live translate": {
       "name": "Gemini 4 Live Translate",
@@ -32379,6 +32380,65 @@
       "mentions": 1,
       "first_seen": "2026-12-18T15:10:09.979905+00:00",
       "last_seen": "2026-12-18T15:10:09.979905+00:00"
+    },
+    "elevate quantum": {
+      "name": "Elevate Quantum",
+      "type": "institution",
+      "sectors": [
+        "federally funded quantum Tech Hub (Colorado/New Mexico)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T16:10:39.925886+00:00",
+      "last_seen": "2026-12-18T16:10:39.925886+00:00"
+    },
+    "cispa helmholtz center for information security": {
+      "name": "CISPA Helmholtz Center for Information Security",
+      "type": "institution",
+      "sectors": [
+        "cybersecurity research (Germany)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T16:10:40.476087+00:00",
+      "last_seen": "2026-12-18T16:10:40.476087+00:00"
+    },
+    "gptlive12": {
+      "name": "GPT-Live-1.2",
+      "type": "product",
+      "sectors": [
+        "full-duplex real-time voice/video model"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T16:10:41.724651+00:00",
+      "last_seen": "2026-12-18T16:10:41.724651+00:00"
+    },
+    "be my eyes": {
+      "name": "Be My Eyes",
+      "type": "company",
+      "sectors": [
+        "visual assistance app"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T16:10:41.724651+00:00",
+      "last_seen": "2026-12-18T16:10:41.724651+00:00"
     }
   },
   "edges": [
@@ -82009,6 +82069,126 @@
           "added_at": "2026-12-18T15:10:09.979905+00:00"
         }
       ]
+    },
+    {
+      "source": "quantum machines",
+      "target": "elevate quantum",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方在新墨西哥州阿尔伯克基建设开放式量子测试平台,Elevate Quantum 托管运营,计划 2027 年 1 月提供商业测试服务",
+          "article_title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+          "article_url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+          "added_at": "2026-12-18T16:10:39.925886+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantum machines",
+      "target": "elevate quantum",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Quantum Machines 为测试平台及 Elevate Quantum 低温测试实验室提供量子控制栈",
+          "article_title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+          "article_url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+          "added_at": "2026-12-18T16:10:39.925886+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ibm",
+      "target": "elevate quantum",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "IBM 是 Elevate Quantum 成员,提供一颗 27 比特 Falcon 芯片用于测试平台并合作开展量子劳动力培训",
+          "article_title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+          "article_url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+          "added_at": "2026-12-18T16:10:39.925886+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantum machines",
+      "target": "ibm",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "测试平台首次由 Quantum Machines 的第三方控制电子学驱动 IBM Quantum Falcon 芯片",
+          "article_title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+          "article_url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+          "added_at": "2026-12-18T16:10:39.925886+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alice bob",
+      "target": "cispa helmholtz center for information security",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "CISPA 的 Antoine Joux 与 Alice & Bob 密码团队合著 Shor Cuts 论文,把破解 RSA-2048 所需逻辑比特降至 1,388(约 1,200 的空间优先版本)",
+          "article_title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
+          "article_url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+          "source_name": "The Quantum Insider",
+          "published": "Fri, 18 Dec 2026 14:15:00 +0000",
+          "added_at": "2026-12-18T16:10:40.476087+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "gptlive12",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "OpenAI 发布可理解视频的全双工模型 GPT-Live-1.2,成为 ChatGPT 付费用户语音模式默认模型",
+          "article_title": "OpenAI adds live video chat to ChatGPT",
+          "article_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+          "added_at": "2026-12-18T16:10:41.724651+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gptlive12",
+      "target": "gemini 4 live",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "ChatGPT 新增实时视频对话,与 Google 的 Gemini Live 直接竞争",
+          "article_title": "OpenAI adds live video chat to ChatGPT",
+          "article_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+          "added_at": "2026-12-18T16:10:41.724651+00:00"
+        }
+      ]
+    },
+    {
+      "source": "be my eyes",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Be My Eyes 正在通过 API 测试 GPT-Live-1.2",
+          "article_title": "OpenAI adds live video chat to ChatGPT",
+          "article_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+          "added_at": "2026-12-18T16:10:41.724651+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -98346,6 +98526,42 @@
       "source_name": "DataCenterDynamics",
       "published": "Fri, 18 Dec 2026 14:38:59 +0000",
       "added_at": "2026-12-18T15:10:10.600784+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Quantum Machines 第三方控制层首次驱动 IBM Falcon 芯片,开放测试平台为低温/微波零部件和控制电子学供应商提供真实芯片验证(公司新闻稿,未经独立验证),利好独立控制层与量子供应链零部件,但对上市公司业绩影响小",
+      "article_title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+      "article_url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+      "added_at": "2026-12-18T16:10:40.202809+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Alice & Bob 将 Shor 算法破解 RSA-2048 的逻辑比特需求从 1,432 降到 1,388(空间优先版约 1,200),算法侧持续压低 Q-Day 门槛,强化容错量子计算机的国防/密码分析叙事并利好 PQC 迁移服务商(公司新闻稿,估算未经独立复核)",
+      "article_title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
+      "article_url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 14:15:00 +0000",
+      "added_at": "2026-12-18T16:10:40.755658+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "ChatGPT 上线实时视频理解的 GPT-Live-1.2,持续视频流大幅放大推理 token 消耗,利好推理算力与数据中心;与 Gemini Live 竞争加速",
+      "article_title": "OpenAI adds live video chat to ChatGPT",
+      "article_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-18T16:10:42.005521+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "实时视觉+语音助手若落地 OpenAI 硬件、眼镜或音箱,端侧 NPU、低功耗视觉芯片和摄像头模组将成为体验瓶颈层,偏远期利好",
+      "article_title": "OpenAI adds live video chat to ChatGPT",
+      "article_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-18T16:10:42.278115+00:00"
     }
   ]
 }
