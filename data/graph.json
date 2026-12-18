@@ -32348,6 +32348,37 @@
       "mentions": 1,
       "first_seen": "2026-12-18T14:11:09.275395+00:00",
       "last_seen": "2026-12-18T14:11:09.275395+00:00"
+    },
+    "brinell compute": {
+      "name": "Brinell Compute",
+      "type": "company",
+      "sectors": [
+        "digital infrastructure developer (Germany)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T15:10:09.979905+00:00",
+      "last_seen": "2026-12-18T15:10:09.979905+00:00"
+    },
+    "industrial zone stryama": {
+      "name": "Industrial Zone Stryama",
+      "type": "company",
+      "sectors": [
+        "industrial park developer (Bulgaria)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T15:10:09.979905+00:00",
+      "last_seen": "2026-12-18T15:10:09.979905+00:00"
     }
   },
   "edges": [
@@ -81963,6 +81994,21 @@
           "added_at": "2026-12-18T14:11:09.275395+00:00"
         }
       ]
+    },
+    {
+      "source": "brinell compute",
+      "target": "industrial zone stryama",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Brinell Compute 预计在未来几周内从开发方 Industrial Zone Stryama 正式收购保加利亚 1.05GW Titan 数据中心园区项目",
+          "article_title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
+          "article_url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
+          "source_name": "DataCenterDynamics",
+          "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+          "added_at": "2026-12-18T15:10:09.979905+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -98264,6 +98310,42 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 18 Dec 2026 14:00:26 +0000",
       "added_at": "2026-12-18T14:11:09.838540+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "ERCOT 将 180GW Batch Zero 大负荷并网研究结果推迟到 2027 年 10 月、输电规划到 2028 年 3 月,并网周期成为瓶颈,利好现场发电/bridge-to-grid、输变电设备和并网研究软件",
+      "article_title": "ERCOT pushes Texas data center grid connection study results back to October 2027",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 15:06:38 +0000",
+      "added_at": "2026-12-18T15:10:08.955437+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "德州新增 AI 数据中心的并网时间进一步后延,新项目算力上线节奏打折扣,已拿到电力的数据中心资产更稀缺,对 AI 板块偏中性略负面",
+      "article_title": "ERCOT pushes Texas data center grid connection study results back to October 2027",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 15:06:38 +0000",
+      "added_at": "2026-12-18T15:10:09.226010+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "保加利亚 Titan 园区规划 1.05GW,第二期 930MW 依赖新建 400kV 变电站,另配 196 台柴油发电机、锂电池和可再生能源中心,利好欧洲输变电设备与备用电源/储能",
+      "article_title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
+      "article_url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+      "added_at": "2026-12-18T15:10:10.288715+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "吉瓦级 AI 园区向并网更宽松的东南欧外溢,说明欧洲 AI 算力供给在寻找新落脚点,但运营方和租户未定,属偏弱利好",
+      "article_title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
+      "article_url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
+      "source_name": "DataCenterDynamics",
+      "published": "Fri, 18 Dec 2026 14:38:59 +0000",
+      "added_at": "2026-12-18T15:10:10.600784+00:00"
     }
   ]
 }
