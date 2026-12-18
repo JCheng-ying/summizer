@@ -273,9 +273,9 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing"
       ],
-      "mentions": 199,
+      "mentions": 200,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-17T21:12:19.361304+00:00",
+      "last_seen": "2026-12-18T00:10:24.509989+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -672,9 +672,9 @@
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 20,
+      "mentions": 21,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T15:11:24.318014+00:00"
+      "last_seen": "2026-12-18T00:10:24.509989+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -796,15 +796,17 @@
     "cohere": {
       "name": "Cohere",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "foundation models"
+      ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-08-06T04:43:25.270278+00:00"
+      "last_seen": "2026-12-18T00:10:24.509989+00:00"
     },
     "scale ai": {
       "name": "Scale AI",
@@ -12534,9 +12536,9 @@
       ],
       "hot": "hot",
       "ticker": "DELL",
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-11-17T20:10:44.140530+00:00",
-      "last_seen": "2026-12-15T13:12:24.149138+00:00"
+      "last_seen": "2026-12-18T00:10:24.509989+00:00"
     },
     "lumi ai factory": {
       "name": "LUMI AI Factory",
@@ -17549,16 +17551,17 @@
       "name": "G2 Venture Partners",
       "type": "company",
       "sectors": [
-        "climate tech venture capital"
+        "climate tech venture capital",
+        "climate venture capital"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-24T17:10:57.349456+00:00",
-      "last_seen": "2026-11-24T17:10:57.349456+00:00"
+      "last_seen": "2026-12-18T00:10:23.950486+00:00"
     },
     "antora energy": {
       "name": "Antora Energy",
@@ -18739,9 +18742,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-26T02:37:38.588989+00:00",
-      "last_seen": "2026-12-16T18:11:44.490731+00:00"
+      "last_seen": "2026-12-18T00:10:24.509989+00:00"
     },
     "vast data": {
       "name": "Vast Data",
@@ -31622,6 +31625,62 @@
       "mentions": 1,
       "first_seen": "2026-12-17T23:10:32.557873+00:00",
       "last_seen": "2026-12-17T23:10:32.557873+00:00"
+    },
+    "crux climate": {
+      "name": "Crux Climate",
+      "type": "company",
+      "sectors": [
+        "clean energy tax credit & project finance platform"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T00:10:23.950486+00:00",
+      "last_seen": "2026-12-18T00:10:23.950486+00:00"
+    },
+    "california state teachers retirement system": {
+      "name": "California State Teachers Retirement System",
+      "type": "institution",
+      "sectors": [
+        "public pension fund"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T00:10:23.950486+00:00",
+      "last_seen": "2026-12-18T00:10:23.950486+00:00"
+    },
+    "weights biases": {
+      "name": "Weights & Biases",
+      "type": "company",
+      "sectors": [
+        "ML developer tools"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T00:10:24.509989+00:00",
+      "last_seen": "2026-12-18T00:10:24.509989+00:00"
+    },
+    "masterclass": {
+      "name": "MasterClass",
+      "type": "company",
+      "sectors": [
+        "online education"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T00:10:24.509989+00:00",
+      "last_seen": "2026-12-18T00:10:24.509989+00:00"
     }
   },
   "edges": [
@@ -41602,6 +41661,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 15 Dec 2026 14:20:37 +0000",
           "added_at": "2026-12-15T15:11:24.318014+00:00"
+        },
+        {
+          "description": "CoreWeave 与 Nvidia 联合设计网络、存储和计算,部署 GB200 NVL72 与 Vera Rubin NVL72 系统",
+          "article_title": "Beyond the GPU: CoreWeave’s vision for the next generation of AI cloud infrastructure",
+          "article_url": "https://siliconangle.com/2026/12/17/the-connected-cloud-why-coreweave-is-looking-beyond-the-gpu-coreweavecloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 23:36:01 +0000",
+          "added_at": "2026-12-18T00:10:24.509989+00:00"
         }
       ]
     },
@@ -57391,6 +57458,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 25 Nov 2026 19:56:33 +0000",
           "added_at": "2026-11-26T02:37:38.588989+00:00"
+        },
+        {
+          "description": "Cognition 的 SWE-2 推理负载在 CoreWeave 的 Vera Rubin NVL72 上总 token 吞吐据称为 GB200 NVL72 的 4.8 倍",
+          "article_title": "Beyond the GPU: CoreWeave’s vision for the next generation of AI cloud infrastructure",
+          "article_url": "https://siliconangle.com/2026/12/17/the-connected-cloud-why-coreweave-is-looking-beyond-the-gpu-coreweavecloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 23:36:01 +0000",
+          "added_at": "2026-12-18T00:10:24.509989+00:00"
         }
       ]
     },
@@ -80229,6 +80304,96 @@
           "added_at": "2026-12-17T23:10:32.557873+00:00"
         }
       ]
+    },
+    {
+      "source": "g2 venture partners",
+      "target": "crux climate",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "G2 Venture Partners 与 CalSTRS 共同领投 Crux Climate 1 亿美元 C 轮融资",
+          "article_title": "Infrastructure financing startup Crux raises $100M in funding",
+          "article_url": "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 23:48:16 +0000",
+          "added_at": "2026-12-18T00:10:23.950486+00:00"
+        }
+      ]
+    },
+    {
+      "source": "california state teachers retirement system",
+      "target": "crux climate",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "加州教师退休基金(CalSTRS)与 G2VP 共同领投 Crux Climate 1 亿美元 C 轮融资",
+          "article_title": "Infrastructure financing startup Crux raises $100M in funding",
+          "article_url": "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 23:48:16 +0000",
+          "added_at": "2026-12-18T00:10:23.950486+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dell",
+      "target": "coreweave",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "CoreWeave 与 Dell 在平台推出前最长一年即开始联合设计网络、存储与计算",
+          "article_title": "Beyond the GPU: CoreWeave’s vision for the next generation of AI cloud infrastructure",
+          "article_url": "https://siliconangle.com/2026/12/17/the-connected-cloud-why-coreweave-is-looking-beyond-the-gpu-coreweavecloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 23:36:01 +0000",
+          "added_at": "2026-12-18T00:10:24.509989+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cohere",
+      "target": "coreweave",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Cohere 在 CoreWeave 云上用 GB200 NVL72 训练 North 模型,据 CoreWeave 称性能约为 Hopper 的 3 倍",
+          "article_title": "Beyond the GPU: CoreWeave’s vision for the next generation of AI cloud infrastructure",
+          "article_url": "https://siliconangle.com/2026/12/17/the-connected-cloud-why-coreweave-is-looking-beyond-the-gpu-coreweavecloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 23:36:01 +0000",
+          "added_at": "2026-12-18T00:10:24.509989+00:00"
+        }
+      ]
+    },
+    {
+      "source": "coreweave",
+      "target": "weights biases",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "CoreWeave 将旗下 Weights & Biases Models 等软件资产整合进持续改进平台 Forge",
+          "article_title": "Beyond the GPU: CoreWeave’s vision for the next generation of AI cloud infrastructure",
+          "article_url": "https://siliconangle.com/2026/12/17/the-connected-cloud-why-coreweave-is-looking-beyond-the-gpu-coreweavecloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 23:36:01 +0000",
+          "added_at": "2026-12-18T00:10:24.509989+00:00"
+        }
+      ]
+    },
+    {
+      "source": "masterclass",
+      "target": "coreweave",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "MasterClass 使用 CoreWeave 的 Agent Lens 监控教学 agent,把失败案例转为数据集驱动迭代",
+          "article_title": "Beyond the GPU: CoreWeave’s vision for the next generation of AI cloud infrastructure",
+          "article_url": "https://siliconangle.com/2026/12/17/the-connected-cloud-why-coreweave-is-looking-beyond-the-gpu-coreweavecloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 17 Dec 2026 23:36:01 +0000",
+          "added_at": "2026-12-18T00:10:24.509989+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -96215,6 +96380,24 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 17 Dec 2026 22:29:39 +0000",
       "added_at": "2026-12-17T23:10:32.843678+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Crux Climate 获 1 亿美元 C 轮(G2VP、CalSTRS 领投),用 AI agent 压缩清洁能源税收抵免交易的尽调与建模成本(性能指标为公司自述),针对项目早期资本成本这一瓶颈;若抵免折价(现为 80-90 美分)收窄,边际利好光伏、储能、风电开发商,但天花板取决于抵免政策延续",
+      "article_title": "Infrastructure financing startup Crux raises $100M in funding",
+      "article_url": "https://siliconangle.com/2026/12/17/infrastructure-financing-startup-crux-raises-100m-in-funding/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 23:48:16 +0000",
+      "added_at": "2026-12-18T00:10:24.227426+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "CoreWeave(赞助访谈,数据未经独立验证)从卖 GPU 转向 Forge 持续改进闭环、分离式推理托管和机架级运维,训练与推理融合使算力需求更持续;瓶颈在数据供给、单位 token 成本与大集群可维护性,利好 Nvidia、Dell 及 DPU/网络/液冷层,neocloud 软件收入尚无披露",
+      "article_title": "Beyond the GPU: CoreWeave’s vision for the next generation of AI cloud infrastructure",
+      "article_url": "https://siliconangle.com/2026/12/17/the-connected-cloud-why-coreweave-is-looking-beyond-the-gpu-coreweavecloud/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 17 Dec 2026 23:36:01 +0000",
+      "added_at": "2026-12-18T00:10:24.800392+00:00"
     }
   ]
 }
