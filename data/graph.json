@@ -576,9 +576,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 114,
+      "mentions": 115,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-18T03:09:47.056815+00:00"
+      "last_seen": "2026-12-18T22:10:35.619186+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -5304,16 +5304,17 @@
       "sectors": [
         "banking",
         "financial services",
-        "banking / quantum finance research"
+        "banking / quantum finance research",
+        "investment bank"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "hot",
       "ticker": "JPM",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-06T06:49:27.820350+00:00",
-      "last_seen": "2026-12-17T00:10:51.534958+00:00"
+      "last_seen": "2026-12-18T22:10:35.619186+00:00"
     },
     "jariet": {
       "name": "Jariet Technologies",
@@ -7072,16 +7073,17 @@
         "AI evaluation organization",
         "AI safety evaluation",
         "AI evaluation",
-        "AI safety research nonprofit"
+        "AI safety research nonprofit",
+        "independent AI capability evaluation"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-10T05:12:46.498387+00:00",
-      "last_seen": "2026-12-17T01:09:41.706847+00:00"
+      "last_seen": "2026-12-18T22:10:35.619186+00:00"
     },
     "culper research": {
       "name": "Culper Research",
@@ -16423,14 +16425,15 @@
       "name": "Wells Fargo",
       "type": "company",
       "sectors": [
-        "banking"
+        "banking",
+        "bank"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-23T15:12:31.554681+00:00",
-      "last_seen": "2026-11-23T15:12:31.554681+00:00"
+      "last_seen": "2026-12-18T22:10:35.619186+00:00"
     },
     "stripe": {
       "name": "Stripe",
@@ -41609,6 +41612,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 30 Nov 2026 15:59:45 +0000",
           "added_at": "2026-11-30T23:06:10.005222+00:00"
+        },
+        {
+          "description": "METR 独立评估报告称 Anthropic 能力进展速度约翻倍、9 月代码库超 90% 由 Claude 编写,被 JPMorgan 引作竞争优势证据",
+          "article_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "article_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 20:48:26 +0000",
+          "added_at": "2026-12-18T22:10:35.619186+00:00"
         }
       ]
     },
@@ -82733,6 +82744,36 @@
           "added_at": "2026-12-18T18:09:50.857872+00:00"
         }
       ]
+    },
+    {
+      "source": "jpmorgan",
+      "target": "anthropic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "参与 Anthropic IPO 承销,首次覆盖给出增持评级,目标价 175 美元",
+          "article_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "article_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 20:48:26 +0000",
+          "added_at": "2026-12-18T22:10:35.619186+00:00"
+        }
+      ]
+    },
+    {
+      "source": "wells fargo",
+      "target": "anthropic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "参与 Anthropic IPO 承销,首次覆盖给出增持评级,目标价 150 美元,预计 2031 年年算力开支 4,000 亿美元",
+          "article_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "article_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 20:48:26 +0000",
+          "added_at": "2026-12-18T22:10:35.619186+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -99205,6 +99246,51 @@
       "source_name": "DeepLearning.AI - The Batch (Research)",
       "published": "2026-12-18T09:20:22.000-08:00",
       "added_at": "2026-12-18T18:09:51.137599+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "EigenOrbit(新闻稿,咨询方利益相关,未经独立验证)复现 Gidney 的 1,399 逻辑比特估算并测算错误率敏感性:最大门模型处理器与所需规模差约 5,800 倍,Anthropic 格算法离实用差数个数量级;但本月多项 PQC 迁移期限到期,利好 PKI/HSM/PQC 迁移服务层,对量子硬件叙事中性偏冷静,关键指标仍是错误率",
+      "article_title": "EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks",
+      "article_url": "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/",
+      "source_name": "The Quantum Insider",
+      "published": "Fri, 18 Dec 2026 19:00:09 +0000",
+      "added_at": "2026-12-18T22:10:35.296258+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "投行按 RSI 飞轮和五年十倍算力扩张给 Anthropic 定价,但加州 SB 27 拟设前沿训练算力上限、四州总检察长起诉要求暂停新模型训练,前沿训练开支面临需求端天花板,对训练集群 GPU/互联/neocloud 偏谨慎,安全评估与红队转为合规刚需",
+      "article_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "article_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "added_at": "2026-12-18T22:10:35.930258+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "若前沿训练算力被立法设限,训练园区高功率负载预期打折,但推理负载仍在增长,更可能是数据中心用电增速下修而非需求消失",
+      "article_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "article_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "added_at": "2026-12-18T22:10:36.235307+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "ITP 负责人 Miller 系统批评表观遗传时钟、广谱 senolytic、Hallmarks 框架,主张转向衰老速率指标(ARI);板块瓶颈在于缺少可在短期试验读出的终点,利好 pace-of-aging 指标与血浆蛋白组/代谢组平台及有严格动物与人体结局数据的老药路线(mTOR、GLP-1),单一机制 senolytic 风险最高",
+      "article_title": "Richard Miller Has Seven Problems With Geroscience",
+      "article_url": "https://lifespan.io/richard-miller-has-seven-problems-with-geroscience/",
+      "source_name": "Lifespan.io",
+      "published": "Fri, 18 Dec 2026 21:00:10 +0000",
+      "added_at": "2026-12-18T22:10:37.039071+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "灯塔水母逆向发育研究发现 HDAC 调节与 PI3K/AKT 抑制可触发转分化式返老还童,把它与保守信号通路相连;为部分重编程从基因疗法走向小分子提供线索,利好表观遗传小分子与单细胞/表观基因组工具层,但仍是早期基础研究",
+      "article_title": "Can the Reverse Development of Jellyfish Shed Any Light on Rejuvenation?",
+      "article_url": "https://www.fightaging.org/archives/2026/12/can-the-reverse-development-of-jellyfish-shed-any-light-on-rejuvenation/",
+      "source_name": "Fight Aging!",
+      "published": "Fri, 18 Dec 2026 19:06:38 +0000",
+      "added_at": "2026-12-18T22:10:37.568825+00:00"
     }
   ]
 }
