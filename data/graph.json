@@ -467,9 +467,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 87,
+      "mentions": 88,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-18T01:10:10.480870+00:00"
+      "last_seen": "2026-12-18T03:09:47.056815+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -575,9 +575,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 113,
+      "mentions": 114,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T23:10:32.557873+00:00"
+      "last_seen": "2026-12-18T03:09:47.056815+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -2113,7 +2113,8 @@
         "search / cloud / AI models",
         "Calico的母公司",
         "tech / cloud",
-        "foundation models / search"
+        "foundation models / search",
+        "search / cloud / foundation models"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2126,9 +2127,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 101,
+      "mentions": 102,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T22:10:24.807634+00:00"
+      "last_seen": "2026-12-18T03:09:47.056815+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -3964,16 +3965,17 @@
         "AI coding agent / code hosting",
         "AI coding tool",
         "AI coding (now Grok Build)",
-        "AI coding tools"
+        "AI coding tools",
+        "AI coding IDE"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-10T04:09:48.850650+00:00"
+      "last_seen": "2026-12-18T03:09:47.056815+00:00"
     },
     "xiaoice": {
       "name": "Xiaoice",
@@ -21601,16 +21603,17 @@
       "type": "company",
       "sectors": [
         "AI search",
-        "enterprise AI agents / AI search"
+        "enterprise AI agents / AI search",
+        "AI search / enterprise agents"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-02T20:09:24.891926+00:00",
-      "last_seen": "2026-12-14T21:09:40.738939+00:00"
+      "last_seen": "2026-12-18T03:09:47.056815+00:00"
     },
     "cairn": {
       "name": "Cairn",
@@ -31786,6 +31789,21 @@
       "mentions": 1,
       "first_seen": "2026-12-18T02:10:16.511582+00:00",
       "last_seen": "2026-12-18T02:10:16.511582+00:00"
+    },
+    "perplexity for engineering": {
+      "name": "Perplexity for Engineering",
+      "type": "product",
+      "sectors": [
+        "coding agent"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T03:09:47.056815+00:00",
+      "last_seen": "2026-12-18T03:09:47.056815+00:00"
     }
   },
   "edges": [
@@ -80740,6 +80758,96 @@
           "added_at": "2026-12-18T02:10:16.511582+00:00"
         }
       ]
+    },
+    {
+      "source": "perplexity",
+      "target": "perplexity for engineering",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Perplexity 推出跨本地、远程机器和云端运行的编程 agent Perplexity for Engineering,含 Connected Devices 与持久化 Teammates",
+          "article_title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "article_url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 02:54:27 +0000",
+          "added_at": "2026-12-18T03:09:47.056815+00:00"
+        }
+      ]
+    },
+    {
+      "source": "perplexity for engineering",
+      "target": "cursor",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Perplexity for Engineering 正面对标 Cursor 等 vibe coding 工具,并支持导入其 SSH 配置、MCP 服务器和 skills 以降低迁移成本",
+          "article_title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "article_url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 02:54:27 +0000",
+          "added_at": "2026-12-18T03:09:47.056815+00:00"
+        }
+      ]
+    },
+    {
+      "source": "perplexity for engineering",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Perplexity for Engineering 与 Anthropic 的 Claude Code 竞争",
+          "article_title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "article_url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 02:54:27 +0000",
+          "added_at": "2026-12-18T03:09:47.056815+00:00"
+        }
+      ]
+    },
+    {
+      "source": "perplexity for engineering",
+      "target": "openai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Perplexity for Engineering 与 OpenAI 的 Codex 竞争",
+          "article_title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "article_url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 02:54:27 +0000",
+          "added_at": "2026-12-18T03:09:47.056815+00:00"
+        }
+      ]
+    },
+    {
+      "source": "perplexity",
+      "target": "alphabet",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Perplexity CLI 默认配置使用 Google 的 Gemini 4 Carbon(high)写代码,公司自报在 Artificial Analysis Coding Agent Index v2.1 以 60.2 分排名第一",
+          "article_title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "article_url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 02:54:27 +0000",
+          "added_at": "2026-12-18T03:09:47.056815+00:00"
+        }
+      ]
+    },
+    {
+      "source": "perplexity",
+      "target": "anthropic",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Perplexity CLI 默认配置用 Claude Opus 5.5(max)作为监督审查模型",
+          "article_title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "article_url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 02:54:27 +0000",
+          "added_at": "2026-12-18T03:09:47.056815+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -96807,6 +96915,15 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 18 Dec 2026 01:35:49 +0000",
       "added_at": "2026-12-18T02:10:17.126833+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Perplexity 推出编程 agent 对标 Claude Code/Cursor/Codex,默认用 Gemini 4 Carbon 写、Claude Opus 5.5 审(基准与内部效率数据为公司自报未经验证):长任务与双模型配对推高推理消耗,算力与上游模型厂商确定受益,编排应用层主动拆除迁移成本、护城河最薄",
+      "article_title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+      "article_url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 18 Dec 2026 02:54:27 +0000",
+      "added_at": "2026-12-18T03:09:47.333376+00:00"
     }
   ]
 }
