@@ -273,9 +273,9 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing"
       ],
-      "mentions": 201,
+      "mentions": 202,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-18T01:10:09.657238+00:00",
+      "last_seen": "2026-12-18T02:10:16.511582+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -2068,9 +2068,9 @@
       ],
       "hot": "hot",
       "ticker": "005930.KS",
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-17T18:11:05.583315+00:00"
+      "last_seen": "2026-12-18T02:10:16.511582+00:00"
     },
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -2168,7 +2168,8 @@
         "memory / HBM",
         "memory",
         "memory semiconductors",
-        "memory chips"
+        "memory chips",
+        "memory chips / HBM"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2176,9 +2177,9 @@
       ],
       "hot": "hot",
       "ticker": "MU",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-18T01:10:09.657238+00:00"
+      "last_seen": "2026-12-18T02:10:16.511582+00:00"
     },
     "ambarella": {
       "name": "Ambarella, Inc.",
@@ -2959,16 +2960,17 @@
         "frontier AI models",
         "AI lab / fine-tuning",
         "AI research lab",
-        "AI lab"
+        "AI lab",
+        "foundation models / real-time AI"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T06:04:43.700727+00:00",
-      "last_seen": "2026-12-17T19:09:58.753927+00:00"
+      "last_seen": "2026-12-18T02:10:15.583486+00:00"
     },
     "safe superintelligence": {
       "name": "Safe Superintelligence Inc",
@@ -21973,9 +21975,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-03T04:09:36.183091+00:00",
-      "last_seen": "2026-12-15T00:10:13.750646+00:00"
+      "last_seen": "2026-12-18T02:10:15.583486+00:00"
     },
     "gemini 4 live translate": {
       "name": "Gemini 4 Live Translate",
@@ -31741,6 +31743,49 @@
       "mentions": 1,
       "first_seen": "2026-12-18T01:10:10.480870+00:00",
       "last_seen": "2026-12-18T01:10:10.480870+00:00"
+    },
+    "inkling interaction": {
+      "name": "Inkling Interaction",
+      "type": "product",
+      "sectors": [
+        "real-time voice/video AI model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T02:10:15.583486+00:00",
+      "last_seen": "2026-12-18T02:10:15.583486+00:00"
+    },
+    "brilliant": {
+      "name": "Brilliant",
+      "type": "company",
+      "sectors": [
+        "online learning platform"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T02:10:15.583486+00:00",
+      "last_seen": "2026-12-18T02:10:15.583486+00:00"
+    },
+    "wolfspeed": {
+      "name": "Wolfspeed",
+      "type": "company",
+      "sectors": [
+        "silicon carbide / GaN power semiconductors"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T02:10:16.511582+00:00",
+      "last_seen": "2026-12-18T02:10:16.511582+00:00"
     }
   },
   "edges": [
@@ -39681,6 +39726,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 06 Nov 2026 14:11:00 +0000",
           "added_at": "2026-11-09T06:06:07.837516+00:00"
+        },
+        {
+          "description": "两者在 HBM 及其先进封装上竞争,Samsung 推出把 HBM 置于 GPU 逻辑电路上方的 zHBM 方案",
+          "article_title": "Micron to build US high-bandwidth memory packaging facility for $25B",
+          "article_url": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 01:35:49 +0000",
+          "added_at": "2026-12-18T02:10:16.511582+00:00"
         }
       ]
     },
@@ -80597,6 +80650,96 @@
           "added_at": "2026-12-18T01:10:10.480870+00:00"
         }
       ]
+    },
+    {
+      "source": "thinking machines",
+      "target": "inkling interaction",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Thinking Machines Lab 发布约 4100 亿参数的实时语音/视频/屏幕共享模型 Inkling Interaction 有限公开预览",
+          "article_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "article_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+          "added_at": "2026-12-18T02:10:15.583486+00:00"
+        }
+      ]
+    },
+    {
+      "source": "brilliant",
+      "target": "inkling interaction",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "在线学习平台 Brilliant 基于 Inkling Interaction 构建数学辅导示例,会打断并引导学生自行解题",
+          "article_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "article_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+          "added_at": "2026-12-18T02:10:15.583486+00:00"
+        }
+      ]
+    },
+    {
+      "source": "inkling interaction",
+      "target": "gemini 4 live",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "按 TML 自测,Inkling Interaction 在语音到语音指数上以 86.9 比 86.6 险胜 Gemini 4 Live,但开口延迟 0.55 秒慢于后者 0.41 秒",
+          "article_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "article_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+          "added_at": "2026-12-18T02:10:15.583486+00:00"
+        }
+      ]
+    },
+    {
+      "source": "micron",
+      "target": "wolfspeed",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "美光计划向 Wolfspeed 投资 2 亿美元,属于总值约 6 亿美元的合作,共同研究把碳化硅与氮化镓材料和封装创新引入未来 HBM",
+          "article_title": "Micron to build US high-bandwidth memory packaging facility for $25B",
+          "article_url": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 01:35:49 +0000",
+          "added_at": "2026-12-18T02:10:16.511582+00:00"
+        }
+      ]
+    },
+    {
+      "source": "micron",
+      "target": "wolfspeed",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "美光租用 Wolfspeed 在纽约 Marcy 的功率芯片工厂一部分,建设 HBM 封装小批量试点线,计划 2028 年投产",
+          "article_title": "Micron to build US high-bandwidth memory packaging facility for $25B",
+          "article_url": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 01:35:49 +0000",
+          "added_at": "2026-12-18T02:10:16.511582+00:00"
+        }
+      ]
+    },
+    {
+      "source": "micron",
+      "target": "nvidia",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "美光 Marcy 封装厂生产的 HBM 主要用于 GPU,如 Nvidia Rubin 加速器",
+          "article_title": "Micron to build US high-bandwidth memory packaging facility for $25B",
+          "article_url": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 01:35:49 +0000",
+          "added_at": "2026-12-18T02:10:16.511582+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -96628,6 +96771,42 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 18 Dec 2026 00:09:00 +0000",
       "added_at": "2026-12-18T01:10:11.050539+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Thinking Machines 实时模型 Inkling Interaction 预览(自测险胜 Gemini 4 Live 但延迟更高),同时估值从约 500 亿降至约 400 亿、多位联合创始人离职:实时持续在线交互的瓶颈在低延迟推理成本,推理算力与网络层更确定受益,纯模型独立实验室在被重新定价",
+      "article_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "article_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "added_at": "2026-12-18T02:10:15.874932+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "实时全双工 AI 需把延迟压到 0.4 秒级并持续处理音视频,推测部分语音检测与插话判断会下沉到手机/PC 端侧 NPU(Qualcomm、Apple 等);属推测,原文只涉及云端网页 demo",
+      "article_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "article_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+      "added_at": "2026-12-18T02:10:16.195728+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "美光投资 250 亿美元在纽约 Marcy 建美国首个 HBM 先进封装厂(2031 年投产,2028 年试点线):AI 存储瓶颈后移到堆叠与封装环节,HBM 原厂与先进封装/测试设备商中长期受益,但投产周期长、存在执行风险",
+      "article_title": "Micron to build US high-bandwidth memory packaging facility for $25B",
+      "article_url": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 18 Dec 2026 01:35:49 +0000",
+      "added_at": "2026-12-18T02:10:16.839799+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "美光与 Wolfspeed 约 6 亿美元合作(含 2 亿美元入股)研究把碳化硅/氮化镓引入 HBM 封装并租用其厂房建试点线,功率半导体材料层获得 AI 侧新客户,属边际利好,技术能否进入量产尚不确定",
+      "article_title": "Micron to build US high-bandwidth memory packaging facility for $25B",
+      "article_url": "https://siliconangle.com/2026/12/17/micron-to-build-us-high-bandwidth-memory-packaging-facility-for-25b/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 18 Dec 2026 01:35:49 +0000",
+      "added_at": "2026-12-18T02:10:17.126833+00:00"
     }
   ]
 }
