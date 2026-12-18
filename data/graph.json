@@ -273,9 +273,9 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing"
       ],
-      "mentions": 200,
+      "mentions": 201,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-18T00:10:24.509989+00:00",
+      "last_seen": "2026-12-18T01:10:09.657238+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -457,17 +457,19 @@
         "frontier LLM",
         "AI lab",
         "foundation models / consumer AI agents",
-        "与Retro合作的GPT-4b micro蛋白质设计模型"
+        "与Retro合作的GPT-4b micro蛋白质设计模型",
+        "foundation models / AI devices"
       ],
       "sector_tags": [
         "AI板块",
-        "长寿生物医药板块"
+        "长寿生物医药板块",
+        "edge AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 86,
+      "mentions": 87,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T23:10:32.557873+00:00"
+      "last_seen": "2026-12-18T01:10:10.480870+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -1946,7 +1948,8 @@
         "mobile / PC SoCs",
         "edge AI chips",
         "mobile / edge SoCs",
-        "mobile SoC / NPU"
+        "mobile SoC / NPU",
+        "mobile / edge AI chips"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -1954,9 +1957,9 @@
       ],
       "hot": "hot",
       "ticker": "QCOM",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-17T18:11:07.139976+00:00"
+      "last_seen": "2026-12-18T01:10:09.657238+00:00"
     },
     "apple": {
       "name": "Apple Inc.",
@@ -1975,9 +1978,9 @@
       ],
       "hot": "hot",
       "ticker": "AAPL",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-17T03:10:00.842172+00:00"
+      "last_seen": "2026-12-18T01:10:10.480870+00:00"
     },
     "arm plc": {
       "name": "Arm Holdings plc",
@@ -2164,7 +2167,8 @@
       "sectors": [
         "memory / HBM",
         "memory",
-        "memory semiconductors"
+        "memory semiconductors",
+        "memory chips"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2172,9 +2176,9 @@
       ],
       "hot": "hot",
       "ticker": "MU",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-17T03:10:00.842172+00:00"
+      "last_seen": "2026-12-18T01:10:09.657238+00:00"
     },
     "ambarella": {
       "name": "Ambarella, Inc.",
@@ -6675,9 +6679,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-09T06:06:12.402871+00:00",
-      "last_seen": "2026-12-16T20:10:05.948526+00:00"
+      "last_seen": "2026-12-18T01:10:09.657238+00:00"
     },
     "marvell": {
       "name": "Marvell Technology",
@@ -8109,9 +8113,9 @@
       ],
       "hot": "hot",
       "ticker": "AMAT",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T06:17:15.080267+00:00",
-      "last_seen": "2026-11-13T06:17:15.080267+00:00"
+      "last_seen": "2026-12-18T01:10:09.657238+00:00"
     },
     "cisco systems": {
       "name": "Cisco Systems",
@@ -12812,14 +12816,15 @@
       "name": "Premji Invest",
       "type": "company",
       "sectors": [
-        "venture capital"
+        "venture capital",
+        "investment firm"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-18T02:10:31.786956+00:00",
-      "last_seen": "2026-11-18T02:10:31.786956+00:00"
+      "last_seen": "2026-12-18T01:10:09.657238+00:00"
     },
     "eclipse": {
       "name": "Eclipse",
@@ -29244,14 +29249,15 @@
       "name": "Celesta",
       "type": "institution",
       "sectors": [
-        "venture capital"
+        "venture capital",
+        "deep tech venture capital"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-16T03:09:23.377765+00:00",
-      "last_seen": "2026-12-16T03:09:23.377765+00:00"
+      "last_seen": "2026-12-18T01:10:09.657238+00:00"
     },
     "crosspoint capital": {
       "name": "CrossPoint Capital",
@@ -31681,6 +31687,60 @@
       "mentions": 1,
       "first_seen": "2026-12-18T00:10:24.509989+00:00",
       "last_seen": "2026-12-18T00:10:24.509989+00:00"
+    },
+    "copperhead": {
+      "name": "Copperhead",
+      "type": "company",
+      "sectors": [
+        "AI tools for PCB design"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T01:10:09.657238+00:00",
+      "last_seen": "2026-12-18T01:10:09.657238+00:00"
+    },
+    "india deep tech alliance": {
+      "name": "India Deep Tech Alliance",
+      "type": "institution",
+      "sectors": [
+        "India-US deep tech VC/PE coalition"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T01:10:09.657238+00:00",
+      "last_seen": "2026-12-18T01:10:09.657238+00:00"
+    },
+    "blume ventures": {
+      "name": "Blume Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T01:10:09.657238+00:00",
+      "last_seen": "2026-12-18T01:10:09.657238+00:00"
+    },
+    "jony ive": {
+      "name": "Jony Ive",
+      "type": "person",
+      "sectors": [
+        "industrial design"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-18T01:10:10.480870+00:00",
+      "last_seen": "2026-12-18T01:10:10.480870+00:00"
     }
   },
   "edges": [
@@ -51924,6 +51984,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 20 Nov 2026 00:56:01 +0000",
           "added_at": "2026-11-20T01:11:32.501298+00:00"
+        },
+        {
+          "description": "两者在 AI 终端硬件上竞争;Apple 起诉 OpenAI 窃取硬件机密,一家 Apple 供应商因担心失去 Apple 业务拒绝向 OpenAI 供货,导致 OpenAI 智能音箱推迟至最早 2027 年 3-4 月(据 The Information 匿名信源)",
+          "article_title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
+          "article_url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 00:09:00 +0000",
+          "added_at": "2026-12-18T01:10:10.480870+00:00"
         }
       ]
     },
@@ -80394,6 +80462,141 @@
           "added_at": "2026-12-18T00:10:24.509989+00:00"
         }
       ]
+    },
+    {
+      "source": "celesta",
+      "target": "india deep tech alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Celesta Capital 管理合伙人 Arun Kumar 担任 India Deep Tech Alliance 主席",
+          "article_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "article_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+          "added_at": "2026-12-18T01:10:09.657238+00:00"
+        }
+      ]
+    },
+    {
+      "source": "accel",
+      "target": "india deep tech alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Accel 是 India Deep Tech Alliance 成员,联盟承诺资金约 30 亿美元投向印度深科技",
+          "article_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "article_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+          "added_at": "2026-12-18T01:10:09.657238+00:00"
+        }
+      ]
+    },
+    {
+      "source": "premji invest",
+      "target": "india deep tech alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Premji Invest 是 India Deep Tech Alliance 成员",
+          "article_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "article_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+          "added_at": "2026-12-18T01:10:09.657238+00:00"
+        }
+      ]
+    },
+    {
+      "source": "blume ventures",
+      "target": "india deep tech alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Blume Ventures 是 India Deep Tech Alliance 成员",
+          "article_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "article_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+          "added_at": "2026-12-18T01:10:09.657238+00:00"
+        }
+      ]
+    },
+    {
+      "source": "qualcomm incorporated",
+      "target": "india deep tech alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Qualcomm Ventures 是 India Deep Tech Alliance 成员",
+          "article_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "article_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+          "added_at": "2026-12-18T01:10:09.657238+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "india deep tech alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nvidia 作为科技公司成员加入 India Deep Tech Alliance",
+          "article_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "article_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+          "added_at": "2026-12-18T01:10:09.657238+00:00"
+        }
+      ]
+    },
+    {
+      "source": "micron",
+      "target": "india deep tech alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Micron 作为科技公司成员加入 India Deep Tech Alliance",
+          "article_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "article_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+          "added_at": "2026-12-18T01:10:09.657238+00:00"
+        }
+      ]
+    },
+    {
+      "source": "applied materials",
+      "target": "india deep tech alliance",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Applied Materials 作为科技公司成员加入 India Deep Tech Alliance",
+          "article_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "article_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "source_name": "TechCrunch - AI",
+          "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+          "added_at": "2026-12-18T01:10:09.657238+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jony ive",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "前 Apple 首席设计官 Jony Ive 应 Altman 邀请为 ChatGPT 设计提供反馈,并与 OpenAI 设备团队在产品方向上存在分歧",
+          "article_title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
+          "article_url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 18 Dec 2026 00:09:00 +0000",
+          "added_at": "2026-12-18T01:10:10.480870+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -96398,6 +96601,33 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 17 Dec 2026 23:36:01 +0000",
       "added_at": "2026-12-18T00:10:24.800392+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "印度深科技融资总额创新高(31 亿美元)但首轮融资公司数降 53%、资金向头部集中,AI-for-PCB 初创 Copperhead 因本土 VC 缺乏技术评估能力转赴美国;瓶颈在懂技术的早期资本,IDTA 中 Nvidia/Micron/Applied Materials 等产业资本更可能填补,AI 设计工具层更确定受益方仍是 EDA 巨头与 GPU 厂商",
+      "article_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "article_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source_name": "TechCrunch - AI",
+      "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+      "added_at": "2026-12-18T01:10:09.936675+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "OpenAI 无屏 AI 音箱因 Apple 供应商拒绝供货推迟(匿名信源报道):端侧 AI 设备需求真实,但瓶颈在消费电子供应链准入,掌握供应链的 Apple 及可服务多家客户的端侧芯片(Qualcomm、MediaTek)与 ODM 层更稳",
+      "article_title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
+      "article_url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 18 Dec 2026 00:09:00 +0000",
+      "added_at": "2026-12-18T01:10:10.773830+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利空:OpenAI 在年亏损数十亿美元、收入增速放缓背景下寄望硬件开辟新收入,但设备因供应链和 Apple 诉讼推迟,内部定位与团队摩擦增加不确定性",
+      "article_title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
+      "article_url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 18 Dec 2026 00:09:00 +0000",
+      "added_at": "2026-12-18T01:10:11.050539+00:00"
     }
   ]
 }
