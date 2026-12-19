@@ -468,9 +468,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 89,
+      "mentions": 90,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-18T16:10:41.724651+00:00"
+      "last_seen": "2026-12-19T01:09:48.892871+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -542,7 +542,8 @@
         "social media / frontier AI",
         "social platforms / AI agent Muse",
         "social platforms / consumer AI agents",
-        "social media / foundation models"
+        "social media / foundation models",
+        "AI models / social"
       ],
       "sector_tags": [
         "AI板块",
@@ -551,9 +552,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 41,
+      "mentions": 42,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T22:10:24.807634+00:00"
+      "last_seen": "2026-12-19T01:09:48.892871+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -569,16 +570,17 @@
         "AI foundation models",
         "LLM developer",
         "frontier LLM",
-        "foundation models / AI agents"
+        "foundation models / AI agents",
+        "AI models"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 115,
+      "mentions": 116,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-18T22:10:35.619186+00:00"
+      "last_seen": "2026-12-19T01:09:48.892871+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -2131,9 +2133,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 102,
+      "mentions": 103,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-18T03:09:47.056815+00:00"
+      "last_seen": "2026-12-19T01:09:48.892871+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -32422,7 +32424,8 @@
       "name": "GPT-Live-1.2",
       "type": "product",
       "sectors": [
-        "full-duplex real-time voice/video model"
+        "full-duplex real-time voice/video model",
+        "full-duplex voice/video model"
       ],
       "sector_tags": [
         "AI板块",
@@ -32430,9 +32433,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-18T16:10:41.724651+00:00",
-      "last_seen": "2026-12-18T16:10:41.724651+00:00"
+      "last_seen": "2026-12-19T01:09:48.892871+00:00"
     },
     "be my eyes": {
       "name": "Be My Eyes",
@@ -32700,6 +32703,37 @@
       "mentions": 1,
       "first_seen": "2026-12-18T18:09:50.857872+00:00",
       "last_seen": "2026-12-18T18:09:50.857872+00:00"
+    },
+    "gemini helium": {
+      "name": "Gemini Helium",
+      "type": "product",
+      "sectors": [
+        "midrange LLM / agent execution"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-19T01:09:48.892871+00:00",
+      "last_seen": "2026-12-19T01:09:48.892871+00:00"
+    },
+    "muse glimmer 15": {
+      "name": "Muse Glimmer 1.5",
+      "type": "product",
+      "sectors": [
+        "open-source 30B local LLM"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-19T01:09:48.892871+00:00",
+      "last_seen": "2026-12-19T01:09:48.892871+00:00"
     }
   },
   "edges": [
@@ -82442,6 +82476,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 18 Dec 2026 16:00:00 +0000",
           "added_at": "2026-12-18T16:10:41.724651+00:00"
+        },
+        {
+          "description": "OpenAI 将 ChatGPT 语音模式切换到支持全双工视频的 GPT-Live-1.2,并通过 API 开放",
+          "article_title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+          "article_url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 19 Dec 2026 00:17:40 +0000",
+          "added_at": "2026-12-19T01:09:48.892871+00:00"
         }
       ]
     },
@@ -82772,6 +82814,66 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 18 Dec 2026 20:48:26 +0000",
           "added_at": "2026-12-18T22:10:35.619186+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "gemini helium",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google 发布中端通用模型 Gemini Helium,称部分编程任务成本效率比上一代中端模型高最多 30%",
+          "article_title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+          "article_url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 19 Dec 2026 00:17:40 +0000",
+          "added_at": "2026-12-19T01:09:48.892871+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "muse glimmer 15",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Meta 以开源许可证发布 300 亿参数、可在消费级 PC 上运行的 Muse Glimmer 1.5,并开源 muse-inference 推理引擎",
+          "article_title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+          "article_url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 19 Dec 2026 00:17:40 +0000",
+          "added_at": "2026-12-19T01:09:48.892871+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gemini helium",
+      "target": "openai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Google 称 Gemini Helium 在 AutomationBench v1.5 上得分 52%,超过 GPT-6.1 Terra(厂商自报)",
+          "article_title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+          "article_url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 19 Dec 2026 00:17:40 +0000",
+          "added_at": "2026-12-19T01:09:48.892871+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gemini helium",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Google 称 Gemini Helium 在 AutomationBench v1.5 上超过 Claude Sonnet 5.5(厂商自报)",
+          "article_title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+          "article_url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 19 Dec 2026 00:17:40 +0000",
+          "added_at": "2026-12-19T01:09:48.892871+00:00"
         }
       ]
     }
@@ -99291,6 +99393,24 @@
       "source_name": "Fight Aging!",
       "published": "Fri, 18 Dec 2026 19:06:38 +0000",
       "added_at": "2026-12-18T22:10:37.568825+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google、OpenAI、Meta 同日发布中端、实时视频和本地开源模型,单价下降与持续视频流共同推高推理调用量,利好推理 GPU、HBM 与数据中心;中端价格战对靠 API 单价撑估值的独立模型公司是压力(各项成绩均为厂商自报)",
+      "article_title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+      "article_url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 19 Dec 2026 00:17:40 +0000",
+      "added_at": "2026-12-19T01:09:49.244369+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Meta 开源 300 亿参数、可在单张消费级 GPU 的 PC 上运行的 Muse Glimmer 1.5 及推理引擎,本地推理的瓶颈转向消费级显存/内存带宽,利好消费级 GPU、大统一内存 SoC 与 DRAM(性能为 Meta 自报)",
+      "article_title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+      "article_url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 19 Dec 2026 00:17:40 +0000",
+      "added_at": "2026-12-19T01:09:49.565333+00:00"
     }
   ]
 }
