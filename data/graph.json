@@ -29984,17 +29984,19 @@
       "name": "Renesas Electronics",
       "type": "company",
       "sectors": [
-        "MCUs / analog / power semiconductors"
+        "MCUs / analog / power semiconductors",
+        "automotive / industrial semiconductors"
       ],
       "sector_tags": [
         "能源板块",
-        "edge AI板块"
+        "edge AI板块",
+        "机器人板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-16T17:11:52.908946+00:00",
-      "last_seen": "2026-12-16T17:11:52.908946+00:00"
+      "last_seen": "2026-12-19T02:09:32.516405+00:00"
     },
     "sharp": {
       "name": "Sharp Corporation",
@@ -32734,6 +32736,36 @@
       "mentions": 1,
       "first_seen": "2026-12-19T01:09:48.892871+00:00",
       "last_seen": "2026-12-19T01:09:48.892871+00:00"
+    },
+    "aras": {
+      "name": "Aras",
+      "type": "company",
+      "sectors": [
+        "product lifecycle management (PLM) software"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-19T02:09:32.516405+00:00",
+      "last_seen": "2026-12-19T02:09:32.516405+00:00"
+    },
+    "altium": {
+      "name": "Altium",
+      "type": "company",
+      "sectors": [
+        "PCB design software"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-19T02:09:32.516405+00:00",
+      "last_seen": "2026-12-19T02:09:32.516405+00:00"
     }
   },
   "edges": [
@@ -82876,6 +82908,36 @@
           "added_at": "2026-12-19T01:09:48.892871+00:00"
         }
       ]
+    },
+    {
+      "source": "renesas electronics",
+      "target": "aras",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Renesas 以 22.5 亿美元现金收购 PLM 软件商 Aras(去年收入超 1.75 亿美元、500 多家客户),预计 2027 年上半年交割",
+          "article_title": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B",
+          "article_url": "https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 19 Dec 2026 02:07:07 +0000",
+          "added_at": "2026-12-19T02:09:32.516405+00:00"
+        }
+      ]
+    },
+    {
+      "source": "renesas electronics",
+      "target": "altium",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Renesas 约两年前以 57 亿美元收购 PCB 设计工具商 Altium,交割后计划用 Aras 技术增强 Altium 的电子设计软件",
+          "article_title": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B",
+          "article_url": "https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/",
+          "source_name": "SiliconANGLE",
+          "published": "Sat, 19 Dec 2026 02:07:07 +0000",
+          "added_at": "2026-12-19T02:09:32.516405+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -99411,6 +99473,24 @@
       "source_name": "SiliconANGLE",
       "published": "Sat, 19 Dec 2026 00:17:40 +0000",
       "added_at": "2026-12-19T01:09:49.565333+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Renesas 22.5 亿美元收购 PLM 软件 Aras,与 Altium 拼出从电路板设计到产品数据管理的工具链,有望增强其车规 MCU/工业芯片这类端侧算力载体的客户粘性;软件带动芯片销售的传导链较长,整合效果待观察",
+      "article_title": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B",
+      "article_url": "https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 19 Dec 2026 02:07:07 +0000",
+      "added_at": "2026-12-19T02:09:32.789702+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Renesas 互联设备业务给工业机器人供芯片,收购 Aras 后可为产品变体多、研发数据复杂的工业自动化客户提供设计-数据管理一体化工具,间接利好工业机器人研发效率;交割在 2027 上半年,属远期利好",
+      "article_title": "Chipmaker Renesas to acquire industrial software provider Aras for $2.25B",
+      "article_url": "https://siliconangle.com/2026/12/18/chipmaker-renesas-to-acquire-industrial-software-provider-aras-for-2-25b/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 19 Dec 2026 02:07:07 +0000",
+      "added_at": "2026-12-19T02:09:33.062548+00:00"
     }
   ]
 }
