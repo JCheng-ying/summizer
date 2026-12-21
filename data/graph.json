@@ -579,9 +579,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 117,
+      "mentions": 118,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T00:10:08.703581+00:00"
+      "last_seen": "2026-12-21T12:10:50.272287+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -1348,7 +1348,8 @@
         "computing / quantum",
         "enterprise IT",
         "quantum computing / hybrid cloud",
-        "superconducting quantum computing / IT"
+        "superconducting quantum computing / IT",
+        "quantum computing / cloud"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -1356,9 +1357,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 34,
+      "mentions": 35,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-18T16:10:39.925886+00:00"
+      "last_seen": "2026-12-21T12:10:49.040718+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -4921,9 +4922,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 19,
+      "mentions": 20,
       "first_seen": "2026-11-02T01:41:24.097297+00:00",
-      "last_seen": "2026-12-16T17:11:54.455964+00:00"
+      "last_seen": "2026-12-21T12:10:50.272287+00:00"
     },
     "krafton": {
       "name": "Krafton",
@@ -5745,16 +5746,17 @@
         "heavy equipment / gas generators",
         "gas generators / power equipment",
         "gas generator sets / heavy equipment",
-        "on-site gas generation equipment"
+        "on-site gas generation equipment",
+        "power generation equipment"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "CAT",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-06T07:01:17.557746+00:00",
-      "last_seen": "2026-12-14T14:10:22.664447+00:00"
+      "last_seen": "2026-12-21T12:10:50.272287+00:00"
     },
     "onepwr": {
       "name": "OnePWR",
@@ -7786,16 +7788,17 @@
       "sectors": [
         "Indian government computing R&D",
         "Indian government advanced computing centre",
-        "Indian national HPC / quantum platform (Qniverse)"
+        "Indian national HPC / quantum platform (Qniverse)",
+        "Indian government advanced computing R&D"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-12T04:06:40.101618+00:00",
-      "last_seen": "2026-12-03T14:10:00.423336+00:00"
+      "last_seen": "2026-12-21T12:10:49.040718+00:00"
     },
     "nedo": {
       "name": "NEDO",
@@ -32833,6 +32836,81 @@
       "mentions": 1,
       "first_seen": "2026-12-21T11:10:39.218962+00:00",
       "last_seen": "2026-12-21T11:10:39.218962+00:00"
+    },
+    "amaravati quantum valley": {
+      "name": "Amaravati Quantum Valley",
+      "type": "institution",
+      "sectors": [
+        "Andhra Pradesh state quantum technology hub"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T12:10:49.040718+00:00",
+      "last_seen": "2026-12-21T12:10:49.040718+00:00"
+    },
+    "srm institute of science and": {
+      "name": "SRM Institute of Science and Technology",
+      "type": "institution",
+      "sectors": [
+        "university / secure quantum communication"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T12:10:49.040718+00:00",
+      "last_seen": "2026-12-21T12:10:49.040718+00:00"
+    },
+    "cdot": {
+      "name": "C-DOT",
+      "type": "institution",
+      "sectors": [
+        "Indian government telecom R&D"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T12:10:49.040718+00:00",
+      "last_seen": "2026-12-21T12:10:49.040718+00:00"
+    },
+    "seoul metropolitan government": {
+      "name": "Seoul Metropolitan Government",
+      "type": "institution",
+      "sectors": [
+        "city government / quantum industry policy"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T12:10:49.659161+00:00",
+      "last_seen": "2026-12-21T12:10:49.659161+00:00"
+    },
+    "korea quantum industry association": {
+      "name": "Korea Quantum Industry Association",
+      "type": "institution",
+      "sectors": [
+        "industry association"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T12:10:49.659161+00:00",
+      "last_seen": "2026-12-21T12:10:49.659161+00:00"
     }
   },
   "edges": [
@@ -39491,6 +39569,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 16 Dec 2026 16:41:40 +0000",
           "added_at": "2026-12-16T17:11:54.455964+00:00"
+        },
+        {
+          "description": "据报道 Anthropic 与 Nscale 签约约 450 亿美元,使用 Monarch 园区 460MW 容量;园区因融资未落实暂停,且发生部分建筑坍塌",
+          "article_title": "Nscale's paused Monarch Compute Campus suffered partial building collapse - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 11:38:33 +0000",
+          "added_at": "2026-12-21T12:10:50.272287+00:00"
         }
       ]
     },
@@ -72912,6 +72998,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 14 Dec 2026 13:56:34 +0000",
           "added_at": "2026-12-14T14:10:22.664447+00:00"
+        },
+        {
+          "description": "Monarch 园区计划由 Caterpillar G3500 系列快速响应燃气发电机组供电",
+          "article_title": "Nscale's paused Monarch Compute Campus suffered partial building collapse - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 11:38:33 +0000",
+          "added_at": "2026-12-21T12:10:50.272287+00:00"
         }
       ]
     },
@@ -83260,6 +83354,66 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 21 Dec 2026 10:46:29 +0000",
           "added_at": "2026-12-21T11:10:39.218962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amaravati quantum valley",
+      "target": "ibm",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Quantum Leap Day 活动上团队与 IBM 合作现场运行两个量子算法,IBM Research 代表出席",
+          "article_title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
+          "article_url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 21 Dec 2026 10:56:32 +0000",
+          "added_at": "2026-12-21T12:10:49.040718+00:00"
+        }
+      ]
+    },
+    {
+      "source": "srm institute of science and",
+      "target": "cdot",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方在 Amaravati 建立安全量子通信中心和测试床",
+          "article_title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
+          "article_url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 21 Dec 2026 10:56:32 +0000",
+          "added_at": "2026-12-21T12:10:49.040718+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cdac",
+      "target": "amaravati quantum valley",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "C-DAC 在 Amaravati 活动上与一家公共部门银行启动量子网络安全中心,并开设研究办公室",
+          "article_title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
+          "article_url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 21 Dec 2026 10:56:32 +0000",
+          "added_at": "2026-12-21T12:10:49.040718+00:00"
+        }
+      ]
+    },
+    {
+      "source": "seoul metropolitan government",
+      "target": "korea quantum industry association",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "签署 MoU,在发掘量子技术需求企业、联合开发、示范与商业化全流程合作",
+          "article_title": "Seoul Plans 14.3 Billion Won Investment in Quantum Industry for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/21/seoul-14-3-billion-won-quantum-industry-investment-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 21 Dec 2026 10:38:53 +0000",
+          "added_at": "2026-12-21T12:10:49.659161+00:00"
         }
       ]
     }
@@ -99968,6 +100122,42 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 21 Dec 2026 10:46:29 +0000",
       "added_at": "2026-12-21T11:10:39.535925+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "印度安得拉邦 Amaravati Quantum Valley 计划发布首颗国内设计量子芯片,并宣布开放量子代工厂、本地控制/电源系统及向美国出口低温线缆,显示新进入者从低温与控制配套件切入量子供应链;仅为活动预告,无性能数据与订单金额",
+      "article_title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
+      "article_url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 10:56:32 +0000",
+      "added_at": "2026-12-21T12:10:49.356565+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "首尔 2027 年投入 143 亿韩元(2030 年前共 631 亿)推动量子转型,近三分之二预算用于生物、金融、AI 场景的用例验证,体现政府需求侧持续培育,利好量子云与算法软件层;金额小,属温和利好",
+      "article_title": "Seoul Plans 14.3 Billion Won Investment in Quantum Industry for 2027",
+      "article_url": "https://thequantuminsider.com/2026/12/21/seoul-14-3-billion-won-quantum-industry-investment-2027/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 10:38:53 +0000",
+      "added_at": "2026-12-21T12:10:49.970241+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nscale 已因融资暂停的 Monarch 园区又遭部分坍塌,叠加挪威站点泄漏与火灾,neocloud 资本与执行双重风险上升;Anthropic 460MW 算力需求不变,将流向资产负债表更强的超大规模云与头部 neocloud,利空激进扩张型 neocloud",
+      "article_title": "Nscale's paused Monarch Compute Campus suffered partial building collapse - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 11:38:33 +0000",
+      "added_at": "2026-12-21T12:10:50.582500+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Monarch 园区采用 Caterpillar 燃气机组现场供电的逻辑不变,但项目融资未落实且发生坍塌,具体设备订单节奏存在推迟风险;对现场发电需求整体趋势影响有限",
+      "article_title": "Nscale's paused Monarch Compute Campus suffered partial building collapse - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 11:38:33 +0000",
+      "added_at": "2026-12-21T12:10:50.887969+00:00"
     }
   ]
 }
