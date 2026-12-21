@@ -469,9 +469,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 95,
+      "mentions": 96,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T18:11:21.235729+00:00"
+      "last_seen": "2026-12-21T19:10:09.666768+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -581,9 +581,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 119,
+      "mentions": 120,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T15:10:52.087355+00:00"
+      "last_seen": "2026-12-21T19:10:09.666768+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -7096,16 +7096,17 @@
         "AI safety evaluation",
         "AI evaluation",
         "AI safety research nonprofit",
-        "independent AI capability evaluation"
+        "independent AI capability evaluation",
+        "independent AI safety evaluation"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-10T05:12:46.498387+00:00",
-      "last_seen": "2026-12-18T22:10:35.619186+00:00"
+      "last_seen": "2026-12-21T19:10:09.666768+00:00"
     },
     "culper research": {
       "name": "Culper Research",
@@ -84517,6 +84518,36 @@
           "added_at": "2026-12-21T18:11:22.106099+00:00"
         }
       ]
+    },
+    {
+      "source": "metr",
+      "target": "anthropic",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "METR 是与 Anthropic 合作做安全审计的独立评估机构之一",
+          "article_title": "Another AI employee leaves Google over frontier pacing concerns",
+          "article_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 18:13:37 +0000",
+          "added_at": "2026-12-21T19:10:09.666768+00:00"
+        }
+      ]
+    },
+    {
+      "source": "metr",
+      "target": "openai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "METR 是与 OpenAI 合作做安全审计的独立评估机构之一",
+          "article_title": "Another AI employee leaves Google over frontier pacing concerns",
+          "article_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 18:13:37 +0000",
+          "added_at": "2026-12-21T19:10:09.666768+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -101448,6 +101479,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 21 Dec 2026 17:00:00 +0000",
       "added_at": "2026-12-21T18:11:22.419532+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Google DeepMind 可解释性负责人 Neel Nanda 以'AI 走得太快'为由离职加入 METR,称读 chain-of-thought 的安全窗口只剩 6–12 个月并支持 SB 27 算力上限;瓶颈是可信安全审计能力,监管预期对前沿训练算力需求偏利空,第三方评估/可解释性层相对受益,SB 27 仍是提案",
+      "article_title": "Another AI employee leaves Google over frontier pacing concerns",
+      "article_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 21 Dec 2026 18:13:37 +0000",
+      "added_at": "2026-12-21T19:10:09.981907+00:00"
     }
   ]
 }
