@@ -581,9 +581,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 120,
+      "mentions": 121,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T19:10:09.666768+00:00"
+      "last_seen": "2026-12-21T20:10:02.185538+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -20861,14 +20861,15 @@
       "name": "Autodesk",
       "type": "company",
       "sectors": [
-        "design software"
+        "design software",
+        "CAD software"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": "ADSK",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T19:11:30.486545+00:00",
-      "last_seen": "2026-12-01T19:11:30.486545+00:00"
+      "last_seen": "2026-12-21T20:10:02.185538+00:00"
     },
     "box": {
       "name": "Box",
@@ -33343,6 +33344,19 @@
       "mentions": 1,
       "first_seen": "2026-12-21T18:11:22.106099+00:00",
       "last_seen": "2026-12-21T18:11:22.106099+00:00"
+    },
+    "unity": {
+      "name": "Unity Technologies",
+      "type": "company",
+      "sectors": [
+        "game engine"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "U",
+      "mentions": 1,
+      "first_seen": "2026-12-21T20:10:02.185538+00:00",
+      "last_seen": "2026-12-21T20:10:02.185538+00:00"
     }
   },
   "edges": [
@@ -84548,6 +84562,36 @@
           "added_at": "2026-12-21T19:10:09.666768+00:00"
         }
       ]
+    },
+    {
+      "source": "unity",
+      "target": "anthropic",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Unity 早期测试预发布版 Opus 5.6,用它搭建了蒙特利尔办公室的实时模型",
+          "article_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "article_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 19:30:00 +0000",
+          "added_at": "2026-12-21T20:10:02.185538+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "autodesk",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Claude 新增可编辑、可导出 CAD 的 3D Build artifact,文章认为可能冲击 Autodesk 等 CAD 软件的订阅业务,实际效果有待检验",
+          "article_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "article_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 19:30:00 +0000",
+          "added_at": "2026-12-21T20:10:02.185538+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -101488,6 +101532,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 21 Dec 2026 18:13:37 +0000",
       "added_at": "2026-12-21T19:10:09.981907+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic 发布 Sonnet 5.6 和 Opus 5.6,新增 3D Build 且价格不变,单位价格能力提升有利于用量和推理算力需求,温和利好;瓶颈在几何精度与可制造性验证,低端建模软件偏利空;能力描述主要来自厂商,未经独立验证",
+      "article_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "article_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 21 Dec 2026 19:30:00 +0000",
+      "added_at": "2026-12-21T20:10:02.502092+00:00"
     }
   ]
 }
