@@ -33359,6 +33359,126 @@
       "mentions": 1,
       "first_seen": "2026-12-21T20:10:02.185538+00:00",
       "last_seen": "2026-12-21T20:10:02.185538+00:00"
+    },
+    "desert ant labs": {
+      "name": "Desert Ant Labs",
+      "type": "company",
+      "sectors": [
+        "on-device AI models / inference engine"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T23:10:43.295972+00:00",
+      "last_seen": "2026-12-21T23:10:43.295972+00:00"
+    },
+    "ant kernels": {
+      "name": "Ant Kernels",
+      "type": "product",
+      "sectors": [
+        "on-device inference engine"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T23:10:43.295972+00:00",
+      "last_seen": "2026-12-21T23:10:43.295972+00:00"
+    },
+    "plural": {
+      "name": "Plural",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T23:10:43.295972+00:00",
+      "last_seen": "2026-12-21T23:10:43.295972+00:00"
+    },
+    "relentless": {
+      "name": "Relentless",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T23:10:43.295972+00:00",
+      "last_seen": "2026-12-21T23:10:43.295972+00:00"
+    },
+    "speedinvest": {
+      "name": "Speedinvest",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T23:10:43.295972+00:00",
+      "last_seen": "2026-12-21T23:10:43.295972+00:00"
+    },
+    "nphard ventures": {
+      "name": "NP-Hard Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T23:10:43.295972+00:00",
+      "last_seen": "2026-12-21T23:10:43.295972+00:00"
+    },
+    "tq ventures": {
+      "name": "TQ Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T23:10:43.295972+00:00",
+      "last_seen": "2026-12-21T23:10:43.295972+00:00"
+    },
+    "point nine": {
+      "name": "Point Nine",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T23:10:43.295972+00:00",
+      "last_seen": "2026-12-21T23:10:43.295972+00:00"
     }
   },
   "edges": [
@@ -84633,6 +84753,111 @@
           "added_at": "2026-12-21T22:10:44.245635+00:00"
         }
       ]
+    },
+    {
+      "source": "plural",
+      "target": "desert ant labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "共同领投 Desert Ant Labs 2100 万欧元(约 2250 万美元)种子轮",
+          "article_title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+          "article_url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:01:14 +0000",
+          "added_at": "2026-12-21T23:10:43.295972+00:00"
+        }
+      ]
+    },
+    {
+      "source": "relentless",
+      "target": "desert ant labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Mapbox 联合创始人 Eric Gundersen 的风投机构,共同领投 Desert Ant Labs 种子轮",
+          "article_title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+          "article_url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:01:14 +0000",
+          "added_at": "2026-12-21T23:10:43.295972+00:00"
+        }
+      ]
+    },
+    {
+      "source": "speedinvest",
+      "target": "desert ant labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 Desert Ant Labs 种子轮",
+          "article_title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+          "article_url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:01:14 +0000",
+          "added_at": "2026-12-21T23:10:43.295972+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nphard ventures",
+      "target": "desert ant labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 Desert Ant Labs 种子轮",
+          "article_title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+          "article_url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:01:14 +0000",
+          "added_at": "2026-12-21T23:10:43.295972+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tq ventures",
+      "target": "desert ant labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 Desert Ant Labs 种子轮",
+          "article_title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+          "article_url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:01:14 +0000",
+          "added_at": "2026-12-21T23:10:43.295972+00:00"
+        }
+      ]
+    },
+    {
+      "source": "point nine",
+      "target": "desert ant labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 Desert Ant Labs 种子轮",
+          "article_title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+          "article_url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:01:14 +0000",
+          "added_at": "2026-12-21T23:10:43.295972+00:00"
+        }
+      ]
+    },
+    {
+      "source": "desert ant labs",
+      "target": "ant kernels",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Ant Kernels 是 Desert Ant Labs 自研的端侧推理引擎,运行其 18 个单任务小模型",
+          "article_title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+          "article_url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:01:14 +0000",
+          "added_at": "2026-12-21T23:10:43.295972+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -101636,6 +101861,33 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 21 Dec 2026 21:25:46 +0000",
       "added_at": "2026-12-21T22:10:46.458520+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "Desert Ant Labs 融资 2250 万美元,用单任务小模型加自研引擎把转写、脱敏等任务放到手机上运行并按设备收费,利好端侧芯片和端侧推理软件;性能数据为公司自测,未经独立验证,平台方内置同类功能是主要风险",
+      "article_title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+      "article_url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 23:01:14 +0000",
+      "added_at": "2026-12-21T23:10:43.604420+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "端侧小模型分流的是低价值、高重复的云端请求,复杂推理和训练仍留在数据中心,公司自己也规划云端推理,对 AI板块影响偏中性",
+      "article_title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+      "article_url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 23:01:14 +0000",
+      "added_at": "2026-12-21T23:10:43.913624+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "线虫研究提示核仁过量生产核糖体可能压垮蛋白稳态,为蛋白聚集提供更上游的解释,方向偏正面但强度很弱:尚无哺乳动物验证,也没有测试药物,不构成近期催化",
+      "article_title": "Nucleolar Aging May Overwhelm Cells’ Protein Handling",
+      "article_url": "https://lifespan.io/nucleolar-aging-may-overwhelm-cells-protein-handling/",
+      "source_name": "Lifespan.io",
+      "published": "Mon, 21 Dec 2026 23:08:09 +0000",
+      "added_at": "2026-12-21T23:10:44.726873+00:00"
     }
   ]
 }
