@@ -274,9 +274,9 @@
         "GPUs / AI computing",
         "AI GPUs / networking"
       ],
-      "mentions": 209,
+      "mentions": 210,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-21T00:10:08.703581+00:00",
+      "last_seen": "2026-12-21T11:10:39.218962+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -616,7 +616,8 @@
         "cloud infrastructure",
         "cloud / AI data centers",
         "database / cloud",
-        "cloud infrastructure & database"
+        "cloud infrastructure & database",
+        "cloud / AI infrastructure"
       ],
       "sector_tags": [
         "AI板块",
@@ -624,9 +625,9 @@
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 19,
+      "mentions": 20,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-16T17:11:57.944994+00:00"
+      "last_seen": "2026-12-21T11:10:39.218962+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -6573,9 +6574,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-09T06:06:09.263035+00:00",
-      "last_seen": "2026-12-01T17:11:40.472139+00:00"
+      "last_seen": "2026-12-21T11:10:39.218962+00:00"
     },
     "megaspeed": {
       "name": "Megaspeed",
@@ -17862,16 +17863,17 @@
       "name": "Epochal AI",
       "type": "company",
       "sectors": [
-        "AI training data / predictive model training environments"
+        "AI training data / predictive model training environments",
+        "predictive AI / training environments"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T02:11:06.687372+00:00",
-      "last_seen": "2026-11-25T02:11:06.687372+00:00"
+      "last_seen": "2026-12-21T11:10:39.218962+00:00"
     },
     "guodong zhang": {
       "name": "Guodong Zhang",
@@ -24937,16 +24939,17 @@
       "name": "Federal Ministry of Research, Technology and Space (BMFTR)",
       "type": "institution",
       "sectors": [
-        "German government research ministry"
+        "German government research ministry",
+        "German federal research funding"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T09:11:08.638460+00:00",
-      "last_seen": "2026-12-08T09:11:08.638460+00:00"
+      "last_seen": "2026-12-21T11:10:38.590189+00:00"
     },
     "notch compute": {
       "name": "Notch Compute",
@@ -27524,14 +27527,17 @@
       "name": "Jane Street",
       "type": "company",
       "sectors": [
-        "trading firm / investor"
+        "trading firm / investor",
+        "quantitative trading"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-11T17:12:48.740910+00:00",
-      "last_seen": "2026-12-16T18:11:42.583600+00:00"
+      "last_seen": "2026-12-21T11:10:39.218962+00:00"
     },
     "sea limited": {
       "name": "Sea Limited",
@@ -32784,6 +32790,49 @@
       "mentions": 1,
       "first_seen": "2026-12-21T10:10:52.563904+00:00",
       "last_seen": "2026-12-21T10:10:52.563904+00:00"
+    },
+    "fraunhofer iof": {
+      "name": "Fraunhofer IOF",
+      "type": "institution",
+      "sectors": [
+        "applied optics / quantum communication research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T11:10:38.590189+00:00",
+      "last_seen": "2026-12-21T11:10:38.590189+00:00"
+    },
+    "physikalischtechnische bundesanstalt ptb": {
+      "name": "Physikalisch-Technische Bundesanstalt (PTB)",
+      "type": "institution",
+      "sectors": [
+        "national metrology institute / quantum communication"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T11:10:38.590189+00:00",
+      "last_seen": "2026-12-21T11:10:38.590189+00:00"
+    },
+    "nydig": {
+      "name": "NYDIG",
+      "type": "company",
+      "sectors": [
+        "bitcoin financial services / mining"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T11:10:39.218962+00:00",
+      "last_seen": "2026-12-21T11:10:39.218962+00:00"
     }
   },
   "edges": [
@@ -83093,6 +83142,126 @@
           "added_at": "2026-12-21T10:10:52.563904+00:00"
         }
       ]
+    },
+    {
+      "source": "federal ministry of research and space bmftr",
+      "target": "fraunhofer iof",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "BMFTR 拨款约 900 万欧元资助 OrQa 量子通信伞形项目,由 Fraunhofer IOF 共同协调",
+          "article_title": "Germany Launches €9 Million Quantum Communication Project OrQa",
+          "article_url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 21 Dec 2026 09:42:36 +0000",
+          "added_at": "2026-12-21T11:10:38.590189+00:00"
+        }
+      ]
+    },
+    {
+      "source": "federal ministry of research and space bmftr",
+      "target": "physikalischtechnische bundesanstalt ptb",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "BMFTR 资助的 OrQa 项目由 PTB 共同协调",
+          "article_title": "Germany Launches €9 Million Quantum Communication Project OrQa",
+          "article_url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 21 Dec 2026 09:42:36 +0000",
+          "added_at": "2026-12-21T11:10:38.590189+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fraunhofer iof",
+      "target": "physikalischtechnische bundesanstalt ptb",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "两家共同协调 13 家研究机构组成的 OrQa 联合体,推动德国量子通信研究成果转化(2026-2030)",
+          "article_title": "Germany Launches €9 Million Quantum Communication Project OrQa",
+          "article_url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 21 Dec 2026 09:42:36 +0000",
+          "added_at": "2026-12-21T11:10:38.590189+00:00"
+        }
+      ]
+    },
+    {
+      "source": "epochal ai",
+      "target": "crusoe",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Epochal 与 Crusoe Cloud 签四年多年协议,在 Nvidia HGX B300 专用集群和 Crusoe Managed Inference 上运行训练、推理数据生成和存储",
+          "article_title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
+          "article_url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:46:29 +0000",
+          "added_at": "2026-12-21T11:10:39.218962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "crusoe",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Crusoe 为 Epochal 提供 Nvidia HGX H200 集群(12 天交付)及后续 HGX B300 + InfiniBand 系统",
+          "article_title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
+          "article_url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:46:29 +0000",
+          "added_at": "2026-12-21T11:10:39.218962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jane street",
+      "target": "crusoe",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Jane Street 是 Crusoe Cloud 的客户之一",
+          "article_title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
+          "article_url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:46:29 +0000",
+          "added_at": "2026-12-21T11:10:39.218962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "crusoe",
+      "target": "oracle",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Crusoe 与 Oracle 在德州为 OpenAI Stargate 项目共建大型数据中心园区",
+          "article_title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
+          "article_url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:46:29 +0000",
+          "added_at": "2026-12-21T11:10:39.218962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nydig",
+      "target": "crusoe",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Crusoe 转型 GPU 云后把加密挖矿业务出售给 NYDIG",
+          "article_title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
+          "article_url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:46:29 +0000",
+          "added_at": "2026-12-21T11:10:39.218962+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -99781,6 +99950,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 21 Dec 2026 10:00:00 +0000",
       "added_at": "2026-12-21T10:10:53.180301+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利益相关:项目方新闻稿。德国 BMFTR 拨约 900 万欧元资助 13 家研究机构组成的 OrQa 伞形项目,针对量子通信的标准、监管和转化障碍,确认欧洲公共资金持续推动 QKD 走向基础设施;纯学术联合体、金额小,对产业格局直接影响有限",
+      "article_title": "Germany Launches €9 Million Quantum Communication Project OrQa",
+      "article_url": "https://thequantuminsider.com/2026/12/21/germany-launches-9-million-quantum-communication-project-orqa/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 09:42:36 +0000",
+      "added_at": "2026-12-21T11:10:38.904911+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Epochal 与 Crusoe 签四年 Nvidia HGX B300 + InfiniBand 合同,并使用托管推理,显示 neocloud 靠交付速度(12 天交付 H200)抢初创模型公司订单,利好 Nvidia 与能快速交付的 neocloud;客户商业模式未验证,合同金额未披露",
+      "article_title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
+      "article_url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 10:46:29 +0000",
+      "added_at": "2026-12-21T11:10:39.535925+00:00"
     }
   ]
 }
