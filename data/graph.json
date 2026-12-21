@@ -468,9 +468,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 91,
+      "mentions": 92,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T00:10:08.703581+00:00"
+      "last_seen": "2026-12-21T15:10:52.087355+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -507,7 +507,8 @@
         "cloud / AI models",
         "hyperscaler / AWS",
         "cloud / Amazon Leo constellation",
-        "hyperscale cloud / AI data centers"
+        "hyperscale cloud / AI data centers",
+        "e-commerce / cloud / agentic commerce"
       ],
       "sector_tags": [
         "AI板块",
@@ -519,9 +520,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 75,
+      "mentions": 76,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T10:10:52.563904+00:00"
+      "last_seen": "2026-12-21T15:10:51.467531+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -579,9 +580,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 118,
+      "mentions": 119,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T12:10:50.272287+00:00"
+      "last_seen": "2026-12-21T15:10:52.087355+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -24594,9 +24595,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-12-08T00:11:27.984776+00:00",
-      "last_seen": "2026-12-16T04:09:26.451999+00:00"
+      "last_seen": "2026-12-21T15:10:51.467531+00:00"
     },
     "jeff bezos": {
       "name": "Jeff Bezos",
@@ -34214,6 +34215,14 @@
           "source_name": "SiliconANGLE",
           "published": "Sun, 20 Dec 2026 23:25:11 +0000",
           "added_at": "2026-12-21T00:10:08.703581+00:00"
+        },
+        {
+          "description": "两家先后公布内部 perplexity/能力曲线讨论共同'定速'上限,但各自在内部代码库上用不同单位测损失,数值不可比;Anthropic 主张补充综合能力指数与规避监控能力指标",
+          "article_title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+          "article_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 14:34:10 +0000",
+          "added_at": "2026-12-21T15:10:52.087355+00:00"
         }
       ]
     },
@@ -83658,6 +83667,21 @@
           "added_at": "2026-12-21T14:10:57.941365+00:00"
         }
       ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "instinct",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Amazon 通过 Shopping MCP 允许 Instinct 的 AI 代理浏览其商品目录做推荐,但结账须跳转到 Alexa for Shopping;Amazon 付费推广卖家的广告也可出现在 Instinct 推荐中",
+          "article_title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "article_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 14:52:36 +0000",
+          "added_at": "2026-12-21T15:10:51.467531+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -100454,6 +100478,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 21 Dec 2026 13:11:25 +0000",
       "added_at": "2026-12-21T14:10:58.248723+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Amazon 通过 Shopping MCP 让 Instinct 浏览目录但结账必须转给 Alexa,并把付费广告延伸进第三方 agent 推荐;agentic commerce 的瓶颈在平台控制的交易闭环,受益层是握有目录/支付/广告的大平台,独立 agent 只拿到引流角色",
+      "article_title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "article_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 21 Dec 2026 14:52:36 +0000",
+      "added_at": "2026-12-21T15:10:51.776100+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "METR 显示 GPT-4o 与 o1 预训练 perplexity 相同,Aether 估计 perplexity 冻结后能力仍以约 52% 速度提升;以 perplexity 定速会把竞争推向 RL/后训练与推理侧,对推理算力与 RL 环境、评测、监控层是结构性支撑,增长结构转移而非停止",
+      "article_title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "article_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 21 Dec 2026 14:34:10 +0000",
+      "added_at": "2026-12-21T15:10:52.399114+00:00"
     }
   ]
 }
