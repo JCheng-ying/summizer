@@ -274,9 +274,9 @@
         "GPUs / AI computing",
         "AI GPUs / networking"
       ],
-      "mentions": 210,
+      "mentions": 211,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-21T11:10:39.218962+00:00",
+      "last_seen": "2026-12-21T13:10:19.898484+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -32911,6 +32911,66 @@
       "mentions": 1,
       "first_seen": "2026-12-21T12:10:49.659161+00:00",
       "last_seen": "2026-12-21T12:10:49.659161+00:00"
+    },
+    "codeant ai": {
+      "name": "CodeAnt AI",
+      "type": "company",
+      "sectors": [
+        "AI code security / AI pentesting"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T13:10:19.898484+00:00",
+      "last_seen": "2026-12-21T13:10:19.898484+00:00"
+    },
+    "daytona": {
+      "name": "Daytona",
+      "type": "company",
+      "sectors": [
+        "AI agent sandbox cloud"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T13:10:19.898484+00:00",
+      "last_seen": "2026-12-21T13:10:19.898484+00:00"
+    },
+    "sysbox": {
+      "name": "Sysbox",
+      "type": "product",
+      "sectors": [
+        "open-source container runtime"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T13:10:19.898484+00:00",
+      "last_seen": "2026-12-21T13:10:19.898484+00:00"
+    },
+    "docker": {
+      "name": "Docker",
+      "type": "company",
+      "sectors": [
+        "container platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T13:10:19.898484+00:00",
+      "last_seen": "2026-12-21T13:10:19.898484+00:00"
     }
   },
   "edges": [
@@ -83416,6 +83476,66 @@
           "added_at": "2026-12-21T12:10:49.659161+00:00"
         }
       ]
+    },
+    {
+      "source": "daytona",
+      "target": "sysbox",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Daytona 的 AI Agent 沙箱运行在 Sysbox 容器运行时之上",
+          "article_title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+          "article_url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 13:00:24 +0000",
+          "added_at": "2026-12-21T13:10:19.898484+00:00"
+        }
+      ]
+    },
+    {
+      "source": "docker",
+      "target": "sysbox",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Sysbox 由 Docker 旗下 Nestybox 维护,Docker 在 Sysbox 0.7.2/企业版 0.7.10 中修复两个漏洞",
+          "article_title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+          "article_url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 13:00:24 +0000",
+          "added_at": "2026-12-21T13:10:19.898484+00:00"
+        }
+      ]
+    },
+    {
+      "source": "codeant ai",
+      "target": "daytona",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "CodeAnt 研究员串联 Sysbox 两个漏洞(SyncJack)取得 Daytona 七台 CPU runner 与一台 H100 节点 root 权限,并向 Daytona 披露,Daytona 三天后热修复",
+          "article_title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+          "article_url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 13:00:24 +0000",
+          "added_at": "2026-12-21T13:10:19.898484+00:00"
+        }
+      ]
+    },
+    {
+      "source": "daytona",
+      "target": "nvidia",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Daytona GPU runner 节点搭载八块 Nvidia H100",
+          "article_title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+          "article_url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 13:00:24 +0000",
+          "added_at": "2026-12-21T13:10:19.898484+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -100158,6 +100278,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 21 Dec 2026 11:38:33 +0000",
       "added_at": "2026-12-21T12:10:50.887969+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Aggreko 在北美推出数据中心 UPS 租赁车队(最高 500kW 可并联 N+1),与临时发电机、BESS 打包,显示电力设备交付/并网时间差催生'先租后买'的临时电源需求,利好 UPS、储能与临时电力租赁层;公司产品发布,规模未披露",
+      "article_title": "Aggreko launches UPS rental fleet for North American data center customers",
+      "article_url": "https://www.datacenterdynamics.com/en/news/aggreko-launches-ups-rental-fleet-for-north-american-data-center-customers/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 12:35:27 +0000",
+      "added_at": "2026-12-21T13:10:19.340800+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "CodeAnt(利益相关的安全厂商)披露 Sysbox 两漏洞让其取得 Daytona Agent 云 root 及区域明文密钥访问,暴露共享容器沙箱的结构性风险;利好微虚拟机/机密计算隔离与 Agent 身份密钥管理层,对靠高密度共享压价的沙箱平台短期承压",
+      "article_title": "Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona’s AI agent cloud",
+      "article_url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 13:00:24 +0000",
+      "added_at": "2026-12-21T13:10:20.217524+00:00"
     }
   ]
 }
