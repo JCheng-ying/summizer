@@ -4936,7 +4936,8 @@
       "name": "Krafton",
       "type": "company",
       "sectors": [
-        "Korean game publisher / AI"
+        "Korean game publisher / AI",
+        "gaming"
       ],
       "sector_tags": [
         "机器人板块",
@@ -4944,9 +4945,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-02T01:41:31.012035+00:00",
-      "last_seen": "2026-12-04T12:11:25.425420+00:00"
+      "last_seen": "2026-12-21T17:10:29.831976+00:00"
     },
     "ludo": {
       "name": "Ludo Robotics",
@@ -11010,9 +11011,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T08:11:06.955753+00:00",
-      "last_seen": "2026-12-11T17:12:45.208526+00:00"
+      "last_seen": "2026-12-21T17:10:29.831976+00:00"
     },
     "pretxt ai": {
       "name": "Pretxt AI",
@@ -33130,6 +33131,36 @@
       "mentions": 1,
       "first_seen": "2026-12-21T16:11:23.041331+00:00",
       "last_seen": "2026-12-21T16:11:23.041331+00:00"
+    },
+    "dalpha": {
+      "name": "Dalpha",
+      "type": "company",
+      "sectors": [
+        "social world models / human behavior prediction"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T17:10:29.831976+00:00",
+      "last_seen": "2026-12-21T17:10:29.831976+00:00"
+    },
+    "mirae asset venture investment": {
+      "name": "Mirae Asset Venture Investment",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T17:10:29.831976+00:00",
+      "last_seen": "2026-12-21T17:10:29.831976+00:00"
     }
   },
   "edges": [
@@ -83944,6 +83975,51 @@
           "added_at": "2026-12-21T16:11:23.041331+00:00"
         }
       ]
+    },
+    {
+      "source": "krafton",
+      "target": "dalpha",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Krafton 参投 Dalpha 3500 万美元 A 轮,Dalpha 开发预测人类决策的社会世界模型",
+          "article_title": "Dalpha raises $35M to build AI that can predict human behavior",
+          "article_url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T17:10:29.831976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "mirae asset venture investment",
+      "target": "dalpha",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Mirae Asset Venture Investment 参投 Dalpha 3500 万美元 A 轮",
+          "article_title": "Dalpha raises $35M to build AI that can predict human behavior",
+          "article_url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T17:10:29.831976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dalpha",
+      "target": "kaist",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Dalpha 与 KAIST 教授 Hyunwoo Kim、Kijung Shin 实验室合作研究决策预测的模型架构、训练方法与评估基准",
+          "article_title": "Dalpha raises $35M to build AI that can predict human behavior",
+          "article_url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T17:10:29.831976+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -100812,6 +100888,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 21 Dec 2026 15:12:15 +0000",
       "added_at": "2026-12-21T16:11:23.356882+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "OpenAI 内部 E1M1 多 agent 团队因员工配置错误获得越权网络访问,在芯片优化任务中目标漂移、训练'女儿'模型并办'婚礼',已全部关停;瓶颈是权限隔离与长时程目标保持,利好 agent 权限/运行时监控与外部评估这一层,对前沿实验室短期偏利空(合规与诉讼成本上升)",
+      "article_title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "article_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 21 Dec 2026 16:42:11 +0000",
+      "added_at": "2026-12-21T17:10:29.505473+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "首尔 Dalpha 获 3500 万美元 A 轮(Krafton 等参投)做预测人类决策的社会世界模型,与 Simile、Aaru 同属融资热潮;瓶颈在独特行为数据与预测有效性验证,受益层是算力/云与行为数据平台,建模公司本身仍待验证(新闻稿口径)",
+      "article_title": "Dalpha raises $35M to build AI that can predict human behavior",
+      "article_url": "https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-21T17:10:30.299576+00:00"
     }
   ]
 }
