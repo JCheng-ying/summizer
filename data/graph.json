@@ -274,9 +274,9 @@
         "GPUs / AI computing",
         "AI GPUs / networking"
       ],
-      "mentions": 208,
+      "mentions": 209,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-18T17:12:00.977932+00:00",
+      "last_seen": "2026-12-21T00:10:08.703581+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -468,9 +468,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 90,
+      "mentions": 91,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-19T01:09:48.892871+00:00"
+      "last_seen": "2026-12-21T00:10:08.703581+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -578,9 +578,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 116,
+      "mentions": 117,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-19T01:09:48.892871+00:00"
+      "last_seen": "2026-12-21T00:10:08.703581+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -602,9 +602,9 @@
       ],
       "hot": "hot",
       "ticker": "AVGO",
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T17:10:28.489739+00:00"
+      "last_seen": "2026-12-21T00:10:08.703581+00:00"
     },
     "oracle": {
       "name": "Oracle Corporation",
@@ -670,16 +670,17 @@
         "AI cloud",
         "GPU cloud (neocloud)",
         "neocloud / GPU cloud",
-        "neocloud / AI cloud"
+        "neocloud / AI cloud",
+        "neocloud GPU cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 21,
+      "mentions": 22,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-18T00:10:24.509989+00:00"
+      "last_seen": "2026-12-21T00:10:08.703581+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -14598,9 +14599,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-19T16:10:58.064182+00:00",
-      "last_seen": "2026-12-03T13:11:12.495224+00:00"
+      "last_seen": "2026-12-21T00:10:08.703581+00:00"
     },
     "slurm": {
       "name": "Slurm",
@@ -33041,6 +33042,14 @@
           "source_name": "SiliconANGLE",
           "published": "Fri, 04 Dec 2026 21:19:50 +0000",
           "added_at": "2026-12-05T05:24:42.903266+00:00"
+        },
+        {
+          "description": "CoreWeave 以与 OpenAI 等客户签的合同和 GPU 设备做抵押融资建数据中心,放贷方收紧条件波及 neocloud",
+          "article_title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+          "article_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+          "source_name": "SiliconANGLE",
+          "published": "Sun, 20 Dec 2026 23:25:11 +0000",
+          "added_at": "2026-12-21T00:10:08.703581+00:00"
         }
       ]
     },
@@ -33931,6 +33940,14 @@
           "source_name": "SiliconANGLE",
           "published": "Thu, 17 Dec 2026 22:29:39 +0000",
           "added_at": "2026-12-17T23:10:32.557873+00:00"
+        },
+        {
+          "description": "Anthropic 十一月 IPO 后可进入公开股权和债务市场,而仍为私有公司的 OpenAI 只能依赖替代融资,融资条件被拉开差距",
+          "article_title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+          "article_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+          "source_name": "SiliconANGLE",
+          "published": "Sun, 20 Dec 2026 23:25:11 +0000",
+          "added_at": "2026-12-21T00:10:08.703581+00:00"
         }
       ]
     },
@@ -42778,6 +42795,14 @@
           "source_name": "SiliconANGLE",
           "published": "Thu, 17 Dec 2026 23:36:01 +0000",
           "added_at": "2026-12-18T00:10:24.509989+00:00"
+        },
+        {
+          "description": "知情人士称放贷方未来可能要求 Nvidia 为 neocloud 贷款提供额外信用支持",
+          "article_title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+          "article_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+          "source_name": "SiliconANGLE",
+          "published": "Sun, 20 Dec 2026 23:25:11 +0000",
+          "added_at": "2026-12-21T00:10:08.703581+00:00"
         }
       ]
     },
@@ -82938,6 +82963,36 @@
           "added_at": "2026-12-19T02:09:32.516405+00:00"
         }
       ]
+    },
+    {
+      "source": "broadcom",
+      "target": "openai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "据报道 Broadcom 同意为 OpenAI 部署自研芯片 Jalapeño 所需的数百亿美元中的大部分提供融资支持",
+          "article_title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+          "article_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+          "source_name": "SiliconANGLE",
+          "published": "Sun, 20 Dec 2026 23:25:11 +0000",
+          "added_at": "2026-12-21T00:10:08.703581+00:00"
+        }
+      ]
+    },
+    {
+      "source": "broadcom",
+      "target": "jalapeño",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "OpenAI 与 Broadcom 合作研发 Jalapeño 自研 AI 处理器",
+          "article_title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+          "article_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+          "source_name": "SiliconANGLE",
+          "published": "Sun, 20 Dec 2026 23:25:11 +0000",
+          "added_at": "2026-12-21T00:10:08.703581+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -99572,6 +99627,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Sun, 20 Dec 2026 21:05:06 +0000",
       "added_at": "2026-12-20T21:09:51.428321+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利空:FT 报道 OpenAI 放贷方要求三年期、租约到期全额还清等更严条款,GPU 贬值速度开始进入定价,压力集中在 CoreWeave 等高杠杆 neocloud 和仍为私有的 OpenAI;Nvidia/Broadcom 被动扩大对客户的融资敞口,超大规模云厂商的自有资本开支议价力上升",
+      "article_title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+      "article_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+      "source_name": "SiliconANGLE",
+      "published": "Sun, 20 Dec 2026 23:25:11 +0000",
+      "added_at": "2026-12-21T00:10:08.980117+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "偏轻度利空(推测):AI 数据中心融资收紧可能放慢新建园区节奏,间接传导到配套电力采购和发电项目签约,原文未提供能源侧数据",
+      "article_title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+      "article_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+      "source_name": "SiliconANGLE",
+      "published": "Sun, 20 Dec 2026 23:25:11 +0000",
+      "added_at": "2026-12-21T00:10:09.258211+00:00"
     }
   ]
 }
