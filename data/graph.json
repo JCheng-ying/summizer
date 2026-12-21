@@ -439,9 +439,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 58,
+      "mentions": 59,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-18T17:12:00.069157+00:00"
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -469,9 +469,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 93,
+      "mentions": 95,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T16:11:22.127815+00:00"
+      "last_seen": "2026-12-21T18:11:21.235729+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -675,16 +675,17 @@
         "GPU cloud (neocloud)",
         "neocloud / GPU cloud",
         "neocloud / AI cloud",
-        "neocloud GPU cloud"
+        "neocloud GPU cloud",
+        "AI cloud / neocloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 22,
+      "mentions": 23,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T00:10:08.703581+00:00"
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -849,9 +850,9 @@
       ],
       "hot": "cold",
       "ticker": "NBIS",
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T13:11:09.702331+00:00"
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
     },
     "langchain": {
       "name": "LangChain",
@@ -3096,9 +3097,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-17T18:11:07.139976+00:00"
+      "last_seen": "2026-12-21T18:11:22.106099+00:00"
     },
     "servicenow": {
       "name": "ServiceNow",
@@ -3143,16 +3144,17 @@
         "open-weight foundation models",
         "foundation models",
         "open-weight LLM",
-        "open-weight LLM (China)"
+        "open-weight LLM (China)",
+        "AI lab"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-09T05:41:43.881750+00:00",
-      "last_seen": "2026-12-17T19:09:58.753927+00:00"
+      "last_seen": "2026-12-21T18:11:22.106099+00:00"
     },
     "stanford university": {
       "name": "Stanford University",
@@ -4928,9 +4930,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 20,
+      "mentions": 21,
       "first_seen": "2026-11-02T01:41:24.097297+00:00",
-      "last_seen": "2026-12-21T12:10:50.272287+00:00"
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
     },
     "krafton": {
       "name": "Krafton",
@@ -6342,16 +6344,18 @@
       "name": "Colt Technology Services",
       "type": "company",
       "sectors": [
-        "telecom operator"
+        "telecom operator",
+        "telecom / data centers"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-09T06:06:05.430858+00:00",
-      "last_seen": "2026-11-14T11:09:37.684630+00:00"
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
     },
     "innovate uk": {
       "name": "Innovate UK",
@@ -6703,12 +6707,14 @@
       "sectors": [
         "venture capital"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-09T06:06:12.402871+00:00",
-      "last_seen": "2026-12-18T01:10:09.657238+00:00"
+      "last_seen": "2026-12-21T18:11:22.106099+00:00"
     },
     "marvell": {
       "name": "Marvell Technology",
@@ -7189,9 +7195,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-10T05:12:47.511744+00:00",
-      "last_seen": "2026-12-17T00:10:51.534958+00:00"
+      "last_seen": "2026-12-21T18:11:22.106099+00:00"
     },
     "snowflake": {
       "name": "Snowflake",
@@ -12131,9 +12137,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T16:10:37.707122+00:00",
-      "last_seen": "2026-11-24T17:10:55.092795+00:00"
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
     },
     "saxon q": {
       "name": "SAXON Q",
@@ -12437,16 +12443,17 @@
         "developer platform / AI model router",
         "frontend cloud / developer platform",
         "developer platform",
-        "AI gateway / developer platform"
+        "AI gateway / developer platform",
+        "developer cloud platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-12-15T22:09:30.506622+00:00"
+      "last_seen": "2026-12-21T18:11:22.106099+00:00"
     },
     "openrouter": {
       "name": "OpenRouter",
@@ -16732,12 +16739,14 @@
         "asset manager",
         "asset management"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": "hot",
       "ticker": "BLK",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-23T18:11:07.129257+00:00",
-      "last_seen": "2026-12-15T23:10:06.490655+00:00"
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
     },
     "amd": {
       "name": "AMD",
@@ -16748,7 +16757,8 @@
         "semiconductors",
         "CPUs / AI accelerators",
         "AI accelerators / CPUs",
-        "AI chips"
+        "AI chips",
+        "semiconductors / GPUs"
       ],
       "sector_tags": [
         "AI板块",
@@ -16756,9 +16766,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-11-23T18:11:07.905197+00:00",
-      "last_seen": "2026-12-18T17:11:59.236130+00:00"
+      "last_seen": "2026-12-21T18:11:21.235729+00:00"
     },
     "mext": {
       "name": "Mext",
@@ -18047,9 +18057,9 @@
       ],
       "hot": "hot",
       "ticker": "DLR",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-25T09:11:19.252647+00:00",
-      "last_seen": "2026-12-17T18:11:05.583315+00:00"
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
     },
     "global switch": {
       "name": "Global Switch",
@@ -21426,16 +21436,18 @@
       "type": "company",
       "sectors": [
         "edge network / bot management",
-        "CDN / network security"
+        "CDN / network security",
+        "edge cloud / developer platform"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": "NET",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-02T13:10:58.856105+00:00",
-      "last_seen": "2026-12-03T11:10:19.180394+00:00"
+      "last_seen": "2026-12-21T18:11:22.106099+00:00"
     },
     "motional": {
       "name": "Motional",
@@ -24687,12 +24699,14 @@
       "sectors": [
         "venture capital"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T00:11:30.054754+00:00",
-      "last_seen": "2026-12-08T00:11:30.054754+00:00"
+      "last_seen": "2026-12-21T18:11:22.106099+00:00"
     },
     "quantumlight": {
       "name": "QuantumLight",
@@ -27915,9 +27929,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-14T17:11:57.973986+00:00",
-      "last_seen": "2026-12-17T15:11:21.036228+00:00"
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
     },
     "orbital chenguang": {
       "name": "Orbital Chenguang Technology",
@@ -33161,6 +33175,173 @@
       "mentions": 1,
       "first_seen": "2026-12-21T17:10:29.831976+00:00",
       "last_seen": "2026-12-21T17:10:29.831976+00:00"
+    },
+    "stellanor": {
+      "name": "Stellanor",
+      "type": "company",
+      "sectors": [
+        "UK colocation / AI inference data centers"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:19.760715+00:00",
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+    },
+    "dws": {
+      "name": "DWS",
+      "type": "company",
+      "sectors": [
+        "asset management / infrastructure investor"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:19.760715+00:00",
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+    },
+    "redcentric": {
+      "name": "Redcentric",
+      "type": "company",
+      "sectors": [
+        "UK managed services / data centers"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:19.760715+00:00",
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+    },
+    "gravity edge": {
+      "name": "Gravity Edge",
+      "type": "company",
+      "sectors": [
+        "legacy metro data centers for AI inference"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:19.760715+00:00",
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+    },
+    "digital gravity partners": {
+      "name": "Digital Gravity Partners",
+      "type": "company",
+      "sectors": [
+        "data center investment"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:19.760715+00:00",
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+    },
+    "bank of america": {
+      "name": "Bank of America",
+      "type": "company",
+      "sectors": [
+        "banking"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "BAC",
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:19.760715+00:00",
+      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+    },
+    "gptada": {
+      "name": "GPT-Ada",
+      "type": "product",
+      "sectors": [
+        "unreleased frontier LLM"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:21.235729+00:00",
+      "last_seen": "2026-12-21T18:11:21.235729+00:00"
+    },
+    "shopify": {
+      "name": "Shopify",
+      "type": "company",
+      "sectors": [
+        "e-commerce platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "SHOP",
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:21.235729+00:00",
+      "last_seen": "2026-12-21T18:11:21.235729+00:00"
+    },
+    "epic games": {
+      "name": "Epic Games",
+      "type": "company",
+      "sectors": [
+        "gaming"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:21.235729+00:00",
+      "last_seen": "2026-12-21T18:11:21.235729+00:00"
+    },
+    "earendil": {
+      "name": "Earendil",
+      "type": "company",
+      "sectors": [
+        "open-source AI agent harness (Pi)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:22.106099+00:00",
+      "last_seen": "2026-12-21T18:11:22.106099+00:00"
+    },
+    "usv": {
+      "name": "USV",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T18:11:22.106099+00:00",
+      "last_seen": "2026-12-21T18:11:22.106099+00:00"
     }
   },
   "edges": [
@@ -54699,6 +54880,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Sun, 22 Nov 2026 11:00:43 +0000",
           "added_at": "2026-11-22T11:10:14.679720+00:00"
+        },
+        {
+          "description": "OpenAI 退出原计划在 Nscale 英国设施中的 Stargate 项目",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
         }
       ]
     },
@@ -75286,6 +75475,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 14 Dec 2026 16:50:12 +0000",
           "added_at": "2026-12-14T17:11:57.973986+00:00"
+        },
+        {
+          "description": "OpenAI 退出英国 Stargate 后被传与 Stack 洽谈伦敦开发项目",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
         }
       ]
     },
@@ -84018,6 +84215,306 @@
           "source_name": "SiliconANGLE",
           "published": "Mon, 21 Dec 2026 17:00:00 +0000",
           "added_at": "2026-12-21T17:10:29.831976+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dws",
+      "target": "stellanor",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "DWS 支持英国新运营商 Stellanor,并以从 Colt 收购的伦敦设施为其起家资产",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dws",
+      "target": "colt services",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "DWS 从 Colt Technology Services 收购两处英国数据中心(含伦敦 Goswell Road 的 London North)",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
+        }
+      ]
+    },
+    {
+      "source": "stellanor",
+      "target": "redcentric",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Stellanor 与 DWS 收购 Redcentric 的 8 个英国数据中心(合计 41MW)",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
+        }
+      ]
+    },
+    {
+      "source": "blackrock",
+      "target": "gravity edge",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Gravity Edge 由 BlackRock 支持,专注改造都会区旧数据中心做 AI 推理",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
+        }
+      ]
+    },
+    {
+      "source": "digital gravity partners",
+      "target": "gravity edge",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Digital Gravity Partners 支持 Gravity Edge",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bank of america",
+      "target": "gravity edge",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Bank of America 租用 Gravity Edge LDN1 两个机房约 2.5MW,合约至少到 2032 年",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
+        }
+      ]
+    },
+    {
+      "source": "coreweave",
+      "target": "digital realty",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "CoreWeave 在 Digital Realty 位于 Crawley 的英国设施中上线 AI 容量",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nebius",
+      "target": "vantage data centers",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Nebius 将与 Microsoft 一起在 Vantage 威尔士纽波特附近园区部署容量",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
+        }
+      ]
+    },
+    {
+      "source": "microsoft",
+      "target": "vantage data centers",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Microsoft 在 Vantage 威尔士纽波特附近园区部署容量",
+          "article_title": "What is the right size for AI in the UK?",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+          "added_at": "2026-12-21T18:11:19.760715+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "gptada",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "GPT-Ada 是 OpenAI 尚未发布的前沿模型,通过 Voyager 项目向伙伴开放",
+          "article_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "article_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 18:05:35 +0000",
+          "added_at": "2026-12-21T18:11:21.235729+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amd",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "AMD 是 OpenAI Voyager 项目的早期合作伙伴,可使用未发布模型 GPT-Ada",
+          "article_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "article_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 18:05:35 +0000",
+          "added_at": "2026-12-21T18:11:21.235729+00:00"
+        }
+      ]
+    },
+    {
+      "source": "shopify",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Shopify 是 OpenAI Voyager 项目的早期合作伙伴",
+          "article_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "article_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 18:05:35 +0000",
+          "added_at": "2026-12-21T18:11:21.235729+00:00"
+        }
+      ]
+    },
+    {
+      "source": "epic games",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Epic Games 是 OpenAI Voyager 项目的早期合作伙伴",
+          "article_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "article_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 18:05:35 +0000",
+          "added_at": "2026-12-21T18:11:21.235729+00:00"
+        }
+      ]
+    },
+    {
+      "source": "usv",
+      "target": "earendil",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "USV 共同领投 Earendil 2500 万美元种子轮",
+          "article_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+          "article_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T18:11:22.106099+00:00"
+        }
+      ]
+    },
+    {
+      "source": "accel",
+      "target": "earendil",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Accel 共同领投 Earendil 2500 万美元种子轮",
+          "article_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+          "article_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T18:11:22.106099+00:00"
+        }
+      ]
+    },
+    {
+      "source": "balderton",
+      "target": "earendil",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Balderton 共同领投 Earendil 2500 万美元种子轮",
+          "article_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+          "article_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T18:11:22.106099+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cloudflare",
+      "target": "earendil",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Cloudflare 基于 Earendil 的开源 harness Pi 构建产品",
+          "article_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+          "article_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T18:11:22.106099+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vercel",
+      "target": "earendil",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Vercel 基于 Pi 构建产品",
+          "article_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+          "article_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T18:11:22.106099+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hugging face",
+      "target": "earendil",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Hugging Face 基于 Pi 构建产品",
+          "article_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+          "article_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T18:11:22.106099+00:00"
+        }
+      ]
+    },
+    {
+      "source": "deepseek",
+      "target": "earendil",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "DeepSeek 基于 Pi 构建产品",
+          "article_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+          "article_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+          "added_at": "2026-12-21T18:11:22.106099+00:00"
         }
       ]
     }
@@ -100906,6 +101403,51 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 21 Dec 2026 17:00:00 +0000",
       "added_at": "2026-12-21T17:10:30.299576+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "英国单点电力不足,Stellanor、Gravity Edge 等改造旧数据中心做 5–30MW 推理节点;瓶颈是电力与液冷改造,受益层是推理芯片、液冷/UPS 改造与贴近企业的推理部署,多数新建项目仍待落地",
+      "article_title": "What is the right size for AI in the UK?",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+      "added_at": "2026-12-21T18:11:20.069773+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "英国高电价与电网老化限制大园区,Gravity Edge 自建 1.3MW 屋顶光伏并研究最多 6.5MW 固体氧化物燃料电池,场内发电和储能是绕开电网瓶颈的那一层",
+      "article_title": "What is the right size for AI in the UK?",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+      "added_at": "2026-12-21T18:11:20.373750+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "英国把 AI 推理拆到靠近企业与城市的旧设施和区域中心,'旧数据中心成为新 edge',利好区域化推理部署,但运营商规模受旧资产不可扩容限制",
+      "article_title": "What is the right size for AI in the UK?",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 17:26:09 +0000",
+      "added_at": "2026-12-21T18:11:20.676379+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "OpenAI 通过 Voyager 向 AMD、Shopify、Epic Games 开放未发布模型 GPT-Ada,宣称可优化 kernel/芯片软件把同等流量硬件账单从 1 亿降到 2800 万美元(未经独立验证);利好 AMD 软件栈与 AI 安全评估层,对 GPU 需求是双刃剑,且独立对齐评估缺位",
+      "article_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "article_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 21 Dec 2026 18:05:35 +0000",
+      "added_at": "2026-12-21T18:11:21.548565+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Earendil 获 USV/Accel/Balderton 2500 万美元种子轮并发布开源 agent 操作系统 Pi Roam,称同任务成本仅为 Claude Code 一半(未经独立验证);agent 运行层与模型解耦,利好推理算力和 Cloudflare/Vercel 等开发者平台,对前沿实验室自家工具绑定略偏利空",
+      "article_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "article_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-21T18:11:22.419532+00:00"
     }
   ]
 }
