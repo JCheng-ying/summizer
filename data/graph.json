@@ -439,9 +439,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 59,
+      "mentions": 60,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+      "last_seen": "2026-12-21T22:10:44.245635+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -469,9 +469,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 96,
+      "mentions": 99,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T19:10:09.666768+00:00"
+      "last_seen": "2026-12-21T22:10:45.506124+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -581,9 +581,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 121,
+      "mentions": 122,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T20:10:02.185538+00:00"
+      "last_seen": "2026-12-21T22:10:44.883988+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -2959,7 +2959,8 @@
         "AI research",
         "AI research / robotics models",
         "frontier AI research",
-        "frontier AI lab"
+        "frontier AI lab",
+        "frontier AI models"
       ],
       "sector_tags": [
         "机器人板块",
@@ -2967,9 +2968,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T05:07:37.450235+00:00",
-      "last_seen": "2026-12-17T05:09:46.312046+00:00"
+      "last_seen": "2026-12-21T22:10:44.883988+00:00"
     },
     "thinking machines": {
       "name": "Thinking Machines",
@@ -33274,16 +33275,17 @@
       "name": "GPT-Ada",
       "type": "product",
       "sectors": [
-        "unreleased frontier LLM"
+        "unreleased frontier LLM",
+        "frontier AI model"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-21T18:11:21.235729+00:00",
-      "last_seen": "2026-12-21T18:11:21.235729+00:00"
+      "last_seen": "2026-12-21T22:10:45.506124+00:00"
     },
     "shopify": {
       "name": "Shopify",
@@ -34546,6 +34548,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 21 Dec 2026 14:34:10 +0000",
           "added_at": "2026-12-21T15:10:52.087355+00:00"
+        },
+        {
+          "description": "OpenAI 自测称 GPT-6.2 Cyber 在 ExploitBench Plus 上得分高于 Anthropic 的 Claude Mythos 5.2",
+          "article_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "article_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 21:35:40 +0000",
+          "added_at": "2026-12-21T22:10:44.883988+00:00"
         }
       ]
     },
@@ -62498,6 +62508,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 01 Dec 2026 18:59:25 +0000",
           "added_at": "2026-12-01T19:11:29.973787+00:00"
+        },
+        {
+          "description": "OpenAI 自测称 GPT-6.2 Cyber 在 ExploitBench Plus 上得分高于 Google 的 Gemini Titanium",
+          "article_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "article_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 21:35:40 +0000",
+          "added_at": "2026-12-21T22:10:44.883988+00:00"
         }
       ]
     },
@@ -84380,6 +84398,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 21 Dec 2026 18:05:35 +0000",
           "added_at": "2026-12-21T18:11:21.235729+00:00"
+        },
+        {
+          "description": "GPT-Ada 是 OpenAI 的前沿模型,通过 Voyager 项目向少数企业和研究者开放,可设计 RISC-V CPU 核并控制实验室机器人",
+          "article_title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+          "article_url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 21:25:46 +0000",
+          "added_at": "2026-12-21T22:10:45.506124+00:00"
         }
       ]
     },
@@ -84590,6 +84616,21 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 21 Dec 2026 19:30:00 +0000",
           "added_at": "2026-12-21T20:10:02.185538+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "microsoft",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "OpenAI 为微软带来数十亿美元收入,2025 年底约占微软商业积压订单的 45%",
+          "article_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+          "article_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 21 Dec 2026 21:55:48 +0000",
+          "added_at": "2026-12-21T22:10:44.245635+00:00"
         }
       ]
     }
@@ -101550,6 +101591,51 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 21 Dec 2026 20:14:47 +0000",
       "added_at": "2026-12-21T21:10:05.577704+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Nadella 批评前沿实验室让企业为同等安全水平不断加价,信号分化:偏利好能编排多家模型的安全平台和云,对靠网络安全模型收高溢价的实验室偏谨慎;微软自身卖安全产品和云,存在利益相关",
+      "article_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "article_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "added_at": "2026-12-21T22:10:44.567785+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "OpenAI 发布 GPT-6.2 Cyber 并对经审核的防御者放宽限制,利好身份与特权访问、安全平台和推理算力;瓶颈在可信分发与漏洞修补,基准成绩为 OpenAI 自测、价格未公布",
+      "article_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "article_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "added_at": "2026-12-21T22:10:45.200207+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "GPT-Ada 在仿真中设计出平均快五倍的 RISC-V 核,偏利好 EDA 与验证工具、代工等层;推理效率提升对 GPU 需求是双刃剑,数据为 OpenAI 自测,未经独立验证",
+      "article_title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+      "article_url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 21:25:46 +0000",
+      "added_at": "2026-12-21T22:10:45.843219+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "AI 降低定制芯片设计门槛,间接利好端侧专用低功耗芯片与 RISC-V 生态;原文未给出功耗和面积数据,仅为方向性判断",
+      "article_title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+      "article_url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 21:25:46 +0000",
+      "added_at": "2026-12-21T22:10:46.150737+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "GPT-Ada 控制实验室机器人的基准成绩超过前代,AI 提出的实验需要自动化设备执行,利好实验室自动化;目前只有 OpenAI 自建基准,信号偏弱",
+      "article_title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+      "article_url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 21:25:46 +0000",
+      "added_at": "2026-12-21T22:10:46.458520+00:00"
     }
   ]
 }
