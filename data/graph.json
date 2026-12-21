@@ -272,11 +272,12 @@
         "GPUs and AI software",
         "GPU / AI infrastructure",
         "GPUs / AI computing",
-        "AI GPUs / networking"
+        "AI GPUs / networking",
+        "GPU / AI compute / robotics simulation"
       ],
-      "mentions": 211,
+      "mentions": 212,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-21T13:10:19.898484+00:00",
+      "last_seen": "2026-12-21T16:11:19.815789+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -468,9 +469,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 92,
+      "mentions": 93,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T15:10:52.087355+00:00"
+      "last_seen": "2026-12-21T16:11:22.127815+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -626,9 +627,9 @@
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 20,
+      "mentions": 21,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T11:10:39.218962+00:00"
+      "last_seen": "2026-12-21T16:11:22.127815+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -897,7 +898,8 @@
         "launch / satellite / orbital compute",
         "launch / satellite internet / orbital compute",
         "launch services / satellite broadband",
-        "launch & satellite internet"
+        "launch & satellite internet",
+        "launch / satellite constellations"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -905,9 +907,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 42,
+      "mentions": 43,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-16T17:11:56.067412+00:00"
+      "last_seen": "2026-12-21T16:11:23.041331+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -930,9 +932,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-08T00:11:28.913535+00:00"
+      "last_seen": "2026-12-21T16:11:23.041331+00:00"
     },
     "rocket lab": {
       "name": "Rocket Lab",
@@ -972,16 +974,17 @@
         "aerospace and defense",
         "aerospace & defense",
         "defense / aerospace",
-        "aerospace & defense prime"
+        "aerospace & defense prime",
+        "defense prime / satellites"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "LMT",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-02T22:10:24.978688+00:00"
+      "last_seen": "2026-12-21T16:11:23.041331+00:00"
     },
     "northrop grumman": {
       "name": "Northrop Grumman",
@@ -1029,9 +1032,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-16T13:10:08.563022+00:00"
+      "last_seen": "2026-12-21T16:11:23.041331+00:00"
     },
     "ast spacemobile": {
       "name": "AST SpaceMobile",
@@ -1674,9 +1677,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-21T16:11:19.815789+00:00"
     },
     "hyundai motor": {
       "name": "Hyundai Motor Group",
@@ -1684,7 +1687,8 @@
       "sectors": [
         "automotive manufacturing",
         "automaker",
-        "automaker / physical AI"
+        "automaker / physical AI",
+        "automotive / robotics"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1693,9 +1697,9 @@
       ],
       "hot": "hot",
       "ticker": "005380.KS",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-18T13:12:16.465489+00:00"
+      "last_seen": "2026-12-21T16:11:19.815789+00:00"
     },
     "abb": {
       "name": "ABB Ltd",
@@ -2548,9 +2552,9 @@
       ],
       "hot": "hot",
       "ticker": "BE",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-16T17:11:57.944994+00:00"
+      "last_seen": "2026-12-21T16:11:22.127815+00:00"
     },
     "oklo": {
       "name": "Oklo Inc",
@@ -3475,16 +3479,17 @@
       "sectors": [
         "military space",
         "military space / launch range",
-        "military space / launch ranges"
+        "military space / launch ranges",
+        "US military space"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-15T05:55:30.112336+00:00",
-      "last_seen": "2026-12-17T21:12:17.989219+00:00"
+      "last_seen": "2026-12-21T16:11:23.041331+00:00"
     },
     "kratos defense and security": {
       "name": "Kratos Defense and Security",
@@ -4980,7 +4985,8 @@
         "US defense research agency",
         "defense research agency",
         "defense R&D agency",
-        "US defense research agency (QBI)"
+        "US defense research agency (QBI)",
+        "US defense research"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -4990,9 +4996,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 20,
+      "mentions": 21,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-17T03:10:00.224804+00:00"
+      "last_seen": "2026-12-21T16:11:23.041331+00:00"
     },
     "los alamos national laboratory": {
       "name": "Los Alamos National Laboratory",
@@ -33034,6 +33040,96 @@
       "mentions": 1,
       "first_seen": "2026-12-21T14:10:57.941365+00:00",
       "last_seen": "2026-12-21T14:10:57.941365+00:00"
+    },
+    "humanoid": {
+      "name": "Humanoid",
+      "type": "company",
+      "sectors": [
+        "humanoid robotics (London)"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T16:11:19.815789+00:00",
+      "last_seen": "2026-12-21T16:11:19.815789+00:00"
+    },
+    "power upp": {
+      "name": "Power Upp Holdings",
+      "type": "company",
+      "sectors": [
+        "behind-the-meter power developer for data centers"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T16:11:21.249409+00:00",
+      "last_seen": "2026-12-21T16:11:21.249409+00:00"
+    },
+    "cyce energy": {
+      "name": "CYCE Energy",
+      "type": "company",
+      "sectors": [
+        "gas turbine / power equipment distribution"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T16:11:21.249409+00:00",
+      "last_seen": "2026-12-21T16:11:21.249409+00:00"
+    },
+    "energy transfer": {
+      "name": "Energy Transfer",
+      "type": "company",
+      "sectors": [
+        "midstream natural gas pipelines"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "ET",
+      "mentions": 1,
+      "first_seen": "2026-12-21T16:11:22.127815+00:00",
+      "last_seen": "2026-12-21T16:11:22.127815+00:00"
+    },
+    "blue owl capital": {
+      "name": "Blue Owl Capital",
+      "type": "company",
+      "sectors": [
+        "alternative asset manager / data center finance"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "OWL",
+      "mentions": 1,
+      "first_seen": "2026-12-21T16:11:22.127815+00:00",
+      "last_seen": "2026-12-21T16:11:22.127815+00:00"
+    },
+    "parsons": {
+      "name": "Parsons Corporation",
+      "type": "company",
+      "sectors": [
+        "defense contractor"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": "PSN",
+      "mentions": 1,
+      "first_seen": "2026-12-21T16:11:23.041331+00:00",
+      "last_seen": "2026-12-21T16:11:23.041331+00:00"
     }
   },
   "edges": [
@@ -36295,6 +36391,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 16 Dec 2026 16:06:46 +0000",
           "added_at": "2026-12-16T17:11:57.944994+00:00"
+        },
+        {
+          "description": "规划 2.45GW 由 Bloom 固体氧化物燃料电池组成的电站,表后为 Project Jupiter 供电",
+          "article_title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:16:35 +0000",
+          "added_at": "2026-12-21T16:11:22.127815+00:00"
         }
       ]
     },
@@ -38089,6 +38193,14 @@
           "source_name": "The Robot Report - Haptics",
           "published": "Sat, 17 Oct 2026 12:30:55 +0000",
           "added_at": "2026-10-20T06:47:37.377572+00:00"
+        },
+        {
+          "description": "Atlas 在现代汽车集团佐治亚工厂 HMGMA 完成又一次概念验证部署,从 MES 接收任务、放置零件、扫码并自主处理掉件等异常;Spot 在 Kia 佐治亚工厂涂装车间巡检",
+          "article_title": "Video Friday: All Terrain Quadruped Rocks Arms",
+          "article_url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Fri, 18 Dec 2026 17:30:01 +0000",
+          "added_at": "2026-12-21T16:11:19.815789+00:00"
         }
       ]
     },
@@ -83682,6 +83794,156 @@
           "added_at": "2026-12-21T15:10:51.467531+00:00"
         }
       ]
+    },
+    {
+      "source": "humanoid",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Humanoid 用 NVIDIA Isaac Sim/Isaac Lab 强化学习并 sim-to-real 迁移,使 HMND 01 Alpha Wheeled 机床上料每小时处理量从 412 提升到 595(厂商数据)",
+          "article_title": "Video Friday: All Terrain Quadruped Rocks Arms",
+          "article_url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Fri, 18 Dec 2026 17:30:01 +0000",
+          "added_at": "2026-12-21T16:11:19.815789+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cyce energy",
+      "target": "power upp",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Power Upp 通过与 CYCE Energy 的分销协议采购燃气轮机和燃料电池,用于德州 Andrews 县 Bravo 园区最高 200MW 脱网表后电力",
+          "article_title": "Power Upp acquires site in Andrews County, Texas, for 200MW off-grid data center campus",
+          "article_url": "https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:43:09 +0000",
+          "added_at": "2026-12-21T16:11:21.249409+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oracle",
+      "target": "openai",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Oracle 在新墨西哥州为 OpenAI 建设最高 2.5GW 的 Project Jupiter 数据中心,四栋楼中三栋已于 2026 年 12 月封顶",
+          "article_title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:16:35 +0000",
+          "added_at": "2026-12-21T16:11:22.127815+00:00"
+        }
+      ]
+    },
+    {
+      "source": "energy transfer",
+      "target": "oracle",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Energy Transfer 建设 17.8 英里 Green Chile 天然气支线管道,为 Project Jupiter 的表后燃料电池电站供气",
+          "article_title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:16:35 +0000",
+          "added_at": "2026-12-21T16:11:22.127815+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oracle",
+      "target": "blue owl capital",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "据报道 Oracle 向 Blue Owl 发出不可抗力通知,以便设施若未能在 2028 年投运时推迟付款而非丧失租赁权",
+          "article_title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+          "article_url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:16:35 +0000",
+          "added_at": "2026-12-21T16:11:22.127815+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "us space force",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SpaceX 建造 240 颗卫星的 SDN Backbone(原 Starshield),太空军 6 月投入 22.9 亿美元,星座归政府所有、由军方控制;5 月另获 41.6 亿美元 AMTI 星座合同",
+          "article_title": "US military, not SpaceX, calls shots on Starshield, senators told",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:12:15 +0000",
+          "added_at": "2026-12-21T16:11:23.041331+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us space force",
+      "target": "blue origin",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "太空军提名负责人 Miller 称国防部希望扶持 Blue Origin 在发射上与 SpaceX 竞争",
+          "article_title": "US military, not SpaceX, calls shots on Starshield, senators told",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:12:15 +0000",
+          "added_at": "2026-12-21T16:11:23.041331+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us space force",
+      "target": "united launch alliance ula",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "国防部希望扶持 ULA 作为与 SpaceX 竞争的发射供应商",
+          "article_title": "US military, not SpaceX, calls shots on Starshield, senators told",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:12:15 +0000",
+          "added_at": "2026-12-21T16:11:23.041331+00:00"
+        }
+      ]
+    },
+    {
+      "source": "lockheed martin",
+      "target": "darpa",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Lockheed Martin 为 DARPA Blackjack 星座承包,首批四颗 2023 年 6 月发射",
+          "article_title": "US military, not SpaceX, calls shots on Starshield, senators told",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:12:15 +0000",
+          "added_at": "2026-12-21T16:11:23.041331+00:00"
+        }
+      ]
+    },
+    {
+      "source": "parsons",
+      "target": "us space force",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "太空军 2025 年授予 Parsons 3000 万美元合同扩展 Blackjack 星座",
+          "article_title": "US military, not SpaceX, calls shots on Starshield, senators told",
+          "article_url": "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 15:12:15 +0000",
+          "added_at": "2026-12-21T16:11:23.041331+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -100496,6 +100758,60 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 21 Dec 2026 14:34:10 +0000",
       "added_at": "2026-12-21T15:10:52.399114+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Atlas 在现代 HMGMA 工厂从 MES 接任务并自主处理异常,ROBOTIS 单 GPU 8 分钟训练 100 个动作,Humanoid 靠 Isaac 仿真把上料效率提升 44%(厂商数据);瓶颈转向仿真平台与工厂系统集成,受益层是仿真训练平台、执行器与有真实车厂部署的整机厂,但仍为 POC",
+      "article_title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "article_url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "source_name": "IEEE Spectrum - Robotics",
+      "published": "Fri, 18 Dec 2026 17:30:01 +0000",
+      "added_at": "2026-12-21T16:11:20.132340+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Nvidia 以强度目标达成为由退出 SBTi,但范围三排放同比增 55% 至 1070 万吨;排放压力最终落到数据中心运营商,潜在利好低碳可调度电力(核电、带碳捕集燃气、长时储能),但缺乏强制监管,逻辑仍属潜在",
+      "article_title": "Nvidia withdraws from SBTi carbon emission initiative",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-withdraws-from-sbti-carbon-emission-initiative/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 15:52:17 +0000",
+      "added_at": "2026-12-21T16:11:20.947609+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Power Upp 全现金收购德州 320 英亩地块规划 200MW 脱网燃机+燃料电池电力,'带电地块'模式源于 ERCOT 并网排队;受益层是燃机/燃料电池设备商,开发商自身尚无约束性客户和空气许可,风险高",
+      "article_title": "Power Upp acquires site in Andrews County, Texas, for 200MW off-grid data center campus",
+      "article_url": "https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 15:43:09 +0000",
+      "added_at": "2026-12-21T16:11:21.562016+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "FERC 批准 Energy Transfer 为 Oracle 2.5GW Project Jupiter 供气的管道,下游 2.45GW Bloom SOFC 表后电站;脱网把瓶颈从并网转为燃料输送与空气许可,利好中游管道与燃料电池这层,但州级空气许可仍悬而未决",
+      "article_title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 15:16:35 +0000",
+      "added_at": "2026-12-21T16:11:22.432295+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Oracle 为 OpenAI 建的 Jupiter 三栋已封顶,但曾向 Blue Owl 发不可抗力通知对冲 2028 年延期,空气许可听证无限期推迟;算力扩张节奏被能源审批卡住,中性偏谨慎",
+      "article_title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
+      "article_url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 15:16:35 +0000",
+      "added_at": "2026-12-21T16:11:22.735181+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "太空军确认 SpaceX 建造的 240 星 SDN Backbone 归政府所有并由军方控制,另有 41.6 亿美元 AMTI 合同,均与金穹相关,且国防部要扶持 Blue Origin 和 ULA;军方预算扩大利好发射、卫星平台与防务载荷供应链,但 SpaceX 平台控制溢价被削弱",
+      "article_title": "US military, not SpaceX, calls shots on Starshield, senators told",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-military-not-spacex-calls-shots-on-starshield-senators-told/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 15:12:15 +0000",
+      "added_at": "2026-12-21T16:11:23.356882+00:00"
     }
   ]
 }
