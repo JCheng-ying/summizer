@@ -1472,9 +1472,9 @@
       ],
       "hot": "cold",
       "ticker": "PSQL",
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-17T10:11:02.002544+00:00"
+      "last_seen": "2026-12-21T14:10:56.526758+00:00"
     },
     "xanadu quantum": {
       "name": "Xanadu Quantum Technologies",
@@ -18166,16 +18166,17 @@
       "name": "European Investment Bank",
       "type": "institution",
       "sectors": [
-        "EU public investment bank"
+        "EU public investment bank",
+        "EU policy bank"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T12:11:39.102475+00:00",
-      "last_seen": "2026-11-25T12:11:39.102475+00:00"
+      "last_seen": "2026-12-21T14:10:57.941365+00:00"
     },
     "xtx markets": {
       "name": "XTX Markets",
@@ -32971,6 +32972,67 @@
       "mentions": 1,
       "first_seen": "2026-12-21T13:10:19.898484+00:00",
       "last_seen": "2026-12-21T13:10:19.898484+00:00"
+    },
+    "university of copenhagen": {
+      "name": "University of Copenhagen",
+      "type": "institution",
+      "sectors": [
+        "aging research / clinical AI"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T14:10:55.643398+00:00",
+      "last_seen": "2026-12-21T14:10:55.643398+00:00"
+    },
+    "herlev hospital": {
+      "name": "Herlev Hospital",
+      "type": "institution",
+      "sectors": [
+        "hospital / emergency department"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T14:10:55.643398+00:00",
+      "last_seen": "2026-12-21T14:10:55.643398+00:00"
+    },
+    "fpt": {
+      "name": "FPT Corporation",
+      "type": "company",
+      "sectors": [
+        "IT services / AI factory (Vietnam)"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": "FPT",
+      "mentions": 1,
+      "first_seen": "2026-12-21T14:10:56.526758+00:00",
+      "last_seen": "2026-12-21T14:10:56.526758+00:00"
+    },
+    "telecom italia": {
+      "name": "Telecom Italia",
+      "type": "company",
+      "sectors": [
+        "telecom / 5G / data centers (Italy)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T14:10:57.941365+00:00",
+      "last_seen": "2026-12-21T14:10:57.941365+00:00"
     }
   },
   "edges": [
@@ -83536,6 +83598,66 @@
           "added_at": "2026-12-21T13:10:19.898484+00:00"
         }
       ]
+    },
+    {
+      "source": "university of copenhagen",
+      "target": "herlev hospital",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "哥本哈根大学用 Herlev 医院急诊科 27,660 张常规面部照片训练死亡风险预测 AI,比早期预警评分(EWS)提升 34%",
+          "article_title": "AI can predict your risk of death from just one photo of your face",
+          "article_url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+          "source_name": "ScienceDaily - Robotics",
+          "published": "Sat, 19 Dec 2026 09:42:02 EST",
+          "added_at": "2026-12-21T14:10:55.643398+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fpt",
+      "target": "pasqal",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "FPT 与 Pasqal 签七年协议,采购并在 FPT AI Factory 部署 140 比特中性原子系统 Orion Gamma(预计 2027 年运行),与 GPU 集成做混合计算",
+          "article_title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
+          "article_url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 21 Dec 2026 12:55:21 +0000",
+          "added_at": "2026-12-21T14:10:56.526758+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fpt",
+      "target": "pasqal",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "FPT 在亚洲分销 Pasqal 的量子计算即服务(QCaaS),这是 Pasqal 在亚洲首笔商用整机销售",
+          "article_title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
+          "article_url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 21 Dec 2026 12:55:21 +0000",
+          "added_at": "2026-12-21T14:10:56.526758+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european investment bank",
+      "target": "telecom italia",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "EIB 向 TIM 提供 5 亿欧元融资,用于 5G 覆盖 95% 人口及升级都灵、米兰地区四座数据中心以承接云和 AI 需求",
+          "article_title": "Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy",
+          "article_url": "https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 13:11:25 +0000",
+          "added_at": "2026-12-21T14:10:57.941365+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -100296,6 +100418,42 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 21 Dec 2026 13:00:24 +0000",
       "added_at": "2026-12-21T13:10:20.217524+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "哥本哈根大学用急诊面部照片训练的 AI 预测早期死亡比 EWS 好 34%,与视网膜衰老时钟同属'便宜无创图像生物标志物'路线;利好未来经验证的衰老诊断/数据资产层,但只证明短期死亡相关性,距成为长寿试验替代终点尚早",
+      "article_title": "AI can predict your risk of death from just one photo of your face",
+      "article_url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "source_name": "ScienceDaily - Robotics",
+      "published": "Sat, 19 Dec 2026 09:42:02 EST",
+      "added_at": "2026-12-21T14:10:55.952407+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "Pasqal(新闻稿,利益相关)与 FPT 签七年协议出售并部署 140 比特中性原子整机,系 Pasqal 亚洲首单;主权 AI 工厂成为量子整机买家,缓解'谁买整机'的商业化瓶颈,但金额未披露、应用优势未经验证",
+      "article_title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
+      "article_url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 12:55:21 +0000",
+      "added_at": "2026-12-21T14:10:56.836924+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "FPT 计划把 Pasqal QPU 与 FPT AI Factory 的 GPU 集成做量子-经典混合计算,GPU 基础设施成为量子系统宿主,利好混合编排层与 AI 工厂,量级有限",
+      "article_title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
+      "article_url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 12:55:21 +0000",
+      "added_at": "2026-12-21T14:10:57.138310+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "EIB 向 TIM 提供 5 亿欧元,部分用于升级都灵/米兰四座数据中心承接云与 AI 需求;以改造现有设施绕开米兰社区许可阻力,对电源/液冷设备层是小幅间接利好,未解决欧洲电力瓶颈",
+      "article_title": "Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy",
+      "article_url": "https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 13:11:25 +0000",
+      "added_at": "2026-12-21T14:10:58.248723+00:00"
     }
   ]
 }
