@@ -506,7 +506,8 @@
         "cloud computing, e-commerce",
         "cloud / AI models",
         "hyperscaler / AWS",
-        "cloud / Amazon Leo constellation"
+        "cloud / Amazon Leo constellation",
+        "hyperscale cloud / AI data centers"
       ],
       "sector_tags": [
         "AI板块",
@@ -518,9 +519,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 74,
+      "mentions": 75,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-18T13:12:15.072914+00:00"
+      "last_seen": "2026-12-21T10:10:52.563904+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -552,9 +553,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 42,
+      "mentions": 43,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-19T01:09:48.892871+00:00"
+      "last_seen": "2026-12-21T10:10:52.563904+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -2394,16 +2395,17 @@
         "power generation / nuclear",
         "independent power producer / Texas utility",
         "independent power producer",
-        "independent power producer, nuclear"
+        "independent power producer, nuclear",
+        "independent power producer / nuclear"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "VST",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-14T16:10:51.733561+00:00"
+      "last_seen": "2026-12-21T10:10:52.563904+00:00"
     },
     "talen energy": {
       "name": "Talen Energy",
@@ -2587,9 +2589,9 @@
       ],
       "hot": "cold",
       "ticker": "XE",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-17T15:11:22.704288+00:00"
+      "last_seen": "2026-12-21T10:10:52.563904+00:00"
     },
     "kairos power": {
       "name": "Kairos Power",
@@ -32767,6 +32769,21 @@
       "mentions": 1,
       "first_seen": "2026-12-19T02:09:32.516405+00:00",
       "last_seen": "2026-12-19T02:09:32.516405+00:00"
+    },
+    "westinghouse": {
+      "name": "Westinghouse",
+      "type": "company",
+      "sectors": [
+        "nuclear reactor vendor (PWR)"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-21T10:10:52.563904+00:00",
+      "last_seen": "2026-12-21T10:10:52.563904+00:00"
     }
   },
   "edges": [
@@ -74649,6 +74666,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 14 Dec 2026 15:09:13 +0000",
           "added_at": "2026-12-14T16:10:51.733561+00:00"
+        },
+        {
+          "description": "Amazon 与 Vistra 签署 20 年 PPA,包下现有 Beaver Valley 核电站近 1.9GW 容量,并承诺成为新 SMR 电站首个客户",
+          "article_title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+          "added_at": "2026-12-21T10:10:52.563904+00:00"
         }
       ]
     },
@@ -82991,6 +83016,81 @@
           "source_name": "SiliconANGLE",
           "published": "Sun, 20 Dec 2026 23:25:11 +0000",
           "added_at": "2026-12-21T00:10:08.703581+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "vistra",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Amazon 与 Vistra 共同出资在 Beaver Valley 核电站厂址推进 12 台 Xe-100、共 960MW 的 SMR 项目",
+          "article_title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+          "added_at": "2026-12-21T10:10:52.563904+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "xenergy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Beaver Valley 960MW 项目属于 Amazon 与 X-energy 2039 年前新增 5GW 核电容量合作的一部分",
+          "article_title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+          "added_at": "2026-12-21T10:10:52.563904+00:00"
+        }
+      ]
+    },
+    {
+      "source": "vistra",
+      "target": "xenergy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "X-energy 依托 Vistra 在 Beaver Valley 的厂址、基础设施和运营经验部署 Xe-100 SMR",
+          "article_title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+          "added_at": "2026-12-21T10:10:52.563904+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "vistra",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Meta 与 Vistra 签署 20 年 PPA,获取 Beaver Valley 增容新增的 140MW,属于其 2.6GW 三座核电站大单的一部分",
+          "article_title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+          "added_at": "2026-12-21T10:10:52.563904+00:00"
+        }
+      ]
+    },
+    {
+      "source": "westinghouse",
+      "target": "vistra",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Beaver Valley 现有两台机组为西屋压水堆",
+          "article_title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+          "article_url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+          "added_at": "2026-12-21T10:10:52.563904+00:00"
         }
       ]
     }
@@ -99645,6 +99745,42 @@
       "source_name": "SiliconANGLE",
       "published": "Sun, 20 Dec 2026 23:25:11 +0000",
       "added_at": "2026-12-21T00:10:09.258211+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利益相关:安全公司研究员客座文章。AI 辅助密码分析把 Q-Day 威胁与 AI 威胁叠加,PQC 从一次性迁移变为持续压力测试,利好做密码资产清点、crypto-agility 和混合方案(含 QKD)的后量子安全层",
+      "article_title": "Guest Post: Why Post-Quantum Cryptography Needs an AI Stress Test",
+      "article_url": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 09:28:50 +0000",
+      "added_at": "2026-12-21T10:10:51.959715+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Anthropic、OpenAI 在密码分析上展示的推理能力是前沿模型能力的硬证据,'AI 密码分析压力测试'若成行业流程将带来新的推理算力需求;但现有 PQC 标准未被实际攻破,仍属早期",
+      "article_title": "Guest Post: Why Post-Quantum Cryptography Needs an AI Stress Test",
+      "article_url": "https://thequantuminsider.com/2026/12/21/ai-change-testing-post-quantum-cryptography/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 21 Dec 2026 09:28:50 +0000",
+      "added_at": "2026-12-21T10:10:52.259284+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "Amazon 同时包下 Vistra Beaver Valley 存量核电 1.9GW(20 年 PPA)并出资在同厂址建 960MW X-energy SMR,超大规模客户长期承诺降低核电融资风险,利好存量核电 IPP 与 SMR 链;SMR 项目尚无时间表",
+      "article_title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+      "article_url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "added_at": "2026-12-21T10:10:52.879228+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "核电锁定缓解 AI 数据中心扩张最硬的电力约束(尤其 PJM 电网),间接利好算力基础设施扩张节奏",
+      "article_title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+      "article_url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "added_at": "2026-12-21T10:10:53.180301+00:00"
     }
   ]
 }
