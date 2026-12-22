@@ -556,9 +556,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 45,
+      "mentions": 46,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T15:10:06.460567+00:00"
+      "last_seen": "2026-12-22T18:11:02.964214+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -851,9 +851,9 @@
       ],
       "hot": "cold",
       "ticker": "NBIS",
-      "mentions": 17,
+      "mentions": 18,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T17:10:24.427229+00:00"
+      "last_seen": "2026-12-22T18:11:01.634681+00:00"
     },
     "langchain": {
       "name": "LangChain",
@@ -902,7 +902,8 @@
         "launch services / satellite broadband",
         "launch & satellite internet",
         "launch / satellite constellations",
-        "launch and satellite"
+        "launch and satellite",
+        "launch and satellite broadband"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -910,9 +911,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 44,
+      "mentions": 45,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-22T11:09:36.447788+00:00"
+      "last_seen": "2026-12-22T18:11:02.412958+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -4828,9 +4829,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-10-25T06:05:12.258254+00:00",
-      "last_seen": "2026-12-22T15:10:06.460567+00:00"
+      "last_seen": "2026-12-22T18:11:02.964214+00:00"
     },
     "generative bionics": {
       "name": "Generative Bionics",
@@ -7550,9 +7551,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-11-11T06:19:45.925248+00:00",
-      "last_seen": "2026-12-17T21:12:19.361304+00:00"
+      "last_seen": "2026-12-22T18:11:02.412958+00:00"
     },
     "applied digital": {
       "name": "Applied Digital",
@@ -11009,16 +11010,17 @@
       "name": "D-Orbit",
       "type": "company",
       "sectors": [
-        "orbital transfer vehicle / in-orbit demonstration"
+        "orbital transfer vehicle / in-orbit demonstration",
+        "in-space logistics"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T08:11:06.955753+00:00",
-      "last_seen": "2026-11-17T08:11:06.955753+00:00"
+      "last_seen": "2026-12-22T18:11:01.070252+00:00"
     },
     "kaist": {
       "name": "KAIST",
@@ -11905,9 +11907,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T15:11:13.726976+00:00",
-      "last_seen": "2026-11-17T15:11:13.726976+00:00"
+      "last_seen": "2026-12-22T18:11:02.964214+00:00"
     },
     "contact energy": {
       "name": "Contact Energy",
@@ -27110,14 +27112,15 @@
       "name": "NTIA",
       "type": "institution",
       "sectors": [
-        "US federal telecom agency"
+        "US federal telecom agency",
+        "telecom regulator and grant administrator"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-11T09:10:54.066726+00:00",
-      "last_seen": "2026-12-11T09:10:54.066726+00:00"
+      "last_seen": "2026-12-22T18:11:02.412958+00:00"
     },
     "hyperdc": {
       "name": "HyperDC",
@@ -34359,6 +34362,81 @@
       "mentions": 1,
       "first_seen": "2026-12-22T17:10:26.056799+00:00",
       "last_seen": "2026-12-22T17:10:26.056799+00:00"
+    },
+    "space industries spa": {
+      "name": "Space Industries S.p.A.",
+      "type": "company",
+      "sectors": [
+        "satellite manufacturing and testing"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T18:11:01.070252+00:00",
+      "last_seen": "2026-12-22T18:11:01.070252+00:00"
+    },
+    "comat spa": {
+      "name": "Comat S.p.A.",
+      "type": "company",
+      "sectors": [
+        "power plant construction"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T18:11:01.070252+00:00",
+      "last_seen": "2026-12-22T18:11:01.070252+00:00"
+    },
+    "state of israel": {
+      "name": "State of Israel",
+      "type": "institution",
+      "sectors": [
+        "government"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T18:11:01.634681+00:00",
+      "last_seen": "2026-12-22T18:11:01.634681+00:00"
+    },
+    "baker hughes": {
+      "name": "Baker Hughes",
+      "type": "company",
+      "sectors": [
+        "oilfield services and energy technology"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "BKR",
+      "mentions": 1,
+      "first_seen": "2026-12-22T18:11:02.964214+00:00",
+      "last_seen": "2026-12-22T18:11:02.964214+00:00"
+    },
+    "public service of new mexico": {
+      "name": "Public Service Company of New Mexico",
+      "type": "company",
+      "sectors": [
+        "electric utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T18:11:02.964214+00:00",
+      "last_seen": "2026-12-22T18:11:02.964214+00:00"
     }
   },
   "edges": [
@@ -50476,6 +50554,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 17 Nov 2026 14:31:32 +0000",
           "added_at": "2026-11-17T15:11:13.726976+00:00"
+        },
+        {
+          "description": "XGS 规划中的 150MW 地热电站将为 Meta 的 Los Lunas 数据中心供电,测试井已在 Socorro 以南开钻",
+          "article_title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+          "article_url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 17:13:58 +0000",
+          "added_at": "2026-12-22T18:11:02.964214+00:00"
         }
       ]
     },
@@ -86993,6 +87079,126 @@
           "added_at": "2026-12-22T17:10:26.056799+00:00"
         }
       ]
+    },
+    {
+      "source": "comat spa",
+      "target": "space industries spa",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "意大利电站建造商 Comat 出资建设并持有 Space Industries 使用的 Stellar HUB 卫星工厂(2000 万欧元)",
+          "article_title": "Italian startup Space Industries maps growth plans for new factory",
+          "article_url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+          "source_name": "SpaceNews",
+          "published": "Tue, 22 Dec 2026 17:24:28 +0000",
+          "added_at": "2026-12-22T18:11:01.070252+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dorbit",
+      "target": "space industries spa",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "D-Orbit 与 Space Industries 签有 ION 平台测试合同",
+          "article_title": "Italian startup Space Industries maps growth plans for new factory",
+          "article_url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+          "source_name": "SpaceNews",
+          "published": "Tue, 22 Dec 2026 17:24:28 +0000",
+          "added_at": "2026-12-22T18:11:01.070252+00:00"
+        }
+      ]
+    },
+    {
+      "source": "state of israel",
+      "target": "nebius",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "以色列国家人工智能局与总会计师办公室签下六年期、25.9 亿新谢克尔(约 7.78 亿美元)GPU 算力协议,主站点在外国,预计 2027 年 11 月前可用",
+          "article_title": "Nebius signs $778m GPU deal with State of Israel",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 17:38:45 +0000",
+          "added_at": "2026-12-22T18:11:01.634681+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ntia",
+      "target": "spacex",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "SpaceX 的 Starlink 在 NTIA 管理的 425 亿美元 BEAD 宽带补贴计划中中标部分地点;参议员指 NTIA 允许其用单独示范协议规避义务,SpaceX 否认并呼吁取消该计划",
+          "article_title": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
+          "article_url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 17:28:00 +0000",
+          "added_at": "2026-12-22T18:11:02.412958+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of commerce",
+      "target": "ntia",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "NTIA 是美国商务部下属机构,负责管理 BEAD 计划",
+          "article_title": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
+          "article_url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 17:28:00 +0000",
+          "added_at": "2026-12-22T18:11:02.412958+00:00"
+        }
+      ]
+    },
+    {
+      "source": "baker hughes",
+      "target": "xgs energy",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Baker Hughes 担任 XGS 新墨西哥地热项目的工程、采购和施工方,测试井已开钻",
+          "article_title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+          "article_url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 17:13:58 +0000",
+          "added_at": "2026-12-22T18:11:02.964214+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of energy",
+      "target": "xgs energy",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "XGS 获能源部资助,属于总额 9900 万美元的增强型地热资助包,具体份额未披露",
+          "article_title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+          "article_url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 17:13:58 +0000",
+          "added_at": "2026-12-22T18:11:02.964214+00:00"
+        }
+      ]
+    },
+    {
+      "source": "public service of new mexico",
+      "target": "meta platforms",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "XGS 地热电力经该公司电网输送给 Meta 的 Los Lunas 数据中心",
+          "article_title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+          "article_url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 17:13:58 +0000",
+          "added_at": "2026-12-22T18:11:02.964214+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -104329,6 +104535,87 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 22 Dec 2026 16:15:55 +0000",
       "added_at": "2026-12-22T17:10:26.342686+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "小幅利好:欧洲补充小卫星批量制造和测试能力,Stellar HUB 设计产能每年最多 140 颗;但产能为公司自述的设计值,公开客户只有 D-Orbit 一份测试合同,收入尚未兑现",
+      "article_title": "Italian startup Space Industries maps growth plans for new factory",
+      "article_url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+      "source_name": "SpaceNews",
+      "published": "Tue, 22 Dec 2026 17:24:28 +0000",
+      "added_at": "2026-12-22T18:11:01.353076+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好:以色列政府以六年期约 7.78 亿美元长约租用 Nebius 算力,主权需求为 GPU 和 neocloud 增加一类长期买家;芯片数量和站点未披露,存在延期风险",
+      "article_title": "Nebius signs $778m GPU deal with State of Israel",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 17:38:45 +0000",
+      "added_at": "2026-12-22T18:11:01.914887+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "偏利好:卫星宽带在美国农村宽带政策中从补充方案走向默认选项之一,利好 Starlink 等低轨宽带;但取消 BEAD 只是 SpaceX 单方主张,政治和监管风险也集中在它身上",
+      "article_title": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
+      "article_url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 17:28:00 +0000",
+      "added_at": "2026-12-22T18:11:02.691242+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好基荷电源方向:Meta 相关的 150MW 增强型地热项目进入测试井钻探,钻井和油服最先受益;技术优势为公司自述,井下温度和出力数据尚待验证",
+      "article_title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+      "article_url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 17:13:58 +0000",
+      "added_at": "2026-12-22T18:11:03.248238+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接小幅利好:地热为数据中心增加一种稳定电源选项,但 150MW 规模有限,短期不改变算力扩张节奏",
+      "article_title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
+      "article_url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 17:13:58 +0000",
+      "added_at": "2026-12-22T18:11:03.519750+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好电网设备和现场供电:英国可能暂停 2030 年后的并网要约,输变电投资和储能、燃料电池等替代方案的需求上升;目前仍是媒体报道,政策未正式公布",
+      "article_title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 17:10:32 +0000",
+      "added_at": "2026-12-22T18:11:04.027077+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "地区性偏利空:英国数据中心队列约 86% 的容量排在 2030 年之后,可能再推迟数年;其中投机项目较多,对全球算力需求影响有限",
+      "article_title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 17:10:32 +0000",
+      "added_at": "2026-12-22T18:11:04.302808+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "情绪上利好、缺少新证据:受访者认为 AI 会加速长寿药物发现,瓶颈转向临床验证,利好已有人体数据的代谢类药物和能缩短试验的生物标志物、虚拟细胞工具;时间表为个人观点,未经验证",
+      "article_title": "Derya Unutmaz on How AI Will Defeat Aging",
+      "article_url": "https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/",
+      "source_name": "Lifespan.io",
+      "published": "Tue, 22 Dec 2026 17:58:04 +0000",
+      "added_at": "2026-12-22T18:11:04.807037+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接利好:虚拟细胞和数字孪生等科研模拟会持续消耗算力,但文中没有可量化的需求,受访者与 AI 开发商有合作",
+      "article_title": "Derya Unutmaz on How AI Will Defeat Aging",
+      "article_url": "https://lifespan.io/derya-unutmaz-on-how-ai-will-defeat-aging/",
+      "source_name": "Lifespan.io",
+      "published": "Tue, 22 Dec 2026 17:58:04 +0000",
+      "added_at": "2026-12-22T18:11:05.086389+00:00"
     }
   ]
 }
