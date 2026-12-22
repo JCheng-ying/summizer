@@ -522,9 +522,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 76,
+      "mentions": 77,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T15:10:51.467531+00:00"
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -556,9 +556,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 44,
+      "mentions": 45,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T02:09:13.147970+00:00"
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -2148,9 +2148,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 103,
+      "mentions": 104,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-19T01:09:48.892871+00:00"
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2390,16 +2390,17 @@
       "type": "company",
       "sectors": [
         "nuclear power",
-        "nuclear power utility"
+        "nuclear power utility",
+        "nuclear power producer"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": "hot",
       "ticker": "CEG",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
     },
     "vistra": {
       "name": "Vistra Corp",
@@ -2416,9 +2417,9 @@
       ],
       "hot": "hot",
       "ticker": "VST",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-21T10:10:52.563904+00:00"
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
     },
     "talen energy": {
       "name": "Talen Energy",
@@ -2478,9 +2479,9 @@
       ],
       "hot": "hot",
       "ticker": "DUK",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-15T23:10:06.490655+00:00"
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
     },
     "chevron": {
       "name": "Chevron",
@@ -4814,7 +4815,8 @@
         "government",
         "government science funding",
         "US energy department",
-        "government / energy policy"
+        "government / energy policy",
+        "government agency"
       ],
       "sector_tags": [
         "能源板块",
@@ -4823,9 +4825,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-10-25T06:05:12.258254+00:00",
-      "last_seen": "2026-12-16T17:11:57.944994+00:00"
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
     },
     "generative bionics": {
       "name": "Generative Bionics",
@@ -16168,9 +16170,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-23T13:11:51.320621+00:00",
-      "last_seen": "2026-12-17T13:11:12.065814+00:00"
+      "last_seen": "2026-12-22T15:10:05.891248+00:00"
     },
     "amadeus capital partners": {
       "name": "Amadeus Capital Partners",
@@ -34177,6 +34179,111 @@
       "mentions": 1,
       "first_seen": "2026-12-22T14:10:32.624205+00:00",
       "last_seen": "2026-12-22T14:10:32.624205+00:00"
+    },
+    "airbus netherlands": {
+      "name": "Airbus Netherlands",
+      "type": "company",
+      "sectors": [
+        "spacecraft solar arrays"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T15:10:05.891248+00:00",
+      "last_seen": "2026-12-22T15:10:05.891248+00:00"
+    },
+    "swissto12": {
+      "name": "SWISSto12",
+      "type": "company",
+      "sectors": [
+        "small GEO satellites"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T15:10:05.891248+00:00",
+      "last_seen": "2026-12-22T15:10:05.891248+00:00"
+    },
+    "sparkwing": {
+      "name": "Sparkwing",
+      "type": "product",
+      "sectors": [
+        "COTS satellite solar arrays"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T15:10:05.891248+00:00",
+      "last_seen": "2026-12-22T15:10:05.891248+00:00"
+    },
+    "hummingsat": {
+      "name": "HummingSat",
+      "type": "product",
+      "sectors": [
+        "small GEO telecom satellite platform"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T15:10:05.891248+00:00",
+      "last_seen": "2026-12-22T15:10:05.891248+00:00"
+    },
+    "georgia power": {
+      "name": "Georgia Power",
+      "type": "company",
+      "sectors": [
+        "electric utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T15:10:06.460567+00:00",
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
+    },
+    "energy northwest": {
+      "name": "Energy Northwest",
+      "type": "company",
+      "sectors": [
+        "public power agency"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T15:10:06.460567+00:00",
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
+    },
+    "us energy information administration": {
+      "name": "U.S. Energy Information Administration",
+      "type": "institution",
+      "sectors": [
+        "energy statistics agency"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T15:10:06.460567+00:00",
+      "last_seen": "2026-12-22T15:10:06.460567+00:00"
     }
   },
   "edges": [
@@ -84557,6 +84664,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 21 Dec 2026 10:00:00 +0000",
           "added_at": "2026-12-21T10:10:52.563904+00:00"
+        },
+        {
+          "description": "20 年购电协议共 2.6GW 核电,其中 433MW 来自 Perry、Davis-Besse 和 Beaver Valley 的增容",
+          "article_title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 14:44:01 +0000",
+          "added_at": "2026-12-22T15:10:06.460567+00:00"
         }
       ]
     },
@@ -86440,6 +86555,126 @@
           "source_name": "The Quantum Insider",
           "published": "Tue, 22 Dec 2026 12:55:10 +0000",
           "added_at": "2026-12-22T14:10:32.624205+00:00"
+        }
+      ]
+    },
+    {
+      "source": "airbus netherlands",
+      "target": "swissto12",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "为 HummingSat 平台供应多套 Sparkwing GEO 太阳翼,首副飞行翼已完成并做了展开测试(厂商供稿)",
+          "article_title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+          "article_url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+          "source_name": "SpaceNews",
+          "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+          "added_at": "2026-12-22T15:10:05.891248+00:00"
+        }
+      ]
+    },
+    {
+      "source": "airbus netherlands",
+      "target": "airbus",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "空客在荷兰的子公司,负责 Sparkwing 太阳翼产品线",
+          "article_title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+          "article_url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+          "source_name": "SpaceNews",
+          "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+          "added_at": "2026-12-22T15:10:05.891248+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "constellation energy",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "20 年购电协议,对应 890MW 新增核电容量,支撑 11 台反应堆超过 40 亿美元的设备升级",
+          "article_title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 14:44:01 +0000",
+          "added_at": "2026-12-22T15:10:06.460567+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "constellation energy",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "20 年 690MW 购电协议,支持 Calvert Cliffs 核电站增容 190MW",
+          "article_title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 14:44:01 +0000",
+          "added_at": "2026-12-22T15:10:06.460567+00:00"
+        }
+      ]
+    },
+    {
+      "source": "meta platforms",
+      "target": "constellation energy",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "20 年购电协议覆盖 Clinton 核电站,带来 30MW 增容",
+          "article_title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 14:44:01 +0000",
+          "added_at": "2026-12-22T15:10:06.460567+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "georgia power",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "通过认购式电价支持 Vogtle 和 Hatch 核电站增容 96MW",
+          "article_title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 14:44:01 +0000",
+          "added_at": "2026-12-22T15:10:06.460567+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of energy",
+      "target": "vistra",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "最多 42 亿美元的有条件贷款承诺,用于现有核电机组现代化和扩容(贷款,非股权投资)",
+          "article_title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 14:44:01 +0000",
+          "added_at": "2026-12-22T15:10:06.460567+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of energy",
+      "target": "constellation energy",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "50 亿美元的有条件贷款承诺,用于现有核电机组现代化和扩容(贷款,非股权投资)",
+          "article_title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+          "article_url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 14:44:01 +0000",
+          "added_at": "2026-12-22T15:10:06.460567+00:00"
         }
       ]
     }
@@ -103679,6 +103914,51 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 22 Dec 2026 13:33:18 +0000",
       "added_at": "2026-12-22T14:10:33.641268+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "小幅利好部件供应链:货架式太阳翼进入地球静止轨道,有助于降低小型 GEO 卫星的成本和交期;厂商供稿,未经独立验证,尚未在轨验证,也不改变 GEO 整体需求承压的判断",
+      "article_title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
+      "article_url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+      "source_name": "SpaceNews",
+      "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "added_at": "2026-12-22T15:10:06.172517+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好:美国核电增容计划到 2034 年超过 1GW,另有 1.08GW 云厂商协议未计入,长期购电协议加能源部贷款降低融资风险,Constellation、Vistra 和改造设备商受益;多数项目 2030 年后才投运",
+      "article_title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+      "article_url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 14:44:01 +0000",
+      "added_at": "2026-12-22T15:10:06.744924+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接利好:在现有并网点上增加全天候电力,略微缓解数据中心扩张的电力约束,但约 2GW 的总量相对需求仍有限",
+      "article_title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+      "article_url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 14:44:01 +0000",
+      "added_at": "2026-12-22T15:10:07.013938+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性略偏利空:监管边界延伸到模型的密码分析能力,近 300 位密码学家公开反对实验室的限制;主要商业场景和算力需求不受影响",
+      "article_title": "Are we in the middle of the next crypto war?",
+      "article_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "added_at": "2026-12-22T15:10:07.524827+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "小幅利好后量子安全细分:NSA 获追加 20 亿美元经费,政府和国防会先行投入迁移;但攻击成本据报道高达数亿美元以上,民间紧迫性可能被高估,也与量子硬件进展无关",
+      "article_title": "Are we in the middle of the next crypto war?",
+      "article_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "added_at": "2026-12-22T15:10:07.802238+00:00"
     }
   ]
 }
