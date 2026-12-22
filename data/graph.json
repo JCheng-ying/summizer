@@ -33720,6 +33720,34 @@
       "mentions": 1,
       "first_seen": "2026-12-22T11:09:35.875153+00:00",
       "last_seen": "2026-12-22T11:09:35.875153+00:00"
+    },
+    "unity biotechnology": {
+      "name": "UNITY Biotechnology",
+      "type": "company",
+      "sectors": [
+        "senolytics"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T12:09:43.507862+00:00",
+      "last_seen": "2026-12-22T12:09:43.507862+00:00"
+    },
+    "aflibercept": {
+      "name": "Aflibercept",
+      "type": "product",
+      "sectors": [
+        "anti-VEGF ophthalmology drug"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T12:09:43.507862+00:00",
+      "last_seen": "2026-12-22T12:09:43.507862+00:00"
     }
   },
   "edges": [
@@ -85460,6 +85488,21 @@
           "added_at": "2026-12-22T11:09:36.447788+00:00"
         }
       ]
+    },
+    {
+      "source": "unity biotechnology",
+      "target": "aflibercept",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "UNITY 的 senolytic 药物 UBX1325(foselutoclax)在 52 人的 ASPIRE 2b 期 DME 试验中与 aflibercept 头对头比较,主要终点未达到统计学非劣效",
+          "article_title": "Details on UNITY Biotechnology's Failed ASPIRE Trial for Macular Degeneration",
+          "article_url": "https://www.fightaging.org/archives/2026/12/details-on-unity-biotechnologys-failed-aspire-trial-for-macular-degeneration/",
+          "source_name": "Fight Aging!",
+          "published": "Tue, 22 Dec 2026 11:22:23 +0000",
+          "added_at": "2026-12-22T12:09:43.507862+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -102571,6 +102614,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 22 Dec 2026 11:01:23 +0000",
       "added_at": "2026-12-22T11:09:36.736482+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "偏利好:冷水机组、压缩机等机械设备的合格产能和交期可能成为 AI 数据中心投产的约束,冷却又是仅次于计算的能耗环节,利好有现成产能的热管理厂商和核心部件;行业观点文章,无具体交期数据,未经独立验证",
+      "article_title": "AI’s next hardware race is in the mechanical room",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-22T12:09:42.948292+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性偏两面:冷却基础设施供应商受益,但冷却设备若延期会拖慢数据机房投产、让已采购的 GPU 闲置,推后资本开支兑现;观点文章,无具体数据,未经独立验证",
+      "article_title": "AI’s next hardware race is in the mechanical room",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+      "added_at": "2026-12-22T12:09:43.217018+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "偏利空:首家进入临床的 senolytics 公司 UNITY 的 ASPIRE 2b 期试验(52 人)未达到对 aflibercept 的非劣效主要终点,会抬高后来者融资门槛;但安全性良好、数值有积极信号,样本小,不足以否定整条路线",
+      "article_title": "Details on UNITY Biotechnology's Failed ASPIRE Trial for Macular Degeneration",
+      "article_url": "https://www.fightaging.org/archives/2026/12/details-on-unity-biotechnologys-failed-aspire-trial-for-macular-degeneration/",
+      "source_name": "Fight Aging!",
+      "published": "Tue, 22 Dec 2026 11:22:23 +0000",
+      "added_at": "2026-12-22T12:09:43.797654+00:00"
     }
   ]
 }
