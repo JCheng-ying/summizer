@@ -470,9 +470,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 100,
+      "mentions": 101,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T17:10:25.491251+00:00"
+      "last_seen": "2026-12-22T22:09:43.636883+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -582,9 +582,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 124,
+      "mentions": 125,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T17:10:26.056799+00:00"
+      "last_seen": "2026-12-22T22:09:43.636883+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -24633,16 +24633,17 @@
       "sectors": [
         "consumer AI agent",
         "consumer personal AI agent",
-        "personal AI agent"
+        "personal AI agent",
+        "consumer AI agents"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-12-08T00:11:27.984776+00:00",
-      "last_seen": "2026-12-22T02:09:13.147970+00:00"
+      "last_seen": "2026-12-22T22:09:42.801855+00:00"
     },
     "jeff bezos": {
       "name": "Jeff Bezos",
@@ -34437,6 +34438,22 @@
       "mentions": 1,
       "first_seen": "2026-12-22T18:11:02.964214+00:00",
       "last_seen": "2026-12-22T18:11:02.964214+00:00"
+    },
+    "friend": {
+      "name": "Friend",
+      "type": "company",
+      "sectors": [
+        "AI companion wearables"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T22:09:42.801855+00:00",
+      "last_seen": "2026-12-22T22:09:42.801855+00:00"
     }
   },
   "edges": [
@@ -35634,6 +35651,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Mon, 21 Dec 2026 21:35:40 +0000",
           "added_at": "2026-12-21T22:10:44.883988+00:00"
+        },
+        {
+          "description": "两家前沿实验室在 RSI 上路线不同:据报道 Anthropic 预计最早 2027 年夏天实现 RSI,竞争对手 OpenAI 则承诺不追求“完全”的 RSI",
+          "article_title": "Report: Anthropic expects to develop RSI as early as next summer",
+          "article_url": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 21:09:56 +0000",
+          "added_at": "2026-12-22T22:09:43.636883+00:00"
         }
       ]
     },
@@ -87199,6 +87224,21 @@
           "added_at": "2026-12-22T18:11:02.964214+00:00"
         }
       ]
+    },
+    {
+      "source": "friend",
+      "target": "instinct",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Friend 为 AI 伴侣加入浏览网页和代购等 agent 功能,原文称与 Muse、Instinct 等 AI agent 类似",
+          "article_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "article_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 22 Dec 2026 21:13:30 +0000",
+          "added_at": "2026-12-22T22:09:42.801855+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -104625,6 +104665,33 @@
       "source_name": "Fight Aging!",
       "published": "Tue, 22 Dec 2026 19:22:31 +0000",
       "added_at": "2026-12-22T20:09:24.609715+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "利空新形态 AI 硬件:Friend 吊坠未能打动主流消费者,只有几百名吊坠用户,套餐涨到每月 999 美元;但活跃用户每月 500-900 美元的推理成本(创始人自述,未经独立验证)也从反面说明端侧分流的价值",
+      "article_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "article_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 22 Dec 2026 21:13:30 +0000",
+      "added_at": "2026-12-22T22:09:43.081965+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "应用层偏空、推理降本层需求更清楚:Friend 把推理成本直接转嫁给用户,说明全天候陪伴类 AI 缺少大众付得起的成本结构,受益的是推理芯片和推理优化软件",
+      "article_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "article_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 22 Dec 2026 21:13:30 +0000",
+      "added_at": "2026-12-22T22:09:43.359149+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "基础设施与安全层偏利好、监管风险上升:据《金融时报》报道(匿名信源,非官方公告),Anthropic 预计 RSI 最早 2027 年夏天出现,瓶颈将转向实验算力和模型评估控制的速度,同时会强化立法限速的理由",
+      "article_title": "Report: Anthropic expects to develop RSI as early as next summer",
+      "article_url": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 22 Dec 2026 21:09:56 +0000",
+      "added_at": "2026-12-22T22:09:43.918844+00:00"
     }
   ]
 }
