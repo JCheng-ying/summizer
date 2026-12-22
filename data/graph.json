@@ -276,9 +276,9 @@
         "AI GPUs / networking",
         "GPU / AI compute / robotics simulation"
       ],
-      "mentions": 212,
+      "mentions": 213,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-21T16:11:19.815789+00:00",
+      "last_seen": "2026-12-22T17:10:26.056799+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -470,9 +470,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 99,
+      "mentions": 100,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T22:10:45.506124+00:00"
+      "last_seen": "2026-12-22T17:10:25.491251+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -582,9 +582,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 123,
+      "mentions": 124,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+      "last_seen": "2026-12-22T17:10:26.056799+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -851,9 +851,9 @@
       ],
       "hot": "cold",
       "ticker": "NBIS",
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+      "last_seen": "2026-12-22T17:10:24.427229+00:00"
     },
     "langchain": {
       "name": "LangChain",
@@ -2559,9 +2559,9 @@
       ],
       "hot": "hot",
       "ticker": "BE",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-21T16:11:22.127815+00:00"
+      "last_seen": "2026-12-22T17:10:24.427229+00:00"
     },
     "oklo": {
       "name": "Oklo Inc",
@@ -3112,16 +3112,17 @@
       "name": "ServiceNow",
       "type": "company",
       "sectors": [
-        "enterprise workflow software"
+        "enterprise workflow software",
+        "enterprise software"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "NOW",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-15T22:09:30.506622+00:00"
+      "last_seen": "2026-12-22T17:10:26.056799+00:00"
     },
     "nist": {
       "name": "NIST",
@@ -4032,7 +4033,8 @@
         "cloud",
         "AI models / cloud",
         "e-commerce / cloud / AI models",
-        "cloud / Qwen models"
+        "cloud / Qwen models",
+        "cloud and AI chips"
       ],
       "sector_tags": [
         "AI板块",
@@ -4040,9 +4042,9 @@
       ],
       "hot": "hot",
       "ticker": "BABA",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-12-18T18:09:50.857872+00:00"
+      "last_seen": "2026-12-22T17:10:25.491251+00:00"
     },
     "moonshot ai": {
       "name": "Moonshot AI",
@@ -4054,16 +4056,17 @@
         "open-source LLMs (Kimi)",
         "open-weight LLM developer",
         "open-weight LLMs (Kimi)",
-        "open-weight LLM (China)"
+        "open-weight LLM (China)",
+        "foundation models"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-23T05:53:20.548775+00:00",
-      "last_seen": "2026-12-17T19:09:58.753927+00:00"
+      "last_seen": "2026-12-22T17:10:25.491251+00:00"
     },
     "zai": {
       "name": "Z.ai",
@@ -7160,9 +7163,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-10T05:12:47.007626+00:00",
-      "last_seen": "2026-11-26T02:39:38.424332+00:00"
+      "last_seen": "2026-12-22T17:10:26.056799+00:00"
     },
     "walmart": {
       "name": "Walmart",
@@ -7223,9 +7226,9 @@
       ],
       "hot": null,
       "ticker": "SNOW",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-10T05:12:47.511744+00:00",
-      "last_seen": "2026-12-05T18:10:29.412518+00:00"
+      "last_seen": "2026-12-22T17:10:26.056799+00:00"
     },
     "nominal": {
       "name": "Nominal",
@@ -8130,9 +8133,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T06:17:10.573039+00:00",
-      "last_seen": "2026-12-17T13:11:09.702331+00:00"
+      "last_seen": "2026-12-22T17:10:24.427229+00:00"
     },
     "salesforce ventures": {
       "name": "Salesforce Ventures",
@@ -11240,7 +11243,8 @@
         "AI chips (Ascend) / telecom equipment",
         "Ascend NPUs",
         "telecom equipment / AI chips",
-        "telecom / devices / AI chips"
+        "telecom / devices / AI chips",
+        "AI chips"
       ],
       "sector_tags": [
         "AI板块",
@@ -11248,9 +11252,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-17T13:11:15.970027+00:00",
-      "last_seen": "2026-12-03T07:09:30.012442+00:00"
+      "last_seen": "2026-12-22T17:10:25.491251+00:00"
     },
     "pure dc": {
       "name": "Pure DC",
@@ -11925,16 +11929,17 @@
       "type": "company",
       "sectors": [
         "AI / data centers",
-        "UAE AI group"
+        "UAE AI group",
+        "AI and cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-17T15:11:13.726976+00:00",
-      "last_seen": "2026-12-18T14:11:08.458980+00:00"
+      "last_seen": "2026-12-22T17:10:24.427229+00:00"
     },
     "isomorphic labs": {
       "name": "Isomorphic Labs",
@@ -13568,7 +13573,8 @@
       "sectors": [
         "power distribution / automation",
         "power equipment",
-        "electrical infrastructure / automation"
+        "electrical infrastructure / automation",
+        "industrial technology"
       ],
       "sector_tags": [
         "能源板块",
@@ -13576,9 +13582,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-18T16:11:40.652756+00:00",
-      "last_seen": "2026-12-01T18:12:52.327017+00:00"
+      "last_seen": "2026-12-22T17:10:26.056799+00:00"
     },
     "alfa laval": {
       "name": "Alfa Laval",
@@ -19223,9 +19229,9 @@
       ],
       "hot": null,
       "ticker": "SAP",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-29T15:55:54.143166+00:00",
-      "last_seen": "2026-12-15T22:09:30.506622+00:00"
+      "last_seen": "2026-12-22T17:10:26.056799+00:00"
     },
     "altair semiconductor": {
       "name": "Altair Semiconductor",
@@ -34297,6 +34303,62 @@
       "mentions": 1,
       "first_seen": "2026-12-22T16:09:22.069573+00:00",
       "last_seen": "2026-12-22T16:09:22.069573+00:00"
+    },
+    "bso": {
+      "name": "BSO",
+      "type": "company",
+      "sectors": [
+        "network connectivity and colocation"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T17:10:24.427229+00:00",
+      "last_seen": "2026-12-22T17:10:24.427229+00:00"
+    },
+    "ardian": {
+      "name": "Ardian",
+      "type": "company",
+      "sectors": [
+        "private equity"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T17:10:24.427229+00:00",
+      "last_seen": "2026-12-22T17:10:24.427229+00:00"
+    },
+    "pigment": {
+      "name": "Pigment",
+      "type": "company",
+      "sectors": [
+        "AI business planning software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T17:10:26.056799+00:00",
+      "last_seen": "2026-12-22T17:10:26.056799+00:00"
+    },
+    "scaleup europe fund": {
+      "name": "Scaleup Europe Fund",
+      "type": "institution",
+      "sectors": [
+        "growth investment fund"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T17:10:26.056799+00:00",
+      "last_seen": "2026-12-22T17:10:26.056799+00:00"
     }
   },
   "edges": [
@@ -45174,6 +45236,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 12 Nov 2026 21:27:10 +0000",
           "added_at": "2026-11-13T06:17:10.573039+00:00"
+        },
+        {
+          "description": "DataOne 称燃气发电机是部署 Bloom Energy 燃料电池前的过渡措施,未给出部署时间",
+          "article_title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+          "article_url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 16:28:24 +0000",
+          "added_at": "2026-12-22T17:10:24.427229+00:00"
         }
       ]
     },
@@ -81909,6 +81979,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 17 Dec 2026 12:40:36 +0000",
           "added_at": "2026-12-17T13:11:09.702331+00:00"
+        },
+        {
+          "description": "DataOne 为 Nebius 开发的 Vineland 300MW 数据中心因无证运行 62 台燃气发电机被罚逾 200 万美元,全部机组须在 4 月 16 日前停用",
+          "article_title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+          "article_url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 16:28:24 +0000",
+          "added_at": "2026-12-22T17:10:24.427229+00:00"
         }
       ]
     },
@@ -86703,6 +86781,216 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 22 Dec 2026 15:44:34 +0000",
           "added_at": "2026-12-22T16:09:22.069573+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bso",
+      "target": "dataone",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "网络与连接服务商 BSO 于 2024 年发起设立 DataOne",
+          "article_title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+          "article_url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 16:28:24 +0000",
+          "added_at": "2026-12-22T17:10:24.427229+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ardian",
+      "target": "dataone",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "BSO 设立 DataOne 时获得 Ardian 支持",
+          "article_title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+          "article_url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 16:28:24 +0000",
+          "added_at": "2026-12-22T17:10:24.427229+00:00"
+        }
+      ]
+    },
+    {
+      "source": "g42",
+      "target": "dataone",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "G42 是 DataOne 法国 Grenoble 站点扩建计划的客户",
+          "article_title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+          "article_url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 16:28:24 +0000",
+          "added_at": "2026-12-22T17:10:24.427229+00:00"
+        }
+      ]
+    },
+    {
+      "source": "moonshot ai",
+      "target": "openai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Kimi K3.2 Flash 输出定价每百万 token 1.2 美元,GPT-6.2 Sol 为 10 美元;但 K3.2 单任务 token 用量约为中位数的 3.5 倍",
+          "article_title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+          "article_url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:45:34 +0000",
+          "added_at": "2026-12-22T17:10:25.491251+00:00"
+        }
+      ]
+    },
+    {
+      "source": "moonshot ai",
+      "target": "huawei",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Kimi K3.2 Flash 在设计上支持华为 Ascend 950DT 芯片(技术适配,原文未提采购或正式合作协议)",
+          "article_title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+          "article_url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:45:34 +0000",
+          "added_at": "2026-12-22T17:10:25.491251+00:00"
+        }
+      ]
+    },
+    {
+      "source": "moonshot ai",
+      "target": "alibaba",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Kimi K3.2 Flash 在设计上支持阿里巴巴 Zhenwu M890 芯片(技术适配,原文未提采购或正式合作协议)",
+          "article_title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+          "article_url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:45:34 +0000",
+          "added_at": "2026-12-22T17:10:25.491251+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sap",
+      "target": "pigment",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "SAP 宣布就收购 Pigment 进入独家谈判,尚未最终签定,预计 2027 年上半年完成;CNBC 援引匿名人士称价格为 30 亿美元",
+          "article_title": "SAP to acquire autonomous business planning startup Pigment",
+          "article_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:15:55 +0000",
+          "added_at": "2026-12-22T17:10:26.056799+00:00"
+        }
+      ]
+    },
+    {
+      "source": "scaleup europe fund",
+      "target": "pigment",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "10 月领投 Pigment 2.5 亿美元 E 轮融资,估值 23 亿美元",
+          "article_title": "SAP to acquire autonomous business planning startup Pigment",
+          "article_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:15:55 +0000",
+          "added_at": "2026-12-22T17:10:26.056799+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "pigment",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "计划参与 Pigment 2.5 亿美元 E 轮融资",
+          "article_title": "SAP to acquire autonomous business planning startup Pigment",
+          "article_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:15:55 +0000",
+          "added_at": "2026-12-22T17:10:26.056799+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "pigment",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Anthropic 是 Pigment 业务计划平台的客户",
+          "article_title": "SAP to acquire autonomous business planning startup Pigment",
+          "article_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:15:55 +0000",
+          "added_at": "2026-12-22T17:10:26.056799+00:00"
+        }
+      ]
+    },
+    {
+      "source": "elevenlabs",
+      "target": "pigment",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ElevenLabs 是 Pigment 业务计划平台的客户",
+          "article_title": "SAP to acquire autonomous business planning startup Pigment",
+          "article_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:15:55 +0000",
+          "added_at": "2026-12-22T17:10:26.056799+00:00"
+        }
+      ]
+    },
+    {
+      "source": "snowflake",
+      "target": "pigment",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Snowflake 是 Pigment 业务计划平台的客户",
+          "article_title": "SAP to acquire autonomous business planning startup Pigment",
+          "article_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:15:55 +0000",
+          "added_at": "2026-12-22T17:10:26.056799+00:00"
+        }
+      ]
+    },
+    {
+      "source": "servicenow",
+      "target": "pigment",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ServiceNow 是 Pigment 业务计划平台的客户",
+          "article_title": "SAP to acquire autonomous business planning startup Pigment",
+          "article_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:15:55 +0000",
+          "added_at": "2026-12-22T17:10:26.056799+00:00"
+        }
+      ]
+    },
+    {
+      "source": "siemens",
+      "target": "pigment",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Siemens 是 Pigment 业务计划平台的客户",
+          "article_title": "SAP to acquire autonomous business planning startup Pigment",
+          "article_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 16:15:55 +0000",
+          "added_at": "2026-12-22T17:10:26.056799+00:00"
         }
       ]
     }
@@ -104005,6 +104293,42 @@
       "source_name": "DataCenterDynamics",
       "published": "Tue, 22 Dec 2026 15:44:34 +0000",
       "added_at": "2026-12-22T16:09:22.620084+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "结构性利好:新泽西对无证燃气发电机罚款并设定停用期限,把数据中心现场供电需求推向有许可的燃料电池、储能和电网接入",
+      "article_title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+      "article_url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 16:28:24 +0000",
+      "added_at": "2026-12-22T17:10:24.702265+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利空:算力上线时间更受空气许可约束,依赖第三方临时发电的 neocloud 交付风险上升,需求本身没有变化",
+      "article_title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+      "article_url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 16:28:24 +0000",
+      "added_at": "2026-12-22T17:10:24.979504+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好:小模型单价下降和多 agent 并行会推高推理总量,且模型适配华为 Ascend 与阿里 Zhenwu,中国算力链条弹性更大;性能为公司自述,单任务 token 用量偏高会抵消部分低价优势",
+      "article_title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+      "article_url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 22 Dec 2026 16:45:34 +0000",
+      "added_at": "2026-12-22T17:10:25.772024+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好应用层:SAP 拟收购 Pigment,说明可审计的计划层是企业 agent 的关键缺口,握有交易数据的平台和治理类软件受益;交易仍在独家谈判,30 亿美元价格来自匿名人士,对算力影响间接",
+      "article_title": "SAP to acquire autonomous business planning startup Pigment",
+      "article_url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 22 Dec 2026 16:15:55 +0000",
+      "added_at": "2026-12-22T17:10:26.342686+00:00"
     }
   ]
 }
