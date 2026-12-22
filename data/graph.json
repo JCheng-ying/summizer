@@ -903,7 +903,8 @@
         "launch & satellite internet",
         "launch / satellite constellations",
         "launch and satellite",
-        "launch and satellite broadband"
+        "launch and satellite broadband",
+        "launch and satellite internet"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -911,9 +912,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 45,
+      "mentions": 46,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-22T18:11:02.412958+00:00"
+      "last_seen": "2026-12-22T23:09:51.990881+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -945,16 +946,17 @@
       "type": "company",
       "sectors": [
         "launch services / spacecraft manufacturing",
-        "launch / satellite manufacturing"
+        "launch / satellite manufacturing",
+        "small launch and satellites"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "RKLB",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-16T17:11:55.005193+00:00"
+      "last_seen": "2026-12-22T23:09:51.990881+00:00"
     },
     "boeing": {
       "name": "Boeing",
@@ -3058,9 +3060,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 26,
+      "mentions": 27,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-22T14:10:31.231692+00:00"
+      "last_seen": "2026-12-22T23:09:51.990881+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -3499,9 +3501,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-15T05:55:30.112336+00:00",
-      "last_seen": "2026-12-21T16:11:23.041331+00:00"
+      "last_seen": "2026-12-22T23:09:51.990881+00:00"
     },
     "kratos defense and security": {
       "name": "Kratos Defense and Security",
@@ -34454,6 +34456,21 @@
       "mentions": 1,
       "first_seen": "2026-12-22T22:09:42.801855+00:00",
       "last_seen": "2026-12-22T22:09:42.801855+00:00"
+    },
+    "eta space": {
+      "name": "Eta Space",
+      "type": "company",
+      "sectors": [
+        "in-orbit cryogenic propellant management"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T23:09:51.990881+00:00",
+      "last_seen": "2026-12-22T23:09:51.990881+00:00"
     }
   },
   "edges": [
@@ -87239,6 +87256,51 @@
           "added_at": "2026-12-22T22:09:42.801855+00:00"
         }
       ]
+    },
+    {
+      "source": "eta space",
+      "target": "rocket lab",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Eta Space 研制的 LOXSAT 1 使用 Rocket Lab 的 Photon 卫星平台,并计划由 Electron 发射",
+          "article_title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 22 Dec 2026 22:59:33 +0000",
+          "added_at": "2026-12-22T23:09:51.990881+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "eta space",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "NASA 通过 Tipping Point 合同资助 Eta Space 的 LOXSAT 1,验证在轨燃料库所需的低温推进剂储存与转移技术",
+          "article_title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 22 Dec 2026 22:59:33 +0000",
+          "added_at": "2026-12-22T23:09:51.990881+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us space force",
+      "target": "spacex",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "SpaceX 计划用 Falcon 9 执行 USSF-494 任务,为国家安全用途的 Space Data Network Backbone 星座发射载荷",
+          "article_title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 22 Dec 2026 22:59:33 +0000",
+          "added_at": "2026-12-22T23:09:51.990881+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -104692,6 +104754,24 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 22 Dec 2026 21:09:56 +0000",
       "added_at": "2026-12-22T22:09:43.918844+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "利好太空经济板块:Starship Flight 16 首次在同一次任务中接住两级,完全复用的路径更可信,LOXSAT 1 则将验证在轨燃料库技术;但这次靠少装两颗卫星换取回收余量,且只有一次样本,翻修复飞和成本下降尚未兑现",
+      "article_title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Tue, 22 Dec 2026 22:59:33 +0000",
+      "added_at": "2026-12-22T23:09:52.271664+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利好能把事件响应自动化的安全平台和推理算力:AI 攻击激增使响应公司满负荷、开始拒客,瓶颈是专家工时;但数据多来自安全公司自身,且重大事故可能引发对模型和 agent 的更严监管,对 AI 应用层不利",
+      "article_title": "Incident response firms turn away clients as AI-powered cyberattacks outstrip capacity",
+      "article_url": "https://siliconangle.com/2026/12/22/incident-response-firms-turn-away-clients-as-ai-powered-cyberattacks-outstrip-capacity/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 22 Dec 2026 22:42:36 +0000",
+      "added_at": "2026-12-22T23:09:52.786939+00:00"
     }
   ]
 }
