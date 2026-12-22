@@ -11452,9 +11452,9 @@
       ],
       "hot": "hot",
       "ticker": "NOK",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-17T14:12:01.977494+00:00",
-      "last_seen": "2026-12-15T13:12:24.149138+00:00"
+      "last_seen": "2026-12-22T16:09:22.069573+00:00"
     },
     "qmill": {
       "name": "QMill",
@@ -34284,6 +34284,19 @@
       "mentions": 1,
       "first_seen": "2026-12-22T15:10:06.460567+00:00",
       "last_seen": "2026-12-22T15:10:06.460567+00:00"
+    },
+    "finnish border guard": {
+      "name": "Finnish Border Guard",
+      "type": "institution",
+      "sectors": [
+        "border security agency"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T16:09:22.069573+00:00",
+      "last_seen": "2026-12-22T16:09:22.069573+00:00"
     }
   },
   "edges": [
@@ -86677,6 +86690,21 @@
           "added_at": "2026-12-22T15:10:06.460567+00:00"
         }
       ]
+    },
+    {
+      "source": "nokia",
+      "target": "finnish border guard",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "采购协议,为芬兰边防局的反无人机计划提供智能连接和战术 5G 网络方案,金额未披露,更大范围部署持续到 2027 至 2028 年",
+          "article_title": "Nokia and Finnish Border Guard to boost counter-drone capabilities",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nokia-and-finnish-border-guard-to-boost-counter-drone-capabilities/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 15:44:34 +0000",
+          "added_at": "2026-12-22T16:09:22.069573+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -103959,6 +103987,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 22 Dec 2026 15:00:00 +0000",
       "added_at": "2026-12-22T15:10:07.802238+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "小幅利好:反无人机从单点设备走向联网系统,边境和海上链路不稳定,促使识别与融合在车、船、基站侧完成;原文未提 AI 或边缘计算,属推断,信息主要来自 Nokia 公告,金额未披露",
+      "article_title": "Nokia and Finnish Border Guard to boost counter-drone capabilities",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nokia-and-finnish-border-guard-to-boost-counter-drone-capabilities/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 15:44:34 +0000",
+      "added_at": "2026-12-22T16:09:22.347027+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "方向上小幅利好:海上缺少地面网络时卫星是兜底链路,被纳入 Nokia 多链路方案;原文未点名卫星运营商或用量,还谈不上订单",
+      "article_title": "Nokia and Finnish Border Guard to boost counter-drone capabilities",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nokia-and-finnish-border-guard-to-boost-counter-drone-capabilities/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 15:44:34 +0000",
+      "added_at": "2026-12-22T16:09:22.620084+00:00"
     }
   ]
 }
