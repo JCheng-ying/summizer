@@ -581,9 +581,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 122,
+      "mentions": 123,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T22:10:44.883988+00:00"
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -6713,9 +6713,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-09T06:06:12.402871+00:00",
-      "last_seen": "2026-12-21T18:11:22.106099+00:00"
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
     },
     "marvell": {
       "name": "Marvell Technology",
@@ -7197,9 +7197,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-10T05:12:47.511744+00:00",
-      "last_seen": "2026-12-21T18:11:22.106099+00:00"
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
     },
     "snowflake": {
       "name": "Snowflake",
@@ -8546,9 +8546,9 @@
       ],
       "hot": "hot",
       "ticker": "GS",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-13T10:11:34.590052+00:00",
-      "last_seen": "2026-12-17T05:09:46.312046+00:00"
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
     },
     "quinbrook infrastructure partners": {
       "name": "Quinbrook Infrastructure Partners",
@@ -9236,9 +9236,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T21:09:37.045387+00:00",
-      "last_seen": "2026-12-09T22:10:06.003755+00:00"
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
     },
     "mintive": {
       "name": "Mintive",
@@ -12550,16 +12550,17 @@
       "name": "Rogo",
       "type": "company",
       "sectors": [
-        "AI for investment banking"
+        "AI for investment banking",
+        "investment banking AI"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T20:10:43.153592+00:00",
-      "last_seen": "2026-11-17T20:10:43.153592+00:00"
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
     },
     "dell": {
       "name": "Dell Technologies Inc.",
@@ -12798,16 +12799,17 @@
       "name": "Basis",
       "type": "company",
       "sectors": [
-        "accounting AI"
+        "accounting AI",
+        "accounting AI agents"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T23:11:59.826200+00:00",
-      "last_seen": "2026-11-17T23:11:59.826200+00:00"
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
     },
     "genesis ai": {
       "name": "Genesis AI",
@@ -33527,6 +33529,165 @@
       "mentions": 1,
       "first_seen": "2026-12-22T00:10:39.789018+00:00",
       "last_seen": "2026-12-22T00:10:39.789018+00:00"
+    },
+    "owner": {
+      "name": "Owner",
+      "type": "company",
+      "sectors": [
+        "restaurant AI / marketing software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "tractian": {
+      "name": "Tractian",
+      "type": "company",
+      "sectors": [
+        "industrial predictive maintenance AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "ingredion": {
+      "name": "Ingredion",
+      "type": "company",
+      "sectors": [
+        "food ingredients"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "INGR",
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "eliseai": {
+      "name": "EliseAI",
+      "type": "company",
+      "sectors": [
+        "housing operations AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "realpage": {
+      "name": "RealPage",
+      "type": "company",
+      "sectors": [
+        "property management software"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "ambience healthcare": {
+      "name": "Ambience Healthcare",
+      "type": "company",
+      "sectors": [
+        "clinical documentation AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "abridge": {
+      "name": "Abridge",
+      "type": "company",
+      "sectors": [
+        "clinical documentation AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "epic systems": {
+      "name": "Epic Systems",
+      "type": "company",
+      "sectors": [
+        "electronic health records"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "sumersports": {
+      "name": "SumerSports",
+      "type": "company",
+      "sectors": [
+        "football operations AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "sixfold": {
+      "name": "Sixfold",
+      "type": "company",
+      "sectors": [
+        "insurance underwriting AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "zurich north america": {
+      "name": "Zurich North America",
+      "type": "company",
+      "sectors": [
+        "insurance"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T06:09:51.219648+00:00",
+      "last_seen": "2026-12-22T06:09:51.219648+00:00"
     }
   },
   "edges": [
@@ -84989,6 +85150,156 @@
           "added_at": "2026-12-22T00:10:39.789018+00:00"
         }
       ]
+    },
+    {
+      "source": "rogo",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Anthropic 发布制作 pitchbook 等金融工作的 agent 模板,与投行 AI 公司 Rogo 直接竞争",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "accel",
+      "target": "basis",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Accel 领投会计 AI 公司 Basis 的 1 亿美元融资,估值 11.5 亿美元",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "goldman sachs",
+      "target": "owner",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "高盛另类投资旗下成长股权部门领投 Owner 的 2.4 亿美元融资,估值 23 亿美元",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sapphire ventures",
+      "target": "tractian",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Sapphire Ventures 领投 Tractian 10 月的融资,估值 14 亿美元",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ingredion",
+      "target": "tractian",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Ingredion 在工厂使用 Tractian 的设备故障诊断,厂商案例称单厂节省 100 万美元生产损失和 22.3 万美元维护费用",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eliseai",
+      "target": "realpage",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "EliseAI 依赖与 RealPage 物业软件的集成;10 月 RealPage 因 Apollo agent 争议暂停新集成,之后双方达成临时安排",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ambience healthcare",
+      "target": "abridge",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家公司在临床文书 AI 上竞争,Abridge 已在 300 多家医疗系统上线",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "ambience healthcare",
+      "target": "epic systems",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Epic Systems 在电子病历中自带 AI 病历记录功能,与 Ambience 竞争",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sumersports",
+      "target": "databricks",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Databricks 客户案例称 SumerSports 的赛后球员追踪数据分析从约四天缩短到一分钟",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "zurich north america",
+      "target": "sixfold",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Zurich North America 的核保人员使用 Sixfold,厂商称每份投保申请最多节省两小时",
+          "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+          "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+          "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -102064,6 +102375,24 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 22 Dec 2026 01:44:02 +0000",
       "added_at": "2026-12-22T02:09:13.467719+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "国际空间站 B 冷却回路失效、失去散热冗余,短期偏利空站上科研与任务安排;中长期凸显航天热控、在轨维修和商业空间站接替的需求,也提示无人轨道数据中心的主动冷却可靠性风险,故障原因和维修方案尚未确定",
+      "article_title": "International Space Station down to one coolant loop after failure",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Tue, 22 Dec 2026 05:26:53 +0000",
+      "added_at": "2026-12-22T06:09:50.937148+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "分析师署名评论称企业 AI 采购转向可衡量的业务结果,利好掌握记录系统的软件商和自带数据、敢按结果收费的垂直 AI 公司;但客户效果多为厂商自报、未经独立验证,且垂直公司受制于上游接口和模型厂商下场竞争",
+      "article_title": "The outcome era of AI belongs to the specialists: 10 vertical AI companies to know",
+      "article_url": "https://siliconangle.com/2026/12/22/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical-ai-companies-to-know/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 22 Dec 2026 05:21:22 +0000",
+      "added_at": "2026-12-22T06:09:51.519582+00:00"
     }
   ]
 }
