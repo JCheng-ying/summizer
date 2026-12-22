@@ -555,9 +555,9 @@
       ],
       "hot": "hot",
       "ticker": "META",
-      "mentions": 43,
+      "mentions": 44,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T10:10:52.563904+00:00"
+      "last_seen": "2026-12-22T02:09:13.147970+00:00"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -24610,16 +24610,17 @@
       "type": "company",
       "sectors": [
         "consumer AI agent",
-        "consumer personal AI agent"
+        "consumer personal AI agent",
+        "personal AI agent"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-12-08T00:11:27.984776+00:00",
-      "last_seen": "2026-12-21T15:10:51.467531+00:00"
+      "last_seen": "2026-12-22T02:09:13.147970+00:00"
     },
     "jeff bezos": {
       "name": "Jeff Bezos",
@@ -73835,6 +73836,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 16 Dec 2026 03:42:00 +0000",
           "added_at": "2026-12-16T04:09:26.451999+00:00"
+        },
+        {
+          "description": "Meta 推出 Muse Network 让 Muse agent 之间互相协作,竞争对手 Instinct 也支持 agent 间通信,但 Meta 拥有现成的社交关系链优势",
+          "article_title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+          "article_url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 01:44:02 +0000",
+          "added_at": "2026-12-22T02:09:13.147970+00:00"
         }
       ]
     },
@@ -102046,6 +102055,15 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 21 Dec 2026 23:41:54 +0000",
       "added_at": "2026-12-22T00:10:41.291743+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Meta 推出 Muse Network,让用户的 agent 互相协作,把消费级 agent 的竞争引向社交关系链,利好握有关系链的平台,并边际增加推理调用量,对 Instinct 等独立 agent 构成压力;跨用户隐私泄露风险和用户接受度尚待验证",
+      "article_title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+      "article_url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 22 Dec 2026 01:44:02 +0000",
+      "added_at": "2026-12-22T02:09:13.467719+00:00"
     }
   ]
 }
