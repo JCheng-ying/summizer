@@ -22016,9 +22016,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-03T01:09:51.171425+00:00",
-      "last_seen": "2026-12-09T18:10:35.033355+00:00"
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
     },
     "gemini 4 live": {
       "name": "Gemini 4 Live",
@@ -25189,16 +25189,17 @@
       "name": "AutoInference",
       "type": "company",
       "sectors": [
-        "AI inference optimization"
+        "AI inference optimization",
+        "automated AI inference platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T11:10:30.906037+00:00",
-      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
     },
     "asari ai": {
       "name": "Asari AI",
@@ -33748,6 +33749,278 @@
       "mentions": 1,
       "first_seen": "2026-12-22T12:09:43.507862+00:00",
       "last_seen": "2026-12-22T12:09:43.507862+00:00"
+    },
+    "merlin cyber": {
+      "name": "Merlin Cyber",
+      "type": "company",
+      "sectors": [
+        "federal cybersecurity integrator"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:28.045476+00:00",
+      "last_seen": "2026-12-22T13:10:28.045476+00:00"
+    },
+    "keyfactor": {
+      "name": "Keyfactor",
+      "type": "company",
+      "sectors": [
+        "PKI / cryptographic discovery and crypto-agility"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:28.045476+00:00",
+      "last_seen": "2026-12-22T13:10:28.045476+00:00"
+    },
+    "astrolight": {
+      "name": "Astrolight",
+      "type": "company",
+      "sectors": [
+        "laser communications terminals"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:28.611887+00:00",
+      "last_seen": "2026-12-22T13:10:28.611887+00:00"
+    },
+    "nato": {
+      "name": "NATO",
+      "type": "institution",
+      "sectors": [
+        "defense alliance"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:28.611887+00:00",
+      "last_seen": "2026-12-22T13:10:28.611887+00:00"
+    },
+    "azora": {
+      "name": "Azora",
+      "type": "company",
+      "sectors": [
+        "portable optical ground terminals"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:28.611887+00:00",
+      "last_seen": "2026-12-22T13:10:28.611887+00:00"
+    },
+    "trane": {
+      "name": "Trane Technologies",
+      "type": "company",
+      "sectors": [
+        "HVAC / data center thermal management"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "TT",
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:29.174741+00:00",
+      "last_seen": "2026-12-22T13:10:29.174741+00:00"
+    },
+    "baltimore aircoil": {
+      "name": "Baltimore Aircoil Company",
+      "type": "company",
+      "sectors": [
+        "cooling towers and chillers"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:29.174741+00:00",
+      "last_seen": "2026-12-22T13:10:29.174741+00:00"
+    },
+    "amsted industries": {
+      "name": "Amsted Industries",
+      "type": "company",
+      "sectors": [
+        "industrial manufacturing"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:29.174741+00:00",
+      "last_seen": "2026-12-22T13:10:29.174741+00:00"
+    },
+    "liquidstack": {
+      "name": "LiquidStack",
+      "type": "company",
+      "sectors": [
+        "liquid cooling"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:29.174741+00:00",
+      "last_seen": "2026-12-22T13:10:29.174741+00:00"
+    },
+    "stellar energy digital": {
+      "name": "Stellar Energy Digital",
+      "type": "company",
+      "sectors": [
+        "liquid cooling"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:29.174741+00:00",
+      "last_seen": "2026-12-22T13:10:29.174741+00:00"
+    },
+    "mta": {
+      "name": "MTA",
+      "type": "company",
+      "sectors": [
+        "chillers"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:29.174741+00:00",
+      "last_seen": "2026-12-22T13:10:29.174741+00:00"
+    },
+    "tokcan": {
+      "name": "TokCAN",
+      "type": "product",
+      "sectors": [
+        "sovereign Canadian token factory"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:30.001480+00:00",
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
+    },
+    "vector institute": {
+      "name": "Vector Institute",
+      "type": "institution",
+      "sectors": [
+        "AI research nonprofit"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:30.001480+00:00",
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
+    },
+    "staircase ventures": {
+      "name": "Staircase Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:30.001480+00:00",
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
+    },
+    "congruent ventures": {
+      "name": "Congruent Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:30.001480+00:00",
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
+    },
+    "encoded ventures": {
+      "name": "Encoded Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:30.001480+00:00",
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
+    },
+    "octave fund": {
+      "name": "Octave Fund",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:30.001480+00:00",
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
+    },
+    "propagator ventures": {
+      "name": "Propagator Ventures",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:30.001480+00:00",
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
+    },
+    "gandhi ai fund": {
+      "name": "Gandhi AI Fund",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T13:10:30.001480+00:00",
+      "last_seen": "2026-12-22T13:10:30.001480+00:00"
     }
   },
   "edges": [
@@ -85503,6 +85776,261 @@
           "added_at": "2026-12-22T12:09:43.507862+00:00"
         }
       ]
+    },
+    {
+      "source": "merlin cyber",
+      "target": "keyfactor",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "合作向美国联邦机构提供 PQC 准备方案,把 Keyfactor AgileSec 的密码资产发现能力放进 Merlin Validated Solutions(双方新闻稿)",
+          "article_title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
+          "article_url": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 22 Dec 2026 08:00:00 +0000",
+          "added_at": "2026-12-22T13:10:28.045476+00:00"
+        }
+      ]
+    },
+    {
+      "source": "astrolight",
+      "target": "nato",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "参加北约演习,用 POLARIS 终端与在轨 ATLAS-1 激光载荷建立最远约 2,000 公里的光学链路",
+          "article_title": "Astrolight tests 2,000km satellite link at sea, suggests small optical terminals are the future",
+          "article_url": "https://www.datacenterdynamics.com/en/news/astrolight-tests-2000km-satellite-link-at-sea-suggests-small-optical-terminals-are-the-future/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 12:39:52 +0000",
+          "added_at": "2026-12-22T13:10:28.611887+00:00"
+        }
+      ]
+    },
+    {
+      "source": "astrolight",
+      "target": "azora",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家都在开发便携式星地激光通信终端",
+          "article_title": "Astrolight tests 2,000km satellite link at sea, suggests small optical terminals are the future",
+          "article_url": "https://www.datacenterdynamics.com/en/news/astrolight-tests-2000km-satellite-link-at-sea-suggests-small-optical-terminals-are-the-future/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 12:39:52 +0000",
+          "added_at": "2026-12-22T13:10:28.611887+00:00"
+        }
+      ]
+    },
+    {
+      "source": "trane",
+      "target": "baltimore aircoil",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "以 67.5 亿美元收购冷却塔和冷水机组厂商 BAC,预计 2027 年第二季度完成",
+          "article_title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+          "article_url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 12:21:00 +0000",
+          "added_at": "2026-12-22T13:10:29.174741+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amsted industries",
+      "target": "baltimore aircoil",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "BAC 自 1985 年起归 Amsted 所有,现同意出售给 Trane",
+          "article_title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+          "article_url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 12:21:00 +0000",
+          "added_at": "2026-12-22T13:10:29.174741+00:00"
+        }
+      ]
+    },
+    {
+      "source": "trane",
+      "target": "liquidstack",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "2026 年 2 月取得液冷公司 LiquidStack 全部所有权,金额未披露",
+          "article_title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+          "article_url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 12:21:00 +0000",
+          "added_at": "2026-12-22T13:10:29.174741+00:00"
+        }
+      ]
+    },
+    {
+      "source": "trane",
+      "target": "stellar energy digital",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "2025 年 12 月宣布收购液冷公司 Stellar Energy Digital,金额未披露",
+          "article_title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+          "article_url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 12:21:00 +0000",
+          "added_at": "2026-12-22T13:10:29.174741+00:00"
+        }
+      ]
+    },
+    {
+      "source": "trane",
+      "target": "mta",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "2023 年收购意大利冷水机组厂商 MTA",
+          "article_title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+          "article_url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 12:21:00 +0000",
+          "added_at": "2026-12-22T13:10:29.174741+00:00"
+        }
+      ]
+    },
+    {
+      "source": "autoinference",
+      "target": "tokcan",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "AutoInference 推出并运营的加拿大主权 token 工厂",
+          "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+          "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+          "added_at": "2026-12-22T13:10:30.001480+00:00"
+        }
+      ]
+    },
+    {
+      "source": "autoinference",
+      "target": "vector institute",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "AutoInference 从多伦多非营利机构 Vector Institute 分拆而来",
+          "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+          "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+          "added_at": "2026-12-22T13:10:30.001480+00:00"
+        }
+      ]
+    },
+    {
+      "source": "staircase ventures",
+      "target": "autoinference",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 800 万加元融资",
+          "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+          "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+          "added_at": "2026-12-22T13:10:30.001480+00:00"
+        }
+      ]
+    },
+    {
+      "source": "congruent ventures",
+      "target": "autoinference",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 800 万加元融资",
+          "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+          "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+          "added_at": "2026-12-22T13:10:30.001480+00:00"
+        }
+      ]
+    },
+    {
+      "source": "radical ventures",
+      "target": "autoinference",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 800 万加元融资",
+          "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+          "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+          "added_at": "2026-12-22T13:10:30.001480+00:00"
+        }
+      ]
+    },
+    {
+      "source": "encoded ventures",
+      "target": "autoinference",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 800 万加元融资",
+          "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+          "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+          "added_at": "2026-12-22T13:10:30.001480+00:00"
+        }
+      ]
+    },
+    {
+      "source": "octave fund",
+      "target": "autoinference",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 800 万加元融资",
+          "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+          "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+          "added_at": "2026-12-22T13:10:30.001480+00:00"
+        }
+      ]
+    },
+    {
+      "source": "propagator ventures",
+      "target": "autoinference",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 800 万加元融资",
+          "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+          "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+          "added_at": "2026-12-22T13:10:30.001480+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gandhi ai fund",
+      "target": "autoinference",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参投 800 万加元融资",
+          "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+          "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+          "added_at": "2026-12-22T13:10:30.001480+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -102641,6 +103169,51 @@
       "source_name": "Fight Aging!",
       "published": "Tue, 22 Dec 2026 11:22:23 +0000",
       "added_at": "2026-12-22T12:09:43.797654+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "偏利好量子安全细分:14412 号行政令和 OMB M-26-15 让联邦机构的密码清点成为有期限的合规要求,密码资产发现软件和联邦集成商最先受益,但不利好量子硬件;合作方新闻稿,无合同金额和客户,未经独立验证",
+      "article_title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
+      "article_url": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 22 Dec 2026 08:00:00 +0000",
+      "added_at": "2026-12-22T13:10:28.326068+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "偏利好:战场频谱封锁推动国防采购转向抗干扰的激光通信,便携终端降低地面端部署成本,也在补轨道数据下行的短板;但仍受天气限制,目前只是演习验证,没有订单、速率和可用率数据",
+      "article_title": "Astrolight tests 2,000km satellite link at sea, suggests small optical terminals are the future",
+      "article_url": "https://www.datacenterdynamics.com/en/news/astrolight-tests-2000km-satellite-link-at-sea-suggests-small-optical-terminals-are-the-future/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 12:39:52 +0000",
+      "added_at": "2026-12-22T13:10:28.896149+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好:Trane 以 67.5 亿美元收购冷却塔厂商 BAC,补齐末端排热环节,冷却是数据中心仅次于计算的能耗环节,热管理厂商资产再获估值参考;BAC 收入和数据中心占比未披露",
+      "article_title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+      "article_url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 12:21:00 +0000",
+      "added_at": "2026-12-22T13:10:29.456872+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接利好:散热供给更完整可以减少机房投产延误,但收购只是产能易主,短期不增加行业总供给",
+      "article_title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
+      "article_url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 12:21:00 +0000",
+      "added_at": "2026-12-22T13:10:29.727350+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利好:推理需求正按国家和合规边界拆分,给本地主权算力运营商留出空间,GPU 需求更分散但不减少;融资仅 800 万加元,GPU 规模、价格和客户均未披露,多为公司自述",
+      "article_title": "AutoInference outlines plan to turn Canada into the world’s AI token factory, starting with TokCAN",
+      "article_url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 22 Dec 2026 13:00:36 +0000",
+      "added_at": "2026-12-22T13:10:30.283929+00:00"
     }
   ]
 }
