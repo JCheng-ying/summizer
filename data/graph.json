@@ -900,7 +900,8 @@
         "launch / satellite internet / orbital compute",
         "launch services / satellite broadband",
         "launch & satellite internet",
-        "launch / satellite constellations"
+        "launch / satellite constellations",
+        "launch and satellite"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -908,9 +909,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 43,
+      "mentions": 44,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-21T16:11:23.041331+00:00"
+      "last_seen": "2026-12-22T11:09:36.447788+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -1053,9 +1054,9 @@
       ],
       "hot": "hot",
       "ticker": "ASTS",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-11T09:10:55.401650+00:00"
+      "last_seen": "2026-12-22T11:09:36.447788+00:00"
     },
     "iridium communications": {
       "name": "Iridium Communications",
@@ -6423,9 +6424,9 @@
       ],
       "hot": null,
       "ticker": "TMUS",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-09T06:06:06.638896+00:00",
-      "last_seen": "2026-12-15T23:10:06.490655+00:00"
+      "last_seen": "2026-12-22T11:09:36.447788+00:00"
     },
     "grain management": {
       "name": "Grain Management",
@@ -18676,9 +18677,9 @@
       ],
       "hot": null,
       "ticker": "T",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-25T16:11:19.738108+00:00",
-      "last_seen": "2026-12-11T09:10:55.401650+00:00"
+      "last_seen": "2026-12-22T11:09:36.447788+00:00"
     },
     "university of maryland": {
       "name": "University of Maryland",
@@ -26361,9 +26362,9 @@
       ],
       "hot": null,
       "ticker": "VZ",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-09T16:10:17.009204+00:00",
-      "last_seen": "2026-12-11T17:12:47.389773+00:00"
+      "last_seen": "2026-12-22T11:09:36.447788+00:00"
     },
     "qtrex quantum": {
       "name": "QTREX Quantum",
@@ -33053,16 +33054,17 @@
       "name": "Telecom Italia",
       "type": "company",
       "sectors": [
-        "telecom / 5G / data centers (Italy)"
+        "telecom / 5G / data centers (Italy)",
+        "telecom operator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-21T14:10:57.941365+00:00",
-      "last_seen": "2026-12-21T14:10:57.941365+00:00"
+      "last_seen": "2026-12-22T11:09:35.875153+00:00"
     },
     "humanoid": {
       "name": "Humanoid",
@@ -33688,6 +33690,36 @@
       "mentions": 1,
       "first_seen": "2026-12-22T06:09:51.219648+00:00",
       "last_seen": "2026-12-22T06:09:51.219648+00:00"
+    },
+    "sparkle": {
+      "name": "Sparkle",
+      "type": "company",
+      "sectors": [
+        "subsea cable operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T11:09:35.875153+00:00",
+      "last_seen": "2026-12-22T11:09:35.875153+00:00"
+    },
+    "bezeq": {
+      "name": "Bezeq",
+      "type": "company",
+      "sectors": [
+        "telecom operator"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T11:09:35.875153+00:00",
+      "last_seen": "2026-12-22T11:09:35.875153+00:00"
     }
   },
   "edges": [
@@ -74193,6 +74225,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 11 Dec 2026 08:56:46 +0000",
           "added_at": "2026-12-11T09:10:55.401650+00:00"
+        },
+        {
+          "description": "三大运营商卫星合资公司选定 AST 为首个 D2D 合作方,开放部分地面频谱;最终协议尚待签署",
+          "article_title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 11:01:23 +0000",
+          "added_at": "2026-12-22T11:09:36.447788+00:00"
         }
       ]
     },
@@ -85298,6 +85338,126 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 22 Dec 2026 05:21:22 +0000",
           "added_at": "2026-12-22T06:09:51.219648+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sparkle",
+      "target": "bezeq",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "签署有约束力协议建设连接米兰与海法的 MizdOr 海缆:Sparkle 负责系统建设和管理,Bezeq 负责以色列陆地段,双方联合销售容量",
+          "article_title": "Sparkle inks contract for new subsea cable linking Italy and Israel",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sparkle-inks-contract-for-new-subsea-cable-linking-italy-and-israel/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 11:04:18 +0000",
+          "added_at": "2026-12-22T11:09:35.875153+00:00"
+        }
+      ]
+    },
+    {
+      "source": "telecom italia",
+      "target": "sparkle",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Sparkle 是 TIM 子公司;欧盟委员会 2026 年 4 月批准 TIM 将其以 7 亿欧元出售给意大利经济财政部牵头的财团",
+          "article_title": "Sparkle inks contract for new subsea cable linking Italy and Israel",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sparkle-inks-contract-for-new-subsea-cable-linking-italy-and-israel/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 11:04:18 +0000",
+          "added_at": "2026-12-22T11:09:35.875153+00:00"
+        }
+      ]
+    },
+    {
+      "source": "verizon communications",
+      "target": "ast spacemobile",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "通过三大运营商卫星合资公司与 AST 合作 D2D 补充覆盖;最终协议尚待签署",
+          "article_title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 11:01:23 +0000",
+          "added_at": "2026-12-22T11:09:36.447788+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tmobile us",
+      "target": "ast spacemobile",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "通过卫星合资公司首次与 AST 建立直接合作;最终协议尚待签署",
+          "article_title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 11:01:23 +0000",
+          "added_at": "2026-12-22T11:09:36.447788+00:00"
+        }
+      ]
+    },
+    {
+      "source": "att",
+      "target": "verizon communications",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 T-Mobile US 共同成立卫星连接合资公司",
+          "article_title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 11:01:23 +0000",
+          "added_at": "2026-12-22T11:09:36.447788+00:00"
+        }
+      ]
+    },
+    {
+      "source": "att",
+      "target": "tmobile us",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 Verizon 共同成立卫星连接合资公司",
+          "article_title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 11:01:23 +0000",
+          "added_at": "2026-12-22T11:09:36.447788+00:00"
+        }
+      ]
+    },
+    {
+      "source": "verizon communications",
+      "target": "tmobile us",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 AT&T 共同成立卫星连接合资公司",
+          "article_title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 11:01:23 +0000",
+          "added_at": "2026-12-22T11:09:36.447788+00:00"
+        }
+      ]
+    },
+    {
+      "source": "tmobile us",
+      "target": "spacex",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "T-Mobile US 的 T-Satellite 服务通过 Starlink Mobile 提供卫星连接,现有协议不受合资公司影响",
+          "article_title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner",
+          "article_url": "https://www.datacenterdynamics.com/en/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+          "source_name": "DataCenterDynamics",
+          "published": "Tue, 22 Dec 2026 11:01:23 +0000",
+          "added_at": "2026-12-22T11:09:36.447788+00:00"
         }
       ]
     }
@@ -102393,6 +102553,24 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 22 Dec 2026 05:21:22 +0000",
       "added_at": "2026-12-22T06:09:51.519582+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "弱利好:Sparkle 与 Bezeq 签约建设米兰—海法海缆 MizdOr,补的是欧洲到中东的路由冗余,支撑 AI 基础设施的网络互联层;Bezeq 投入仅约 7,200 万美元,收益率为公司自述,且仍待以色列监管批准",
+      "article_title": "Sparkle inks contract for new subsea cable linking Italy and Israel",
+      "article_url": "https://www.datacenterdynamics.com/en/news/sparkle-inks-contract-for-new-subsea-cable-linking-italy-and-israel/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 11:04:18 +0000",
+      "added_at": "2026-12-22T11:09:36.159487+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "偏利好:美国三大运营商的合资公司选定 AST SpaceMobile 为首个 D2D 合作方并开放部分频谱,需求侧不确定性下降,瓶颈进一步集中到卫星数量和发射班次;但最终协议未签、金额未披露,2027 年商用取决于发射和审批",
+      "article_title": "AT&T, Verizon, and T-Mobile US tap AST SpaceMobile as first satellite JV partner",
+      "article_url": "https://www.datacenterdynamics.com/en/news/att-verizon-and-t-mobile-us-tap-ast-spacemobile-as-first-satellite-jv-partner/",
+      "source_name": "DataCenterDynamics",
+      "published": "Tue, 22 Dec 2026 11:01:23 +0000",
+      "added_at": "2026-12-22T11:09:36.736482+00:00"
     }
   ]
 }
