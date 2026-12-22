@@ -10931,9 +10931,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-17T00:10:19.451376+00:00",
-      "last_seen": "2026-11-17T00:10:19.451376+00:00"
+      "last_seen": "2026-12-22T00:10:39.789018+00:00"
     },
     "kindred ventures": {
       "name": "Kindred Ventures",
@@ -27689,16 +27689,18 @@
       "name": "Micro1",
       "type": "company",
       "sectors": [
-        "AI data labeling / expert post-training data"
+        "AI data labeling / expert post-training data",
+        "AI training data"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "机器人板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-12T21:10:55.348154+00:00",
-      "last_seen": "2026-12-12T21:10:55.348154+00:00"
+      "last_seen": "2026-12-22T00:10:39.789018+00:00"
     },
     "sapphire": {
       "name": "Sapphire Technologies",
@@ -33479,6 +33481,51 @@
       "mentions": 1,
       "first_seen": "2026-12-21T23:10:43.295972+00:00",
       "last_seen": "2026-12-21T23:10:43.295972+00:00"
+    },
+    "openhands": {
+      "name": "OpenHands",
+      "type": "company",
+      "sectors": [
+        "AI agent management platform (open source)"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T00:10:39.789018+00:00",
+      "last_seen": "2026-12-22T00:10:39.789018+00:00"
+    },
+    "fujitsu ventures": {
+      "name": "Fujitsu Ventures",
+      "type": "company",
+      "sectors": [
+        "corporate venture capital"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T00:10:39.789018+00:00",
+      "last_seen": "2026-12-22T00:10:39.789018+00:00"
+    },
+    "thom wolf": {
+      "name": "Thom Wolf",
+      "type": "person",
+      "sectors": [
+        "Hugging Face co-founder / angel investor"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-22T00:10:39.789018+00:00",
+      "last_seen": "2026-12-22T00:10:39.789018+00:00"
     }
   },
   "edges": [
@@ -84858,6 +84905,81 @@
           "added_at": "2026-12-21T23:10:43.295972+00:00"
         }
       ]
+    },
+    {
+      "source": "micro1",
+      "target": "openhands",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Micro1 同意以超过 1 亿美元收购 OpenHands,将其 agent 管理平台整合进 Cortex 服务",
+          "article_title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+          "article_url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:42:18 +0000",
+          "added_at": "2026-12-22T00:10:39.789018+00:00"
+        }
+      ]
+    },
+    {
+      "source": "micro1",
+      "target": "openhands",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "收购之前,Micro1 是 OpenHands 最大的客户之一",
+          "article_title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+          "article_url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:42:18 +0000",
+          "added_at": "2026-12-22T00:10:39.789018+00:00"
+        }
+      ]
+    },
+    {
+      "source": "madrona ventures",
+      "target": "openhands",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "OpenHands 的投资方之一",
+          "article_title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+          "article_url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:42:18 +0000",
+          "added_at": "2026-12-22T00:10:39.789018+00:00"
+        }
+      ]
+    },
+    {
+      "source": "fujitsu ventures",
+      "target": "openhands",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "OpenHands 的投资方之一",
+          "article_title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+          "article_url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:42:18 +0000",
+          "added_at": "2026-12-22T00:10:39.789018+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thom wolf",
+      "target": "openhands",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Hugging Face 联合创始人,OpenHands 的投资方之一",
+          "article_title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+          "article_url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 21 Dec 2026 23:42:18 +0000",
+          "added_at": "2026-12-22T00:10:39.789018+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -101888,6 +102010,42 @@
       "source_name": "Lifespan.io",
       "published": "Mon, 21 Dec 2026 23:08:09 +0000",
       "added_at": "2026-12-21T23:10:44.726873+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "Micro1 以超过 1 亿美元收购 OpenHands,把 agent 运行平台和后训练数据接成闭环,针对的是 agent 上线后不够可靠的瓶颈,温和利好 agent 工具层和强化学习环境;OpenHands 收入未披露,整合效果待验证",
+      "article_title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+      "article_url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 23:42:18 +0000",
+      "added_at": "2026-12-22T00:10:40.107580+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "Micro1 同时经营机器人执行数据业务,说明录制真实执行过程、找出失败再补数据的方法正同时用于软件 agent 和实体机器人,属于方向性正面信号,并非本次收购的理由",
+      "article_title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+      "article_url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 23:42:18 +0000",
+      "added_at": "2026-12-22T00:10:40.419732+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "美国芯片出口管制法案送交 Trump 签署,Match Act 可能禁止 ASML 向中国出货和维修浸没式 DUV 设备,估计影响其约 10% 收入,叠加中国反制风险,短期偏利空半导体设备和 AI 硬件供应链",
+      "article_title": "China warns it will oppose new chip export controls after U.S. Senate imposes tighter restrictions",
+      "article_url": "https://siliconangle.com/2026/12/21/china-warns-it-will-oppose-new-export-controls-after-u-s-senate-votes-to-impose-tighter-restrictions-on-chip-sales/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 23:41:54 +0000",
+      "added_at": "2026-12-22T00:10:40.986085+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "若中国以收紧稀土出口反制美国芯片管制,依赖稀土永磁电机的机器人整机成本和交付会承压,属于潜在利空;这是产业链推演,目前尚无具体反制措施",
+      "article_title": "China warns it will oppose new chip export controls after U.S. Senate imposes tighter restrictions",
+      "article_url": "https://siliconangle.com/2026/12/21/china-warns-it-will-oppose-new-export-controls-after-u-s-senate-votes-to-impose-tighter-restrictions-on-chip-sales/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 21 Dec 2026 23:41:54 +0000",
+      "added_at": "2026-12-22T00:10:41.291743+00:00"
     }
   ]
 }
