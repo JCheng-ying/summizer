@@ -275,11 +275,12 @@
         "GPUs / AI computing",
         "AI GPUs / networking",
         "GPU / AI compute / robotics simulation",
-        "accelerated computing"
+        "accelerated computing",
+        "GPU / AI computing"
       ],
-      "mentions": 215,
+      "mentions": 216,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-23T11:09:50.053995+00:00",
+      "last_seen": "2026-12-23T13:10:10.372544+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -12608,9 +12609,9 @@
       ],
       "hot": "hot",
       "ticker": "DELL",
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-11-17T20:10:44.140530+00:00",
-      "last_seen": "2026-12-18T00:10:24.509989+00:00"
+      "last_seen": "2026-12-23T13:10:09.493550+00:00"
     },
     "lumi ai factory": {
       "name": "LUMI AI Factory",
@@ -34577,6 +34578,155 @@
       "mentions": 1,
       "first_seen": "2026-12-23T11:09:50.053995+00:00",
       "last_seen": "2026-12-23T11:09:50.053995+00:00"
+    },
+    "sovereign green compute": {
+      "name": "Sovereign Green Compute",
+      "type": "company",
+      "sectors": [
+        "renewables-led data center developer"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:08.330962+00:00",
+      "last_seen": "2026-12-23T13:10:08.330962+00:00"
+    },
+    "corpcloud": {
+      "name": "CorpCloud",
+      "type": "company",
+      "sectors": [
+        "IT and communications equipment"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:08.330962+00:00",
+      "last_seen": "2026-12-23T13:10:08.330962+00:00"
+    },
+    "yamatji water": {
+      "name": "Yamatji Water",
+      "type": "company",
+      "sectors": [
+        "water infrastructure"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:08.330962+00:00",
+      "last_seen": "2026-12-23T13:10:08.330962+00:00"
+    },
+    "vocus": {
+      "name": "Vocus",
+      "type": "company",
+      "sectors": [
+        "fiber network"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:08.330962+00:00",
+      "last_seen": "2026-12-23T13:10:08.330962+00:00"
+    },
+    "jera": {
+      "name": "Jera",
+      "type": "company",
+      "sectors": [
+        "power generation / LNG"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:09.493550+00:00",
+      "last_seen": "2026-12-23T13:10:09.493550+00:00"
+    },
+    "rhaelm": {
+      "name": "Rhaelm",
+      "type": "company",
+      "sectors": [
+        "data center developer"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:09.493550+00:00",
+      "last_seen": "2026-12-23T13:10:09.493550+00:00"
+    },
+    "eurus energy": {
+      "name": "Eurus Energy",
+      "type": "company",
+      "sectors": [
+        "renewable energy developer"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:09.493550+00:00",
+      "last_seen": "2026-12-23T13:10:09.493550+00:00"
+    },
+    "toyota tsusho": {
+      "name": "Toyota Tsusho",
+      "type": "company",
+      "sectors": [
+        "trading company / energy"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:09.493550+00:00",
+      "last_seen": "2026-12-23T13:10:09.493550+00:00"
+    },
+    "omnya ai": {
+      "name": "Omnya AI",
+      "type": "company",
+      "sectors": [
+        "data center developer"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:10.372544+00:00",
+      "last_seen": "2026-12-23T13:10:10.372544+00:00"
+    },
+    "government of albania": {
+      "name": "Government of Albania",
+      "type": "institution",
+      "sectors": [
+        "government"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T13:10:10.372544+00:00",
+      "last_seen": "2026-12-23T13:10:10.372544+00:00"
     }
   },
   "edges": [
@@ -87581,6 +87731,111 @@
           "added_at": "2026-12-23T11:09:50.053995+00:00"
         }
       ]
+    },
+    {
+      "source": "sovereign green compute",
+      "target": "corpcloud",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "CorpCloud 为 Sovereign Green Compute 西澳 Geraldton 附近的园区提供 IT 和通信设备",
+          "article_title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 12:22:49 +0000",
+          "added_at": "2026-12-23T13:10:08.330962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sovereign green compute",
+      "target": "yamatji water",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方合作研究与居民、农业用水分开的独立水源的可行性",
+          "article_title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 12:22:49 +0000",
+          "added_at": "2026-12-23T13:10:08.330962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "sovereign green compute",
+      "target": "vocus",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方合作研究通往雅加达、新加坡和澳大利亚东海岸的光纤路由",
+          "article_title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+          "article_url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 12:22:49 +0000",
+          "added_at": "2026-12-23T13:10:08.330962+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jera",
+      "target": "dell",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "合作在千叶 LNG 火电站开发 400MW 表后数据中心,目标 2028 年投运",
+          "article_title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+          "article_url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 12:14:55 +0000",
+          "added_at": "2026-12-23T13:10:09.493550+00:00"
+        }
+      ]
+    },
+    {
+      "source": "jera",
+      "target": "rhaelm",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与英国开发商 Rhaelm 合作在千叶 LNG 火电站开发 400MW 表后数据中心,目标 2028 年投运",
+          "article_title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+          "article_url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 12:14:55 +0000",
+          "added_at": "2026-12-23T13:10:09.493550+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eurus energy",
+      "target": "toyota tsusho",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "共同在北海道开发直接连接 42MW 风电场的 3MW 数据中心,计划 2027 年上线",
+          "article_title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+          "article_url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 12:14:55 +0000",
+          "added_at": "2026-12-23T13:10:09.493550+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "government of albania",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Nvidia 曾就阿尔巴尼亚政府 AI 聊天机器人项目 Diella 与政府接触;总理称其有意参与该国大型数据中心项目,但 Nvidia 未公开承诺投资",
+          "article_title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+          "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 12:07:43 +0000",
+          "added_at": "2026-12-23T13:10:10.372544+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -105151,6 +105406,51 @@
       "source_name": "Fight Aging!",
       "published": "Wed, 23 Dec 2026 11:11:57 +0000",
       "added_at": "2026-12-23T12:09:49.162345+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "弱利好:西澳 1.2GW 规划园区以太阳能、风电加电池储能共址为卖点,延续可再生能源加储能成为新园区默认配置的趋势;但仅有土地协议,供电和用水仍在研究,没有订单",
+      "article_title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 12:22:49 +0000",
+      "added_at": "2026-12-23T13:10:08.639680+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性:Sovereign Green Compute 首期仅 135MW、目标 2029 年前建成,未提及客户和融资,1.2GW 不能当作即将到来的算力供给",
+      "article_title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+      "article_url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 12:22:49 +0000",
+      "added_at": "2026-12-23T13:10:08.943118+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好:日本 Power GX 战略目标 2035 年前落实约 30GW 电力基础设施,在变电站和电厂附近设优先开发区,并给愿意限电或配储能的大用户加速并网,发电企业现有站点、变电设备和储能的价值上升;目前仍是目标",
+      "article_title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+      "article_url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 12:14:55 +0000",
+      "added_at": "2026-12-23T13:10:09.793018+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中长期偏利好:日本政府预计 AI 数据中心新增需求到 2035 年超过 20GW 并主动疏通并网,抬高当地算力供给上限;但需求预测远高于 OCCTO 口径,兑现要到 2028 年以后",
+      "article_title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+      "article_url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 12:14:55 +0000",
+      "added_at": "2026-12-23T13:10:10.084322+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性:阿尔巴尼亚总理称 Nvidia 有意参与 1GW 数据中心项目,说明其仍在向主权和边缘市场寻找 GPU 需求;但 Nvidia 未作投资承诺,许可未获批,项目可能不会落地",
+      "article_title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+      "article_url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 12:07:43 +0000",
+      "added_at": "2026-12-23T13:10:10.673993+00:00"
     }
   ]
 }
