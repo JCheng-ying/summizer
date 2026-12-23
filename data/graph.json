@@ -7213,9 +7213,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-10T05:12:47.511744+00:00",
-      "last_seen": "2026-12-22T06:09:51.219648+00:00"
+      "last_seen": "2026-12-23T04:09:30.389586+00:00"
     },
     "snowflake": {
       "name": "Snowflake",
@@ -34488,6 +34488,34 @@
       "mentions": 1,
       "first_seen": "2026-12-23T00:09:24.284043+00:00",
       "last_seen": "2026-12-23T00:09:24.284043+00:00"
+    },
+    "intercontinental exchange": {
+      "name": "Intercontinental Exchange",
+      "type": "company",
+      "sectors": [
+        "exchanges / financial data / geospatial intelligence"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": "ICE",
+      "mentions": 1,
+      "first_seen": "2026-12-23T04:09:30.389586+00:00",
+      "last_seen": "2026-12-23T04:09:30.389586+00:00"
+    },
+    "black knight": {
+      "name": "Black Knight",
+      "type": "company",
+      "sectors": [
+        "mortgage and property data"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T04:09:30.389586+00:00",
+      "last_seen": "2026-12-23T04:09:30.389586+00:00"
     }
   },
   "edges": [
@@ -87364,6 +87392,36 @@
           "added_at": "2026-12-23T01:09:22.636251+00:00"
         }
       ]
+    },
+    {
+      "source": "intercontinental exchange",
+      "target": "databricks",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方合作用约两个月开发出 ICE Data Center Site Analytics Tool,对美国 3,100 多个县做数据中心选址的地块级风险分析(ICE 自述)",
+          "article_title": "The geography of risk: How geospatial intelligence informs AI infrastructure investment",
+          "article_url": "https://siliconangle.com/2026/12/22/geography-risk-geospatial-intelligence-informs-ai-infrastructure-investment-aifactoriesdatacenters/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 23 Dec 2026 03:29:05 +0000",
+          "added_at": "2026-12-23T04:09:30.389586+00:00"
+        }
+      ]
+    },
+    {
+      "source": "intercontinental exchange",
+      "target": "black knight",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "ICE 于 2023 年收购 Black Knight,获得覆盖 1 亿多处美国房产的数据,现用于数据中心周边社区的社会经济分析",
+          "article_title": "The geography of risk: How geospatial intelligence informs AI infrastructure investment",
+          "article_url": "https://siliconangle.com/2026/12/22/geography-risk-geospatial-intelligence-informs-ai-infrastructure-investment-aifactoriesdatacenters/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 23 Dec 2026 03:29:05 +0000",
+          "added_at": "2026-12-23T04:09:30.389586+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -104871,6 +104929,24 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 23 Dec 2026 01:21:02 +0000",
       "added_at": "2026-12-23T02:09:51.473154+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性略偏利空:社区反对和许可受阻开始被量化进数据中心融资,ICE 称有项目因此约 40 亿美元信贷无法证券化,依赖后续扩建和外部债务的中小开发商与 neocloud 承压;长期看风险可定价有助于资金留在行业内。数据为 ICE 自述,未经独立验证",
+      "article_title": "The geography of risk: How geospatial intelligence informs AI infrastructure investment",
+      "article_url": "https://siliconangle.com/2026/12/22/geography-risk-geospatial-intelligence-informs-ai-infrastructure-investment-aifactoriesdatacenters/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 23 Dec 2026 03:29:05 +0000",
+      "added_at": "2026-12-23T04:09:30.693646+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "小幅利好:电网容量和周边居民能源负担成为数据中心融资前的尽调项目,自带电源、储能等能减少社区矛盾的方案更容易成为加分项(此为个人推断,原文为 ICE 产品访谈,利益相关)",
+      "article_title": "The geography of risk: How geospatial intelligence informs AI infrastructure investment",
+      "article_url": "https://siliconangle.com/2026/12/22/geography-risk-geospatial-intelligence-informs-ai-infrastructure-investment-aifactoriesdatacenters/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 23 Dec 2026 03:29:05 +0000",
+      "added_at": "2026-12-23T04:09:30.997536+00:00"
     }
   ]
 }
