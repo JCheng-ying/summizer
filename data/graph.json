@@ -274,11 +274,12 @@
         "GPU / AI infrastructure",
         "GPUs / AI computing",
         "AI GPUs / networking",
-        "GPU / AI compute / robotics simulation"
+        "GPU / AI compute / robotics simulation",
+        "accelerated computing"
       ],
-      "mentions": 214,
+      "mentions": 215,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-23T01:09:22.636251+00:00",
+      "last_seen": "2026-12-23T11:09:50.053995+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -1302,9 +1303,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-16T10:09:57.890027+00:00"
+      "last_seen": "2026-12-23T11:09:50.053995+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -1386,9 +1387,9 @@
       ],
       "hot": "hot",
       "ticker": "HON",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-11T12:11:20.393424+00:00"
+      "last_seen": "2026-12-23T11:09:50.053995+00:00"
     },
     "quantinuum": {
       "name": "Quantinuum",
@@ -1402,9 +1403,9 @@
       ],
       "hot": "hot",
       "ticker": "QNT",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-17T13:11:08.654390+00:00"
+      "last_seen": "2026-12-23T11:09:50.053995+00:00"
     },
     "psiquantum": {
       "name": "PsiQuantum",
@@ -1468,9 +1469,9 @@
       ],
       "hot": "cold",
       "ticker": "IQMX",
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-15T10:09:32.310855+00:00"
+      "last_seen": "2026-12-23T11:09:50.053995+00:00"
     },
     "pasqal": {
       "name": "Pasqal",
@@ -1578,9 +1579,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-15T19:11:14.075902+00:00"
+      "last_seen": "2026-12-23T11:09:50.053995+00:00"
     },
     "oxford quantum circuits oqc": {
       "name": "Oxford Quantum Circuits (OQC)",
@@ -8196,16 +8197,18 @@
       "name": "Hitachi",
       "type": "company",
       "sectors": [
-        "industrial conglomerate"
+        "industrial conglomerate",
+        "industrial conglomerate / quantum software"
       ],
       "sector_tags": [
-        "机器人板块"
+        "机器人板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T06:17:16.594145+00:00",
-      "last_seen": "2026-11-13T06:17:16.594145+00:00"
+      "last_seen": "2026-12-23T11:09:50.053995+00:00"
     },
     "sb energy": {
       "name": "SB Energy",
@@ -15682,9 +15685,9 @@
       ],
       "hot": null,
       "ticker": "INFQ",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-22T02:15:56.564982+00:00",
-      "last_seen": "2026-12-22T14:10:31.231692+00:00"
+      "last_seen": "2026-12-23T11:09:50.053995+00:00"
     },
     "scaleway": {
       "name": "Scaleway",
@@ -34544,6 +34547,36 @@
       "mentions": 1,
       "first_seen": "2026-12-23T10:09:17.629996+00:00",
       "last_seen": "2026-12-23T10:09:17.629996+00:00"
+    },
+    "origin quantum": {
+      "name": "Origin Quantum",
+      "type": "company",
+      "sectors": [
+        "superconducting quantum computers and quantum OS (Hefei, China)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T11:09:50.053995+00:00",
+      "last_seen": "2026-12-23T11:09:50.053995+00:00"
+    },
+    "institute for molecular science": {
+      "name": "Institute for Molecular Science",
+      "type": "institution",
+      "sectors": [
+        "neutral-atom quantum computing research (Japan)"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T11:09:50.053995+00:00",
+      "last_seen": "2026-12-23T11:09:50.053995+00:00"
     }
   },
   "edges": [
@@ -44978,6 +45011,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 11 Nov 2026 12:36:10 +0000",
           "added_at": "2026-11-12T04:06:40.629138+00:00"
+        },
+        {
+          "description": "Quantinuum 申请 IPO,估值上限约 127 亿美元,Honeywell 预计发行后保留约 49.1% 投票权",
+          "article_title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+          "article_url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 23 Dec 2026 09:42:37 +0000",
+          "added_at": "2026-12-23T11:09:50.053995+00:00"
         }
       ]
     },
@@ -87465,6 +87506,81 @@
           "added_at": "2026-12-23T10:09:17.629996+00:00"
         }
       ]
+    },
+    {
+      "source": "hitachi",
+      "target": "institute for molecular science",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "为分子科学研究所的全栈中性原子量子计算机 Shunkai 提供软件",
+          "article_title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+          "article_url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 23 Dec 2026 09:42:37 +0000",
+          "added_at": "2026-12-23T11:09:50.053995+00:00"
+        }
+      ]
+    },
+    {
+      "source": "infleqtion",
+      "target": "institute for molecular science",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "为分子科学研究所的中性原子量子计算机 Shunkai 提供处理器组件",
+          "article_title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+          "article_url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 23 Dec 2026 09:42:37 +0000",
+          "added_at": "2026-12-23T11:09:50.053995+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "ionq",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "IonQ 是 NVIDIA 开源 Ising 校准/解码 AI 模型发布时点名的早期用户",
+          "article_title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+          "article_url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 23 Dec 2026 09:42:37 +0000",
+          "added_at": "2026-12-23T11:09:50.053995+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "iqm quantum computers",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "IQM 是 NVIDIA 开源 Ising 校准/解码 AI 模型发布时点名的早期用户",
+          "article_title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+          "article_url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 23 Dec 2026 09:42:37 +0000",
+          "added_at": "2026-12-23T11:09:50.053995+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "atom computing",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Atom Computing 是 NVIDIA 开源 Ising 校准/解码 AI 模型发布时点名的早期用户",
+          "article_title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+          "article_url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 23 Dec 2026 09:42:37 +0000",
+          "added_at": "2026-12-23T11:09:50.053995+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -104999,6 +105115,24 @@
       "source_name": "The Quantum Insider",
       "published": "Wed, 23 Dec 2026 07:00:00 +0000",
       "added_at": "2026-12-23T10:09:17.925151+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "中性偏分化:政府与国家超算需求(韩国 Hangang、日本 Shunkai)和校准/解码工具在改善,但 NEC 以回报周期太长为由退出量子硬件,Quantinuum 招股估值上限约为 2025 年收入的 410 倍,说明硬件按正常投资回报标准仍算不过账;来源为年终盘点,无新催化",
+      "article_title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+      "article_url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 23 Dec 2026 09:42:37 +0000",
+      "added_at": "2026-12-23T11:09:50.332274+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "很小的间接利好:量子机器的校准和纠错解码开始使用 AI 模型与 GPU(NVIDIA Ising),国家超算接入量子时采购主体仍是 GPU;性能数字为厂商自述,未经独立验证",
+      "article_title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+      "article_url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 23 Dec 2026 09:42:37 +0000",
+      "added_at": "2026-12-23T11:09:50.629057+00:00"
     }
   ]
 }
