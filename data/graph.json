@@ -276,9 +276,9 @@
         "AI GPUs / networking",
         "GPU / AI compute / robotics simulation"
       ],
-      "mentions": 213,
+      "mentions": 214,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-22T17:10:26.056799+00:00",
+      "last_seen": "2026-12-23T01:09:22.636251+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -748,9 +748,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-17T13:11:12.065814+00:00"
+      "last_seen": "2026-12-23T01:09:22.636251+00:00"
     },
     "groq": {
       "name": "Groq",
@@ -87340,6 +87340,21 @@
           "added_at": "2026-12-23T00:09:24.284043+00:00"
         }
       ]
+    },
+    {
+      "source": "sambanova systems",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "SambaNova 称正与 Nvidia GPU 配合做解耦式推理,把预填充和解码分给不同硬件,并称在现有 Nvidia 硬件旁加一个 SambaNova 机柜可使总吞吐达到 3 倍(SambaNova 单方表述,未经独立验证)",
+          "article_title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
+          "article_url": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 23 Dec 2026 00:36:26 +0000",
+          "added_at": "2026-12-23T01:09:22.636251+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -104820,6 +104835,15 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 22 Dec 2026 23:43:32 +0000",
       "added_at": "2026-12-23T00:09:24.559154+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好AI板块里可插入存量 GPU 集群、能风冷部署的解码专用推理芯片:瓶颈转向资本回报周期和新机房交付速度,SambaNova 主打让已有 GPU 和老机房更快回本;对 Nvidia 是双向影响。内容为厂商 CEO 访谈,3 倍吞吐未经独立验证",
+      "article_title": "AI inference meets infrastructure reality as SambaNova puts existing data centers to work",
+      "article_url": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 23 Dec 2026 00:36:26 +0000",
+      "added_at": "2026-12-23T01:09:22.909833+00:00"
     }
   ]
 }
