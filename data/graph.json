@@ -34516,6 +34516,34 @@
       "mentions": 1,
       "first_seen": "2026-12-23T04:09:30.389586+00:00",
       "last_seen": "2026-12-23T04:09:30.389586+00:00"
+    },
+    "audc": {
+      "name": "AUDC",
+      "type": "company",
+      "sectors": [
+        "Australian dollar stablecoin issuer (AUDD)"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T10:09:17.629996+00:00",
+      "last_seen": "2026-12-23T10:09:17.629996+00:00"
+    },
+    "quantum chain": {
+      "name": "Quantum Chain",
+      "type": "company",
+      "sectors": [
+        "post-quantum cryptography blockchain"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T10:09:17.629996+00:00",
+      "last_seen": "2026-12-23T10:09:17.629996+00:00"
     }
   },
   "edges": [
@@ -87422,6 +87450,21 @@
           "added_at": "2026-12-23T04:09:30.389586+00:00"
         }
       ]
+    },
+    {
+      "source": "audc",
+      "target": "quantum chain",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方签署探索性 MoU,评估在 Quantum Chain 的后量子密码区块链上原生发行 AUDD 和 NZDSC 稳定币,并探讨联合申请 BlockchainNZ 试点;不构成推出产品的承诺(公司新闻稿)",
+          "article_title": "AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins",
+          "article_url": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 23 Dec 2026 07:00:00 +0000",
+          "added_at": "2026-12-23T10:09:17.629996+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -104947,6 +104990,15 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 23 Dec 2026 03:29:05 +0000",
       "added_at": "2026-12-23T04:09:30.997536+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "小幅情绪面利好:稳定币发行方开始评估在后量子密码区块链上原生发行,反映量子威胁带来的防御性需求延伸到链上金融,更受益的是密钥管理/HSM 和 PQC 厂商;但仅为无承诺的探索性 MoU,没有金额和时间表。来源为公司新闻稿,利益相关,未经独立验证",
+      "article_title": "AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins",
+      "article_url": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 23 Dec 2026 07:00:00 +0000",
+      "added_at": "2026-12-23T10:09:17.925151+00:00"
     }
   ]
 }
