@@ -470,9 +470,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 101,
+      "mentions": 102,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T22:09:43.636883+00:00"
+      "last_seen": "2026-12-23T00:09:24.284043+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -582,9 +582,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 125,
+      "mentions": 126,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T22:09:43.636883+00:00"
+      "last_seen": "2026-12-23T00:09:24.284043+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -8917,16 +8917,17 @@
       "type": "company",
       "sectors": [
         "AI inference ASIC startup",
-        "transformer inference ASIC"
+        "transformer inference ASIC",
+        "AI inference chips"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-13T17:11:08.955963+00:00",
-      "last_seen": "2026-11-24T13:11:32.578952+00:00"
+      "last_seen": "2026-12-23T00:09:24.284043+00:00"
     },
     "olix": {
       "name": "Olix",
@@ -34471,6 +34472,21 @@
       "mentions": 1,
       "first_seen": "2026-12-22T23:09:51.990881+00:00",
       "last_seen": "2026-12-22T23:09:51.990881+00:00"
+    },
+    "claude code": {
+      "name": "Claude Code",
+      "type": "product",
+      "sectors": [
+        "agentic coding tool"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-23T00:09:24.284043+00:00",
+      "last_seen": "2026-12-23T00:09:24.284043+00:00"
     }
   },
   "edges": [
@@ -35676,6 +35692,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 22 Dec 2026 21:09:56 +0000",
           "added_at": "2026-12-22T22:09:43.636883+00:00"
+        },
+        {
+          "description": "两家竞争对手都在展示模型编写 AI kernel 的能力:Anthropic 预览 Model 8,OpenAI 披露为 Etched 芯片开发的 kernel",
+          "article_title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
+          "article_url": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 23:43:32 +0000",
+          "added_at": "2026-12-23T00:09:24.284043+00:00"
         }
       ]
     },
@@ -87301,6 +87325,21 @@
           "added_at": "2026-12-22T23:09:51.990881+00:00"
         }
       ]
+    },
+    {
+      "source": "openai",
+      "target": "etched",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "OpenAI 披露其模型为 Etched 的推理芯片开发了一个 kernel,达到该处理器理论峰值性能的 97%(厂商自述;原文未说明双方是否有正式合作协议)",
+          "article_title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
+          "article_url": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 22 Dec 2026 23:43:32 +0000",
+          "added_at": "2026-12-23T00:09:24.284043+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -104772,6 +104811,15 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 22 Dec 2026 22:42:36 +0000",
       "added_at": "2026-12-22T23:09:52.786939+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好AI板块,偏算力和推理芯片一侧:30 小时级 agent 任务持续消耗推理算力,模型自动编写 kernel 有望降低 Etched、AMD 等非 NVIDIA 芯片的软件门槛;但数字均为 Anthropic、OpenAI 自述、未经独立验证,代码暴增后的验证环节仍是瓶颈",
+      "article_title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
+      "article_url": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 22 Dec 2026 23:43:32 +0000",
+      "added_at": "2026-12-23T00:09:24.559154+00:00"
     }
   ]
 }
