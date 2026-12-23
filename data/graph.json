@@ -470,9 +470,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 102,
+      "mentions": 103,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-23T00:09:24.284043+00:00"
+      "last_seen": "2026-12-23T02:09:51.191402+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -2138,7 +2138,8 @@
         "Calico的母公司",
         "tech / cloud",
         "foundation models / search",
-        "search / cloud / foundation models"
+        "search / cloud / foundation models",
+        "search advertising / AI"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2151,9 +2152,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 104,
+      "mentions": 105,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T15:10:06.460567+00:00"
+      "last_seen": "2026-12-23T02:09:51.191402+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -41647,6 +41648,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 16 Dec 2026 22:01:11 +0000",
           "added_at": "2026-12-16T22:09:50.165855+00:00"
+        },
+        {
+          "description": "AI 搜索与广告竞争:Google 据报道在 AI Overviews 和 AI Mode 试验新广告形式,OpenAI 披露广告年化收入超过 10 亿美元,并称 ChatGPT 搜索查询量约为 Google 的五分之一(OpenAI 自述)",
+          "article_title": "Google reportedly testing new advertising features in AI search results",
+          "article_url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 23 Dec 2026 01:21:02 +0000",
+          "added_at": "2026-12-23T02:09:51.191402+00:00"
         }
       ]
     },
@@ -104844,6 +104853,24 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 23 Dec 2026 00:36:26 +0000",
       "added_at": "2026-12-23T01:09:22.909833+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "混合信号:OpenAI 要求所有涉及推理的研究项目先获批安全论证,瓶颈转向安全验证的吞吐量,利好独立评估、红队与运行时监控层;对前沿模型公司短期偏利空(审查数周、多 agent 实验曾暂停近六周),对算力净影响偏中性。数据为 OpenAI 自述,未经独立验证",
+      "article_title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+      "article_url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 23 Dec 2026 02:05:16 +0000",
+      "added_at": "2026-12-23T02:09:50.924542+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性略偏利好:Google 据报道在 AI 搜索试验新广告形式与归因指标,应用层开始解决变现,若跑通可支撑推理算力开支;但瓶颈在广告归因,且试验是在搜索广告增速放缓的压力下推出,尚无效果数据",
+      "article_title": "Google reportedly testing new advertising features in AI search results",
+      "article_url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 23 Dec 2026 01:21:02 +0000",
+      "added_at": "2026-12-23T02:09:51.473154+00:00"
     }
   ]
 }
