@@ -940,9 +940,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-21T16:11:23.041331+00:00"
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
     },
     "rocket lab": {
       "name": "Rocket Lab",
@@ -1010,9 +1010,9 @@
       ],
       "hot": "hot",
       "ticker": "NOC",
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-02T22:10:24.978688+00:00"
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
     },
     "l3harris": {
       "name": "L3Harris Technologies",
@@ -1118,16 +1118,17 @@
       "name": "Redwire Space",
       "type": "company",
       "sectors": [
-        "space infrastructure / solar arrays"
+        "space infrastructure / solar arrays",
+        "space infrastructure"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "cold",
       "ticker": "RDW",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-11-09T06:06:01.385594+00:00"
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
     },
     "spire global": {
       "name": "Spire Global",
@@ -1194,16 +1195,17 @@
       "type": "company",
       "sectors": [
         "space infrastructure",
-        "commercial space infrastructure"
+        "commercial space infrastructure",
+        "lunar landers / space infrastructure"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "cold",
       "ticker": "VOYG",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-02T22:10:24.978688+00:00"
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
     },
     "karman space defense": {
       "name": "Karman Space & Defense",
@@ -3068,9 +3070,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 28,
+      "mentions": 29,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-24T02:58:31.711339+00:00"
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -8430,7 +8432,8 @@
       "type": "company",
       "sectors": [
         "satellite manufacturing",
-        "spacecraft modules"
+        "spacecraft modules",
+        "space habitats / satellites"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -8438,9 +8441,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-13T10:11:33.875226+00:00",
-      "last_seen": "2026-12-02T16:11:51.267285+00:00"
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
     },
     "edge aerospace": {
       "name": "Edge Aerospace",
@@ -35145,6 +35148,67 @@
       "mentions": 1,
       "first_seen": "2026-12-24T18:09:33.248633+00:00",
       "last_seen": "2026-12-24T18:09:33.248633+00:00"
+    },
+    "astrolab": {
+      "name": "Astrolab",
+      "type": "company",
+      "sectors": [
+        "lunar rovers"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T21:09:56.132445+00:00",
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
+    },
+    "max space": {
+      "name": "Max Space",
+      "type": "company",
+      "sectors": [
+        "space habitats"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T21:09:56.132445+00:00",
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
+    },
+    "vast": {
+      "name": "Vast",
+      "type": "company",
+      "sectors": [
+        "commercial space stations"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T21:09:56.132445+00:00",
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
+    },
+    "onyx aerospace": {
+      "name": "Onyx Aerospace",
+      "type": "company",
+      "sectors": [
+        "aerospace engineering"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T21:09:56.132445+00:00",
+      "last_seen": "2026-12-24T21:09:56.132445+00:00"
     }
   },
   "edges": [
@@ -36615,6 +36679,14 @@
           "source_name": "PR Newswire",
           "published": "2023-10",
           "added_at": "2026-08-06T04:44:48.296846+00:00"
+        },
+        {
+          "description": "Voyager 按 NASA 的 CLPS 订单运送 Northrop Grumman 的 LID-1 月面基础设施演示载荷,测试熬过月夜的系统",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
         }
       ]
     },
@@ -40784,6 +40856,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Sun, 01 Nov 2026 03:36:55 +0000",
           "added_at": "2026-11-02T01:41:34.966764+00:00"
+        },
+        {
+          "description": "Blue Origin 的 New Glenn 计划在 2028 年底前为 NASA 发射三架 MoonFall 月面探测无人机",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
         }
       ]
     },
@@ -42639,6 +42719,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Sun, 08 Nov 2026 04:43:57 +0000",
           "added_at": "2026-11-09T06:06:01.385594+00:00"
+        },
+        {
+          "description": "NASA 授予 Voyager 约 1.6 亿美元(含两个选项)的 CLPS 任务订单,2029 年前把 LID-1 载荷送到月球南极地区",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
         }
       ]
     },
@@ -88902,6 +88990,126 @@
           "added_at": "2026-12-24T18:09:33.248633+00:00"
         }
       ]
+    },
+    {
+      "source": "nasa",
+      "target": "astrolab",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Astrolab 与 Max Space、Vast 合计获得约 1350 万美元,为月球基地第三阶段的舱段对接系统做概念开发",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "max space",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Max Space 与 Astrolab、Vast 合计获得约 1350 万美元,为月球基地第三阶段的舱段对接系统做概念开发",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "vast",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Vast 与 Astrolab、Max Space 合计获得约 1350 万美元,为月球基地第三阶段的舱段对接系统做概念开发",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "voyager",
+      "target": "max space",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Voyager 是 Max Space 牵头的 Thunderbird Link 柔性通道项目的分包商",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "redwire space",
+      "target": "max space",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Redwire 是 Max Space 牵头的 Thunderbird Link 柔性通道项目的分包商",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "onyx aerospace",
+      "target": "max space",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Onyx Aerospace 是 Max Space 牵头的 Thunderbird Link 柔性通道项目的分包商",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "voyager",
+      "target": "astrolab",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Voyager 的 Griffin-1 着陆器计划 2027 年初发射,搭载 Astrolab 的 FLIP 月球车前往月球南极附近",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thales alenia space",
+      "target": "nasa",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Thales Alenia Space 开发意大利多用途居住舱,用于 NASA 月球基地第三阶段",
+          "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+          "added_at": "2026-12-24T21:09:56.132445+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -106814,6 +107022,33 @@
       "source_name": "Fight Aging!",
       "published": "Thu, 24 Dec 2026 19:22:28 +0000",
       "added_at": "2026-12-24T20:09:34.480885+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "利好:NASA 把月球基地三个阶段写成可验收的运力、供电和月夜存活指标,并已跟进约 1.6 亿美元的 CLPS 订单和约 1350 万美元的对接系统合同;但七年约 200 亿美元的预算并不宽裕,进度取决于着陆器能否重复成功",
+      "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+      "added_at": "2026-12-24T21:09:56.405037+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "弱利好:最长 354 小时的月夜让储能和 20 千瓦以上的裂变电源(Lunar Reactor-1)成为刚需,但功率规模很小,更多是技术验证,对地面能源公司业绩几乎没有影响",
+      "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+      "added_at": "2026-12-24T21:09:56.679413+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "弱利好:有人常驻之前的选址和勘测要靠月球车与 MoonFall 无人机完成,未来重型舱段对接也需要自主作业能力,但目前数量很少",
+      "article_title": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Thu, 24 Dec 2026 20:30:53 +0000",
+      "added_at": "2026-12-24T21:09:56.955186+00:00"
     }
   ]
 }
