@@ -278,9 +278,9 @@
         "accelerated computing",
         "GPU / AI computing"
       ],
-      "mentions": 217,
+      "mentions": 218,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-24T11:10:01.537187+00:00",
+      "last_seen": "2026-12-24T12:09:49.928278+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -35004,6 +35004,36 @@
       "mentions": 1,
       "first_seen": "2026-12-24T11:10:02.087717+00:00",
       "last_seen": "2026-12-24T11:10:02.087717+00:00"
+    },
+    "megaport": {
+      "name": "Megaport",
+      "type": "company",
+      "sectors": [
+        "network-as-a-service / AI inference cloud"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T12:09:49.928278+00:00",
+      "last_seen": "2026-12-24T12:09:49.928278+00:00"
+    },
+    "latitudesh": {
+      "name": "Latitude.sh",
+      "type": "company",
+      "sectors": [
+        "compute-as-a-service"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T12:09:49.928278+00:00",
+      "last_seen": "2026-12-24T12:09:49.928278+00:00"
     }
   },
   "edges": [
@@ -88573,6 +88603,36 @@
           "added_at": "2026-12-24T11:10:02.087717+00:00"
         }
       ]
+    },
+    {
+      "source": "megaport",
+      "target": "latitudesh",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Megaport 去年年底收购算力即服务公司 Latitude.sh,借此进入高性能计算领域,现通过它洽谈约 1.4 亿美元的 AI 基础设施合同(未签约,客户未具名)",
+          "article_title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+          "article_url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 24 Dec 2026 10:57:00 +0000",
+          "added_at": "2026-12-24T12:09:49.928278+00:00"
+        }
+      ]
+    },
+    {
+      "source": "megaport",
+      "target": "nvidia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Megaport 是 9 月宣布的、与 Nvidia 合作扩大澳大利亚 AI 基础设施容量的几家公司之一",
+          "article_title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+          "article_url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 24 Dec 2026 10:57:00 +0000",
+          "added_at": "2026-12-24T12:09:49.928278+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -106413,6 +106473,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Thu, 24 Dec 2026 10:47:00 +0000",
       "added_at": "2026-12-24T11:10:02.655538+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利好:Megaport 洽谈约 1.4 亿美元 AI 基础设施合同,约 1 亿美元资本开支中 4000 万由客户预付,说明算力需求向二线供应商扩散,最确定的受益方仍是 GPU、服务器和互联厂商;合同尚未签署,客户未具名",
+      "article_title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+      "article_url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 24 Dec 2026 10:57:00 +0000",
+      "added_at": "2026-12-24T12:09:50.208844+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "中性偏谨慎:综述指出 senolytics、NAD 前体、mTOR 抑制剂等大多只有小规模短期人体试验,且老年人中二甲双胍削弱有氧训练的线粒体反应、每周西罗莫司未增加训练收益;瓶颈在功能终点的测量,利好功能性生物标志物与诊断",
+      "article_title": "Respiration and Aerobic Capacity as Targets for Longevity Enhancing Therapies",
+      "article_url": "https://www.fightaging.org/archives/2026/12/respiration-and-aerobic-capacity-as-targets-for-longevity-enhancing-therapies/",
+      "source_name": "Fight Aging!",
+      "published": "Thu, 24 Dec 2026 11:11:28 +0000",
+      "added_at": "2026-12-24T12:09:50.967652+00:00"
     }
   ]
 }
