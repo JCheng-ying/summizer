@@ -1892,9 +1892,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-11-12T04:06:47.806934+00:00"
+      "last_seen": "2026-12-24T14:09:51.948471+00:00"
     },
     "agility": {
       "name": "Agility Robotics",
@@ -1908,9 +1908,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-24T14:09:51.948471+00:00"
     },
     "robosense suteng innovation": {
       "name": "RoboSense (Suteng Innovation Technology)",
@@ -2086,7 +2086,8 @@
         "memory chips",
         "semiconductors / electronics",
         "memory chips / data center infrastructure",
-        "semiconductors / network equipment (vRAN)"
+        "semiconductors / network equipment (vRAN)",
+        "consumer electronics and semiconductors"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2095,9 +2096,9 @@
       ],
       "hot": "hot",
       "ticker": "005930.KS",
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-18T02:10:16.511582+00:00"
+      "last_seen": "2026-12-24T14:09:51.948471+00:00"
     },
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -2896,22 +2897,24 @@
       "name": "Walden Robotics",
       "type": "company",
       "sectors": [
-        "industrial robots trained in simulation"
+        "industrial robots trained in simulation",
+        "wheeled humanoid robotics"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T05:07:36.963318+00:00",
-      "last_seen": "2026-11-26T02:37:38.588989+00:00"
+      "last_seen": "2026-12-24T14:09:51.948471+00:00"
     },
     "toyota motor": {
       "name": "Toyota Motor Corporation",
       "type": "company",
       "sectors": [
-        "automotive"
+        "automotive",
+        "automotive manufacturing"
       ],
       "sector_tags": [
         "机器人板块",
@@ -2919,9 +2922,9 @@
       ],
       "hot": "hot",
       "ticker": "TM",
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-06T05:07:36.963318+00:00",
-      "last_seen": "2026-12-15T18:09:49.567597+00:00"
+      "last_seen": "2026-12-24T14:09:51.948471+00:00"
     },
     "persona": {
       "name": "Persona",
@@ -5212,16 +5215,18 @@
       "name": "University of Texas at Austin",
       "type": "institution",
       "sectors": [
-        "university"
+        "university",
+        "academic research"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "机器人板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-06T06:49:27.522793+00:00",
-      "last_seen": "2026-11-06T06:49:27.522793+00:00"
+      "last_seen": "2026-12-24T14:09:51.948471+00:00"
     },
     "defense intelligence agency": {
       "name": "Defense Intelligence Agency",
@@ -35095,6 +35100,21 @@
       "mentions": 1,
       "first_seen": "2026-12-24T13:10:13.149260+00:00",
       "last_seen": "2026-12-24T13:10:13.149260+00:00"
+    },
+    "toyota research institute": {
+      "name": "Toyota Research Institute",
+      "type": "institution",
+      "sectors": [
+        "robotics and AI research"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T14:09:51.948471+00:00",
+      "last_seen": "2026-12-24T14:09:51.948471+00:00"
     }
   },
   "edges": [
@@ -38696,6 +38716,14 @@
           "source_name": "IEEE Spectrum - Robotics",
           "published": "Mon, 03 Aug 2026 16:05:39 +0000",
           "added_at": "2026-08-06T05:07:36.963318+00:00"
+        },
+        {
+          "description": "Walden 计划 2027 年扩展与丰田的商业合作,并扩大 Walden 1 量产版规模",
+          "article_title": "Humanoid Robots Take a Step Back From Legs",
+          "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Thu, 24 Dec 2026 14:00:03 +0000",
+          "added_at": "2026-12-24T14:09:51.948471+00:00"
         }
       ]
     },
@@ -88754,6 +88782,81 @@
           "added_at": "2026-12-24T13:10:13.149260+00:00"
         }
       ]
+    },
+    {
+      "source": "walden",
+      "target": "toyota research institute",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Walden 是丰田研究院的分拆公司,2026 年 7 月走出隐身模式",
+          "article_title": "Humanoid Robots Take a Step Back From Legs",
+          "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Thu, 24 Dec 2026 14:00:03 +0000",
+          "added_at": "2026-12-24T14:09:51.948471+00:00"
+        }
+      ]
+    },
+    {
+      "source": "walden",
+      "target": "samsung electronics",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Walden 计划 2027 年扩展与三星的商业合作(原文只写 Samsung,未说明具体法人)",
+          "article_title": "Humanoid Robots Take a Step Back From Legs",
+          "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Thu, 24 Dec 2026 14:00:03 +0000",
+          "added_at": "2026-12-24T14:09:51.948471+00:00"
+        }
+      ]
+    },
+    {
+      "source": "apptronik",
+      "target": "university of texas at austin",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Apptronik 是得州大学奥斯汀分校 Human Centered Robotics Lab 的衍生公司",
+          "article_title": "Humanoid Robots Take a Step Back From Legs",
+          "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Thu, 24 Dec 2026 14:00:03 +0000",
+          "added_at": "2026-12-24T14:09:51.948471+00:00"
+        }
+      ]
+    },
+    {
+      "source": "walden",
+      "target": "apptronik",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家都在商业化面向工厂等场景的轮式人形机器人",
+          "article_title": "Humanoid Robots Take a Step Back From Legs",
+          "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Thu, 24 Dec 2026 14:00:03 +0000",
+          "added_at": "2026-12-24T14:09:51.948471+00:00"
+        }
+      ]
+    },
+    {
+      "source": "walden",
+      "target": "agility",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "轮式与双足两条人形路线在工业场景竞争,Agility 也展示了轮式底座概念图",
+          "article_title": "Humanoid Robots Take a Step Back From Legs",
+          "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "source_name": "IEEE Spectrum - Robotics",
+          "published": "Thu, 24 Dec 2026 14:00:03 +0000",
+          "added_at": "2026-12-24T14:09:51.948471+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -106639,6 +106742,15 @@
       "source_name": "The Quantum Insider",
       "published": "Thu, 24 Dec 2026 11:41:40 +0000",
       "added_at": "2026-12-24T13:10:13.430635+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "中性偏正面:轮式人形可以沿用工厂现有 AMR 安全体系,落地路径更清楚,利好功能安全部件、移动底盘和上半身操作;但双足安全标准 ISO 25785-1 可能到 2028 年才定稿,双足估值叙事和腿部执行器放量逻辑承压,且各家均未披露出货或订单数据",
+      "article_title": "Humanoid Robots Take a Step Back From Legs",
+      "article_url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "source_name": "IEEE Spectrum - Robotics",
+      "published": "Thu, 24 Dec 2026 14:00:03 +0000",
+      "added_at": "2026-12-24T14:09:52.266955+00:00"
     }
   ]
 }
