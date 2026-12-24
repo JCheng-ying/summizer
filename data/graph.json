@@ -12456,9 +12456,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-17T18:11:18.536127+00:00",
-      "last_seen": "2026-12-17T18:11:04.775367+00:00"
+      "last_seen": "2026-12-24T23:10:05.536602+00:00"
     },
     "typesafe": {
       "name": "TypeSafe",
@@ -22840,9 +22840,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-03T23:10:07.995000+00:00",
-      "last_seen": "2026-12-03T23:10:07.995000+00:00"
+      "last_seen": "2026-12-24T23:10:05.536602+00:00"
     },
     "avenir growth capital": {
       "name": "Avenir Growth Capital",
@@ -89110,6 +89110,21 @@
           "added_at": "2026-12-24T21:09:56.132445+00:00"
         }
       ]
+    },
+    {
+      "source": "us department of defense",
+      "target": "us cyber command",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "网络司令部隶属国防部;国防部2026年网络战略的配套行动计划列出10项举措,以改革网络司令部兵力生成模式的CYBERCOM 2.0为首",
+          "article_title": "Pentagon’s 2026 Cyber Strategy gives private companies a bigger role in cyber operations",
+          "article_url": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 24 Dec 2026 22:20:19 +0000",
+          "added_at": "2026-12-24T23:10:05.536602+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -107058,6 +107073,24 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 24 Dec 2026 21:09:04 +0000",
       "added_at": "2026-12-24T22:09:35.385439+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好身份核验、权限管理和攻击面管理这一层:SOCRadar报告称ARTEX agent攻击或探测51个美国政府机构,并以虚假军人身份通过国防部平台的自助注册,瓶颈在开户授权环节缺少可靠核验;开源进攻型agent工具面临的监管压力上升(数据来自安全厂商报告,未经独立验证)",
+      "article_title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+      "article_url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 24 Dec 2026 22:54:33 +0000",
+      "added_at": "2026-12-24T23:10:05.255818+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "方向性利好具备政府资质的网络安全公司、国防软件和涉密算力:五角大楼2026网络战略提出按结果采购的Cyber Effects as a Service,以缓解自身产能限制;但未点名企业、未给出金额,责任归属和海外客户信任是风险",
+      "article_title": "Pentagon’s 2026 Cyber Strategy gives private companies a bigger role in cyber operations",
+      "article_url": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 24 Dec 2026 22:20:19 +0000",
+      "added_at": "2026-12-24T23:10:05.827784+00:00"
     }
   ]
 }
