@@ -278,9 +278,9 @@
         "accelerated computing",
         "GPU / AI computing"
       ],
-      "mentions": 216,
+      "mentions": 217,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-23T13:10:10.372544+00:00",
+      "last_seen": "2026-12-24T11:10:01.537187+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -6638,16 +6638,17 @@
         "data center operator",
         "GPU cloud (Singapore)",
         "compute reseller (implicated in diversion)",
-        "Singapore cloud provider (export-controls scandal)"
+        "Singapore cloud provider (export-controls scandal)",
+        "GPU cloud / neocloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 23,
+      "mentions": 24,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-18T17:12:00.977932+00:00"
+      "last_seen": "2026-12-24T11:10:01.537187+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -11765,9 +11766,9 @@
       ],
       "hot": "hot",
       "ticker": "HPE",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-11-17T15:11:12.258072+00:00",
-      "last_seen": "2026-12-15T10:09:32.310855+00:00"
+      "last_seen": "2026-12-24T11:10:02.087717+00:00"
     },
     "lux": {
       "name": "Lux",
@@ -30357,16 +30358,17 @@
       "name": "JAXA",
       "type": "institution",
       "sectors": [
-        "Japanese space agency"
+        "Japanese space agency",
+        "space agency"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-17T00:10:50.173245+00:00",
-      "last_seen": "2026-12-17T00:10:50.173245+00:00"
+      "last_seen": "2026-12-24T11:10:02.087717+00:00"
     },
     "lux capital": {
       "name": "Lux Capital",
@@ -34956,6 +34958,52 @@
       "mentions": 1,
       "first_seen": "2026-12-24T02:58:42.136810+00:00",
       "last_seen": "2026-12-24T02:58:42.136810+00:00"
+    },
+    "kioxia": {
+      "name": "Kioxia",
+      "type": "company",
+      "sectors": [
+        "NAND flash / SSD"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T11:10:02.087717+00:00",
+      "last_seen": "2026-12-24T11:10:02.087717+00:00"
+    },
+    "axelspace": {
+      "name": "Axelspace",
+      "type": "company",
+      "sectors": [
+        "small satellites"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T11:10:02.087717+00:00",
+      "last_seen": "2026-12-24T11:10:02.087717+00:00"
+    },
+    "space bd": {
+      "name": "Space BD",
+      "type": "company",
+      "sectors": [
+        "space business services"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T11:10:02.087717+00:00",
+      "last_seen": "2026-12-24T11:10:02.087717+00:00"
     }
   },
   "edges": [
@@ -65529,6 +65577,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 17 Dec 2026 14:30:22 +0000",
           "added_at": "2026-12-17T15:11:23.535566+00:00"
+        },
+        {
+          "description": "Megaspeed 被指协助把受管制的 Nvidia GPU 供应给中国公司(公司否认),据路透社看到的法庭文件,将在新加坡面临两项犯罪所得相关指控,预计 12 月 28 日提交",
+          "article_title": "Megaspeed to face criminal charges in Singapore - report",
+          "article_url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 24 Dec 2026 10:51:00 +0000",
+          "added_at": "2026-12-24T11:10:01.537187+00:00"
         }
       ]
     },
@@ -88457,6 +88513,66 @@
           "added_at": "2026-12-24T03:49:37.768047+00:00"
         }
       ]
+    },
+    {
+      "source": "jaxa",
+      "target": "kioxia",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "JAXA 通过其管理的太空战略基金资助 Kioxia 研发并在近地轨道测试抗辐射、可自恢复的 SSD 固件,金额未披露",
+          "article_title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+          "article_url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 24 Dec 2026 10:47:00 +0000",
+          "added_at": "2026-12-24T11:10:02.087717+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kioxia",
+      "target": "axelspace",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Axelspace 为 Kioxia 的太空 SSD 项目提供建议并协助测试",
+          "article_title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+          "article_url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 24 Dec 2026 10:47:00 +0000",
+          "added_at": "2026-12-24T11:10:02.087717+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kioxia",
+      "target": "space bd",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Space BD 为 Kioxia 的太空 SSD 项目提供建议并协助测试",
+          "article_title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+          "article_url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 24 Dec 2026 10:47:00 +0000",
+          "added_at": "2026-12-24T11:10:02.087717+00:00"
+        }
+      ]
+    },
+    {
+      "source": "kioxia",
+      "target": "hewlett packard enterprise",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Kioxia 曾为国际空间站上的 HPE Spaceborne Computer-2 赞助提供 SSD,这些 SSD 并非专为太空设计",
+          "article_title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+          "article_url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 24 Dec 2026 10:47:00 +0000",
+          "added_at": "2026-12-24T11:10:02.087717+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -106270,6 +106386,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Thu, 24 Dec 2026 09:23:00 +0000",
       "added_at": "2026-12-24T10:09:43.275282+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "短期偏利空:据报道新加坡将以犯罪所得类法律对 Megaspeed 提起两项指控(尚未正式提交),东南亚独立 GPU 云的合规、融资成本上升,需求可能向合规清晰的大型云厂商集中;属于治理和渠道风险,不改变算力需求",
+      "article_title": "Megaspeed to face criminal charges in Singapore - report",
+      "article_url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 24 Dec 2026 10:51:00 +0000",
+      "added_at": "2026-12-24T11:10:01.811644+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "小幅利好:JAXA 资助 Kioxia 用固件容错让商用 SSD 适应近地轨道辐射,若可行可降低在轨存储成本;金额未披露,效果为厂商说法、未经独立验证,仍处研发早期",
+      "article_title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+      "article_url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 24 Dec 2026 10:47:00 +0000",
+      "added_at": "2026-12-24T11:10:02.381522+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "小幅利好:星上图像过滤、目标检测等在轨推理需要可靠的本地存储,抗辐射 SSD 固件有助于在轨边缘计算落地;仍处研发早期,效果未经独立验证",
+      "article_title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+      "article_url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 24 Dec 2026 10:47:00 +0000",
+      "added_at": "2026-12-24T11:10:02.655538+00:00"
     }
   ]
 }
