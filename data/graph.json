@@ -35115,6 +35115,36 @@
       "mentions": 1,
       "first_seen": "2026-12-24T14:09:51.948471+00:00",
       "last_seen": "2026-12-24T14:09:51.948471+00:00"
+    },
+    "pangram labs": {
+      "name": "Pangram Labs",
+      "type": "company",
+      "sectors": [
+        "AI-generated text detection"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T18:09:33.248633+00:00",
+      "last_seen": "2026-12-24T18:09:33.248633+00:00"
+    },
+    "turnitin": {
+      "name": "Turnitin",
+      "type": "company",
+      "sectors": [
+        "academic integrity / AI writing detection"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T18:09:33.248633+00:00",
+      "last_seen": "2026-12-24T18:09:33.248633+00:00"
     }
   },
   "edges": [
@@ -88857,6 +88887,21 @@
           "added_at": "2026-12-24T14:09:51.948471+00:00"
         }
       ]
+    },
+    {
+      "source": "pangram labs",
+      "target": "turnitin",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "两家公司都提供 AI 写作检测工具;文章称 Turnitin 是领先的 AI 检测厂商,并提到滑铁卢大学已于 9 月停用",
+          "article_title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
+          "article_url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 24 Dec 2026 17:25:55 +0000",
+          "added_at": "2026-12-24T18:09:33.248633+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -106751,6 +106796,15 @@
       "source_name": "IEEE Spectrum - Robotics",
       "published": "Thu, 24 Dec 2026 14:00:03 +0000",
       "added_at": "2026-12-24T14:09:52.266955+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性略偏正面:Pangram 4.2 称对新前沿模型的漏报率和误报率都下降(公司内部基准,未经独立验证),AI 内容泛滥催生跨厂商的内容验证需求;但早期版本曾被第三方测出 2% 误报,滑铁卢大学停用 Turnitin、MIT 认为检测器不管用,机构付费意愿尚未被证明",
+      "article_title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
+      "article_url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 24 Dec 2026 17:25:55 +0000",
+      "added_at": "2026-12-24T18:09:33.531172+00:00"
     }
   ]
 }
