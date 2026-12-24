@@ -915,9 +915,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 47,
+      "mentions": 48,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-24T02:58:31.711339+00:00"
+      "last_seen": "2026-12-24T03:49:37.768047+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -19031,9 +19031,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-26T15:43:08.919154+00:00",
-      "last_seen": "2026-12-17T18:11:04.775367+00:00"
+      "last_seen": "2026-12-24T03:49:37.768047+00:00"
     },
     "rbc signals": {
       "name": "RBC Signals",
@@ -88425,6 +88425,21 @@
           "added_at": "2026-12-24T02:58:42.136810+00:00"
         }
       ]
+    },
+    {
+      "source": "spacex",
+      "target": "us air force",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "美国空军与 SpaceX 签约,为乌克兰提供约 3,500 条 Starshield Roaming 连接,合同限陆地和海上使用、排除飞行器;SpaceX 称空军确认其 80 英里/小时限速符合合同条款",
+          "article_title": "SpaceX admits to throttling Ukraine’s access to Starlink over unauthorized drone attacks",
+          "article_url": "https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 24 Dec 2026 03:08:27 +0000",
+          "added_at": "2026-12-24T03:49:37.768047+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -106193,6 +106208,15 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 23 Dec 2026 16:00:30 +0000",
       "added_at": "2026-12-24T02:58:42.433968+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "分化:SpaceX 承认 10 月限制乌克兰 Starlink 使用,暴露商用星座承担军事任务时的可控性瓶颈,利好主权可控卫星通信(政府自有星座、OneWeb、IRIS²)及多网络终端;对 SpaceX 海外政府和电信业务是信任上的小利空,但尚无客户因此取消合同。经过为 SpaceX 单方面说法",
+      "article_title": "SpaceX admits to throttling Ukraine’s access to Starlink over unauthorized drone attacks",
+      "article_url": "https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 24 Dec 2026 03:08:27 +0000",
+      "added_at": "2026-12-24T03:49:38.049977+00:00"
     }
   ]
 }
