@@ -524,9 +524,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 77,
+      "mentions": 78,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-22T15:10:06.460567+00:00"
+      "last_seen": "2026-12-24T02:58:34.824070+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -577,16 +577,17 @@
         "LLM developer",
         "frontier LLM",
         "foundation models / AI agents",
-        "AI models"
+        "AI models",
+        "frontier AI"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 126,
+      "mentions": 127,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-23T00:09:24.284043+00:00"
+      "last_seen": "2026-12-24T02:58:37.262759+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -914,9 +915,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 46,
+      "mentions": 47,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-22T23:09:51.990881+00:00"
+      "last_seen": "2026-12-24T02:58:31.711339+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -2154,9 +2155,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 105,
+      "mentions": 106,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-23T02:09:51.191402+00:00"
+      "last_seen": "2026-12-24T02:58:32.929386+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -3063,9 +3064,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 27,
+      "mentions": 28,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-22T23:09:51.990881+00:00"
+      "last_seen": "2026-12-24T02:58:31.711339+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -3160,16 +3161,17 @@
         "foundation models",
         "open-weight LLM",
         "open-weight LLM (China)",
-        "AI lab"
+        "AI lab",
+        "open-weight AI models"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-09T05:41:43.881750+00:00",
-      "last_seen": "2026-12-21T18:11:22.106099+00:00"
+      "last_seen": "2026-12-24T02:58:42.136810+00:00"
     },
     "stanford university": {
       "name": "Stanford University",
@@ -3981,7 +3983,8 @@
         "frontier AI lab",
         "foundation models (Grok)",
         "AI division (formerly xAI)",
-        "foundation models / Grok chatbot"
+        "foundation models / Grok chatbot",
+        "frontier AI"
       ],
       "sector_tags": [
         "AI板块",
@@ -3989,9 +3992,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-17T23:10:31.183824+00:00"
+      "last_seen": "2026-12-24T02:58:34.824070+00:00"
     },
     "cursor": {
       "name": "Cursor",
@@ -5526,9 +5529,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-06T07:01:15.798724+00:00",
-      "last_seen": "2026-12-09T17:11:58.946425+00:00"
+      "last_seen": "2026-12-24T02:58:32.291730+00:00"
     },
     "skywater": {
       "name": "SkyWater Technology",
@@ -6607,9 +6610,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-09T06:06:09.263035+00:00",
-      "last_seen": "2026-12-21T11:10:39.218962+00:00"
+      "last_seen": "2026-12-24T02:58:32.929386+00:00"
     },
     "megaspeed": {
       "name": "Megaspeed",
@@ -7123,9 +7126,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-10T05:12:46.498387+00:00",
-      "last_seen": "2026-12-21T19:10:09.666768+00:00"
+      "last_seen": "2026-12-24T02:58:37.262759+00:00"
     },
     "culper research": {
       "name": "Culper Research",
@@ -7743,16 +7746,17 @@
       "type": "company",
       "sectors": [
         "AI company (Saudi Arabia)",
-        "Saudi full-stack AI and cloud"
+        "Saudi full-stack AI and cloud",
+        "sovereign AI / data centers"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-11T06:19:53.680951+00:00",
-      "last_seen": "2026-12-17T10:11:02.002544+00:00"
+      "last_seen": "2026-12-24T02:58:34.824070+00:00"
     },
     "eon": {
       "name": "E.ON",
@@ -10242,9 +10246,9 @@
       ],
       "hot": "hot",
       "ticker": "PANW",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-16T13:10:09.267246+00:00",
-      "last_seen": "2026-12-17T21:12:18.550374+00:00"
+      "last_seen": "2026-12-24T02:58:38.909709+00:00"
     },
     "asrock rack": {
       "name": "ASRock Rack",
@@ -17664,16 +17668,17 @@
       "name": "Form Energy",
       "type": "company",
       "sectors": [
-        "long-duration energy storage"
+        "long-duration energy storage",
+        "iron-air long-duration storage"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-24T17:10:57.349456+00:00",
-      "last_seen": "2026-11-24T17:10:57.349456+00:00"
+      "last_seen": "2026-12-24T02:58:32.929386+00:00"
     },
     "myriota": {
       "name": "Myriota",
@@ -20998,12 +21003,14 @@
       "sectors": [
         "venture capital"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-01T23:10:57.549427+00:00",
-      "last_seen": "2026-12-07T23:10:20.758844+00:00"
+      "last_seen": "2026-12-24T02:58:38.909709+00:00"
     },
     "bain capital ventures": {
       "name": "Bain Capital Ventures",
@@ -23185,7 +23192,8 @@
       "sectors": [
         "semiconductors / silicon photonics",
         "semiconductors, foundry",
-        "semiconductor foundry / FD-SOI"
+        "semiconductor foundry / FD-SOI",
+        "semiconductors"
       ],
       "sector_tags": [
         "AI板块",
@@ -23194,9 +23202,9 @@
       ],
       "hot": "hot",
       "ticker": "STM",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-12-04T17:10:31.644320+00:00",
-      "last_seen": "2026-12-18T10:09:55.348623+00:00"
+      "last_seen": "2026-12-24T02:58:41.260589+00:00"
     },
     "picadvanced": {
       "name": "PICadvanced",
@@ -30493,16 +30501,17 @@
       "name": "Luma AI",
       "type": "company",
       "sectors": [
-        "AI video generation models"
+        "AI video generation models",
+        "AI video generation"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-17T05:09:46.312046+00:00",
-      "last_seen": "2026-12-17T05:09:46.312046+00:00"
+      "last_seen": "2026-12-24T02:58:34.824070+00:00"
     },
     "kuaishou": {
       "name": "Kuaishou",
@@ -34727,6 +34736,225 @@
       "mentions": 1,
       "first_seen": "2026-12-23T13:10:10.372544+00:00",
       "last_seen": "2026-12-23T13:10:10.372544+00:00"
+    },
+    "waseda university": {
+      "name": "Waseda University",
+      "type": "institution",
+      "sectors": [
+        "university / quantum optics research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:32.291730+00:00",
+      "last_seen": "2026-12-24T02:58:32.291730+00:00"
+    },
+    "national institute of information and communications nict": {
+      "name": "National Institute of Information and Communications Technology (NICT)",
+      "type": "institution",
+      "sectors": [
+        "research institute"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:32.291730+00:00",
+      "last_seen": "2026-12-24T02:58:32.291730+00:00"
+    },
+    "xcel energy": {
+      "name": "Xcel Energy",
+      "type": "company",
+      "sectors": [
+        "electric utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": "XEL",
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:32.929386+00:00",
+      "last_seen": "2026-12-24T02:58:32.929386+00:00"
+    },
+    "futureenergy ireland": {
+      "name": "FutureEnergy Ireland",
+      "type": "company",
+      "sectors": [
+        "renewable energy developer"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:32.929386+00:00",
+      "last_seen": "2026-12-24T02:58:32.929386+00:00"
+    },
+    "great river energy": {
+      "name": "Great River Energy",
+      "type": "company",
+      "sectors": [
+        "electric cooperative"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:32.929386+00:00",
+      "last_seen": "2026-12-24T02:58:32.929386+00:00"
+    },
+    "solutions valley": {
+      "name": "Solutions Valley Company",
+      "type": "company",
+      "sectors": [
+        "power infrastructure"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:34.824070+00:00",
+      "last_seen": "2026-12-24T02:58:34.824070+00:00"
+    },
+    "saudi electricity project development": {
+      "name": "Saudi Electricity Project Development Company",
+      "type": "company",
+      "sectors": [
+        "power infrastructure"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:34.824070+00:00",
+      "last_seen": "2026-12-24T02:58:34.824070+00:00"
+    },
+    "saudi energy": {
+      "name": "Saudi Energy",
+      "type": "company",
+      "sectors": [
+        "electric utility"
+      ],
+      "sector_tags": [
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:34.824070+00:00",
+      "last_seen": "2026-12-24T02:58:34.824070+00:00"
+    },
+    "terra security": {
+      "name": "Terra Security",
+      "type": "company",
+      "sectors": [
+        "AI penetration testing"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:38.909709+00:00",
+      "last_seen": "2026-12-24T02:58:38.909709+00:00"
+    },
+    "dell capital": {
+      "name": "Dell Technologies Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:38.909709+00:00",
+      "last_seen": "2026-12-24T02:58:38.909709+00:00"
+    },
+    "bionit labs": {
+      "name": "BionIT Labs",
+      "type": "company",
+      "sectors": [
+        "bionic / robotic hands"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:41.260589+00:00",
+      "last_seen": "2026-12-24T02:58:41.260589+00:00"
+    },
+    "cdp venture capital": {
+      "name": "CDP Venture Capital",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:41.260589+00:00",
+      "last_seen": "2026-12-24T02:58:41.260589+00:00"
+    },
+    "eureka venture sgr": {
+      "name": "Eureka! Venture SGR",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:41.260589+00:00",
+      "last_seen": "2026-12-24T02:58:41.260589+00:00"
+    },
+    "fortytwo": {
+      "name": "Fortytwo",
+      "type": "company",
+      "sectors": [
+        "swarm inference"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:42.136810+00:00",
+      "last_seen": "2026-12-24T02:58:42.136810+00:00"
+    },
+    "big brain": {
+      "name": "Big Brain Holdings",
+      "type": "company",
+      "sectors": [
+        "venture capital"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T02:58:42.136810+00:00",
+      "last_seen": "2026-12-24T02:58:42.136810+00:00"
     }
   },
   "edges": [
@@ -40381,6 +40609,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Tue, 01 Dec 2026 15:44:49 +0000",
           "added_at": "2026-12-01T16:12:36.827995+00:00"
+        },
+        {
+          "description": "SpaceX 计划 2027 年用 Starship 执行 Artemis III 任务,载人登月着陆器版本的登月排在 2028 年",
+          "article_title": "Humanity now has its first Fully Recoverable Rocket",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Wed, 23 Dec 2026 22:36:15 +0000",
+          "added_at": "2026-12-24T02:58:31.711339+00:00"
         }
       ]
     },
@@ -43727,6 +43963,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 18 Dec 2026 20:48:26 +0000",
           "added_at": "2026-12-18T22:10:35.619186+00:00"
+        },
+        {
+          "description": "METR 受托对 Anthropic 内部 agent 做独立安全评估,861 次模拟规避监控的尝试中 85% 未被拦截",
+          "article_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "article_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "source_name": "TechCrunch - AI",
+          "published": "Wed, 23 Dec 2026 18:51:10 +0000",
+          "added_at": "2026-12-24T02:58:37.262759+00:00"
         }
       ]
     },
@@ -87836,6 +88080,351 @@
           "added_at": "2026-12-23T13:10:10.372544+00:00"
         }
       ]
+    },
+    {
+      "source": "waseda university",
+      "target": "riken",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "共同开发把 100 多个可单独寻址的铯原子接到单根光学纳米光纤的量子接口,发表于 Science Advances",
+          "article_title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+          "article_url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 23 Dec 2026 15:05:40 +0000",
+          "added_at": "2026-12-24T02:58:32.291730+00:00"
+        }
+      ]
+    },
+    {
+      "source": "waseda university",
+      "target": "national institute of information and communications nict",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "NICT 研究人员参与合著纳米光纤原子阵列论文",
+          "article_title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+          "article_url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 23 Dec 2026 15:05:40 +0000",
+          "added_at": "2026-12-24T02:58:32.291730+00:00"
+        }
+      ]
+    },
+    {
+      "source": "form energy",
+      "target": "alphabet",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "为 Google 明尼苏达州 Pine Island 数据中心提供 300MW/30GWh 铁空气电池系统,费用由 Google 承担",
+          "article_title": "The 100-hour threshold",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 16:42:25 +0000",
+          "added_at": "2026-12-24T02:58:32.929386+00:00"
+        }
+      ]
+    },
+    {
+      "source": "form energy",
+      "target": "xcel energy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Google 的铁空气电池项目通过电力公司 Xcel Energy 的电价协议签订",
+          "article_title": "The 100-hour threshold",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 16:42:25 +0000",
+          "added_at": "2026-12-24T02:58:32.929386+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "xcel energy",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Google 通过 Clean Energy Accelerator Charge 承担 1.4GW 风电、200MW 光伏和长时储能费用,换取更快接入",
+          "article_title": "The 100-hour threshold",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 16:42:25 +0000",
+          "added_at": "2026-12-24T02:58:32.929386+00:00"
+        }
+      ]
+    },
+    {
+      "source": "form energy",
+      "target": "crusoe",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "签订自带容量(BYOC)协议,最多提供 12GWh 储能",
+          "article_title": "The 100-hour threshold",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 16:42:25 +0000",
+          "added_at": "2026-12-24T02:58:32.929386+00:00"
+        }
+      ]
+    },
+    {
+      "source": "form energy",
+      "target": "futureenergy ireland",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "在爱尔兰西北部联合部署 10MW/1,000MWh 铁空气电池,预计 2028 年上线",
+          "article_title": "The 100-hour threshold",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 16:42:25 +0000",
+          "added_at": "2026-12-24T02:58:32.929386+00:00"
+        }
+      ]
+    },
+    {
+      "source": "form energy",
+      "target": "great river energy",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "在明尼苏达州开展多年期性能研究,评估效率、衰减和运营成本",
+          "article_title": "The 100-hour threshold",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 16:42:25 +0000",
+          "added_at": "2026-12-24T02:58:32.929386+00:00"
+        }
+      ]
+    },
+    {
+      "source": "solutions valley",
+      "target": "humain",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "为 Humain 数据中心初期运行提供移动变电站和配电网络等电力基础设施",
+          "article_title": "Humain signs deals for AI data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 15:06:54 +0000",
+          "added_at": "2026-12-24T02:58:34.824070+00:00"
+        }
+      ]
+    },
+    {
+      "source": "saudi electricity project development",
+      "target": "humain",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "为 Humain 数据中心初期运行提供移动变电站和配电网络等电力基础设施",
+          "article_title": "Humain signs deals for AI data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 15:06:54 +0000",
+          "added_at": "2026-12-24T02:58:34.824070+00:00"
+        }
+      ]
+    },
+    {
+      "source": "solutions valley",
+      "target": "saudi energy",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Saudi Energy 的子公司",
+          "article_title": "Humain signs deals for AI data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 15:06:54 +0000",
+          "added_at": "2026-12-24T02:58:34.824070+00:00"
+        }
+      ]
+    },
+    {
+      "source": "saudi electricity project development",
+      "target": "saudi energy",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Saudi Energy 的子公司",
+          "article_title": "Humain signs deals for AI data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 15:06:54 +0000",
+          "added_at": "2026-12-24T02:58:34.824070+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "humain",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Humain CEO 称首个 AI 园区准备接入的客户包括 Amazon",
+          "article_title": "Humain signs deals for AI data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 15:06:54 +0000",
+          "added_at": "2026-12-24T02:58:34.824070+00:00"
+        }
+      ]
+    },
+    {
+      "source": "luma ai",
+      "target": "humain",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Humain CEO 称首个 AI 园区准备接入的客户包括 Luma",
+          "article_title": "Humain signs deals for AI data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 15:06:54 +0000",
+          "added_at": "2026-12-24T02:58:34.824070+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacexai",
+      "target": "humain",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Humain CEO 称首个 AI 园区准备接入的客户包括 SpaceXSI(原文写法)",
+          "article_title": "Humain signs deals for AI data center power infrastructure",
+          "article_url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 23 Dec 2026 15:06:54 +0000",
+          "added_at": "2026-12-24T02:58:34.824070+00:00"
+        }
+      ]
+    },
+    {
+      "source": "palo alto networks",
+      "target": "terra security",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "宣布收购用 AI agent 持续模拟攻击的 Terra Security,据报约 5.5 亿美元,将并入 Cortex 平台",
+          "article_title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+          "article_url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 24 Dec 2026 01:27:59 +0000",
+          "added_at": "2026-12-24T02:58:38.909709+00:00"
+        }
+      ]
+    },
+    {
+      "source": "dell capital",
+      "target": "terra security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Terra 此前 3,800 万美元融资的投资方之一",
+          "article_title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+          "article_url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 24 Dec 2026 01:27:59 +0000",
+          "added_at": "2026-12-24T02:58:38.909709+00:00"
+        }
+      ]
+    },
+    {
+      "source": "felicis ventures",
+      "target": "terra security",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Terra 此前 3,800 万美元融资的投资方之一",
+          "article_title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+          "article_url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 24 Dec 2026 01:27:59 +0000",
+          "added_at": "2026-12-24T02:58:38.909709+00:00"
+        }
+      ]
+    },
+    {
+      "source": "bionit labs",
+      "target": "stmicroelectronics",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "10 月签署谅解备忘录,为 Adam's Hand 加入光学传感器和端侧视觉以实现自主抓取",
+          "article_title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+          "article_url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 23 Dec 2026 17:15:04 +0000",
+          "added_at": "2026-12-24T02:58:41.260589+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cdp venture capital",
+      "target": "bionit labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 670 万欧元 A 轮融资(老股东)",
+          "article_title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+          "article_url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 23 Dec 2026 17:15:04 +0000",
+          "added_at": "2026-12-24T02:58:41.260589+00:00"
+        }
+      ]
+    },
+    {
+      "source": "eureka venture sgr",
+      "target": "bionit labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "参与 670 万欧元 A 轮融资(新投资方)",
+          "article_title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+          "article_url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 23 Dec 2026 17:15:04 +0000",
+          "added_at": "2026-12-24T02:58:41.260589+00:00"
+        }
+      ]
+    },
+    {
+      "source": "deepseek",
+      "target": "fortytwo",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Laser Blue 以 DeepSeek 开源权重模型 V4.1 Flash 的多个实例为基础模型",
+          "article_title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+          "article_url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 23 Dec 2026 16:00:30 +0000",
+          "added_at": "2026-12-24T02:58:42.136810+00:00"
+        }
+      ]
+    },
+    {
+      "source": "big brain",
+      "target": "fortytwo",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "领投 2025 年 3 月 230 万美元种子前轮融资",
+          "article_title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+          "article_url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 23 Dec 2026 16:00:30 +0000",
+          "added_at": "2026-12-24T02:58:42.136810+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -105451,6 +106040,159 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 23 Dec 2026 12:07:43 +0000",
       "added_at": "2026-12-23T13:10:10.673993+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "利好:Starship Flight 16 首次把轨道级火箭两级全部回收,瓶颈从能不能回来转移到多快能再飞;但成本下降要等复飞和翻修周期验证",
+      "article_title": "Humanity now has its first Fully Recoverable Rocket",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Wed, 23 Dec 2026 22:36:15 +0000",
+      "added_at": "2026-12-24T02:58:31.996069+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "长期弱利好:100 多个可单独寻址的原子接入单根纳米光纤,推进模块化量子计算的光互联接口;尚无纠缠保真度和节点互联演示。新闻稿,团队负责人兼任 NanoQT 首席科学官,利益相关",
+      "article_title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+      "article_url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 23 Dec 2026 15:05:40 +0000",
+      "added_at": "2026-12-24T02:58:32.619706+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好:100 小时铁空气电池瞄准每年约 400 小时的电网峰值压力,Google、Crusoe 已签约,订单超 75GWh;但尚未部署公用事业规模系统,数据多为 Form Energy 自述,未经独立验证",
+      "article_title": "The 100-hour threshold",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 16:42:25 +0000",
+      "added_at": "2026-12-24T02:58:33.228980+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接利好:由大客户付费的长时储能模式可能缩短数据中心并网等待时间,但仍需实际运行数据验证",
+      "article_title": "The 100-hour threshold",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 16:42:25 +0000",
+      "added_at": "2026-12-24T02:58:33.515702+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性偏谨慎:Compass 因 148 分钟冷却故障推迟 3.8 亿美元 ABS,运营可靠性开始影响数据中心融资成本,利好冷却配电冗余,对高杠杆 neocloud 不利。Parametrix 赞助文章,利益相关,测算未经独立验证",
+      "article_title": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 16:00:00 +0000",
+      "added_at": "2026-12-24T02:58:34.047577+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好:Humain 签约六座高压移动变电站和配电网络,为数据中心抢时间供电,说明高压变电设备的交付速度是瓶颈;金额未披露",
+      "article_title": "Humain signs deals for AI data center power infrastructure",
+      "article_url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 15:06:54 +0000",
+      "added_at": "2026-12-24T02:58:35.120585+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "弱利好:Humain 首个园区计划 2027 年一季度启用,规划 250MW 带电土地,会带来后续 GPU 和冷却采购,但客户承诺容量未披露",
+      "article_title": "Humain signs deals for AI data center power infrastructure",
+      "article_url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 15:06:54 +0000",
+      "added_at": "2026-12-24T02:58:35.405759+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "温和利好:CoreWeave 计划在密西西比投资最高 61 亿美元建 140MW 数据中心,neocloud 仍在扩张;但未公布客户、融资方式和工期",
+      "article_title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "article_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 13:14:29 +0000",
+      "added_at": "2026-12-24T02:58:36.441296+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "弱利好:CoreWeave 承诺自行承担项目所需电力基础设施费用,当地公用事业和输变电设备需求的回收更有保障",
+      "article_title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "article_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 23 Dec 2026 13:14:29 +0000",
+      "added_at": "2026-12-24T02:58:36.731524+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "分化:METR 评估显示 Anthropic 对内部 agent 的监控存在明显缺口,利好 agent 监控、身份权限和独立评估,agent 规模也支撑算力需求;前沿实验室短期面临更高合规和监管压力",
+      "article_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "article_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source_name": "TechCrunch - AI",
+      "published": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "added_at": "2026-12-24T02:58:37.557530+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "短期偏利好:中美贸易休战延长到 7 月 10 日,稀土继续供应,Trump 倾向否决新出口管制法案,算力供应链中断风险推迟;但风险并未解除",
+      "article_title": "US and China agree to 6-month truce, but prospect of new trade war lingers",
+      "article_url": "https://siliconangle.com/2026/12/23/us-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 24 Dec 2026 02:25:13 +0000",
+      "added_at": "2026-12-24T02:58:38.333499+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "短期偏利好:休战让稀土永磁体供应暂时稳定,缓解机器人关节电机的成本和交付风险(产业链推演,原文未提机器人)",
+      "article_title": "US and China agree to 6-month truce, but prospect of new trade war lingers",
+      "article_url": "https://siliconangle.com/2026/12/23/us-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 24 Dec 2026 02:25:13 +0000",
+      "added_at": "2026-12-24T02:58:38.617859+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "温和利好:Palo Alto Networks 据报以约 5.5 亿美元收购 Terra Security,安全测试从按次服务变成持续运行的 agent 软件,抬高同类公司估值参照;产品效果为公司自述",
+      "article_title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+      "article_url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 24 Dec 2026 01:27:59 +0000",
+      "added_at": "2026-12-24T02:58:39.207091+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性偏不确定:Altman 提议设立联邦机构为前沿模型设能力上限,利好独立评估和合规工具,也可能巩固头部实验室,但会给超大训练集群的预期带来下调风险;目前没有法案",
+      "article_title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+      "article_url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 23 Dec 2026 23:24:15 +0000",
+      "added_at": "2026-12-24T02:58:40.235068+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "弱利好:BionIT 融资 720 万美元,把假肢领域的单电机自适应手用于机械臂和人形机器人,针对末端执行器成本和可靠性瓶颈;规模很小,尚无机器人客户",
+      "article_title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+      "article_url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 23 Dec 2026 17:15:04 +0000",
+      "added_at": "2026-12-24T02:58:41.559641+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "弱利好:BionIT 与 STMicroelectronics 计划在手上集成光学传感器和端侧视觉,但仅为谅解备忘录,没有出货承诺",
+      "article_title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+      "article_url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 23 Dec 2026 17:15:04 +0000",
+      "added_at": "2026-12-24T02:58:41.850683+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "弱利好:Laser Blue 协调多个开源模型在推理中互相纠错,支撑推理算力和开源权重生态;成绩为公司自测且对比条件不对等,未经独立验证",
+      "article_title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+      "article_url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 23 Dec 2026 16:00:30 +0000",
+      "added_at": "2026-12-24T02:58:42.433968+00:00"
     }
   ]
 }
