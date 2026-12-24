@@ -524,9 +524,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 78,
+      "mentions": 79,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-24T02:58:34.824070+00:00"
+      "last_seen": "2026-12-24T10:09:42.689216+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -2142,7 +2142,8 @@
         "tech / cloud",
         "foundation models / search",
         "search / cloud / foundation models",
-        "search advertising / AI"
+        "search advertising / AI",
+        "cloud / hyperscaler"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2155,9 +2156,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 106,
+      "mentions": 107,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-24T02:58:32.929386+00:00"
+      "last_seen": "2026-12-24T10:09:42.689216+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -2405,9 +2406,9 @@
       ],
       "hot": "hot",
       "ticker": "CEG",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-22T15:10:06.460567+00:00"
+      "last_seen": "2026-12-24T10:09:42.689216+00:00"
     },
     "vistra": {
       "name": "Vistra Corp",
@@ -2424,9 +2425,9 @@
       ],
       "hot": "hot",
       "ticker": "VST",
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-22T15:10:06.460567+00:00"
+      "last_seen": "2026-12-24T10:09:42.689216+00:00"
     },
     "talen energy": {
       "name": "Talen Energy",
@@ -7996,9 +7997,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-12T04:06:44.074553+00:00",
-      "last_seen": "2026-12-17T15:11:22.704288+00:00"
+      "last_seen": "2026-12-24T10:09:42.689216+00:00"
     },
     "kraft": {
       "name": "Kraft Group",
@@ -76989,6 +76990,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 21 Dec 2026 10:00:00 +0000",
           "added_at": "2026-12-21T10:10:52.563904+00:00"
+        },
+        {
+          "description": "20 年 PPA 覆盖 Beaver Valley 核电站现有 1.872GW 容量,并探索同厂址 960MW 新核电;PJM 首席运营官批评大用户直接签约存量电厂的趋势",
+          "article_title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+          "article_url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 24 Dec 2026 09:23:00 +0000",
+          "added_at": "2026-12-24T10:09:42.689216+00:00"
         }
       ]
     },
@@ -87343,6 +87352,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Tue, 22 Dec 2026 14:44:01 +0000",
           "added_at": "2026-12-22T15:10:06.460567+00:00"
+        },
+        {
+          "description": "Google 10 月与 Constellation 签下合计约 3.6GW 购电协议,其中包括支持现有核电机组扩容的部分",
+          "article_title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+          "article_url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 24 Dec 2026 09:23:00 +0000",
+          "added_at": "2026-12-24T10:09:42.689216+00:00"
         }
       ]
     },
@@ -106235,6 +106252,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Thu, 24 Dec 2026 08:00:00 +0000",
       "added_at": "2026-12-24T08:09:33.962558+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好:PJM 2029/2030 年度容量缺口扩大到 16.3GW、价格连续第四年触顶,而新增容量仅 1.34GW 中标,抬高新增电源、储能和电网设备的紧迫性;存量核电受价格封顶和直接签约被点名影响,要打折扣",
+      "article_title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "article_url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 24 Dec 2026 09:23:00 +0000",
+      "added_at": "2026-12-24T10:09:42.982797+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "短期偏利空:PJM 集中了全美 27% 的在建数据中心容量,最早 2027 年夏天可能出现受控停电,算力上线节奏可能被拖慢、自带电源成本上升;影响节奏和成本,不代表算力需求变弱",
+      "article_title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "article_url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 24 Dec 2026 09:23:00 +0000",
+      "added_at": "2026-12-24T10:09:43.275282+00:00"
     }
   ]
 }
