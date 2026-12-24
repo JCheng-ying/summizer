@@ -1305,9 +1305,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-23T11:09:50.053995+00:00"
+      "last_seen": "2026-12-24T13:10:12.314961+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -1613,9 +1613,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-08T18:10:51.256859+00:00"
+      "last_seen": "2026-12-24T13:10:12.314961+00:00"
     },
     "quantum circuits": {
       "name": "Quantum Circuits, Inc.",
@@ -13306,9 +13306,9 @@
       ],
       "hot": null,
       "ticker": "CIEN",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-18T14:10:56.438966+00:00",
-      "last_seen": "2026-12-14T12:10:22.666584+00:00"
+      "last_seen": "2026-12-24T13:10:13.149260+00:00"
     },
     "university of the basque country ehu": {
       "name": "University of the Basque Country (EHU)",
@@ -27939,16 +27939,17 @@
       "name": "Weizmann Institute of Science",
       "type": "institution",
       "sectors": [
-        "research institute"
+        "research institute",
+        "academic research"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-14T17:11:55.644249+00:00",
-      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+      "last_seen": "2026-12-24T13:10:12.314961+00:00"
     },
     "soluna": {
       "name": "Soluna Holdings",
@@ -35034,6 +35035,66 @@
       "mentions": 1,
       "first_seen": "2026-12-24T12:09:49.928278+00:00",
       "last_seen": "2026-12-24T12:09:49.928278+00:00"
+    },
+    "lightsynq": {
+      "name": "LightsynQ",
+      "type": "company",
+      "sectors": [
+        "quantum networking / photonic interconnects"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T13:10:12.314961+00:00",
+      "last_seen": "2026-12-24T13:10:12.314961+00:00"
+    },
+    "aist": {
+      "name": "AIST",
+      "type": "institution",
+      "sectors": [
+        "Japanese national research institute"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T13:10:12.314961+00:00",
+      "last_seen": "2026-12-24T13:10:12.314961+00:00"
+    },
+    "quantum source": {
+      "name": "Quantum Source",
+      "type": "company",
+      "sectors": [
+        "photonic quantum computing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T13:10:12.314961+00:00",
+      "last_seen": "2026-12-24T13:10:12.314961+00:00"
+    },
+    "northwestern university": {
+      "name": "Northwestern University",
+      "type": "institution",
+      "sectors": [
+        "academic research / quantum networking"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-24T13:10:13.149260+00:00",
+      "last_seen": "2026-12-24T13:10:13.149260+00:00"
     }
   },
   "edges": [
@@ -88633,6 +88694,66 @@
           "added_at": "2026-12-24T12:09:49.928278+00:00"
         }
       ]
+    },
+    {
+      "source": "ionq",
+      "target": "lightsynq",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "IonQ 收购了哈佛衍生公司 LightsynQ",
+          "article_title": "TQI’s Top Quantum Research Stories of 2026",
+          "article_url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 24 Dec 2026 12:00:52 +0000",
+          "added_at": "2026-12-24T13:10:12.314961+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quera computing",
+      "target": "aist",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "QuEra 向日本产业技术综合研究所(AIST)交付了其第二台商用量子计算机",
+          "article_title": "TQI’s Top Quantum Research Stories of 2026",
+          "article_url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 24 Dec 2026 12:00:52 +0000",
+          "added_at": "2026-12-24T13:10:12.314961+00:00"
+        }
+      ]
+    },
+    {
+      "source": "quantum source",
+      "target": "weizmann institute of science",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方研究人员把单个铷原子捕获在距氮化硅光子谐振腔 150 到 200 纳米处,最好条件下每次装载成功率约 30%",
+          "article_title": "TQI’s Top Quantum Research Stories of 2026",
+          "article_url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 24 Dec 2026 12:00:52 +0000",
+          "added_at": "2026-12-24T13:10:12.314961+00:00"
+        }
+      ]
+    },
+    {
+      "source": "northwestern university",
+      "target": "ciena",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "SC26 期间双方合作,在芝加哥约 35 公里、同时承载普通互联网流量的现有光纤上完成纠缠光子分发",
+          "article_title": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
+          "article_url": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 24 Dec 2026 11:41:40 +0000",
+          "added_at": "2026-12-24T13:10:13.149260+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -106491,6 +106612,33 @@
       "source_name": "Fight Aging!",
       "published": "Thu, 24 Dec 2026 11:11:28 +0000",
       "added_at": "2026-12-24T12:09:50.967652+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "中性略偏正面:年终研究盘点显示容错资源估算在下降,IonQ 蓝图估计 2,514 个物理比特支撑 110 个逻辑比特,但属理论设计、依赖假设的错误率,且均为已公开研究,应用仍是未解决的问题",
+      "article_title": "TQI’s Top Quantum Research Stories of 2026",
+      "article_url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 24 Dec 2026 12:00:52 +0000",
+      "added_at": "2026-12-24T13:10:12.589969+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "很弱的长期利好:IonQ 与微软研究人员提出由量子计算机生成少量高精度化学数据、再训练经典 AI 模型,若分工成立会增加对 GPU 训练和推理的需求;提出者有利益相关,尚未验证",
+      "article_title": "TQI’s Top Quantum Research Stories of 2026",
+      "article_url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 24 Dec 2026 12:00:52 +0000",
+      "added_at": "2026-12-24T13:10:12.866529+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "小幅利好量子网络细分:SC26 两个演示说明纠缠光子和 QKD 信号可以与普通流量共用现有光纤,降低部署门槛,光传输设备商最先受益;但未披露速率和保真度,距离和量子中继仍是瓶颈,也没有订单",
+      "article_title": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
+      "article_url": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 24 Dec 2026 11:41:40 +0000",
+      "added_at": "2026-12-24T13:10:13.430635+00:00"
     }
   ]
 }
