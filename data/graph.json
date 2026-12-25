@@ -2007,9 +2007,9 @@
       ],
       "hot": "hot",
       "ticker": "AAPL",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-18T01:10:10.480870+00:00"
+      "last_seen": "2026-12-25T02:09:45.827283+00:00"
     },
     "arm plc": {
       "name": "Arm Holdings plc",
@@ -9761,9 +9761,9 @@
       ],
       "hot": null,
       "ticker": "SPOT",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-14T18:10:00.752904+00:00",
-      "last_seen": "2026-11-14T18:10:00.752904+00:00"
+      "last_seen": "2026-12-25T02:09:45.827283+00:00"
     },
     "huxe": {
       "name": "Huxe",
@@ -35209,6 +35209,19 @@
       "mentions": 1,
       "first_seen": "2026-12-24T21:09:56.132445+00:00",
       "last_seen": "2026-12-24T21:09:56.132445+00:00"
+    },
+    "wavpub": {
+      "name": "WavPub",
+      "type": "company",
+      "sectors": [
+        "Chinese podcast hosting and discovery"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-25T02:09:45.827283+00:00",
+      "last_seen": "2026-12-25T02:09:45.827283+00:00"
     }
   },
   "edges": [
@@ -89125,6 +89138,36 @@
           "added_at": "2026-12-24T23:10:05.536602+00:00"
         }
       ]
+    },
+    {
+      "source": "wavpub",
+      "target": "spotify",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "WavPub把其托管的中文播客节目分发到Spotify",
+          "article_title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
+          "article_url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 25 Dec 2026 01:47:39 +0000",
+          "added_at": "2026-12-25T02:09:45.827283+00:00"
+        }
+      ]
+    },
+    {
+      "source": "wavpub",
+      "target": "apple",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "WavPub把其托管的中文播客节目分发到Apple Podcasts",
+          "article_title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
+          "article_url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 25 Dec 2026 01:47:39 +0000",
+          "added_at": "2026-12-25T02:09:45.827283+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -107118,6 +107161,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 24 Dec 2026 23:22:00 +0000",
       "added_at": "2026-12-25T00:10:11.877708+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性略偏谨慎:中文播客平台WavPub屏蔽Anthropic爬虫,称其请求今年增加86%、抓取超过7000集(平台自述,未经独立验证,文中无Anthropic回应);内容方收紧准入会边际抬高前沿模型公司的数据与合规成本,爬虫识别和准入管理层相对受益,算力需求基本不受影响",
+      "article_title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
+      "article_url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 25 Dec 2026 01:47:39 +0000",
+      "added_at": "2026-12-25T02:09:46.102069+00:00"
     }
   ]
 }
