@@ -4844,9 +4844,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-10-25T06:05:12.258254+00:00",
-      "last_seen": "2026-12-22T18:11:02.964214+00:00"
+      "last_seen": "2026-12-26T14:09:52.167772+00:00"
     },
     "generative bionics": {
       "name": "Generative Bionics",
@@ -5045,9 +5045,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-02T01:41:33.092411+00:00",
-      "last_seen": "2026-12-15T08:10:06.450206+00:00"
+      "last_seen": "2026-12-26T14:09:52.167772+00:00"
     },
     "sparxity": {
       "name": "Sparxity",
@@ -35299,6 +35299,21 @@
       "mentions": 1,
       "first_seen": "2026-12-25T03:09:45.853057+00:00",
       "last_seen": "2026-12-25T03:09:45.853057+00:00"
+    },
+    "quantum science center": {
+      "name": "Quantum Science Center",
+      "type": "institution",
+      "sectors": [
+        "DOE quantum research center"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-26T14:09:52.167772+00:00",
+      "last_seen": "2026-12-26T14:09:52.167772+00:00"
     }
   },
   "edges": [
@@ -89335,6 +89350,36 @@
           "added_at": "2026-12-25T03:09:45.853057+00:00"
         }
       ]
+    },
+    {
+      "source": "us department of energy",
+      "target": "quantum science center",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "美国能源部为 Quantum Science Center 续期,计划五年投入 1.25 亿美元(科研经费)",
+          "article_title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+          "article_url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 26 Dec 2026 13:04:10 +0000",
+          "added_at": "2026-12-26T14:09:52.167772+00:00"
+        }
+      ]
+    },
+    {
+      "source": "los alamos national laboratory",
+      "target": "quantum science center",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "LANL 计算机科学家 Scott Pakin 担任 Quantum Science Center 领导团队的首席科学家,该中心研究量子计算机与超算协同求解材料问题",
+          "article_title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+          "article_url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+          "source_name": "The Quantum Insider",
+          "published": "Sat, 26 Dec 2026 13:04:10 +0000",
+          "added_at": "2026-12-26T14:09:52.167772+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -107373,6 +107418,15 @@
       "source_name": "TechCrunch - AI",
       "published": "Fri, 25 Dec 2026 23:25:29 +0000",
       "added_at": "2026-12-26T00:09:56.744021+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "中性偏谨慎:LANL科学家、QSC首席科学家Scott Pakin称当前量子计算机是“有趣的玩具”和物理实验,量子与超算协同的杀手级应用尚未出现;瓶颈是既有用又能胜过超算的应用,量子-超算集成层和纠错硬件层相对受益,应用软件层时间表最不确定;能源部计划五年向QSC投入1.25亿美元,属科研经费而非商业订单(来源为TQI合作伙伴的播客推介文章,无新实验结果)",
+      "article_title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+      "article_url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+      "source_name": "The Quantum Insider",
+      "published": "Sat, 26 Dec 2026 13:04:10 +0000",
+      "added_at": "2026-12-26T14:09:52.449366+00:00"
     }
   ]
 }
