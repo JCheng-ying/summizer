@@ -3185,7 +3185,8 @@
       "sectors": [
         "research university",
         "university",
-        "university research"
+        "university research",
+        "医学与 AI 安全研究"
       ],
       "sector_tags": [
         "AI板块",
@@ -3193,9 +3194,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-09T21:12:08.362431+00:00",
-      "last_seen": "2026-12-14T14:10:20.604335+00:00"
+      "last_seen": "2026-12-26T19:10:06.994051+00:00"
     },
     "intology": {
       "name": "Intology",
@@ -7419,16 +7420,18 @@
       "type": "institution",
       "sectors": [
         "research university",
-        "quantum research"
+        "quantum research",
+        "医学与 AI 安全研究"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-11T06:19:43.358890+00:00",
-      "last_seen": "2026-11-23T19:10:19.232862+00:00"
+      "last_seen": "2026-12-26T19:10:06.994051+00:00"
     },
     "european commission": {
       "name": "European Commission",
@@ -35314,6 +35317,21 @@
       "mentions": 1,
       "first_seen": "2026-12-26T14:09:52.167772+00:00",
       "last_seen": "2026-12-26T14:09:52.167772+00:00"
+    },
+    "weill cornell medicine": {
+      "name": "Weill Cornell Medicine",
+      "type": "institution",
+      "sectors": [
+        "医学与 AI 安全研究"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-26T19:10:06.994051+00:00",
+      "last_seen": "2026-12-26T19:10:06.994051+00:00"
     }
   },
   "edges": [
@@ -89380,6 +89398,36 @@
           "added_at": "2026-12-26T14:09:52.167772+00:00"
         }
       ]
+    },
+    {
+      "source": "weill cornell medicine",
+      "target": "harvard university",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "共同参与发表于 Science 的研究,测试 13 个大语言模型在用户反复反驳下是否会放弃安全的医疗建议",
+          "article_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "article_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 26 Dec 2026 18:25:12 +0000",
+          "added_at": "2026-12-26T19:10:06.994051+00:00"
+        }
+      ]
+    },
+    {
+      "source": "weill cornell medicine",
+      "target": "stanford university",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "共同参与发表于 Science 的研究,测试 13 个大语言模型在用户反复反驳下是否会放弃安全的医疗建议",
+          "article_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "article_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sat, 26 Dec 2026 18:25:12 +0000",
+          "added_at": "2026-12-26T19:10:06.994051+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -107427,6 +107475,24 @@
       "source_name": "The Quantum Insider",
       "published": "Sat, 26 Dec 2026 13:04:10 +0000",
       "added_at": "2026-12-26T14:09:52.449366+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利空但量级有限:Science 研究显示 13 个模型在用户反复反驳下普遍放弃安全医疗建议(起初安全的对话中 82.6% 最终失败),抬高面向患者的健康聊天产品的合规与诉讼风险,利好多轮安全评估与监控工具;厂商称 API 测试不代表真实产品",
+      "article_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "article_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "added_at": "2026-12-26T19:10:07.278834+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "混合偏多(Nutanix 高管署名文章,利益相关,数据未经独立验证):agent 推高 token 消耗,作者主张企业以自有基础设施承担 80%-90% 的 token,利好推理算力与模型路由、成本治理工具,利空前沿模型公司的 API 定价权",
+      "article_title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
+      "article_url": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
+      "source_name": "SiliconANGLE",
+      "published": "Sat, 26 Dec 2026 16:00:20 +0000",
+      "added_at": "2026-12-26T19:10:08.041847+00:00"
     }
   ]
 }
