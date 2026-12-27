@@ -2159,9 +2159,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 107,
+      "mentions": 108,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-24T10:09:42.689216+00:00"
+      "last_seen": "2026-12-27T20:09:45.783512+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -14061,16 +14061,17 @@
       "name": "Gemini 4 Neon",
       "type": "product",
       "sectors": [
-        "midtier LLM"
+        "midtier LLM",
+        "midtier AI model"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-19T03:10:40.971825+00:00",
-      "last_seen": "2026-11-19T03:10:40.971825+00:00"
+      "last_seen": "2026-12-27T20:09:45.783512+00:00"
     },
     "everpure": {
       "name": "Everpure Inc.",
@@ -35332,6 +35333,21 @@
       "mentions": 1,
       "first_seen": "2026-12-26T19:10:06.994051+00:00",
       "last_seen": "2026-12-26T19:10:06.994051+00:00"
+    },
+    "gemini 4 carbon": {
+      "name": "Gemini 4 Carbon",
+      "type": "product",
+      "sectors": [
+        "frontier AI model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-27T20:09:45.783512+00:00",
+      "last_seen": "2026-12-27T20:09:45.783512+00:00"
     }
   },
   "edges": [
@@ -54376,6 +54392,14 @@
           "source_name": "SiliconANGLE",
           "published": "Thu, 19 Nov 2026 02:55:16 +0000",
           "added_at": "2026-11-19T03:10:40.971825+00:00"
+        },
+        {
+          "description": "Google 从 Neon 等最新 Gemini 模型开始加装护栏,阻止其被用于破解广泛使用的密码方案或削弱密码学困难性假设",
+          "article_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "article_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 27 Dec 2026 19:32:22 +0000",
+          "added_at": "2026-12-27T20:09:45.783512+00:00"
         }
       ]
     },
@@ -89428,6 +89452,21 @@
           "added_at": "2026-12-26T19:10:06.994051+00:00"
         }
       ]
+    },
+    {
+      "source": "alphabet",
+      "target": "gemini 4 carbon",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google 从 Carbon 等最新 Gemini 模型开始加装护栏,阻止其被用于破解广泛使用的密码方案或削弱密码学困难性假设",
+          "article_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "article_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "source_name": "TechCrunch - AI",
+          "published": "Sun, 27 Dec 2026 19:32:22 +0000",
+          "added_at": "2026-12-27T20:09:45.783512+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -107511,6 +107550,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Sun, 27 Dec 2026 17:00:00 +0000",
       "added_at": "2026-12-27T18:09:33.869914+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "温和利好后量子安全细分方向:Google 继 Anthropic、OpenAI 之后也限制模型做密码分析,确认了迁移的紧迫性,受益的是密码资产盘点、迁移编排和安全芯片这一层,与量子硬件进展无关",
+      "article_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "article_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "added_at": "2026-12-27T20:09:46.059557+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性略偏利空:头部闭源模型限制密码分析能力正在变成行业惯例,误拒和合规成本上升,部分研究用户可能转向开放权重模型;但限制范围窄,对编程和企业 agent 等主要收入影响应不大",
+      "article_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "article_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source_name": "TechCrunch - AI",
+      "published": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "added_at": "2026-12-27T20:09:46.338920+00:00"
     }
   ]
 }
