@@ -907,7 +907,8 @@
         "launch / satellite constellations",
         "launch and satellite",
         "launch and satellite broadband",
-        "launch and satellite internet"
+        "launch and satellite internet",
+        "launch / lunar lander"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -915,9 +916,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 48,
+      "mentions": 49,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-24T03:49:37.768047+00:00"
+      "last_seen": "2026-12-28T05:09:13.493276+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -940,9 +941,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-24T21:09:56.132445+00:00"
+      "last_seen": "2026-12-28T05:09:13.493276+00:00"
     },
     "rocket lab": {
       "name": "Rocket Lab",
@@ -965,16 +966,17 @@
       "name": "Boeing",
       "type": "company",
       "sectors": [
-        "aerospace"
+        "aerospace",
+        "aerospace / SLS"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "BA",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-11T12:11:20.393424+00:00"
+      "last_seen": "2026-12-28T05:09:13.493276+00:00"
     },
     "lockheed martin": {
       "name": "Lockheed Martin",
@@ -3072,9 +3074,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 29,
+      "mentions": 30,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-24T21:09:56.132445+00:00"
+      "last_seen": "2026-12-28T05:09:13.493276+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -41005,6 +41007,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Thu, 24 Dec 2026 20:30:53 +0000",
           "added_at": "2026-12-24T21:09:56.132445+00:00"
+        },
+        {
+          "description": "Artemis III 将在近地轨道与 Blue Origin 的载人着陆器测试版进行交会对接演示",
+          "article_title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Mon, 28 Dec 2026 04:44:00 +0000",
+          "added_at": "2026-12-28T05:09:13.493276+00:00"
         }
       ]
     },
@@ -41036,6 +41046,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Wed, 23 Dec 2026 22:36:15 +0000",
           "added_at": "2026-12-24T02:58:31.711339+00:00"
+        },
+        {
+          "description": "Artemis III 将与 SpaceX 的着陆器测试版交会对接,Orion 外部还安装并测试了两台 Starlink 迷你激光终端",
+          "article_title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Mon, 28 Dec 2026 04:44:00 +0000",
+          "added_at": "2026-12-28T05:09:13.493276+00:00"
         }
       ]
     },
@@ -89530,6 +89548,21 @@
           "added_at": "2026-12-28T03:09:51.259897+00:00"
         }
       ]
+    },
+    {
+      "source": "nasa",
+      "target": "boeing",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "NASA 马歇尔中心与 Boeing 的工程师在斯坦尼斯航天中心测试 SLS 重新设计的快速断开接头,结果用于指导 Artemis III 加注测试",
+          "article_title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Mon, 28 Dec 2026 04:44:00 +0000",
+          "added_at": "2026-12-28T05:09:13.493276+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -107676,6 +107709,15 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 28 Dec 2026 02:08:52 +0000",
       "added_at": "2026-12-28T03:09:51.555880+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "温和利好:Artemis III 的 SLS 短堆叠即将上发射台,检验为解决氢泄漏而重新设计的快速断开接头,若通过可降低 SLS 一环的进度风险;但测试尚未开始,任务日期更多取决于着陆器和 New Glenn,且 NASA 内部主导重新设计,外溢订单有限",
+      "article_title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Mon, 28 Dec 2026 04:44:00 +0000",
+      "added_at": "2026-12-28T05:09:13.771777+00:00"
     }
   ]
 }
