@@ -2987,13 +2987,14 @@
       ],
       "sector_tags": [
         "机器人板块",
-        "AI板块"
+        "AI板块",
+        "能源板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T05:07:37.450235+00:00",
-      "last_seen": "2026-12-21T22:10:44.883988+00:00"
+      "last_seen": "2026-12-28T08:09:48.277990+00:00"
     },
     "thinking machines": {
       "name": "Thinking Machines",
@@ -35352,6 +35353,38 @@
       "mentions": 1,
       "first_seen": "2026-12-27T20:09:45.783512+00:00",
       "last_seen": "2026-12-27T20:09:45.783512+00:00"
+    },
+    "canospst": {
+      "name": "CANOS-PST",
+      "type": "technology",
+      "sectors": [
+        "AI grid optimization / phase-shifting transformers"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-28T08:09:48.277990+00:00",
+      "last_seen": "2026-12-28T08:09:48.277990+00:00"
+    },
+    "canosswitch": {
+      "name": "CANOS-Switch",
+      "type": "technology",
+      "sectors": [
+        "AI grid optimization / substation topology"
+      ],
+      "sector_tags": [
+        "能源板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-28T08:09:48.277990+00:00",
+      "last_seen": "2026-12-28T08:09:48.277990+00:00"
     }
   },
   "edges": [
@@ -89563,6 +89596,36 @@
           "added_at": "2026-12-28T05:09:13.493276+00:00"
         }
       ]
+    },
+    {
+      "source": "google deepmind",
+      "target": "canospst",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google DeepMind 发布的机器学习模型,优化移相变压器设置以缓解输电拥堵,仿真中线路总过载降低 31%(公司自述,尚未在真实电网部署)",
+          "article_title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+          "article_url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 28 Dec 2026 08:01:07 +0000",
+          "added_at": "2026-12-28T08:09:48.277990+00:00"
+        }
+      ]
+    },
+    {
+      "source": "google deepmind",
+      "target": "canosswitch",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Google DeepMind 发布的机器学习模型,优化变电站开关组合以改变电网拓扑,仿真中线路总过载降低 21%(公司自述,尚未在真实电网部署)",
+          "article_title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+          "article_url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+          "source_name": "DataCenterDynamics",
+          "published": "Mon, 28 Dec 2026 08:01:07 +0000",
+          "added_at": "2026-12-28T08:09:48.277990+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -107718,6 +107781,24 @@
       "source_name": "NASASpaceFlight.com",
       "published": "Mon, 28 Dec 2026 04:44:00 +0000",
       "added_at": "2026-12-28T05:09:13.771777+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "温和利好:DeepMind 的 CANOS 模型用软件把潮流转移到有余量的线路,可提高现有输电资产利用率,并抬高移相变压器、自动化开关等可调节设备的价值;但结果来自公司自己的仿真,未经独立验证,尚未在真实电网部署,也不能替代新增发电",
+      "article_title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "article_url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 28 Dec 2026 08:01:07 +0000",
+      "added_at": "2026-12-28T08:09:48.569839+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接小幅利好:多了一个 AI 用于关键基础设施的案例,若电网拥堵缓解,算力通电约束也会略有放松;但性能数字为 Google 自述、仍在仿真阶段,不足以改变短期供电格局",
+      "article_title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "article_url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+      "source_name": "DataCenterDynamics",
+      "published": "Mon, 28 Dec 2026 08:01:07 +0000",
+      "added_at": "2026-12-28T08:09:48.866043+00:00"
     }
   ]
 }
