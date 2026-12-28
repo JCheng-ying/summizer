@@ -278,9 +278,9 @@
         "accelerated computing",
         "GPU / AI computing"
       ],
-      "mentions": 218,
+      "mentions": 219,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-24T12:09:49.928278+00:00",
+      "last_seen": "2026-12-28T03:09:51.259897+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -2061,9 +2061,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 35,
+      "mentions": 36,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-15T18:09:49.567597+00:00"
+      "last_seen": "2026-12-28T03:09:51.259897+00:00"
     },
     "mediatek": {
       "name": "MediaTek Inc.",
@@ -2089,7 +2089,8 @@
         "semiconductors / electronics",
         "memory chips / data center infrastructure",
         "semiconductors / network equipment (vRAN)",
-        "consumer electronics and semiconductors"
+        "consumer electronics and semiconductors",
+        "memory / HBM"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2098,9 +2099,9 @@
       ],
       "hot": "hot",
       "ticker": "005930.KS",
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-08-06T04:58:40.050696+00:00",
-      "last_seen": "2026-12-24T14:09:51.948471+00:00"
+      "last_seen": "2026-12-28T03:09:51.259897+00:00"
     },
     "alphabet": {
       "name": "Alphabet Inc.",
@@ -2146,7 +2147,8 @@
         "foundation models / search",
         "search / cloud / foundation models",
         "search advertising / AI",
-        "cloud / hyperscaler"
+        "cloud / hyperscaler",
+        "cloud / custom AI chips"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2159,9 +2161,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 108,
+      "mentions": 109,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-27T20:09:45.783512+00:00"
+      "last_seen": "2026-12-28T03:09:51.259897+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -6547,9 +6549,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-09T06:06:07.837516+00:00",
-      "last_seen": "2026-12-07T17:11:14.422847+00:00"
+      "last_seen": "2026-12-28T03:09:51.259897+00:00"
     },
     "equinix": {
       "name": "Equinix",
@@ -48658,6 +48660,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Sat, 14 Nov 2026 16:34:15 +0000",
           "added_at": "2026-11-14T17:09:45.112284+00:00"
+        },
+        {
+          "description": "文章称 Samsung 的 HBM 业务将受益于 Nvidia Rubin Ultra 芯片放量",
+          "article_title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production",
+          "article_url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 02:08:52 +0000",
+          "added_at": "2026-12-28T03:09:51.259897+00:00"
         }
       ]
     },
@@ -48673,6 +48683,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Sat, 14 Nov 2026 16:34:15 +0000",
           "added_at": "2026-11-14T17:09:45.112284+00:00"
+        },
+        {
+          "description": "TrendForce 称双方的长期战略合作与供货安排使 SK hynix 的 HBM4 价格略低于其他供应商",
+          "article_title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production",
+          "article_url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 02:08:52 +0000",
+          "added_at": "2026-12-28T03:09:51.259897+00:00"
         }
       ]
     },
@@ -89467,6 +89485,51 @@
           "added_at": "2026-12-27T20:09:45.783512+00:00"
         }
       ]
+    },
+    {
+      "source": "sk hynix",
+      "target": "samsung electronics",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "SK hynix 率先量产 8 层 HBM4E,但 Counterpoint 预测 2027 年 Samsung 的 HBM 份额升至 40%,SK hynix 降至 37%",
+          "article_title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production",
+          "article_url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 02:08:52 +0000",
+          "added_at": "2026-12-28T03:09:51.259897+00:00"
+        }
+      ]
+    },
+    {
+      "source": "samsung electronics",
+      "target": "advanced micro devices",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "文章称 Samsung 的 HBM 业务将受益于 AMD MI500 芯片放量",
+          "article_title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production",
+          "article_url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 02:08:52 +0000",
+          "added_at": "2026-12-28T03:09:51.259897+00:00"
+        }
+      ]
+    },
+    {
+      "source": "samsung electronics",
+      "target": "alphabet",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "文章称 Samsung 的 HBM 业务将受益于 Google 自研 AI 处理器需求上升",
+          "article_title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production",
+          "article_url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 02:08:52 +0000",
+          "added_at": "2026-12-28T03:09:51.259897+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -107604,6 +107667,15 @@
       "source_name": "SiliconANGLE",
       "published": "Sun, 27 Dec 2026 23:35:03 +0000",
       "added_at": "2026-12-28T00:09:34.793852+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利好算力基础设施:SK hynix 率先量产 8 层 32GB HBM4E,有助于下一代加速器按时出货,HBM 总需求仍旺盛;但量产先于客户认证完成且未点名客户,指标为公司口径未经独立验证,SK hynix 自身仍被两家机构预测丢掉份额第一",
+      "article_title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production",
+      "article_url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 28 Dec 2026 02:08:52 +0000",
+      "added_at": "2026-12-28T03:09:51.555880+00:00"
     }
   ]
 }
