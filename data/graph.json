@@ -1446,9 +1446,9 @@
       ],
       "hot": "hot",
       "ticker": "INTC",
-      "mentions": 17,
+      "mentions": 18,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-17T21:12:19.361304+00:00"
+      "last_seen": "2026-12-28T10:10:03.135201+00:00"
     },
     "arqit quantum": {
       "name": "Arqit Quantum",
@@ -20510,9 +20510,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-01T14:12:22.921665+00:00",
-      "last_seen": "2026-12-18T12:09:36.415408+00:00"
+      "last_seen": "2026-12-28T10:10:03.135201+00:00"
     },
     "bluecore energy": {
       "name": "Bluecore Energy",
@@ -77612,6 +77612,14 @@
           "source_name": "The Quantum Insider",
           "published": "Mon, 14 Dec 2026 16:02:34 +0000",
           "added_at": "2026-12-14T17:11:55.644249+00:00"
+        },
+        {
+          "description": "Quantum Elements CEO 称英特尔 2026 年 9 月收购量子软件公司 Classiq,说明量子软件已被视为战略环节",
+          "article_title": "Where Is Quantum Headed in 2027? We Asked the Experts",
+          "article_url": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+          "source_name": "The Quantum Insider",
+          "published": "Mon, 28 Dec 2026 08:57:07 +0000",
+          "added_at": "2026-12-28T10:10:03.135201+00:00"
         }
       ]
     },
@@ -107799,6 +107807,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 28 Dec 2026 08:01:07 +0000",
       "added_at": "2026-12-28T08:09:48.866043+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "温和偏利好:SEALSQ 计划 2027 年投入 1.5 亿美元,其中 1 亿美元扩张美国后量子芯片设计、测试与安全个性化,5000 万美元用于量子投资并购;受益的主要是量子威胁带来的安全迁移需求而非量子计算机本身,且为公司新闻稿的计划预算,扩张以股权融资为主,存在稀释风险",
+      "article_title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
+      "article_url": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 28 Dec 2026 09:12:11 +0000",
+      "added_at": "2026-12-28T10:10:02.857970+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "结构性分化:后量子密码迁移有明确合规期限,量子安全偏利好,上游控制、测试与互联受益于工程化;但大量路线图承诺在 2027-2028 年到期,有投资人预计行业开始洗牌,整机公司承压。观点多来自利益相关厂商,未经独立验证",
+      "article_title": "Where Is Quantum Headed in 2027? We Asked the Experts",
+      "article_url": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 28 Dec 2026 08:57:07 +0000",
+      "added_at": "2026-12-28T10:10:03.428920+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接小幅利好:实时纠错解码和混合计算需要 GPU 与量子处理器紧密耦合,量子芯片设计与校准也越来越依赖 AI 代理;但相关算力需求与大模型训练相比仍很小,且为业内人士预测",
+      "article_title": "Where Is Quantum Headed in 2027? We Asked the Experts",
+      "article_url": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+      "source_name": "The Quantum Insider",
+      "published": "Mon, 28 Dec 2026 08:57:07 +0000",
+      "added_at": "2026-12-28T10:10:03.707937+00:00"
     }
   ]
 }
