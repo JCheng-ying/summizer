@@ -473,9 +473,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 106,
+      "mentions": 107,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T19:09:27.072677+00:00"
+      "last_seen": "2026-12-28T21:09:39.922752+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -586,9 +586,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 128,
+      "mentions": 129,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T15:09:55.924540+00:00"
+      "last_seen": "2026-12-28T21:09:39.922752+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -4019,16 +4019,17 @@
         "AI coding tool",
         "AI coding (now Grok Build)",
         "AI coding tools",
-        "AI coding IDE"
+        "AI coding IDE",
+        "AI coding"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-18T03:09:47.056815+00:00"
+      "last_seen": "2026-12-28T21:09:39.922752+00:00"
     },
     "xiaoice": {
       "name": "Xiaoice",
@@ -7190,9 +7191,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-10T05:12:47.007626+00:00",
-      "last_seen": "2026-12-22T17:10:26.056799+00:00"
+      "last_seen": "2026-12-28T21:09:39.922752+00:00"
     },
     "walmart": {
       "name": "Walmart",
@@ -18849,16 +18850,17 @@
         "AI software engineering agent (Devin)",
         "AI coding agents",
         "AI coding agents (Devin)",
-        "AI agents / coding"
+        "AI agents / coding",
+        "AI coding"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-26T02:37:38.588989+00:00",
-      "last_seen": "2026-12-18T00:10:24.509989+00:00"
+      "last_seen": "2026-12-28T21:09:39.922752+00:00"
     },
     "vast data": {
       "name": "Vast Data",
@@ -35464,6 +35466,21 @@
       "mentions": 1,
       "first_seen": "2026-12-28T19:09:27.072677+00:00",
       "last_seen": "2026-12-28T19:09:27.072677+00:00"
+    },
+    "webflow": {
+      "name": "Webflow",
+      "type": "company",
+      "sectors": [
+        "website platform"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-28T21:09:39.922752+00:00",
+      "last_seen": "2026-12-28T21:09:39.922752+00:00"
     }
   },
   "edges": [
@@ -89939,6 +89956,96 @@
           "added_at": "2026-12-28T19:09:27.072677+00:00"
         }
       ]
+    },
+    {
+      "source": "webflow",
+      "target": "anthropic",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Webflow 没有与 Claude Code 正面竞争,而是把它集成进自己的网站平台,作为潜在的新客户来源",
+          "article_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "article_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+          "added_at": "2026-12-28T21:09:39.922752+00:00"
+        }
+      ]
+    },
+    {
+      "source": "webflow",
+      "target": "openai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Webflow 没有与 Codex 正面竞争,而是把它集成进自己的网站平台,作为潜在的新客户来源",
+          "article_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "article_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+          "added_at": "2026-12-28T21:09:39.922752+00:00"
+        }
+      ]
+    },
+    {
+      "source": "elevenlabs",
+      "target": "openai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Radical Ventures 合伙人 Rob Toews 称 ElevenLabs 与 OpenAI 同时起步做语音生成模型,仍成为语音领域的首选",
+          "article_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "article_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+          "added_at": "2026-12-28T21:09:39.922752+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cognition ai",
+      "target": "openai",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "编程是 OpenAI 的重点商业方向,Cognition 在同一领域竞争并取得成功",
+          "article_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "article_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+          "added_at": "2026-12-28T21:09:39.922752+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cognition ai",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "编程是 Anthropic 的重点商业方向,Cognition 在同一领域竞争并取得成功",
+          "article_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "article_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+          "added_at": "2026-12-28T21:09:39.922752+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cursor",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "编程是 Anthropic 的重点商业方向,Cursor 在同一领域竞争并取得成功",
+          "article_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "article_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+          "added_at": "2026-12-28T21:09:39.922752+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -108202,6 +108309,15 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 28 Dec 2026 18:54:02 +0000",
       "added_at": "2026-12-28T19:09:27.362984+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性偏温和利好:应用层创业公司仍有空间但会分化,瓶颈在留存和对上游模型的依赖,更确定的受益方是算力与推理基础设施,其次是数据控制、权限治理层(来源为风投和软件公司 CEO 的对谈观点,存在利益相关,无系统性数据)",
+      "article_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "article_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+      "added_at": "2026-12-28T21:09:40.211549+00:00"
     }
   ]
 }
