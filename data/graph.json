@@ -434,7 +434,8 @@
         "software / cloud",
         "software / cloud / AI",
         "software and cloud",
-        "cloud / AI / quantum software"
+        "cloud / AI / quantum software",
+        "cloud / AI models"
       ],
       "sector_tags": [
         "AI板块",
@@ -442,9 +443,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 60,
+      "mentions": 61,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T22:10:44.245635+00:00"
+      "last_seen": "2026-12-28T15:09:55.347580+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -472,9 +473,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 103,
+      "mentions": 105,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-23T02:09:51.191402+00:00"
+      "last_seen": "2026-12-28T15:09:55.924540+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -524,9 +525,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 79,
+      "mentions": 80,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-24T10:09:42.689216+00:00"
+      "last_seen": "2026-12-28T15:09:55.347580+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -585,9 +586,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 127,
+      "mentions": 128,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-24T02:58:37.262759+00:00"
+      "last_seen": "2026-12-28T15:09:55.924540+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -2150,7 +2151,8 @@
         "search / cloud / foundation models",
         "search advertising / AI",
         "cloud / hyperscaler",
-        "cloud / custom AI chips"
+        "cloud / custom AI chips",
+        "cloud / AI models"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2163,9 +2165,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 109,
+      "mentions": 110,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T03:09:51.259897+00:00"
+      "last_seen": "2026-12-28T15:09:55.347580+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -12475,16 +12477,17 @@
       "type": "company",
       "sectors": [
         "decision models (Jev)",
-        "decision model (Jev)"
+        "decision model (Jev)",
+        "decision models"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T19:10:21.770682+00:00",
-      "last_seen": "2026-12-15T22:09:30.506622+00:00"
+      "last_seen": "2026-12-28T15:09:55.347580+00:00"
     },
     "vercel": {
       "name": "Vercel",
@@ -21497,7 +21500,8 @@
       "sectors": [
         "edge network / bot management",
         "CDN / network security",
-        "edge cloud / developer platform"
+        "edge cloud / developer platform",
+        "cloud networking / security"
       ],
       "sector_tags": [
         "AI板块",
@@ -21505,9 +21509,9 @@
       ],
       "hot": null,
       "ticker": "NET",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-02T13:10:58.856105+00:00",
-      "last_seen": "2026-12-21T18:11:22.106099+00:00"
+      "last_seen": "2026-12-28T15:09:55.347580+00:00"
     },
     "motional": {
       "name": "Motional",
@@ -21720,9 +21724,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-02T20:09:24.891926+00:00",
-      "last_seen": "2026-12-18T03:09:47.056815+00:00"
+      "last_seen": "2026-12-28T15:09:55.347580+00:00"
     },
     "cairn": {
       "name": "Cairn",
@@ -28171,9 +28175,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-15T02:09:25.261473+00:00",
-      "last_seen": "2026-12-15T02:09:25.261473+00:00"
+      "last_seen": "2026-12-28T15:09:55.347580+00:00"
     },
     "lobo catalyst": {
       "name": "Lobo Catalyst",
@@ -30031,14 +30035,15 @@
       "name": "New York University",
       "type": "institution",
       "sectors": [
-        "university"
+        "university",
+        "university research"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-16T16:10:13.401098+00:00",
-      "last_seen": "2026-12-16T16:10:13.401098+00:00"
+      "last_seen": "2026-12-28T15:09:55.924540+00:00"
     },
     "portland general electric": {
       "name": "Portland General Electric",
@@ -35385,6 +35390,49 @@
       "mentions": 1,
       "first_seen": "2026-12-28T08:09:48.277990+00:00",
       "last_seen": "2026-12-28T08:09:48.277990+00:00"
+    },
+    "posthog": {
+      "name": "PostHog",
+      "type": "company",
+      "sectors": [
+        "product analytics software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-28T15:09:55.347580+00:00",
+      "last_seen": "2026-12-28T15:09:55.347580+00:00"
+    },
+    "gong": {
+      "name": "Gong",
+      "type": "company",
+      "sectors": [
+        "revenue intelligence software"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-28T15:09:55.347580+00:00",
+      "last_seen": "2026-12-28T15:09:55.347580+00:00"
+    },
+    "simons foundation": {
+      "name": "Simons Foundation",
+      "type": "institution",
+      "sectors": [
+        "science philanthropy / mathematics research funding"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-28T15:09:55.924540+00:00",
+      "last_seen": "2026-12-28T15:09:55.924540+00:00"
     }
   },
   "edges": [
@@ -52357,6 +52405,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 17 Nov 2026 18:10:00 +0000",
           "added_at": "2026-11-17T19:10:21.770682+00:00"
+        },
+        {
+          "description": "Microsoft 在 Jev 走红后推出自己的决策模型",
+          "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:00:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.347580+00:00"
         }
       ]
     },
@@ -79826,6 +79882,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 15 Dec 2026 21:34:10 +0000",
           "added_at": "2026-12-15T22:09:30.506622+00:00"
+        },
+        {
+          "description": "AWS 在 Jev 走红后推出自己的决策模型",
+          "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:00:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.347580+00:00"
         }
       ]
     },
@@ -89632,6 +89696,141 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 28 Dec 2026 08:01:07 +0000",
           "added_at": "2026-12-28T08:09:48.277990+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cloudflare",
+      "target": "typesafe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Cloudflare 推出自有决策模型 Clef 和 Clairic,与 TypeSafe 的 Jev 同属 System 1 模型",
+          "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:00:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.347580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "grafana labs",
+      "target": "typesafe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Grafana 推出自有决策模型 Gavel-1,与 TypeSafe 的 Jev 同属 System 1 模型",
+          "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:00:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.347580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "posthog",
+      "target": "typesafe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "PostHog 推出自有决策模型 Jeeves,与 TypeSafe 的 Jev 同属 System 1 模型",
+          "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:00:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.347580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "gong",
+      "target": "typesafe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Gong 推出自有决策模型 GongCue,与 TypeSafe 的 Jev 同属 System 1 模型",
+          "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:00:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.347580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "typesafe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "OpenAI 在 Jev 走红后推出自己的决策模型",
+          "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:00:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.347580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alphabet",
+      "target": "typesafe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Google 在 Jev 走红后推出自己的决策模型",
+          "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:00:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.347580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "perplexity",
+      "target": "typesafe",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Perplexity 在 Jev 走红后推出自己的决策模型",
+          "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+          "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:00:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.347580+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "simons foundation",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "OpenAI 向 Simons Foundation 的一个项目出资 500 万美元,支持研究者探索和拓展其 AI 生成的数学论文",
+          "article_title": "Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More",
+          "article_url": "https://www.deeplearning.ai/the-batch/mathematics-ai-transformation-navier-stokes-riemann-hypothesis-cryptography-and-more/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:15:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.924540+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anthropic",
+      "target": "new york university",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "Anthropic 的 Levent Alpöge 与纽约大学的 Tristan Buckmaster 共同发布 AI 辅助的 Navier-Stokes 有限时间爆破证明,尚未经独立验证",
+          "article_title": "Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More",
+          "article_url": "https://www.deeplearning.ai/the-batch/mathematics-ai-transformation-navier-stokes-riemann-hypothesis-cryptography-and-more/",
+          "source_name": "DeepLearning.AI - The Batch (Research)",
+          "published": "2026-12-28T06:15:00.000-08:00",
+          "added_at": "2026-12-28T15:09:55.924540+00:00"
         }
       ]
     }
@@ -107852,6 +108051,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Mon, 28 Dec 2026 11:40:31 +0000",
       "added_at": "2026-12-28T12:09:41.258971+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "结构性偏利好:决策模型大幅降低分类、路由等判断的单位成本,有助于 agent 进入生产环境,利好握有业务数据的软件公司和云平台;但品类门槛低、快速商品化,分流按 token 计价的前沿模型收入,对算力的拉动取决于调用总量能否抵消单价下降",
+      "article_title": "Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026",
+      "article_url": "https://www.deeplearning.ai/the-batch/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/",
+      "source_name": "DeepLearning.AI - The Batch (Research)",
+      "published": "2026-12-28T06:00:00.000-08:00",
+      "added_at": "2026-12-28T15:09:55.641261+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利好:AI 辅助数学证明和生物候选发现带来真实的科研推理算力需求,并强化前沿模型的能力叙事;但重大证明尚待验证和理解,短期难转化为收入,学界抵制和安全限制构成摩擦",
+      "article_title": "Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More",
+      "article_url": "https://www.deeplearning.ai/the-batch/mathematics-ai-transformation-navier-stokes-riemann-hypothesis-cryptography-and-more/",
+      "source_name": "DeepLearning.AI - The Batch (Research)",
+      "published": "2026-12-28T06:15:00.000-08:00",
+      "added_at": "2026-12-28T15:09:56.217319+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利好集中在后量子密码与量子安全:NSA 和前沿 AI 实验室警告 AI 可能攻破现有密码难题,企业需更紧迫地迁移;推动力来自 AI 威胁而非量子硬件突破",
+      "article_title": "Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More",
+      "article_url": "https://www.deeplearning.ai/the-batch/mathematics-ai-transformation-navier-stokes-riemann-hypothesis-cryptography-and-more/",
+      "source_name": "DeepLearning.AI - The Batch (Research)",
+      "published": "2026-12-28T06:15:00.000-08:00",
+      "added_at": "2026-12-28T15:09:56.519646+00:00"
     }
   ]
 }
