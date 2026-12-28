@@ -435,7 +435,8 @@
         "software / cloud / AI",
         "software and cloud",
         "cloud / AI / quantum software",
-        "cloud / AI models"
+        "cloud / AI models",
+        "cloud and AI"
       ],
       "sector_tags": [
         "AI板块",
@@ -443,9 +444,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 61,
+      "mentions": 62,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T15:09:55.347580+00:00"
+      "last_seen": "2026-12-28T23:09:38.049301+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -513,7 +514,8 @@
         "hyperscaler / AWS",
         "cloud / Amazon Leo constellation",
         "hyperscale cloud / AI data centers",
-        "e-commerce / cloud / agentic commerce"
+        "e-commerce / cloud / agentic commerce",
+        "cloud and e-commerce"
       ],
       "sector_tags": [
         "AI板块",
@@ -525,9 +527,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 80,
+      "mentions": 81,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T15:09:55.347580+00:00"
+      "last_seen": "2026-12-28T23:09:38.705196+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -4534,13 +4536,14 @@
       ],
       "sector_tags": [
         "机器人板块",
-        "量子计算板块"
+        "量子计算板块",
+        "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-10-02T05:12:16.946688+00:00",
-      "last_seen": "2026-12-09T12:11:22.906209+00:00"
+      "last_seen": "2026-12-28T23:09:38.049301+00:00"
     },
     "twelvelabs": {
       "name": "TwelveLabs",
@@ -35481,6 +35484,19 @@
       "mentions": 1,
       "first_seen": "2026-12-28T21:09:39.922752+00:00",
       "last_seen": "2026-12-28T21:09:39.922752+00:00"
+    },
+    "one medical": {
+      "name": "One Medical",
+      "type": "company",
+      "sectors": [
+        "primary care"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-28T23:09:38.705196+00:00",
+      "last_seen": "2026-12-28T23:09:38.705196+00:00"
     }
   },
   "edges": [
@@ -90046,6 +90062,36 @@
           "added_at": "2026-12-28T21:09:39.922752+00:00"
         }
       ]
+    },
+    {
+      "source": "massachusetts institute of",
+      "target": "microsoft",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "MIT 与微软的研究发现,使用 AI 工具的科技公司招聘的初级程序员大幅减少,资深岗位基本稳住",
+          "article_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "article_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "source_name": "TechCrunch - AI",
+          "published": "Mon, 28 Dec 2026 22:30:28 +0000",
+          "added_at": "2026-12-28T23:09:38.049301+00:00"
+        }
+      ]
+    },
+    {
+      "source": "amazoncom",
+      "target": "one medical",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "One Medical 是亚马逊旗下的医疗业务,Health AI 助手 1 月先向其会员推出",
+          "article_title": "Researchers take control of Amazon’s Health AI assistant with plain-English prompts",
+          "article_url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 22:40:15 +0000",
+          "added_at": "2026-12-28T23:09:38.705196+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -108318,6 +108364,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Mon, 28 Dec 2026 20:33:01 +0000",
       "added_at": "2026-12-28T21:09:40.211549+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利好:漏洞数量暴增,瓶颈从发现转到分级和安全修复,利好可利用性判断与自动修复平台,其次是 AI 编程工具和推理算力;但漏洞增长不会自动变成安全公司收入,企业预算未必同步扩张",
+      "article_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "article_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source_name": "TechCrunch - AI",
+      "published": "Mon, 28 Dec 2026 22:30:28 +0000",
+      "added_at": "2026-12-28T23:09:38.376082+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "分化:瓶颈在于权限判断放在了模型读到的文字里,利好模型外的 agent 身份授权控制和持续红队测试,对医疗等高敏感场景的 agent 落地速度偏谨慎(研究来自 agent 安全公司 Rein Security,存在利益相关,亚马逊称其夸大)",
+      "article_title": "Researchers take control of Amazon’s Health AI assistant with plain-English prompts",
+      "article_url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 28 Dec 2026 22:40:15 +0000",
+      "added_at": "2026-12-28T23:09:38.989252+00:00"
     }
   ]
 }
