@@ -5475,9 +5475,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-06T06:49:28.119096+00:00",
-      "last_seen": "2026-12-17T00:10:50.173245+00:00"
+      "last_seen": "2026-12-28T17:09:29.142007+00:00"
     },
     "draco": {
       "name": "DRACO",
@@ -8452,9 +8452,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-13T10:11:33.875226+00:00",
-      "last_seen": "2026-12-24T21:09:56.132445+00:00"
+      "last_seen": "2026-12-28T17:09:29.142007+00:00"
     },
     "edge aerospace": {
       "name": "Edge Aerospace",
@@ -10242,16 +10242,17 @@
       "name": "Arianespace",
       "type": "company",
       "sectors": [
-        "launch provider"
+        "launch provider",
+        "launch services"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-16T13:10:08.563022+00:00",
-      "last_seen": "2026-12-17T00:10:50.173245+00:00"
+      "last_seen": "2026-12-28T17:09:29.142007+00:00"
     },
     "palo alto networks": {
       "name": "Palo Alto Networks",
@@ -21206,9 +21207,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T05:09:26.355722+00:00",
-      "last_seen": "2026-12-02T05:09:26.355722+00:00"
+      "last_seen": "2026-12-28T17:09:29.142007+00:00"
     },
     "picosats": {
       "name": "Picosats",
@@ -35433,6 +35434,21 @@
       "mentions": 1,
       "first_seen": "2026-12-28T15:09:55.924540+00:00",
       "last_seen": "2026-12-28T15:09:55.924540+00:00"
+    },
+    "avio": {
+      "name": "Avio",
+      "type": "company",
+      "sectors": [
+        "launch vehicles / launch services"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-28T17:09:29.142007+00:00",
+      "last_seen": "2026-12-28T17:09:29.142007+00:00"
     }
   },
   "edges": [
@@ -89833,6 +89849,66 @@
           "added_at": "2026-12-28T15:09:55.924540+00:00"
         }
       ]
+    },
+    {
+      "source": "avio",
+      "target": "italian space agency",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Avio 用 Vega C 为意大利航天局所有的 IRIDE 项目发射首批六颗 Nimbus 雷达卫星,第二次任务最早 2027 年",
+          "article_title": "Avio’s Vega C launches all-Italian radar constellation",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Mon, 28 Dec 2026 16:38:40 +0000",
+          "added_at": "2026-12-28T17:09:29.142007+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thales alenia space",
+      "target": "european space agency",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "ESA 分别以 1.12 亿欧元(2023 年 3 月)和 1.07 亿欧元(2024 年 10 月)向 Thales Alenia Space 订购两批各六颗 IRIDE 雷达卫星",
+          "article_title": "Avio’s Vega C launches all-Italian radar constellation",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Mon, 28 Dec 2026 16:38:40 +0000",
+          "added_at": "2026-12-28T17:09:29.142007+00:00"
+        }
+      ]
+    },
+    {
+      "source": "european space agency",
+      "target": "avio",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ESA 于 2024 年 12 月与 Avio 签署约 3.5 亿欧元合同,用于升级 Vega C 地面系统、提高发射频率并继续研发 Vega E,另把 FORUM 任务交给 Vega C 发射",
+          "article_title": "Avio’s Vega C launches all-Italian radar constellation",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Mon, 28 Dec 2026 16:38:40 +0000",
+          "added_at": "2026-12-28T17:09:29.142007+00:00"
+        }
+      ]
+    },
+    {
+      "source": "avio",
+      "target": "arianespace",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Arianespace 过去负责销售和执行 Avio 制造的 Vega 火箭发射,2024 年底向 Avio 移交客户,Avio 自 2026 年 5 月起自行运营 Vega C",
+          "article_title": "Avio’s Vega C launches all-Italian radar constellation",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Mon, 28 Dec 2026 16:38:40 +0000",
+          "added_at": "2026-12-28T17:09:29.142007+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -108078,6 +108154,15 @@
       "source_name": "DeepLearning.AI - The Batch (Research)",
       "published": "2026-12-28T06:15:00.000-08:00",
       "added_at": "2026-12-28T15:09:56.519646+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "温和利好:意大利 IRIDE 首批雷达卫星由本国火箭专门发射,说明欧洲主权航天需求正在变成实际订单,Avio 转为直接面对客户的发射服务商,Thales Alenia Space 有持续订单;但 Vega C 是一次性火箭、年发射从未超过三次,支撑来自政府预算而非成本优势",
+      "article_title": "Avio’s Vega C launches all-Italian radar constellation",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Mon, 28 Dec 2026 16:38:40 +0000",
+      "added_at": "2026-12-28T17:09:29.423268+00:00"
     }
   ]
 }
