@@ -473,9 +473,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 105,
+      "mentions": 106,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T15:09:55.924540+00:00"
+      "last_seen": "2026-12-28T19:09:27.072677+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -35449,6 +35449,21 @@
       "mentions": 1,
       "first_seen": "2026-12-28T17:09:29.142007+00:00",
       "last_seen": "2026-12-28T17:09:29.142007+00:00"
+    },
+    "openai skydive": {
+      "name": "OpenAI Skydive",
+      "type": "product",
+      "sectors": [
+        "computer use agent"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-28T19:09:27.072677+00:00",
+      "last_seen": "2026-12-28T19:09:27.072677+00:00"
     }
   },
   "edges": [
@@ -89909,6 +89924,21 @@
           "added_at": "2026-12-28T17:09:29.142007+00:00"
         }
       ]
+    },
+    {
+      "source": "openai skydive",
+      "target": "openai",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Skydive 是 OpenAI 在 ChatGPT 桌面应用里推出的实时电脑操作功能,运行在 GPT-6.1 Terra 上,12 月 18 日扩展到 Windows,尚未列入 Enterprise 方案",
+          "article_title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+          "article_url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 18:54:02 +0000",
+          "added_at": "2026-12-28T19:09:27.072677+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -108163,6 +108193,15 @@
       "source_name": "NASASpaceFlight.com",
       "published": "Mon, 28 Dec 2026 16:38:40 +0000",
       "added_at": "2026-12-28T17:09:29.423268+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "温和利好:Skydive 让实时电脑操作更可用,但准确率未提升、以用户身份操作且缺少按应用屏蔽和日志,企业落地瓶颈转向身份与管控,利好更偏向终端安全、身份管理和推理算力,而非 OpenAI 产品短期企业收入(来源为分析师评论,部分数据来自 OpenAI 自述)",
+      "article_title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+      "article_url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 28 Dec 2026 18:54:02 +0000",
+      "added_at": "2026-12-28T19:09:27.362984+00:00"
     }
   ]
 }
