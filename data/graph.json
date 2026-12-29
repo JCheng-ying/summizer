@@ -175,13 +175,15 @@
       "type": "institution",
       "sectors": [
         "semiconductor research",
-        "university"
+        "university",
+        "quantum error correction research"
       ],
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-03T04:04:07.981708+00:00",
-      "last_seen": "2026-12-22T14:10:31.231692+00:00",
+      "last_seen": "2026-12-29T10:09:24.556068+00:00",
       "sector_tags": [
-        "edge AI板块"
+        "edge AI板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null
@@ -1623,9 +1625,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-24T13:10:12.314961+00:00"
+      "last_seen": "2026-12-29T10:09:24.556068+00:00"
     },
     "quantum circuits": {
       "name": "Quantum Circuits, Inc.",
@@ -10807,7 +10809,8 @@
       "type": "institution",
       "sectors": [
         "university",
-        "robotics research"
+        "robotics research",
+        "quantum error correction research"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -10816,9 +10819,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-16T19:10:33.018104+00:00",
-      "last_seen": "2026-11-25T17:12:12.617463+00:00"
+      "last_seen": "2026-12-29T10:09:24.556068+00:00"
     },
     "generation quantum genq": {
       "name": "Generation Quantum (GenQ)",
@@ -90358,6 +90361,36 @@
           "added_at": "2026-12-29T02:09:17.008911+00:00"
         }
       ]
+    },
+    {
+      "source": "carnegie mellon university",
+      "target": "quera computing",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方研究人员与密歇根大学共同提出针对中性原子丢失的BMPE解码算法(arXiv预印本),仅原子丢失的仿真中逻辑错误率最多降低约78倍",
+          "article_title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
+          "article_url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 29 Dec 2026 09:22:55 +0000",
+          "added_at": "2026-12-29T10:09:24.556068+00:00"
+        }
+      ]
+    },
+    {
+      "source": "university of michigan",
+      "target": "quera computing",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "密歇根大学与QuEra、卡内基梅隆大学共同研究BMPE解码算法,用于应对中性原子量子计算机的原子丢失错误",
+          "article_title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
+          "article_url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 29 Dec 2026 09:22:55 +0000",
+          "added_at": "2026-12-29T10:09:24.556068+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -108702,6 +108735,15 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 29 Dec 2026 03:32:20 +0000",
       "added_at": "2026-12-29T04:09:51.634414+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利好(偏长期):CMU、QuEra等提出BMPE解码算法,在同样的原子丢失率下降低逻辑错误率,混合错误仿真中改善3.5至16.7倍,单个CPU核心每轮耗时低于1毫秒,有望降低中性原子路线的容错门槛;但为预印本仿真结果,QuEra为利益相关方,未经真机和独立验证",
+      "article_title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
+      "article_url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 29 Dec 2026 09:22:55 +0000",
+      "added_at": "2026-12-29T10:09:24.849246+00:00"
     }
   ]
 }
