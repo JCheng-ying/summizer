@@ -27964,12 +27964,14 @@
       "sectors": [
         "government innovation funding"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "量子计算板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-14T17:11:55.644249+00:00",
-      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+      "last_seen": "2026-12-29T13:09:17.895181+00:00"
     },
     "weizmann institute of science": {
       "name": "Weizmann Institute of Science",
@@ -35606,6 +35608,21 @@
       "mentions": 1,
       "first_seen": "2026-12-29T02:09:17.008911+00:00",
       "last_seen": "2026-12-29T02:09:17.008911+00:00"
+    },
+    "bank of israel": {
+      "name": "Bank of Israel",
+      "type": "institution",
+      "sectors": [
+        "central bank / financial regulation"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T13:09:17.895181+00:00",
+      "last_seen": "2026-12-29T13:09:17.895181+00:00"
     }
   },
   "edges": [
@@ -90391,6 +90408,21 @@
           "added_at": "2026-12-29T10:09:24.556068+00:00"
         }
       ]
+    },
+    {
+      "source": "israel innovation authority",
+      "target": "bank of israel",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方联合推出金融领域量子技术监管沙盒,由以色列央行提供合成金融数据和安全API环境,供以色列公司试点PQC、QKD和量子计算金融应用",
+          "article_title": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
+          "article_url": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance/",
+          "source_name": "The Quantum Insider",
+          "published": "Tue, 29 Dec 2026 12:33:47 +0000",
+          "added_at": "2026-12-29T13:09:17.895181+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -108753,6 +108785,15 @@
       "source_name": "Fight Aging!",
       "published": "Tue, 29 Dec 2026 11:22:38 +0000",
       "added_at": "2026-12-29T12:09:26.475436+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利好(温和):以色列创新局与以色列央行联合推出量子金融监管沙盒,提供合成数据和安全API环境,缩短PQC/QKD等量子安全产品进入金融客户的验证周期;但信息来自主办方新闻稿,未披露沙盒预算、入选企业和时间表,测试资格不等于采购订单,量子优化类应用的优势仍待证明",
+      "article_title": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
+      "article_url": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance/",
+      "source_name": "The Quantum Insider",
+      "published": "Tue, 29 Dec 2026 12:33:47 +0000",
+      "added_at": "2026-12-29T13:09:18.171040+00:00"
     }
   ]
 }
