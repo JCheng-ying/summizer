@@ -926,9 +926,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 49,
+      "mentions": 50,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-28T05:09:13.493276+00:00"
+      "last_seen": "2026-12-29T23:09:48.208859+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -1100,16 +1100,17 @@
       "sectors": [
         "commercial lunar landers, camera operations",
         "lunar landers",
-        "lunar landers and space services"
+        "lunar landers and space services",
+        "lunar landers / lunar relay"
       ],
       "sector_tags": [
         "太空经济板块"
       ],
       "hot": "hot",
       "ticker": "LUNR",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-08T16:10:28.246724+00:00"
+      "last_seen": "2026-12-29T23:09:48.208859+00:00"
     },
     "viasat": {
       "name": "Viasat",
@@ -3096,9 +3097,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 30,
+      "mentions": 31,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-28T05:09:13.493276+00:00"
+      "last_seen": "2026-12-29T23:09:48.208859+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -35950,6 +35951,21 @@
       "mentions": 1,
       "first_seen": "2026-12-29T21:09:46.001946+00:00",
       "last_seen": "2026-12-29T21:09:46.001946+00:00"
+    },
+    "lunarlink": {
+      "name": "Lunarlink",
+      "type": "product",
+      "sectors": [
+        "lunar and cislunar communications constellation"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T23:09:48.208859+00:00",
+      "last_seen": "2026-12-29T23:09:48.208859+00:00"
     }
   },
   "edges": [
@@ -41716,6 +41732,14 @@
           "source_name": "NASASpaceFlight.com",
           "published": "Mon, 28 Dec 2026 04:44:00 +0000",
           "added_at": "2026-12-28T05:09:13.493276+00:00"
+        },
+        {
+          "description": "NASA 7 月选中 SpaceX 为 Orion 提供两台 Starlink 迷你激光终端用于 Artemis III,11 月又选中其执行 2028 年的地月通信部署演示 C2D2",
+          "article_title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 29 Dec 2026 22:41:56 +0000",
+          "added_at": "2026-12-29T23:09:48.208859+00:00"
         }
       ]
     },
@@ -91429,6 +91453,36 @@
           "added_at": "2026-12-29T21:09:46.888660+00:00"
         }
       ]
+    },
+    {
+      "source": "intuitive machines",
+      "target": "nasa",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "NASA 2024 年选中 Intuitive Machines 作为首家商业月球中继供应商,计划五颗卫星,首颗 Altus-1 预计 2027 年初进入月球轨道",
+          "article_title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 29 Dec 2026 22:41:56 +0000",
+          "added_at": "2026-12-29T23:09:48.208859+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "intuitive machines",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "SpaceX 申请最多 605 颗卫星的 Lunarlink 月球与地月通信星座,与 Intuitive Machines 的月球中继卫星服务面向同类需求",
+          "article_title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Tue, 29 Dec 2026 22:41:56 +0000",
+          "added_at": "2026-12-29T23:09:48.208859+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -109908,6 +109962,33 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 29 Dec 2026 21:03:30 +0000",
       "added_at": "2026-12-29T21:09:47.471987+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "偏利好:SpaceX 向 FCC 申请最多 605 颗卫星的 Lunarlink,提供月面与地月空间的通信、导航和成像,月球基础设施多了一个愿意先投入的建设方;但没有时间表和数据速率,兑现依赖 Starship 运力和付费客户,对 Intuitive Machines 等独立月球中继公司是竞争压力",
+      "article_title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Tue, 29 Dec 2026 22:41:56 +0000",
+      "added_at": "2026-12-29T23:09:48.504876+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "弱利好:月球车和无人作业设备的远程操控依赖稳定的通信和定位,Lunarlink 若建成可降低这一门槛,但目前没有对应订单",
+      "article_title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Tue, 29 Dec 2026 22:41:56 +0000",
+      "added_at": "2026-12-29T23:09:48.791647+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利好 AI 安全细分层(Wakefield 为漏洞修补创业公司,利益相关,数据未经独立验证):其称 AI agent 约两小时就在 Debian 12 上利用 26 年前的 glibc 漏洞拿到 root,瓶颈转向补丁部署,利好漏洞管理和自动化修复平台;同时 AI 沙箱等 Linux 环境面临本地提权风险",
+      "article_title": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
+      "article_url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 29 Dec 2026 22:28:07 +0000",
+      "added_at": "2026-12-29T23:09:49.313862+00:00"
     }
   ]
 }
