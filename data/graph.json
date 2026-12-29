@@ -1659,7 +1659,8 @@
         "EV / humanoid robotics / AI chips",
         "EVs, robotics, energy",
         "EV / energy storage / humanoid robotics",
-        "EV / AI chips / robotics"
+        "EV / AI chips / robotics",
+        "electric vehicles / humanoid robotics"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1669,9 +1670,9 @@
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-17T14:10:39.634293+00:00"
+      "last_seen": "2026-12-29T21:09:46.001946+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -1780,16 +1781,17 @@
       "name": "Unitree Robotics",
       "type": "company",
       "sectors": [
-        "legged and humanoid robots"
+        "legged and humanoid robots",
+        "humanoid robotics"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-16T15:11:03.034637+00:00"
+      "last_seen": "2026-12-29T21:09:46.001946+00:00"
     },
     "symbotic": {
       "name": "Symbotic Inc.",
@@ -2846,7 +2848,8 @@
       "name": "AgiBot",
       "type": "company",
       "sectors": [
-        "humanoid robotics / embodied AI"
+        "humanoid robotics / embodied AI",
+        "humanoid robotics"
       ],
       "sector_tags": [
         "机器人板块",
@@ -2855,9 +2858,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T05:07:36.725415+00:00",
-      "last_seen": "2026-11-02T01:01:20.100622+00:00"
+      "last_seen": "2026-12-29T21:09:46.001946+00:00"
     },
     "brainco": {
       "name": "BrainCo",
@@ -3926,9 +3929,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-19T04:37:27.426887+00:00",
-      "last_seen": "2026-08-19T04:37:27.426887+00:00"
+      "last_seen": "2026-12-29T21:09:46.888660+00:00"
     },
     "posco": {
       "name": "POSCO",
@@ -4581,16 +4584,18 @@
       "name": "XPENG",
       "type": "company",
       "sectors": [
-        "humanoid robots and autonomous driving"
+        "humanoid robots and autonomous driving",
+        "electric vehicles / humanoid robotics"
       ],
       "sector_tags": [
-        "机器人板块"
+        "机器人板块",
+        "edge AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-10-08T07:23:46.654587+00:00",
-      "last_seen": "2026-10-08T07:23:46.654587+00:00"
+      "last_seen": "2026-12-29T21:09:46.001946+00:00"
     },
     "hello robot": {
       "name": "Hello Robot",
@@ -7313,16 +7318,17 @@
       "name": "Anduril",
       "type": "company",
       "sectors": [
-        "defense technology"
+        "defense technology",
+        "defense autonomy"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-10T05:12:47.804011+00:00",
-      "last_seen": "2026-12-08T13:11:30.860705+00:00"
+      "last_seen": "2026-12-29T21:09:46.888660+00:00"
     },
     "huntington ingalls industries": {
       "name": "Huntington Ingalls Industries",
@@ -26045,9 +26051,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-09T02:09:42.249609+00:00",
-      "last_seen": "2026-12-09T02:09:42.249609+00:00"
+      "last_seen": "2026-12-29T21:09:46.888660+00:00"
     },
     "triplepoint capital": {
       "name": "TriplePoint Capital",
@@ -35929,6 +35935,21 @@
       "mentions": 1,
       "first_seen": "2026-12-29T18:10:11.019217+00:00",
       "last_seen": "2026-12-29T18:10:11.019217+00:00"
+    },
+    "iron": {
+      "name": "IRON",
+      "type": "product",
+      "sectors": [
+        "humanoid robot"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T21:09:46.001946+00:00",
+      "last_seen": "2026-12-29T21:09:46.001946+00:00"
     }
   },
   "edges": [
@@ -91348,6 +91369,66 @@
           "added_at": "2026-12-29T18:10:11.019217+00:00"
         }
       ]
+    },
+    {
+      "source": "xpeng",
+      "target": "unitree",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "小鹏 CEO 将 Unitree 列为人形机器人同行,称小鹏的差异在于 AI、数据、硬件和软件一起自研",
+          "article_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 20:15:00 +0000",
+          "added_at": "2026-12-29T21:09:46.001946+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xpeng",
+      "target": "agibot",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "小鹏 CEO 将 AgiBot 列为人形机器人同行,称小鹏的差异在于 AI、数据、硬件和软件一起自研",
+          "article_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 20:15:00 +0000",
+          "added_at": "2026-12-29T21:09:46.001946+00:00"
+        }
+      ]
+    },
+    {
+      "source": "xpeng",
+      "target": "tesla",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "小鹏 CEO 将 Tesla 列为人形机器人同行,称小鹏的差异在于 AI、数据、硬件和软件一起自研",
+          "article_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 20:15:00 +0000",
+          "added_at": "2026-12-29T21:09:46.001946+00:00"
+        }
+      ]
+    },
+    {
+      "source": "anduril",
+      "target": "hd hyundai",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "文章提到 Anduril 去年与 HD Hyundai Heavy Industries 合作,为较大型军用舰船加入自主能力",
+          "article_title": "Israel, China reportedly doubling down on military robots",
+          "article_url": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 21:03:30 +0000",
+          "added_at": "2026-12-29T21:09:46.888660+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -109791,6 +109872,42 @@
       "source_name": "Fight Aging!",
       "published": "Tue, 29 Dec 2026 19:11:16 +0000",
       "added_at": "2026-12-29T20:09:28.938197+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "偏利好(公司单方说法):小鹏计划 2027 年 1 月量产人形机器人 IRON,CEO 预计三到四年内机器人利润超过汽车;有量产经验的车企入场利好执行器、灵巧手等核心零部件,但订单、价格和交付量均未披露,兑现程度要打折扣",
+      "article_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "added_at": "2026-12-29T21:09:46.295959+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "利好:IRON 主打离线多语言交互和本体上的 VLA 推理,把算力需求放到机器人端侧;但小鹏自研芯片,对外购芯片的厂商不一定是利好",
+      "article_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "article_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "added_at": "2026-12-29T21:09:46.587729+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "利好:据报道以色列计划到 2028 年底采购 100 万架无人机、到明年年底采购 1 万台地面机器人和 1000 艘自主船只,中国采购也覆盖多种机器人,国防提供了有期限的需求;但预算和供应商未披露,且受冲突态势和出口管制影响",
+      "article_title": "Israel, China reportedly doubling down on military robots",
+      "article_url": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 29 Dec 2026 21:03:30 +0000",
+      "added_at": "2026-12-29T21:09:47.183728+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "利好:军用机器人在通信受干扰的环境下需要本地完成感知和导航,大规模采购会拉动机载端侧计算需求",
+      "article_title": "Israel, China reportedly doubling down on military robots",
+      "article_url": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 29 Dec 2026 21:03:30 +0000",
+      "added_at": "2026-12-29T21:09:47.471987+00:00"
     }
   ]
 }
