@@ -195,9 +195,9 @@
         "embodied AI foundation models",
         "robot foundation models"
       ],
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-17T00:10:50.711293+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00",
       "sector_tags": [
         "机器人板块",
         "AI板块"
@@ -280,9 +280,9 @@
         "accelerated computing",
         "GPU / AI computing"
       ],
-      "mentions": 220,
+      "mentions": 221,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-29T00:10:34.981445+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -477,9 +477,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 108,
+      "mentions": 109,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-29T04:09:51.338739+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -592,9 +592,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 130,
+      "mentions": 131,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-29T04:09:51.338739+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -695,9 +695,9 @@
       ],
       "hot": "hot",
       "ticker": "CRWV",
-      "mentions": 23,
+      "mentions": 24,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "soundhound ai": {
       "name": "SoundHound AI",
@@ -836,16 +836,17 @@
       "type": "company",
       "sectors": [
         "AI data / evaluation",
-        "AI data labeling"
+        "AI data labeling",
+        "data labeling"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-12T21:10:55.348154+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "nebius": {
       "name": "Nebius Group",
@@ -1683,9 +1684,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-15T21:10:23.089056+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "boston dynamics": {
       "name": "Boston Dynamics",
@@ -2873,15 +2874,17 @@
     "neura": {
       "name": "NEURA Robotics",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "humanoid robotics"
+      ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T05:07:36.725415+00:00",
-      "last_seen": "2026-08-06T05:07:36.725415+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "sanctuary ai": {
       "name": "Sanctuary AI",
@@ -2914,16 +2917,17 @@
       "type": "company",
       "sectors": [
         "industrial robots trained in simulation",
-        "wheeled humanoid robotics"
+        "wheeled humanoid robotics",
+        "physical AI"
       ],
       "sector_tags": [
         "机器人板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T05:07:36.963318+00:00",
-      "last_seen": "2026-12-24T14:09:51.948471+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "toyota motor": {
       "name": "Toyota Motor Corporation",
@@ -3028,15 +3032,17 @@
     "safe superintelligence": {
       "name": "Safe Superintelligence Inc",
       "type": "company",
-      "sectors": [],
+      "sectors": [
+        "frontier AI lab"
+      ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-08-06T06:04:43.700727+00:00",
-      "last_seen": "2026-08-06T06:04:43.700727+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "robustai": {
       "name": "Robust.AI",
@@ -3125,16 +3131,17 @@
         "model hub / open-source AI",
         "model hub",
         "AI model hub",
-        "open-source model hub"
+        "open-source model hub",
+        "AI developer platform"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-09T05:41:43.395872+00:00",
-      "last_seen": "2026-12-21T18:11:22.106099+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "servicenow": {
       "name": "ServiceNow",
@@ -4007,7 +4014,8 @@
         "foundation models (Grok)",
         "AI division (formerly xAI)",
         "foundation models / Grok chatbot",
-        "frontier AI"
+        "frontier AI",
+        "AI lab"
       ],
       "sector_tags": [
         "AI板块",
@@ -4015,9 +4023,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-24T02:58:34.824070+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "cursor": {
       "name": "Cursor",
@@ -4035,9 +4043,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-28T21:09:39.922752+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "xiaoice": {
       "name": "Xiaoice",
@@ -4969,7 +4977,8 @@
         "AI neocloud / data centers",
         "AI infrastructure developer",
         "neocloud / AI data centers",
-        "neocloud, AI data centers"
+        "neocloud, AI data centers",
+        "neocloud / data center developer"
       ],
       "sector_tags": [
         "AI板块",
@@ -4977,9 +4986,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 21,
+      "mentions": 22,
       "first_seen": "2026-11-02T01:41:24.097297+00:00",
-      "last_seen": "2026-12-21T18:11:19.760715+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "krafton": {
       "name": "Krafton",
@@ -6637,9 +6646,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-11-09T06:06:09.263035+00:00",
-      "last_seen": "2026-12-24T02:58:32.929386+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "megaspeed": {
       "name": "Megaspeed",
@@ -9083,7 +9092,8 @@
       "sectors": [
         "orbital AI data centers",
         "orbital AI data center startup",
-        "orbital data centers"
+        "orbital data centers",
+        "space data centers"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -9091,9 +9101,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-13T17:11:09.897564+00:00",
-      "last_seen": "2026-12-14T18:09:34.753326+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "california institute of caltech": {
       "name": "California Institute of Technology (Caltech)",
@@ -9376,16 +9386,17 @@
       "name": "Mirendil",
       "type": "company",
       "sectors": [
-        "automated AI model training (Lor platform, Mirendil-Base, Fern)"
+        "automated AI model training (Lor platform, Mirendil-Base, Fern)",
+        "self-improving AI lab"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T22:09:22.018399+00:00",
-      "last_seen": "2026-11-13T22:09:22.018399+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "kleiner perkins": {
       "name": "Kleiner Perkins",
@@ -10700,16 +10711,17 @@
       "type": "company",
       "sectors": [
         "Australian neocloud",
-        "neocloud"
+        "neocloud",
+        "AI data center"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-16T18:11:38.859664+00:00",
-      "last_seen": "2026-11-23T13:11:51.815402+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "tecfusions": {
       "name": "TecFusions",
@@ -18868,9 +18880,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-26T02:37:38.588989+00:00",
-      "last_seen": "2026-12-28T21:09:39.922752+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "vast data": {
       "name": "Vast Data",
@@ -19347,7 +19359,8 @@
       "name": "Sakana AI",
       "type": "company",
       "sectors": [
-        "Japanese AI lab / foundation models"
+        "Japanese AI lab / foundation models",
+        "AI lab"
       ],
       "sector_tags": [
         "AI板块",
@@ -19355,9 +19368,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-29T15:56:19.266669+00:00",
-      "last_seen": "2026-11-29T15:56:19.266669+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "japan ministry of defense": {
       "name": "Japan Ministry of Defense",
@@ -20316,22 +20329,24 @@
       "name": "Commonwealth Fusion Systems",
       "type": "company",
       "sectors": [
-        "fusion energy"
+        "fusion energy",
+        "nuclear fusion"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T12:11:19.550045+00:00",
-      "last_seen": "2026-12-01T12:11:19.550045+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "skild ai": {
       "name": "Skild AI",
       "type": "company",
       "sectors": [
-        "robot foundation model"
+        "robot foundation model",
+        "robot foundation models"
       ],
       "sector_tags": [
         "机器人板块",
@@ -20339,9 +20354,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-12-01T12:11:19.550045+00:00",
-      "last_seen": "2026-12-17T00:10:50.711293+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "schaeffler": {
       "name": "Schaeffler",
@@ -21644,9 +21659,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-12-02T16:11:53.547262+00:00",
-      "last_seen": "2026-12-15T22:09:30.506622+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "realsenseid": {
       "name": "RealSenseID",
@@ -25301,9 +25316,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T11:10:30.906037+00:00",
-      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     },
     "gds": {
       "name": "GDS Holdings",
@@ -35623,6 +35638,249 @@
       "mentions": 1,
       "first_seen": "2026-12-29T13:09:17.895181+00:00",
       "last_seen": "2026-12-29T13:09:17.895181+00:00"
+    },
+    "wayve": {
+      "name": "Wayve",
+      "type": "company",
+      "sectors": [
+        "autonomous driving"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "fal": {
+      "name": "Fal",
+      "type": "company",
+      "sectors": [
+        "generative media inference"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "river ai": {
+      "name": "River AI",
+      "type": "company",
+      "sectors": [
+        "AI lab"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "ami labs": {
+      "name": "AMI Labs",
+      "type": "company",
+      "sectors": [
+        "world models"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "ineffable intelligence": {
+      "name": "Ineffable Intelligence",
+      "type": "company",
+      "sectors": [
+        "AI lab"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "flapping airplanes": {
+      "name": "Flapping Airplanes",
+      "type": "company",
+      "sectors": [
+        "data-efficient AI lab"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "poolside": {
+      "name": "Poolside",
+      "type": "company",
+      "sectors": [
+        "AI coding"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "ayar labs": {
+      "name": "Ayar Labs",
+      "type": "company",
+      "sectors": [
+        "optical interconnect"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "uniphore": {
+      "name": "Uniphore",
+      "type": "company",
+      "sectors": [
+        "enterprise AI"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "nuro": {
+      "name": "Nuro",
+      "type": "company",
+      "sectors": [
+        "autonomous driving"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "waabi": {
+      "name": "Waabi",
+      "type": "company",
+      "sectors": [
+        "autonomous trucking"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "hark": {
+      "name": "Hark",
+      "type": "company",
+      "sectors": [
+        "personal AI models and hardware"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "recursive superintelligence": {
+      "name": "Recursive Superintelligence",
+      "type": "company",
+      "sectors": [
+        "self-improving AI lab"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "kumo ai": {
+      "name": "Kumo AI",
+      "type": "company",
+      "sectors": [
+        "predictive foundation models"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "enfabrica": {
+      "name": "Enfabrica",
+      "type": "company",
+      "sectors": [
+        "AI networking chips"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "reka ai": {
+      "name": "Reka AI",
+      "type": "company",
+      "sectors": [
+        "AI lab"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T16:10:25.532416+00:00"
     }
   },
   "edges": [
@@ -35791,6 +36049,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 18 Nov 2026 01:44:21 +0000",
           "added_at": "2026-11-18T02:10:31.035863+00:00"
+        },
+        {
+          "description": "2026年3月英伟达向OpenAI的1220亿美元融资投入300亿美元",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
         }
       ]
     },
@@ -35960,6 +36226,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 13 Nov 2026 22:43:00 +0000",
           "added_at": "2026-11-13T23:09:29.373228+00:00"
+        },
+        {
+          "description": "英伟达2026年1月再购入20亿美元CoreWeave A类股",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
         }
       ]
     },
@@ -36235,6 +36509,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Fri, 20 Nov 2026 00:43:50 +0000",
           "added_at": "2026-11-20T01:11:33.292659+00:00"
+        },
+        {
+          "description": "2025年11月英伟达首次直接投资Anthropic,承诺最多100亿美元,Anthropic同时承诺采购其Grace Blackwell和Vera Rubin系统",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
         }
       ]
     },
@@ -37927,6 +38209,14 @@
           "source_name": "PR Newswire / Figure",
           "published": "2024-02-29",
           "added_at": "2026-08-06T04:57:08.306288+00:00"
+        },
+        {
+          "description": "英伟达参与Figure AI 2025年9月超10亿美元C轮,估值390亿美元",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
         }
       ]
     },
@@ -40359,6 +40649,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 10 Dec 2026 00:38:14 +0000",
           "added_at": "2026-12-10T01:10:14.386613+00:00"
+        },
+        {
+          "description": "英伟达2026年9月以129.3亿美元收购Hugging Face",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
         }
       ]
     },
@@ -41105,6 +41403,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 18 Nov 2026 01:44:21 +0000",
           "added_at": "2026-11-18T02:10:31.035863+00:00"
+        },
+        {
+          "description": "英伟达参与Nscale 2025年9月11亿美元融资及随后的4.33亿美元SAFE;Nscale 2026年12月暂停西弗吉尼亚8GW园区",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
         }
       ]
     },
@@ -48597,6 +48903,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 18 Nov 2026 01:44:21 +0000",
           "added_at": "2026-11-18T02:10:31.035863+00:00"
+        },
+        {
+          "description": "英伟达参与Crusoe 2026年9月39亿美元F轮,估值309亿美元",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
         }
       ]
     },
@@ -68524,6 +68838,14 @@
           "source_name": "SiliconANGLE",
           "published": "Fri, 04 Dec 2026 01:32:07 +0000",
           "added_at": "2026-12-04T02:09:33.794545+00:00"
+        },
+        {
+          "description": "英伟达在Baseten 2026年1月3亿美元融资中出资1.5亿美元",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
         }
       ]
     },
@@ -90423,6 +90745,471 @@
           "added_at": "2026-12-29T13:09:17.895181+00:00"
         }
       ]
+    },
+    {
+      "source": "nvidia",
+      "target": "cursor",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达2025年11月参与Cursor的23亿美元D轮,估值293亿美元",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "wayve",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达2024年5月参与自动驾驶公司Wayve的10.5亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "scale ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达2024年5月参与Scale AI的10亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "cognition ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Cognition 2026年12月30亿美元融资,估值780亿美元;双方互为客户",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "safe superintelligence",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "2026年7月宣布长期合作,据报道价值50亿美元,SSI获得Vera Rubin平台算力",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "neura",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达与亚马逊、高通等参与NEURA Robotics最高14亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "fireworks ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达作为老股东参与Fireworks AI 2026年7月15.1亿美元D轮,估值175亿美元",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "skild ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与软银领投的Skild AI 2026年1月14亿美元C轮",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "fal",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Fal 2026年11月13亿美元融资,估值160亿美元",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "river ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与River AI 2026年8月11亿美元种子/A轮",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "ami labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与AMI Labs 2026年3月略超10亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "ineffable intelligence",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与David Silver创立的Ineffable Intelligence的11亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "flapping airplanes",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Flapping Airplanes 2026年10月10亿美元A轮",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "walden",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Walden Robotics 2026年7月3亿美元启动融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "mirendil",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Mirendil 2026年6月2亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "commonwealth fusion systems",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Commonwealth Fusion 2025年8月8.63亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "poolside",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Poolside 2024年10月5亿美元融资,估值30亿美元",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "ayar labs",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达多次投资光互联公司Ayar Labs,最近一次为5亿美元E轮",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "firmus",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Coatue领投的Firmus 2026年4月5.05亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "uniphore",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达与AMD、Snowflake、Databricks共同领投Uniphore 2.6亿美元F轮",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "sakana ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达2024年9月投资日本Sakana AI,未参与其2025年11月融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "nuro",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Nuro的2.03亿美元融资,估值60亿美元,较2021年高点低约30%",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "waabi",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Waabi 2024年6月2亿美元B轮,NVentures参与其2026年1月10亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "generalist",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达多次投资Generalist,后者2026年8月完成2亿美元B轮扩展",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "hark",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Hark 2026年5月7亿美元A轮",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "recursive superintelligence",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达参与Recursive Superintelligence 2026年5月公布的6.5亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "starcloud",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Starcloud被列入英伟达参与投资名单,2026年8月完成2.5亿美元A轮扩展",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "kumo ai",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "英伟达2026年6月收购Kumo AI,条款未披露",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "enfabrica",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "英伟达2023年投资Enfabrica,2025年9月据报道以超9亿美元聘用其CEO和员工并获得技术授权",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "reka ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "英伟达与Snowflake参与Reka 2025年7月1.1亿美元融资",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacexai",
+      "target": "cursor",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "SpaceXAI 2026年8月以600亿美元收购Cursor",
+          "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "source_name": "TechCrunch - AI",
+          "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+          "added_at": "2026-12-29T16:10:25.532416+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -108794,6 +109581,51 @@
       "source_name": "The Quantum Insider",
       "published": "Tue, 29 Dec 2026 12:33:47 +0000",
       "added_at": "2026-12-29T13:09:18.171040+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "混合:英伟达2026年参与139笔投资,横跨模型实验室、neocloud和推理平台,是下游算力资金缺口的重要填补者;但文章预计其投资可能放慢,尚无收入的新实验室和高杠杆数据中心开发商最脆弱,推理平台和光互联相对更有韧性",
+      "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "added_at": "2026-12-29T16:10:25.823383+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "利好(温和):英伟达2026年继续参与Skild AI、NEURA、Walden、Generalist等机器人公司的大额融资,支撑板块融资环境;但瓶颈仍是真实场景数据和可靠性,资金不等于商业化进度",
+      "article_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "article_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "added_at": "2026-12-29T16:10:26.106970+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "混合:token用量增89%而支出持平,GPU、电力和利息成本却在上升,高杠杆neocloud和依赖前沿溢价的闭源实验室承压;现金流充足的超大规模云厂商以及光互联、推理优化等效率环节相对受益(主要为投资人预测观点)",
+      "article_title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "article_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "added_at": "2026-12-29T16:10:26.624318+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好(偏瓶颈确认):电力和数据中心许可被视为算力扩张的硬约束,已并网或获批容量更稀缺,800V直流带动电力电子和配电升级;但许可收紧也会压低新建总量,并非所有电力设备商受益",
+      "article_title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "article_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "added_at": "2026-12-29T16:10:26.915371+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "利好(温和):投资人预计企业出于数据主权考虑把敏感推理留在本地,叠加开源权重模型够用,利好本地和端侧推理;目前仅为预测,文章没有给出实际采购数据",
+      "article_title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "article_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source_name": "TechCrunch - AI",
+      "published": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "added_at": "2026-12-29T16:10:27.201996+00:00"
     }
   ]
 }
