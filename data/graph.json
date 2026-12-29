@@ -436,7 +436,8 @@
         "software and cloud",
         "cloud / AI / quantum software",
         "cloud / AI models",
-        "cloud and AI"
+        "cloud and AI",
+        "cloud computing"
       ],
       "sector_tags": [
         "AI板块",
@@ -444,9 +445,9 @@
       ],
       "hot": "hot",
       "ticker": "MSFT",
-      "mentions": 62,
+      "mentions": 63,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T23:09:38.049301+00:00"
+      "last_seen": "2026-12-29T04:09:51.338739+00:00"
     },
     "openai": {
       "name": "OpenAI",
@@ -474,9 +475,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 107,
+      "mentions": 108,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T21:09:39.922752+00:00"
+      "last_seen": "2026-12-29T04:09:51.338739+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -515,7 +516,8 @@
         "cloud / Amazon Leo constellation",
         "hyperscale cloud / AI data centers",
         "e-commerce / cloud / agentic commerce",
-        "cloud and e-commerce"
+        "cloud and e-commerce",
+        "cloud computing"
       ],
       "sector_tags": [
         "AI板块",
@@ -527,9 +529,9 @@
       ],
       "hot": "hot",
       "ticker": "AMZN",
-      "mentions": 81,
+      "mentions": 82,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T23:09:38.705196+00:00"
+      "last_seen": "2026-12-29T04:09:51.338739+00:00"
     },
     "meta platforms": {
       "name": "Meta Platforms Inc.",
@@ -588,9 +590,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 129,
+      "mentions": 130,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T21:09:39.922752+00:00"
+      "last_seen": "2026-12-29T04:09:51.338739+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -626,7 +628,8 @@
         "cloud / AI data centers",
         "database / cloud",
         "cloud infrastructure & database",
-        "cloud / AI infrastructure"
+        "cloud / AI infrastructure",
+        "cloud computing"
       ],
       "sector_tags": [
         "AI板块",
@@ -634,9 +637,9 @@
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 21,
+      "mentions": 22,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T16:11:22.127815+00:00"
+      "last_seen": "2026-12-29T04:09:51.338739+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -2154,7 +2157,8 @@
         "search advertising / AI",
         "cloud / hyperscaler",
         "cloud / custom AI chips",
-        "cloud / AI models"
+        "cloud / AI models",
+        "cloud computing"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2167,9 +2171,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 110,
+      "mentions": 111,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T15:09:55.347580+00:00"
+      "last_seen": "2026-12-29T04:09:51.338739+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -36812,6 +36816,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 22 Dec 2026 23:43:32 +0000",
           "added_at": "2026-12-23T00:09:24.284043+00:00"
+        },
+        {
+          "description": "Anthropic 先于 OpenAI 上市,第三季度收入接近 170 亿美元且增长更快;潜在投资者以此对比质疑 OpenAI 的 1 万亿美元以上 IPO 估值",
+          "article_title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+          "article_url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 03:32:20 +0000",
+          "added_at": "2026-12-29T04:09:51.338739+00:00"
         }
       ]
     },
@@ -39300,6 +39312,14 @@
           "source_name": "Import AI (Substack)",
           "published": "Mon, 03 Aug 2026 13:31:22 GMT",
           "added_at": "2026-08-06T06:04:43.700727+00:00"
+        },
+        {
+          "description": "据《金融时报》,OpenAI 计划通过 Google 等云合作伙伴扩大销售,以提振 2027 年收入",
+          "article_title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+          "article_url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 03:32:20 +0000",
+          "added_at": "2026-12-29T04:09:51.338739+00:00"
         }
       ]
     },
@@ -43585,6 +43605,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Fri, 06 Nov 2026 14:50:38 +0000",
           "added_at": "2026-11-09T06:06:07.116516+00:00"
+        },
+        {
+          "description": "据《金融时报》,OpenAI 计划通过 Oracle 等云合作伙伴扩大销售,以提振 2027 年收入",
+          "article_title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+          "article_url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 03:32:20 +0000",
+          "added_at": "2026-12-29T04:09:51.338739+00:00"
         }
       ]
     },
@@ -45647,6 +45675,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 08 Dec 2026 01:49:28 +0000",
           "added_at": "2026-12-08T02:10:58.551264+00:00"
+        },
+        {
+          "description": "据《金融时报》,OpenAI 计划通过微软等云合作伙伴扩大销售,以提振 2027 年收入",
+          "article_title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+          "article_url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 03:32:20 +0000",
+          "added_at": "2026-12-29T04:09:51.338739+00:00"
         }
       ]
     },
@@ -64938,6 +64974,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 02 Dec 2026 15:43:42 +0000",
           "added_at": "2026-12-02T16:11:52.762577+00:00"
+        },
+        {
+          "description": "据《金融时报》,OpenAI 计划通过 AWS 等云合作伙伴扩大销售,以提振 2027 年收入",
+          "article_title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+          "article_url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 03:32:20 +0000",
+          "added_at": "2026-12-29T04:09:51.338739+00:00"
         }
       ]
     },
@@ -108649,6 +108693,15 @@
       "source_name": "SiliconANGLE",
       "published": "Tue, 29 Dec 2026 01:19:53 +0000",
       "added_at": "2026-12-29T02:09:17.292095+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "偏利空:OpenAI 年化收入停在 500 亿美元、单季费用 135 亿美元,潜在投资者质疑其 1 万亿美元以上 IPO 估值,利空模型层估值和以 OpenAI 为主要客户的算力承接方(交易对手信用风险);云渠道与推理优化层相对受益,对算力总需求暂不下结论(多为匿名信源转述,非正式披露)",
+      "article_title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+      "article_url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 29 Dec 2026 03:32:20 +0000",
+      "added_at": "2026-12-29T04:09:51.634414+00:00"
     }
   ]
 }
