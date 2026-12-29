@@ -278,9 +278,9 @@
         "accelerated computing",
         "GPU / AI computing"
       ],
-      "mentions": 219,
+      "mentions": 220,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-28T03:09:51.259897+00:00",
+      "last_seen": "2026-12-29T00:10:34.981445+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -6666,9 +6666,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 24,
+      "mentions": 25,
       "first_seen": "2026-11-09T06:06:10.005703+00:00",
-      "last_seen": "2026-12-24T11:10:01.537187+00:00"
+      "last_seen": "2026-12-29T00:10:35.794357+00:00"
     },
     "xai": {
       "name": "xAI",
@@ -35497,6 +35497,93 @@
       "mentions": 1,
       "first_seen": "2026-12-28T23:09:38.705196+00:00",
       "last_seen": "2026-12-28T23:09:38.705196+00:00"
+    },
+    "donut": {
+      "name": "Donut Robotics",
+      "type": "company",
+      "sectors": [
+        "humanoid robotics"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "edge AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T00:10:34.981445+00:00",
+      "last_seen": "2026-12-29T00:10:34.981445+00:00"
+    },
+    "emotiv": {
+      "name": "Emotiv",
+      "type": "company",
+      "sectors": [
+        "EEG brain-computer interface"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T00:10:34.981445+00:00",
+      "last_seen": "2026-12-29T00:10:34.981445+00:00"
+    },
+    "nishimatsu construction": {
+      "name": "Nishimatsu Construction",
+      "type": "company",
+      "sectors": [
+        "construction"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T00:10:34.981445+00:00",
+      "last_seen": "2026-12-29T00:10:34.981445+00:00"
+    },
+    "charm care": {
+      "name": "Charm Care Corp.",
+      "type": "company",
+      "sectors": [
+        "nursing home operator"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T00:10:34.981445+00:00",
+      "last_seen": "2026-12-29T00:10:34.981445+00:00"
+    },
+    "superphi": {
+      "name": "Superphi",
+      "type": "company",
+      "sectors": [
+        "Nvidia server buyer"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T00:10:35.794357+00:00",
+      "last_seen": "2026-12-29T00:10:35.794357+00:00"
+    },
+    "aperia": {
+      "name": "Aperia",
+      "type": "company",
+      "sectors": [
+        "server reseller"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T00:10:35.794357+00:00",
+      "last_seen": "2026-12-29T00:10:35.794357+00:00"
     }
   },
   "edges": [
@@ -90092,6 +90179,96 @@
           "added_at": "2026-12-28T23:09:38.705196+00:00"
         }
       ]
+    },
+    {
+      "source": "donut",
+      "target": "emotiv",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Donut Robotics 在 CES 2027 的脑电波控制人形机器人演示使用 Emotiv 的脑机接口",
+          "article_title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
+          "article_url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 23:38:24 +0000",
+          "added_at": "2026-12-29T00:10:34.981445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "donut",
+      "target": "nishimatsu construction",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "cinnamon 2 在与西松建设的测试中按对方工程师的指令操作液压挖掘机",
+          "article_title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
+          "article_url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 23:38:24 +0000",
+          "added_at": "2026-12-29T00:10:34.981445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "charm care",
+      "target": "donut",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "养老院运营商 Charm Care 10 月同意买入 3 亿日元 Donut Robotics 股份,推动人形机器人进入其设施",
+          "article_title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
+          "article_url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 23:38:24 +0000",
+          "added_at": "2026-12-29T00:10:34.981445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "donut",
+      "target": "nvidia",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Donut Robotics 自研端侧芯片 Donut Gamma,公司自称量产版每 token 能耗约为 Jetson Thor 的二十分之一(未经独立验证)",
+          "article_title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
+          "article_url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 23:38:24 +0000",
+          "added_at": "2026-12-29T00:10:34.981445+00:00"
+        }
+      ]
+    },
+    {
+      "source": "megaspeed",
+      "target": "superphi",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "新加坡检方指控 Megaspeed 向 Superphi 转让 576 台搭载 Nvidia H800 的服务器,价值约 1.6 亿美元(指控,未定罪)",
+          "article_title": "Singapore charges Megaspeed over Nvidia server shipments",
+          "article_url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 23:30:45 +0000",
+          "added_at": "2026-12-29T00:10:35.794357+00:00"
+        }
+      ]
+    },
+    {
+      "source": "megaspeed",
+      "target": "aperia",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "新加坡官方称 Megaspeed 与 Aperia 合作向 Superphi 出售 512 台 Dell 服务器,Aperia 同样面临刑事指控(未定罪)",
+          "article_title": "Singapore charges Megaspeed over Nvidia server shipments",
+          "article_url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/",
+          "source_name": "SiliconANGLE",
+          "published": "Mon, 28 Dec 2026 23:30:45 +0000",
+          "added_at": "2026-12-29T00:10:35.794357+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -108382,6 +108559,42 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 28 Dec 2026 22:40:15 +0000",
       "added_at": "2026-12-28T23:09:38.989252+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "中性偏正面:养老机构入股说明护理需求真实,但瓶颈仍是抓取和导航的可靠性,脑电控制只传递高层意图,且规模很小(租赁限 50 台;内容主要来自公司公告)",
+      "article_title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
+      "article_url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 28 Dec 2026 23:38:24 +0000",
+      "added_at": "2026-12-29T00:10:35.255961+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "方向上偏利好:机器人不联网运行生成式 AI 需要高能效端侧芯片,但 Donut Gamma 2029 年才量产,性能与能耗数据为公司自述,未经独立验证",
+      "article_title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
+      "article_url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 28 Dec 2026 23:38:24 +0000",
+      "added_at": "2026-12-29T00:10:35.525943+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "短期偏利空(渠道与治理层面):新加坡起诉 Megaspeed 转让 576 台 Nvidia 服务器,Aperia 同被起诉,东南亚独立 GPU 云和转售商受压,合规的大型云厂商与算力审计工具相对受益,不改变算力需求",
+      "article_title": "Singapore charges Megaspeed over Nvidia server shipments",
+      "article_url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 28 Dec 2026 23:30:45 +0000",
+      "added_at": "2026-12-29T00:10:36.068206+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "短期小幅偏利空:Claude 桌面端未告知用户的数据收集模块曝光后撤下,企业对桌面 agent 的安全审查可能变严,终端安全与开源权重模型相对受益,不涉及算力需求(利益相关:本文由 Anthropic 的 Claude 协助撰写)",
+      "article_title": "Anthropic removes Claude Desktop module that collected user device data",
+      "article_url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+      "source_name": "SiliconANGLE",
+      "published": "Mon, 28 Dec 2026 23:14:19 +0000",
+      "added_at": "2026-12-29T00:10:36.560261+00:00"
     }
   ]
 }
