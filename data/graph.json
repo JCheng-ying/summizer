@@ -1379,9 +1379,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 35,
+      "mentions": 36,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-21T12:10:49.040718+00:00"
+      "last_seen": "2026-12-29T02:09:17.008911+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -17851,9 +17851,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-24T22:11:15.108060+00:00",
-      "last_seen": "2026-11-24T22:11:15.108060+00:00"
+      "last_seen": "2026-12-29T02:09:17.008911+00:00"
     },
     "instacart": {
       "name": "Instacart",
@@ -35584,6 +35584,21 @@
       "mentions": 1,
       "first_seen": "2026-12-29T00:10:35.794357+00:00",
       "last_seen": "2026-12-29T00:10:35.794357+00:00"
+    },
+    "ansible": {
+      "name": "Ansible",
+      "type": "product",
+      "sectors": [
+        "infrastructure automation"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T02:09:17.008911+00:00",
+      "last_seen": "2026-12-29T02:09:17.008911+00:00"
     }
   },
   "edges": [
@@ -90269,6 +90284,36 @@
           "added_at": "2026-12-29T00:10:35.794357+00:00"
         }
       ]
+    },
+    {
+      "source": "red hat",
+      "target": "ibm",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Red Hat 是 IBM 旗下部门,负责维护 Ansible",
+          "article_title": "Hackers breach Ansible Galaxy automation workflow registry",
+          "article_url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 01:19:53 +0000",
+          "added_at": "2026-12-29T02:09:17.008911+00:00"
+        }
+      ]
+    },
+    {
+      "source": "red hat",
+      "target": "ansible",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Red Hat 2015 年收购 Ansible 创建者的公司后接手开发;其官方共享仓库 Ansible Galaxy 于 2026 年 12 月被攻破并临时下线",
+          "article_title": "Hackers breach Ansible Galaxy automation workflow registry",
+          "article_url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 01:19:53 +0000",
+          "added_at": "2026-12-29T02:09:17.008911+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -108595,6 +108640,15 @@
       "source_name": "SiliconANGLE",
       "published": "Mon, 28 Dec 2026 23:14:19 +0000",
       "added_at": "2026-12-29T00:10:36.560261+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性:Ansible Galaxy 被攻破暴露数据中心自动化的供应链风险,利好集中在制品签名、私有仓库、特权访问等安全层,IBM/Red Hat 短期有声誉压力,不改变算力需求(时间线来自安全厂商 Lava Labs,利益相关,未经独立验证;是否有工作流被篡改尚未确认)",
+      "article_title": "Hackers breach Ansible Galaxy automation workflow registry",
+      "article_url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 29 Dec 2026 01:19:53 +0000",
+      "added_at": "2026-12-29T02:09:17.292095+00:00"
     }
   ]
 }
