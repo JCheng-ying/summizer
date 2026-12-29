@@ -278,11 +278,12 @@
         "AI GPUs / networking",
         "GPU / AI compute / robotics simulation",
         "accelerated computing",
-        "GPU / AI computing"
+        "GPU / AI computing",
+        "robot foundation models (GR00T)"
       ],
-      "mentions": 221,
+      "mentions": 222,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-29T16:10:25.532416+00:00",
+      "last_seen": "2026-12-29T18:10:11.019217+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -2997,7 +2998,8 @@
         "AI research / robotics models",
         "frontier AI research",
         "frontier AI lab",
-        "frontier AI models"
+        "frontier AI models",
+        "robot foundation models (Gemini Robotics)"
       ],
       "sector_tags": [
         "机器人板块",
@@ -3006,9 +3008,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 14,
+      "mentions": 15,
       "first_seen": "2026-08-06T05:07:37.450235+00:00",
-      "last_seen": "2026-12-28T08:09:48.277990+00:00"
+      "last_seen": "2026-12-29T18:10:11.019217+00:00"
     },
     "thinking machines": {
       "name": "Thinking Machines",
@@ -4678,9 +4680,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-10-15T05:35:20.148398+00:00",
-      "last_seen": "2026-12-17T00:10:50.711293+00:00"
+      "last_seen": "2026-12-29T18:10:11.019217+00:00"
     },
     "intuition": {
       "name": "Intuition Robotics",
@@ -9192,9 +9194,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T19:09:50.917587+00:00",
-      "last_seen": "2026-11-13T19:09:50.917587+00:00"
+      "last_seen": "2026-12-29T18:10:11.019217+00:00"
     },
     "speedmatrix": {
       "name": "Speedmatrix",
@@ -35881,6 +35883,52 @@
       "mentions": 1,
       "first_seen": "2026-12-29T16:10:25.532416+00:00",
       "last_seen": "2026-12-29T16:10:25.532416+00:00"
+    },
+    "robbyant": {
+      "name": "Robbyant",
+      "type": "company",
+      "sectors": [
+        "robot foundation models / embodied AI"
+      ],
+      "sector_tags": [
+        "机器人板块",
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T18:10:11.019217+00:00",
+      "last_seen": "2026-12-29T18:10:11.019217+00:00"
+    },
+    "ti5": {
+      "name": "Ti5",
+      "type": "company",
+      "sectors": [
+        "robot maker"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T18:10:11.019217+00:00",
+      "last_seen": "2026-12-29T18:10:11.019217+00:00"
+    },
+    "leju": {
+      "name": "Leju Robotics",
+      "type": "company",
+      "sectors": [
+        "robot maker"
+      ],
+      "sector_tags": [
+        "机器人板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-29T18:10:11.019217+00:00",
+      "last_seen": "2026-12-29T18:10:11.019217+00:00"
     }
   },
   "edges": [
@@ -91210,6 +91258,96 @@
           "added_at": "2026-12-29T16:10:25.532416+00:00"
         }
       ]
+    },
+    {
+      "source": "ant",
+      "target": "robbyant",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "蚂蚁集团参与 Robbyant 约 8.9 亿美元 A 轮融资;Robbyant 原为蚂蚁集团内部具身智能项目,2024 年分拆",
+          "article_title": "Robbyant raises $890M to build a general-purpose robot “brain”",
+          "article_url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 17:15:06 +0000",
+          "added_at": "2026-12-29T18:10:11.019217+00:00"
+        }
+      ]
+    },
+    {
+      "source": "robbyant",
+      "target": "ti5",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Robbyant 与机器人厂商 Ti5 合作,把模型用于工业上下料、包裹处理等场景",
+          "article_title": "Robbyant raises $890M to build a general-purpose robot “brain”",
+          "article_url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 17:15:06 +0000",
+          "added_at": "2026-12-29T18:10:11.019217+00:00"
+        }
+      ]
+    },
+    {
+      "source": "robbyant",
+      "target": "leju",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Robbyant 与机器人厂商 Leju Robotics 合作,把模型用于工业上下料、包裹处理等场景",
+          "article_title": "Robbyant raises $890M to build a general-purpose robot “brain”",
+          "article_url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 17:15:06 +0000",
+          "added_at": "2026-12-29T18:10:11.019217+00:00"
+        }
+      ]
+    },
+    {
+      "source": "robbyant",
+      "target": "physical intelligence",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "LingBot 与 Physical Intelligence 的 π 系列在通用机器人大脑上竞争",
+          "article_title": "Robbyant raises $890M to build a general-purpose robot “brain”",
+          "article_url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 17:15:06 +0000",
+          "added_at": "2026-12-29T18:10:11.019217+00:00"
+        }
+      ]
+    },
+    {
+      "source": "robbyant",
+      "target": "nvidia",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "LingBot 与 Nvidia 开放的 GR00T 在机器人基础模型上竞争",
+          "article_title": "Robbyant raises $890M to build a general-purpose robot “brain”",
+          "article_url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 17:15:06 +0000",
+          "added_at": "2026-12-29T18:10:11.019217+00:00"
+        }
+      ]
+    },
+    {
+      "source": "robbyant",
+      "target": "google deepmind",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "LingBot 与 Google DeepMind 的 Gemini Robotics 在机器人基础模型上竞争",
+          "article_title": "Robbyant raises $890M to build a general-purpose robot “brain”",
+          "article_url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+          "source_name": "SiliconANGLE",
+          "published": "Tue, 29 Dec 2026 17:15:06 +0000",
+          "added_at": "2026-12-29T18:10:11.019217+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -109626,6 +109764,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Tue, 29 Dec 2026 15:45:00 +0000",
       "added_at": "2026-12-29T16:10:27.201996+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "利好:Robbyant 获约 8.9 亿美元 A 轮融资,资本继续流向通用机器人大脑,开源模型降低本体厂商软件门槛、带动零部件需求;但对靠闭源模型收费的公司是定价压力(融资与能力均为公司自述,未经独立验证)",
+      "article_title": "Robbyant raises $890M to build a general-purpose robot “brain”",
+      "article_url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 29 Dec 2026 17:15:06 +0000",
+      "added_at": "2026-12-29T18:10:11.315947+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "温和利好:具身模型和世界模型成为又一类持续消耗算力的训练负载,但受出口管制影响,受益的芯片厂商不确定(公司自述,未经独立验证)",
+      "article_title": "Robbyant raises $890M to build a general-purpose robot “brain”",
+      "article_url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+      "source_name": "SiliconANGLE",
+      "published": "Tue, 29 Dec 2026 17:15:06 +0000",
+      "added_at": "2026-12-29T18:10:11.600787+00:00"
     }
   ]
 }
