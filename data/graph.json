@@ -4021,7 +4021,8 @@
         "AI division (formerly xAI)",
         "foundation models / Grok chatbot",
         "frontier AI",
-        "AI lab"
+        "AI lab",
+        "AI models and data centers"
       ],
       "sector_tags": [
         "AI板块",
@@ -4029,9 +4030,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+      "last_seen": "2026-12-30T08:09:29.916830+00:00"
     },
     "cursor": {
       "name": "Cursor",
@@ -35966,6 +35967,22 @@
       "mentions": 1,
       "first_seen": "2026-12-29T23:09:48.208859+00:00",
       "last_seen": "2026-12-29T23:09:48.208859+00:00"
+    },
+    "mzx tech": {
+      "name": "MZX Tech",
+      "type": "company",
+      "sectors": [
+        "data center power generation"
+      ],
+      "sector_tags": [
+        "AI板块",
+        "能源板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T08:09:29.916830+00:00",
+      "last_seen": "2026-12-30T08:09:29.916830+00:00"
     }
   },
   "edges": [
@@ -91483,6 +91500,21 @@
           "added_at": "2026-12-29T23:09:48.208859+00:00"
         }
       ]
+    },
+    {
+      "source": "spacexai",
+      "target": "mzx tech",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "MZX Tech 是 SpaceX 的 AI 部门(原 xAI)的子公司,两者因 Colossus 2 数据中心的燃气轮机涉嫌违反《清洁空气法》被 NAACP 起诉",
+          "article_title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+          "article_url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 30 Dec 2026 08:00:49 +0000",
+          "added_at": "2026-12-30T08:09:29.916830+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110016,6 +110048,24 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 30 Dec 2026 02:02:42 +0000",
       "added_at": "2026-12-30T02:09:13.299586+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "中性偏利好:与 SpaceX 有关联的 129 台可移动燃气轮机许可受到德州联邦众议员质疑,说明现场发电需求继续放大,而合规压力会把一部分需求推向燃料电池、储能和排放控制监测设备;若可移动许可被否,小型移动燃机的部署节奏会先受影响",
+      "article_title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+      "article_url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 30 Dec 2026 08:00:49 +0000",
+      "added_at": "2026-12-30T08:09:30.209344+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利空:德州空气许可程序受到质疑,依靠自建燃气电厂抢时间的 AI 园区多了一层法律不确定性,算力上线时间可能推迟,需求本身没有变化",
+      "article_title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+      "article_url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 30 Dec 2026 08:00:49 +0000",
+      "added_at": "2026-12-30T08:09:30.492869+00:00"
     }
   ]
 }
