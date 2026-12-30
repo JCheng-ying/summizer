@@ -7476,16 +7476,18 @@
         "EU executive",
         "EU executive / tech policy",
         "EU executive / policy",
-        "EU executive / Chips Act"
+        "EU executive / Chips Act",
+        "EU executive body"
       ],
       "sector_tags": [
-        "量子计算板块"
+        "量子计算板块",
+        "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-11T06:19:44.111949+00:00",
-      "last_seen": "2026-12-04T11:10:56.950434+00:00"
+      "last_seen": "2026-12-30T11:09:19.155538+00:00"
     },
     "eurohpc joint undertaking": {
       "name": "EuroHPC Joint Undertaking",
@@ -8481,9 +8483,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-13T10:11:33.875226+00:00",
-      "last_seen": "2026-12-28T17:09:29.142007+00:00"
+      "last_seen": "2026-12-30T11:09:19.155538+00:00"
     },
     "edge aerospace": {
       "name": "Edge Aerospace",
@@ -36000,6 +36002,70 @@
       "mentions": 1,
       "first_seen": "2026-12-30T10:09:14.693554+00:00",
       "last_seen": "2026-12-30T10:09:14.693554+00:00"
+    },
+    "indra espacio": {
+      "name": "Indra Espacio",
+      "type": "company",
+      "sectors": [
+        "space systems"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T11:09:19.155538+00:00",
+      "last_seen": "2026-12-30T11:09:19.155538+00:00"
+    },
+    "hispasat": {
+      "name": "Hispasat",
+      "type": "company",
+      "sectors": [
+        "satellite operator"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T11:09:19.155538+00:00",
+      "last_seen": "2026-12-30T11:09:19.155538+00:00"
+    },
+    "quantum laboratories": {
+      "name": "Quantum Technology Laboratories",
+      "type": "company",
+      "sectors": [
+        "quantum communications"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T11:09:19.155538+00:00",
+      "last_seen": "2026-12-30T11:09:19.155538+00:00"
+    },
+    "stellar project": {
+      "name": "Stellar Project",
+      "type": "company",
+      "sectors": [
+        "space technology"
+      ],
+      "sector_tags": [
+        "太空经济板块",
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T11:09:19.155538+00:00",
+      "last_seen": "2026-12-30T11:09:19.155538+00:00"
     }
   },
   "edges": [
@@ -91562,6 +91628,81 @@
           "added_at": "2026-12-30T10:09:14.693554+00:00"
         }
       ]
+    },
+    {
+      "source": "european commission",
+      "target": "thales alenia space",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "欧盟委员会授予 Thales Alenia Space 西班牙公司牵头的五家联合体 2500 万欧元合同,42 个月内用微型卫星在轨演示 QKD,属于 IRIS² 计划,可追加最多 1250 万欧元",
+          "article_title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+          "article_url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 09:53:55 +0000",
+          "added_at": "2026-12-30T11:09:19.155538+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thales alenia space",
+      "target": "indra espacio",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Indra Espacio(西班牙)是 Thales Alenia Space 牵头的 IRIS² 星载 QKD 试点联合体成员",
+          "article_title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+          "article_url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 09:53:55 +0000",
+          "added_at": "2026-12-30T11:09:19.155538+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thales alenia space",
+      "target": "hispasat",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Hispasat(西班牙)是 Thales Alenia Space 牵头的 IRIS² 星载 QKD 试点联合体成员",
+          "article_title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+          "article_url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 09:53:55 +0000",
+          "added_at": "2026-12-30T11:09:19.155538+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thales alenia space",
+      "target": "quantum laboratories",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Quantum Technology Laboratories(奥地利)是 Thales Alenia Space 牵头的 IRIS² 星载 QKD 试点联合体成员",
+          "article_title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+          "article_url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 09:53:55 +0000",
+          "added_at": "2026-12-30T11:09:19.155538+00:00"
+        }
+      ]
+    },
+    {
+      "source": "thales alenia space",
+      "target": "stellar project",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Stellar Project(意大利)是 Thales Alenia Space 牵头的 IRIS² 星载 QKD 试点联合体成员",
+          "article_title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+          "article_url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 09:53:55 +0000",
+          "added_at": "2026-12-30T11:09:19.155538+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110122,6 +110263,24 @@
       "source_name": "The Quantum Insider",
       "published": "Wed, 30 Dec 2026 09:30:12 +0000",
       "added_at": "2026-12-30T10:09:14.977126+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "小幅利好:欧盟委员会在 IRIS² 计划下授予 2500 万欧元星载 QKD 试点合同,主权安全通信给欧洲卫星产业增加了一类由政府买单的载荷需求;金额小、五家分、周期 42 个月,对 Thales、Leonardo 等母公司业绩几乎没有影响",
+      "article_title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+      "article_url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 30 Dec 2026 09:53:55 +0000",
+      "added_at": "2026-12-30T11:09:19.440986+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "小幅利好:量子通信拿到欧盟正式采购合同,开始补长距离 QKD 的短板,受益的是量子载荷、光学终端和单光子探测;但仍是试点,与量子计算机进展无关,且成本更低的 PQC 仍是主流路线",
+      "article_title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+      "article_url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 30 Dec 2026 09:53:55 +0000",
+      "added_at": "2026-12-30T11:09:19.720149+00:00"
     }
   ]
 }
