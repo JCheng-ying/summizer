@@ -1320,9 +1320,9 @@
       ],
       "hot": "hot",
       "ticker": "IONQ",
-      "mentions": 15,
+      "mentions": 16,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-24T13:10:12.314961+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "rigetti computing": {
       "name": "Rigetti Computing",
@@ -1355,9 +1355,9 @@
       ],
       "hot": "hot",
       "ticker": "QBTS",
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-16T14:12:40.478594+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "ibm": {
       "name": "IBM",
@@ -1387,9 +1387,9 @@
       ],
       "hot": "hot",
       "ticker": "IBM",
-      "mentions": 36,
+      "mentions": 37,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-29T02:09:17.008911+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "honeywell": {
       "name": "Honeywell",
@@ -1486,9 +1486,9 @@
       ],
       "hot": "cold",
       "ticker": "IQMX",
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-23T11:09:50.053995+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "pasqal": {
       "name": "Pasqal",
@@ -1636,16 +1636,17 @@
       "name": "Quantum Circuits, Inc.",
       "type": "company",
       "sectors": [
-        "superconducting dual-rail qubits"
+        "superconducting dual-rail qubits",
+        "superconducting quantum computing"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-06T04:45:56.401807+00:00",
-      "last_seen": "2026-12-16T14:12:40.478594+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "tesla": {
       "name": "Tesla, Inc.",
@@ -5574,9 +5575,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-06T07:01:15.798724+00:00",
-      "last_seen": "2026-12-24T02:58:32.291730+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "skywater": {
       "name": "SkyWater Technology",
@@ -5589,9 +5590,9 @@
       ],
       "hot": null,
       "ticker": "SKYT",
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-06T07:01:16.080547+00:00",
-      "last_seen": "2026-12-14T17:11:55.644249+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "elisity": {
       "name": "Elisity",
@@ -5632,7 +5633,8 @@
         "US DOE national lab",
         "national laboratory / HPC",
         "national lab / supercomputing",
-        "national lab / HPC"
+        "national lab / HPC",
+        "national laboratory"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -5640,9 +5642,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-06T07:01:16.365949+00:00",
-      "last_seen": "2026-12-12T21:10:56.008229+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "chemours": {
       "name": "Chemours",
@@ -6928,9 +6930,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-10T05:12:44.450063+00:00",
-      "last_seen": "2026-12-03T10:09:32.214573+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "trumpf": {
       "name": "TRUMPF",
@@ -14429,9 +14431,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-19T12:12:40.065276+00:00",
-      "last_seen": "2026-12-01T14:12:22.361559+00:00"
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     },
     "hermesepitek": {
       "name": "Hermes-Epitek",
@@ -36071,6 +36073,51 @@
       "mentions": 1,
       "first_seen": "2026-12-30T11:09:19.155538+00:00",
       "last_seen": "2026-12-30T11:09:19.155538+00:00"
+    },
+    "quantum design": {
+      "name": "Quantum Design",
+      "type": "company",
+      "sectors": [
+        "scientific instrumentation"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T15:09:45.273959+00:00",
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
+    },
+    "qnami": {
+      "name": "Qnami",
+      "type": "company",
+      "sectors": [
+        "quantum sensing"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T15:09:45.273959+00:00",
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
+    },
+    "cea": {
+      "name": "CEA",
+      "type": "institution",
+      "sectors": [
+        "French research agency"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T15:09:45.273959+00:00",
+      "last_seen": "2026-12-30T15:09:45.273959+00:00"
     }
   },
   "edges": [
@@ -38354,6 +38401,14 @@
           "source_name": "The Quantum Insider",
           "published": "Wed, 16 Dec 2026 13:14:07 +0000",
           "added_at": "2026-12-16T14:12:40.478594+00:00"
+        },
+        {
+          "description": "D-Wave 以 5.5 亿美元现金加股票收购 Quantum Circuits Inc.",
+          "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+          "added_at": "2026-12-30T15:09:45.273959+00:00"
         }
       ]
     },
@@ -42409,6 +42464,14 @@
           "source_name": "The Quantum Insider",
           "published": "Mon, 14 Dec 2026 13:50:13 +0000",
           "added_at": "2026-12-14T15:10:58.593697+00:00"
+        },
+        {
+          "description": "IonQ 于 2026 年 1 月宣布以约 18 亿美元收购 SkyWater,7 月完成",
+          "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+          "added_at": "2026-12-30T15:09:45.273959+00:00"
         }
       ]
     },
@@ -53451,6 +53514,14 @@
           "source_name": "The Quantum Insider",
           "published": "Tue, 17 Nov 2026 19:34:26 +0000",
           "added_at": "2026-11-17T21:11:20.539427+00:00"
+        },
+        {
+          "description": "莱布尼茨超算中心把 IQM 量子计算机接入 SuperMUC-NG,用原有作业调度系统管理量子任务",
+          "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+          "added_at": "2026-12-30T15:09:45.273959+00:00"
         }
       ]
     },
@@ -91800,6 +91871,81 @@
           "added_at": "2026-12-30T12:09:41.133280+00:00"
         }
       ]
+    },
+    {
+      "source": "quantum design",
+      "target": "qnami",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Quantum Design 收购 Qnami,属于量子传感与仪器领域的整合",
+          "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+          "added_at": "2026-12-30T15:09:45.273959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "riken",
+      "target": "ibm",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "RIKEN 用富岳超算和一台 IBM 量子系统模拟铁硫团簇,能量估计与领先的经典基准在化学精度内一致",
+          "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+          "added_at": "2026-12-30T15:09:45.273959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cea",
+      "target": "quandela",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "CEA 开放由 Quandela 光量子计算机与 Joliot-Curie 超算组成的混合系统",
+          "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+          "added_at": "2026-12-30T15:09:45.273959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oak ridge national laboratory",
+      "target": "iqm quantum computers",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "橡树岭国家实验室把 IQM 系统接入高性能计算测试平台",
+          "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+          "added_at": "2026-12-30T15:09:45.273959+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oak ridge national laboratory",
+      "target": "ibm",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "橡树岭国家实验室用 IBM 量子处理器搭配 Umbra 系统研究量子纠错",
+          "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+          "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+          "added_at": "2026-12-30T15:09:45.273959+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110396,6 +110542,33 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 30 Dec 2026 12:00:44 +0000",
       "added_at": "2026-12-30T12:09:41.711252+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "中性偏分化:量子处理器进入多国超算中心、PQC 预算和并购整合提供支撑,但融资环境与 AI 情绪绑定,AI 资金退潮会让资金缺口提前;内容为行业媒体的预测,多数未附数据",
+      "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+      "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+      "added_at": "2026-12-30T15:09:45.568107+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "间接小幅利好:量子纠错解码和量子-超算混合计算会增加 GPU 等经典算力需求,但相对大模型训练体量还很小",
+      "article_title": "The Quantum Insider’s Seven Predictions for 2027",
+      "article_url": "https://thequantuminsider.com/2026/12/30/the-quantum-insiders-seven-predictions-for-2027/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 30 Dec 2026 13:14:38 +0000",
+      "added_at": "2026-12-30T15:09:45.882666+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性略偏利好:退役服务器的数据清除、翻新和二手渠道若成熟,可降低 AI 设备全周期成本并支撑 GPU 抵押融资的残值假设;但也提示折旧风险。作者为电子回收从业者,存在利益相关,商业判断未经独立验证",
+      "article_title": "The AI boom is creating a new opportunity in urban mining",
+      "article_url": "https://www.datacenterdynamics.com/en/opinions/the-ai-boom-is-creating-a-new-opportunity-in-urban-mining/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 30 Dec 2026 15:30:45 +0000",
+      "added_at": "2026-12-30T16:09:18.002387+00:00"
     }
   ]
 }
