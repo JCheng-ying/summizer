@@ -593,9 +593,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 131,
+      "mentions": 132,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+      "last_seen": "2026-12-30T12:09:41.133280+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -2463,9 +2463,9 @@
       ],
       "hot": "hot",
       "ticker": "TLN",
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-08-06T04:59:53.197516+00:00",
-      "last_seen": "2026-12-17T15:11:22.704288+00:00"
+      "last_seen": "2026-12-30T12:09:41.133280+00:00"
     },
     "american electric power": {
       "name": "American Electric Power",
@@ -5737,7 +5737,8 @@
         "data center developer",
         "data center developer (ex-bitcoin miner)",
         "data center developer / former bitcoin miner",
-        "bitcoin miner turned AI data center developer"
+        "bitcoin miner turned AI data center developer",
+        "AI data center developer"
       ],
       "sector_tags": [
         "AI板块",
@@ -5745,9 +5746,9 @@
       ],
       "hot": null,
       "ticker": "WULF",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-06T07:01:16.950330+00:00",
-      "last_seen": "2026-12-17T14:10:40.738526+00:00"
+      "last_seen": "2026-12-30T12:09:41.133280+00:00"
     },
     "fluor": {
       "name": "Fluor",
@@ -5780,22 +5781,23 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-06T07:01:16.950330+00:00",
-      "last_seen": "2026-12-17T14:10:40.738526+00:00"
+      "last_seen": "2026-12-30T12:09:41.133280+00:00"
     },
     "century aluminum": {
       "name": "Century Aluminum",
       "type": "company",
       "sectors": [
-        "aluminum"
+        "aluminum",
+        "aluminum smelting"
       ],
       "sector_tags": [],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-06T07:01:16.950330+00:00",
-      "last_seen": "2026-11-06T07:01:16.950330+00:00"
+      "last_seen": "2026-12-30T12:09:41.133280+00:00"
     },
     "ionic digital": {
       "name": "Ionic Digital",
@@ -12002,16 +12004,17 @@
       "sectors": [
         "AI / data centers",
         "UAE AI group",
-        "AI and cloud"
+        "AI and cloud",
+        "AI holding group"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-17T15:11:13.726976+00:00",
-      "last_seen": "2026-12-22T17:10:24.427229+00:00"
+      "last_seen": "2026-12-30T12:09:41.133280+00:00"
     },
     "isomorphic labs": {
       "name": "Isomorphic Labs",
@@ -12463,7 +12466,8 @@
         "electrical equipment / grid automation",
         "energy management",
         "data center power & liquid cooling",
-        "power & cooling infrastructure"
+        "power & cooling infrastructure",
+        "electrical equipment"
       ],
       "sector_tags": [
         "能源板块",
@@ -12471,9 +12475,9 @@
       ],
       "hot": "hot",
       "ticker": "SU.PA",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-17T18:11:18.047543+00:00",
-      "last_seen": "2026-12-15T02:09:25.261473+00:00"
+      "last_seen": "2026-12-30T12:09:41.133280+00:00"
     },
     "vals": {
       "name": "Vals",
@@ -15573,9 +15577,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-20T12:10:34.960334+00:00",
-      "last_seen": "2026-12-17T14:10:40.738526+00:00"
+      "last_seen": "2026-12-30T12:09:41.133280+00:00"
     },
     "ohio power": {
       "name": "Ohio Power Company",
@@ -18083,16 +18087,17 @@
       "name": "Motivair",
       "type": "company",
       "sectors": [
-        "liquid cooling CDU"
+        "liquid cooling CDU",
+        "data center cooling"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T09:11:17.083501+00:00",
-      "last_seen": "2026-11-25T09:11:17.083501+00:00"
+      "last_seen": "2026-12-30T12:09:41.133280+00:00"
     },
     "uniflair": {
       "name": "Uniflair",
@@ -42752,6 +42757,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 05 Nov 2026 17:30:45 +0000",
           "added_at": "2026-11-06T07:01:16.950330+00:00"
+        },
+        {
+          "description": "TeraWulf 于 2026 年 2 月以 2 亿美元从 Century Aluminum 买下 Hawesville 铝厂旧址(收购的是场地,不是公司)",
+          "article_title": "From coal and Bitcoins to sandwiches and AI",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+          "added_at": "2026-12-30T12:09:41.133280+00:00"
         }
       ]
     },
@@ -81355,6 +81368,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 16 Dec 2026 09:49:32 +0000",
           "added_at": "2026-12-16T10:09:58.912791+00:00"
+        },
+        {
+          "description": "Hawesville 的 Justified Data 园区(最高 401MW IT 容量)将以 20 年合同租给 Anthropic,对应约 190 亿美元收入",
+          "article_title": "From coal and Bitcoins to sandwiches and AI",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+          "added_at": "2026-12-30T12:09:41.133280+00:00"
         }
       ]
     },
@@ -84169,6 +84190,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 17 Dec 2026 13:58:46 +0000",
           "added_at": "2026-12-17T14:10:40.738526+00:00"
+        },
+        {
+          "description": "Fluidstack 租用 Lake Mariner 园区 CB-3、CB-4、CB-5,由 Google 支持;DCD 的理解是该容量服务于 Anthropic 并将放置 Google TPU",
+          "article_title": "From coal and Bitcoins to sandwiches and AI",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+          "added_at": "2026-12-30T12:09:41.133280+00:00"
         }
       ]
     },
@@ -84184,6 +84213,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Thu, 17 Dec 2026 13:58:46 +0000",
           "added_at": "2026-12-17T14:10:40.738526+00:00"
+        },
+        {
+          "description": "Core42 于 2025 年 1 月签下 10 年租约,在 Lake Mariner 租用约 70MW,部署 AMD GPU",
+          "article_title": "From coal and Bitcoins to sandwiches and AI",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+          "added_at": "2026-12-30T12:09:41.133280+00:00"
         }
       ]
     },
@@ -91701,6 +91738,66 @@
           "source_name": "The Quantum Insider",
           "published": "Wed, 30 Dec 2026 09:53:55 +0000",
           "added_at": "2026-12-30T11:09:19.155538+00:00"
+        }
+      ]
+    },
+    {
+      "source": "core42",
+      "target": "g42",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "Core42 是阿布扎比科技集团 G42 的子公司",
+          "article_title": "From coal and Bitcoins to sandwiches and AI",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+          "added_at": "2026-12-30T12:09:41.133280+00:00"
+        }
+      ]
+    },
+    {
+      "source": "schneider electric",
+      "target": "terawulf",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "TeraWulf 在 Lake Mariner 全园区使用 Schneider Electric 的锂电 UPS",
+          "article_title": "From coal and Bitcoins to sandwiches and AI",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+          "added_at": "2026-12-30T12:09:41.133280+00:00"
+        }
+      ]
+    },
+    {
+      "source": "motivair",
+      "target": "terawulf",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Lake Mariner 的 CB-1 和 CB-2 使用 Motivair 的背门换热器",
+          "article_title": "From coal and Bitcoins to sandwiches and AI",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+          "added_at": "2026-12-30T12:09:41.133280+00:00"
+        }
+      ]
+    },
+    {
+      "source": "talen energy",
+      "target": "terawulf",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Talen 于 2024 年以 8500 万美元现金收购 TeraWulf 在 Nautilus 矿场的股份(不是收购公司)",
+          "article_title": "From coal and Bitcoins to sandwiches and AI",
+          "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+          "source_name": "DataCenterDynamics",
+          "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+          "added_at": "2026-12-30T12:09:41.133280+00:00"
         }
       ]
     }
@@ -110281,6 +110378,24 @@
       "source_name": "The Quantum Insider",
       "published": "Wed, 30 Dec 2026 09:53:55 +0000",
       "added_at": "2026-12-30T11:09:19.720149+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利好:Lake Mariner 走访显示煤电厂旧址可以快速改成 AI 园区,CB-3 至 CB-5 给 Anthropic 和 Google TPU 增加落地容量;但判断多出自 TeraWulf COO 自述,租户集中在 Anthropic 与 Google 的信用链上,3GW 目标大部分仍在规划",
+      "article_title": "From coal and Bitcoins to sandwiches and AI",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+      "added_at": "2026-12-30T12:09:41.421205+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好:退役煤电厂和铝厂留下的双路高压接入被重新定价,集装箱式 UPS、开关柜、变压器等能缩短通电时间的电气设备确定性最高;训练型园区可以不装柴油备用机组,相关需求相对受压",
+      "article_title": "From coal and Bitcoins to sandwiches and AI",
+      "article_url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+      "source_name": "DataCenterDynamics",
+      "published": "Wed, 30 Dec 2026 12:00:44 +0000",
+      "added_at": "2026-12-30T12:09:41.711252+00:00"
     }
   ]
 }
