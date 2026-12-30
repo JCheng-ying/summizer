@@ -25261,13 +25261,14 @@
         "university research"
       ],
       "sector_tags": [
-        "AI板块"
+        "AI板块",
+        "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-08T11:10:30.906037+00:00",
-      "last_seen": "2026-12-08T11:10:30.906037+00:00"
+      "last_seen": "2026-12-30T10:09:14.693554+00:00"
     },
     "dflash": {
       "name": "DFlash",
@@ -28597,16 +28598,17 @@
       "name": "Monarch Quantum",
       "type": "company",
       "sectors": [
-        "integrated quantum photonics / lasers"
+        "integrated quantum photonics / lasers",
+        "quantum photonics"
       ],
       "sector_tags": [
         "量子计算板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-15T14:11:18.455952+00:00",
-      "last_seen": "2026-12-15T14:11:18.455952+00:00"
+      "last_seen": "2026-12-30T10:09:14.693554+00:00"
     },
     "serendipity capital": {
       "name": "Serendipity Capital",
@@ -35983,6 +35985,21 @@
       "mentions": 1,
       "first_seen": "2026-12-30T08:09:29.916830+00:00",
       "last_seen": "2026-12-30T08:09:29.916830+00:00"
+    },
+    "state of california": {
+      "name": "State of California",
+      "type": "institution",
+      "sectors": [
+        "state government"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T10:09:14.693554+00:00",
+      "last_seen": "2026-12-30T10:09:14.693554+00:00"
     }
   },
   "edges": [
@@ -91515,6 +91532,36 @@
           "added_at": "2026-12-30T08:09:29.916830+00:00"
         }
       ]
+    },
+    {
+      "source": "state of california",
+      "target": "uc san diego",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "加州政府拨款(非股权投资)600 万美元,由 UC San Diego 建立 Quantum California Innovation Center,属于全州 3000 万美元量子投资的一部分",
+          "article_title": "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative",
+          "article_url": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 09:30:12 +0000",
+          "added_at": "2026-12-30T10:09:14.693554+00:00"
+        }
+      ]
+    },
+    {
+      "source": "uc san diego",
+      "target": "monarch quantum",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "Monarch Quantum 作为产业伙伴参与 UC San Diego 的 25 万美元 Quantum FAST Challenge 量子光学教学项目,目标覆盖 520 名学生",
+          "article_title": "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative",
+          "article_url": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+          "source_name": "The Quantum Insider",
+          "published": "Wed, 30 Dec 2026 09:30:12 +0000",
+          "added_at": "2026-12-30T10:09:14.693554+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110066,6 +110113,15 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 30 Dec 2026 08:00:49 +0000",
       "added_at": "2026-12-30T08:09:30.492869+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "小幅利好(来源为 UC San Diego 新闻稿):加州拨款 600 万美元建立共享量子计算中心,扩大研究者的机时访问和人才培养,潜在受益的是云端量子算力和混合调度软件;金额小、硬件供应商未公布,暂不影响相关公司业绩",
+      "article_title": "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative",
+      "article_url": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
+      "source_name": "The Quantum Insider",
+      "published": "Wed, 30 Dec 2026 09:30:12 +0000",
+      "added_at": "2026-12-30T10:09:14.977126+00:00"
     }
   ]
 }
