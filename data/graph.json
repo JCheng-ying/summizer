@@ -281,9 +281,9 @@
         "GPU / AI computing",
         "robot foundation models (GR00T)"
       ],
-      "mentions": 222,
+      "mentions": 223,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-29T18:10:11.019217+00:00",
+      "last_seen": "2026-12-30T22:09:34.672148+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -478,9 +478,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 109,
+      "mentions": 110,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+      "last_seen": "2026-12-30T22:09:34.672148+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -610,16 +610,17 @@
         "networking & custom AI chips",
         "custom ASIC / networking chips",
         "custom AI ASIC & networking",
-        "custom AI ASIC / networking"
+        "custom AI ASIC / networking",
+        "custom AI chips"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "AVGO",
-      "mentions": 16,
+      "mentions": 17,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-21T00:10:08.703581+00:00"
+      "last_seen": "2026-12-30T22:09:34.672148+00:00"
     },
     "oracle": {
       "name": "Oracle Corporation",
@@ -640,9 +641,9 @@
       ],
       "hot": "hot",
       "ticker": "ORCL",
-      "mentions": 22,
+      "mentions": 23,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-29T04:09:51.338739+00:00"
+      "last_seen": "2026-12-30T22:09:34.672148+00:00"
     },
     "palantir": {
       "name": "Palantir Technologies",
@@ -14713,16 +14714,17 @@
       "type": "product",
       "sectors": [
         "custom AI inference chip",
-        "custom AI accelerator"
+        "custom AI accelerator",
+        "custom inference accelerator"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 3,
+      "mentions": 4,
       "first_seen": "2026-11-19T16:10:58.064182+00:00",
-      "last_seen": "2026-12-21T00:10:08.703581+00:00"
+      "last_seen": "2026-12-30T22:09:34.672148+00:00"
     },
     "slurm": {
       "name": "Slurm",
@@ -58387,6 +58389,14 @@
           "source_name": "SiliconANGLE",
           "published": "Mon, 14 Dec 2026 23:36:13 +0000",
           "added_at": "2026-12-15T00:10:14.726936+00:00"
+        },
+        {
+          "description": "Oracle 为 OpenAI 建设的德州 Abilene 园区目前装有 45.5 万颗 Nvidia GB200 加速器",
+          "article_title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+          "article_url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 21:08:36 +0000",
+          "added_at": "2026-12-30T22:09:34.672148+00:00"
         }
       ]
     },
@@ -78896,6 +78906,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 15 Dec 2026 00:46:47 +0000",
           "added_at": "2026-12-15T01:09:19.244602+00:00"
+        },
+        {
+          "description": "OpenAI 承诺五年内在 Oracle 云服务上花费 3000 亿美元;另据报道预计将从 Oracle 租回 Jalapeño 芯片运行内部负载",
+          "article_title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+          "article_url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 21:08:36 +0000",
+          "added_at": "2026-12-30T22:09:34.672148+00:00"
         }
       ]
     },
@@ -86820,6 +86838,14 @@
           "source_name": "SiliconANGLE",
           "published": "Sun, 20 Dec 2026 23:25:11 +0000",
           "added_at": "2026-12-21T00:10:08.703581+00:00"
+        },
+        {
+          "description": "Broadcom 帮助 OpenAI 开发 Jalapeño 加速器",
+          "article_title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+          "article_url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 21:08:36 +0000",
+          "added_at": "2026-12-30T22:09:34.672148+00:00"
         }
       ]
     },
@@ -91989,6 +92015,36 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 30 Dec 2026 14:25:03 +0000",
           "added_at": "2026-12-30T17:09:39.726578+00:00"
+        }
+      ]
+    },
+    {
+      "source": "broadcom",
+      "target": "oracle",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Broadcom 向 Oracle 提供最高 157 亿美元设备贷款(供应商融资,非股权),年利率 5.5%,可提取至 2029 年 3 月 29 日,最多分 20 期偿还,以所购设备作抵押",
+          "article_title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+          "article_url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 21:08:36 +0000",
+          "added_at": "2026-12-30T22:09:34.672148+00:00"
+        }
+      ]
+    },
+    {
+      "source": "oracle",
+      "target": "jalapeño",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "据 The Information 报道,Oracle 可能用 Broadcom 的贷款购买 Jalapeño 芯片;Oracle 的监管文件未说明具体硬件",
+          "article_title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+          "article_url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 21:08:36 +0000",
+          "added_at": "2026-12-30T22:09:34.672148+00:00"
         }
       ]
     }
@@ -110641,6 +110697,15 @@
       "source_name": "Fight Aging!",
       "published": "Wed, 30 Dec 2026 19:26:10 +0000",
       "added_at": "2026-12-30T20:09:20.538779+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性偏多:Broadcom 向 Oracle 提供最高 157 亿美元、年利率 5.5% 的设备贷款,据报道可能用于购买 OpenAI 自研芯片 Jalapeño,缓解部署资金瓶颈,利好定制芯片、先进封装与 HBM 供应链;但属于供应商循环融资,抵押物用途窄、最终付款人集中在 OpenAI,利空信用质量,且芯片用途未获监管文件确认",
+      "article_title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+      "article_url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 30 Dec 2026 21:08:36 +0000",
+      "added_at": "2026-12-30T22:09:34.955532+00:00"
     }
   ]
 }
