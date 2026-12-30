@@ -36118,6 +36118,36 @@
       "mentions": 1,
       "first_seen": "2026-12-30T15:09:45.273959+00:00",
       "last_seen": "2026-12-30T15:09:45.273959+00:00"
+    },
+    "entrust": {
+      "name": "Entrust",
+      "type": "company",
+      "sectors": [
+        "identity security / cryptography"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T17:09:39.726578+00:00",
+      "last_seen": "2026-12-30T17:09:39.726578+00:00"
+    },
+    "plainid": {
+      "name": "PlainID",
+      "type": "company",
+      "sectors": [
+        "runtime authorization / policy-based access control"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-30T17:09:39.726578+00:00",
+      "last_seen": "2026-12-30T17:09:39.726578+00:00"
     }
   },
   "edges": [
@@ -91946,6 +91976,21 @@
           "added_at": "2026-12-30T15:09:45.273959+00:00"
         }
       ]
+    },
+    {
+      "source": "entrust",
+      "target": "plainid",
+      "type": "acquisition",
+      "evidence": [
+        {
+          "description": "Entrust 收购运行时授权平台 PlainID(金额未披露),与自身身份和密码学能力结合,构建面向 AI agent 的信任层",
+          "article_title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
+          "article_url": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 14:25:03 +0000",
+          "added_at": "2026-12-30T17:09:39.726578+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110569,6 +110614,24 @@
       "source_name": "DataCenterDynamics",
       "published": "Wed, 30 Dec 2026 15:30:45 +0000",
       "added_at": "2026-12-30T16:09:18.002387+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利好:Entrust 收购 PlainID,补上 agent 实时授权这一环,有助于企业放开核心系统权限,受益主要落在身份与访问安全层,对算力只是间接传导;产品指标为公司自述、未经独立验证,金额未披露",
+      "article_title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
+      "article_url": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 30 Dec 2026 14:25:03 +0000",
+      "added_at": "2026-12-30T17:09:40.011883+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "利好但属方向确认:FDA 官员称衰老与长寿为优先事项,ER-100 公布首批部分重编程人体数据(低剂量耐受良好,三人中两人视野有改善迹象),Cyclarity 的 UDP-003 获 IND 扩展至美国;样本极小、监管仍停留在表态。来源为长寿倡导机构社论,存在立场",
+      "article_title": "2026: Rejuvenation Biotechnology Began to Look Like Medicine",
+      "article_url": "https://lifespan.io/2026-rejuvenation-biotechnology-began-to-look-like-medicine/",
+      "source_name": "Lifespan.io",
+      "published": "Wed, 30 Dec 2026 17:00:29 +0000",
+      "added_at": "2026-12-30T17:09:40.583941+00:00"
     }
   ]
 }
