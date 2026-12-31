@@ -282,9 +282,9 @@
         "robot foundation models (GR00T)",
         "GPU/AI 芯片"
       ],
-      "mentions": 224,
+      "mentions": 225,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-31T20:09:57.000614+00:00",
+      "last_seen": "2026-12-31T23:10:48.240260+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -480,9 +480,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 111,
+      "mentions": 112,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-31T20:09:56.402924+00:00"
+      "last_seen": "2026-12-31T23:10:48.240260+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -596,9 +596,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 134,
+      "mentions": 135,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-31T20:09:56.402924+00:00"
+      "last_seen": "2026-12-31T23:10:48.240260+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -922,7 +922,8 @@
         "launch and satellite",
         "launch and satellite broadband",
         "launch and satellite internet",
-        "launch / lunar lander"
+        "launch / lunar lander",
+        "launch / AI infrastructure"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -930,9 +931,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 53,
+      "mentions": 54,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-31T08:09:33.053189+00:00"
+      "last_seen": "2026-12-31T23:10:48.240260+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -1666,7 +1667,8 @@
         "EVs, robotics, energy",
         "EV / energy storage / humanoid robotics",
         "EV / AI chips / robotics",
-        "electric vehicles / humanoid robotics"
+        "electric vehicles / humanoid robotics",
+        "EV / humanoid robotics"
       ],
       "sector_tags": [
         "机器人板块",
@@ -1676,9 +1678,9 @@
       ],
       "hot": "hot",
       "ticker": "TSLA",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-08-06T04:57:08.306288+00:00",
-      "last_seen": "2026-12-29T21:09:46.001946+00:00"
+      "last_seen": "2026-12-31T23:10:48.240260+00:00"
     },
     "figure ai": {
       "name": "Figure AI",
@@ -2170,7 +2172,8 @@
         "cloud / hyperscaler",
         "cloud / custom AI chips",
         "cloud / AI models",
-        "cloud computing"
+        "cloud computing",
+        "frontier AI / cloud"
       ],
       "sector_tags": [
         "edge AI板块",
@@ -2183,9 +2186,9 @@
       ],
       "hot": "hot",
       "ticker": "GOOGL",
-      "mentions": 111,
+      "mentions": 112,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-29T04:09:51.338739+00:00"
+      "last_seen": "2026-12-31T23:10:48.240260+00:00"
     },
     "microchip incorporated": {
       "name": "Microchip Technology Incorporated",
@@ -3102,9 +3105,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 31,
+      "mentions": 32,
       "first_seen": "2026-08-09T05:41:43.146703+00:00",
-      "last_seen": "2026-12-29T23:09:48.208859+00:00"
+      "last_seen": "2026-12-31T23:10:46.515048+00:00"
     },
     "flexiv": {
       "name": "Flexiv",
@@ -4036,9 +4039,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 12,
+      "mentions": 13,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-31T00:10:17.125453+00:00"
+      "last_seen": "2026-12-31T23:10:48.240260+00:00"
     },
     "cursor": {
       "name": "Cursor",
@@ -5509,9 +5512,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-06T06:49:28.119096+00:00",
-      "last_seen": "2026-12-28T17:09:29.142007+00:00"
+      "last_seen": "2026-12-31T23:10:46.515048+00:00"
     },
     "draco": {
       "name": "DRACO",
@@ -36408,6 +36411,51 @@
       "mentions": 1,
       "first_seen": "2026-12-31T20:09:57.000614+00:00",
       "last_seen": "2026-12-31T20:09:57.000614+00:00"
+    },
+    "canadian space agency": {
+      "name": "Canadian Space Agency",
+      "type": "institution",
+      "sectors": [
+        "space agency"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T23:10:46.515048+00:00",
+      "last_seen": "2026-12-31T23:10:46.515048+00:00"
+    },
+    "delta biosciences": {
+      "name": "Delta Biosciences",
+      "type": "company",
+      "sectors": [
+        "space pharmaceutical stability"
+      ],
+      "sector_tags": [
+        "太空经济板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T23:10:46.515048+00:00",
+      "last_seen": "2026-12-31T23:10:46.515048+00:00"
+    },
+    "grok 5": {
+      "name": "Grok 5",
+      "type": "product",
+      "sectors": [
+        "frontier large language model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T23:10:48.240260+00:00",
+      "last_seen": "2026-12-31T23:10:48.240260+00:00"
     }
   },
   "edges": [
@@ -41992,6 +42040,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Thu, 03 Dec 2026 02:10:36 +0000",
           "added_at": "2026-12-03T03:09:28.844253+00:00"
+        },
+        {
+          "description": "根据 5 月签署的协议,Anthropic 租用孟菲斯 Colossus 1 的全部容量",
+          "article_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+          "article_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+          "added_at": "2026-12-31T23:10:48.240260+00:00"
         }
       ]
     },
@@ -65900,6 +65956,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 01 Dec 2026 18:59:25 +0000",
           "added_at": "2026-12-01T19:11:29.973787+00:00"
+        },
+        {
+          "description": "Artificial Analysis 智能指数上 Grok 5 为 60 分,GPT-6.3 Astra 为 61 分",
+          "article_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+          "article_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+          "added_at": "2026-12-31T23:10:48.240260+00:00"
         }
       ]
     },
@@ -92358,6 +92422,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 30 Dec 2026 23:37:16 +0000",
           "added_at": "2026-12-31T00:10:17.125453+00:00"
+        },
+        {
+          "description": "Artificial Analysis 智能指数上 Grok 5 为 60 分,Claude Opus 5.6 为 65 分;SpaceXSI 自称单任务成本更低",
+          "article_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+          "article_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+          "added_at": "2026-12-31T23:10:48.240260+00:00"
         }
       ]
     },
@@ -92613,6 +92685,81 @@
           "source_name": "SiliconANGLE",
           "published": "Thu, 31 Dec 2026 19:33:27 +0000",
           "added_at": "2026-12-31T20:09:57.000614+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "canadian space agency",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "NASA 宇航员 Anil Menon 与加拿大航天局宇航员 Joshua Kutryk 三次出舱,更换空间站 B 冷却回路的故障泵模块",
+          "article_title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 31 Dec 2026 22:26:38 +0000",
+          "added_at": "2026-12-31T23:10:46.515048+00:00"
+        }
+      ]
+    },
+    {
+      "source": "delta biosciences",
+      "target": "european space agency",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方合作开展 Compound Degradation 实验,在空间站 Columbus 舱内存放 134 种药用化合物,最长 32 个月",
+          "article_title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+          "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+          "source_name": "NASASpaceFlight.com",
+          "published": "Thu, 31 Dec 2026 22:26:38 +0000",
+          "added_at": "2026-12-31T23:10:46.515048+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacexai",
+      "target": "grok 5",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "SpaceXSI(原 SpaceXAI/xAI)推出 Grok 5 测试版,1.8 万亿参数的循环式 Transformer 模型",
+          "article_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+          "article_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+          "added_at": "2026-12-31T23:10:48.240260+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "spacexai",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Grok 5 在 22 万块 Nvidia GPU 上训练 11 天,集群包含 GB300 NVL72 机架",
+          "article_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+          "article_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+          "added_at": "2026-12-31T23:10:48.240260+00:00"
+        }
+      ]
+    },
+    {
+      "source": "spacexai",
+      "target": "alphabet",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "Artificial Analysis 智能指数上 Grok 5 为 60 分,Gemini 4 Neon 为 59 分",
+          "article_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+          "article_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+          "added_at": "2026-12-31T23:10:48.240260+00:00"
         }
       ]
     }
@@ -111436,6 +111583,69 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 31 Dec 2026 21:09:19 +0000",
       "added_at": "2026-12-31T22:09:28.781697+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "短期风险解除:空间站三次出舱换泵后恢复双冷却回路,一月 Starliner-1 与三月乘组轮换暂不受冷却问题影响;中长期偏提醒:一个卡住的小零件就让维修用满三次出舱,大型在轨设施的运维成本容易被低估",
+      "article_title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Thu, 31 Dec 2026 22:26:38 +0000",
+      "added_at": "2026-12-31T23:10:46.806863+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "需求侧佐证而非直接利好:换泵仍依赖宇航员现场处理卡死接头这类非标准情况,说明空间维修机器人有需求,但技术尚未到位,也没有带来新订单",
+      "article_title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+      "article_url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+      "source_name": "NASASpaceFlight.com",
+      "published": "Thu, 31 Dec 2026 22:26:38 +0000",
+      "added_at": "2026-12-31T23:10:47.103314+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "分化:精炼铜进口关税 1 月 1 日起 15%、计划一年后翻倍到 30%,抬高电网扩容、变压器和储能项目的材料成本;相对受益的是本土铜资源和高压、低铜耗的配电方案",
+      "article_title": "US to set 15% tariff on refined copper imports",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 31 Dec 2026 22:30:31 +0000",
+      "added_at": "2026-12-31T23:10:47.655668+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "温和利空:铜占 AI 数据中心总投资比例远低于 GPU,不改变建设决定,但供电设备本是工期短板,成本和采购不确定性会让它更紧",
+      "article_title": "US to set 15% tariff on refined copper imports",
+      "article_url": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 31 Dec 2026 22:30:31 +0000",
+      "added_at": "2026-12-31T23:10:47.947528+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "分化:Grok 5 在 22 万块 GPU 上训练 11 天,循环式架构用计算换参数,利好 GPU、互联等基础设施层;但厂商自称单任务成本约为 Claude Opus 5.6 的四分之一多(未经独立验证),价格竞争对模型 API 层偏利空",
+      "article_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+      "article_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+      "added_at": "2026-12-31T23:10:48.543072+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "间接利好:训练集群机架中位功率达到额定的 86%,高负荷持续运行需要实打实的稳定供电和散热余量,而不只是装机容量(厂商数据,未经独立验证)",
+      "article_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+      "article_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+      "added_at": "2026-12-31T23:10:48.838763+00:00"
+    },
+    {
+      "sector": "机器人板块",
+      "description": "很早期的正面信号:TeslaBench 覆盖 Optimus 嵌入式软件工作,说明 AI 编程进入机器人底层软件开发流程;但为关联公司自测,测的是写代码而非机器人操作能力",
+      "article_title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+      "article_url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+      "added_at": "2026-12-31T23:10:49.131122+00:00"
     }
   ]
 }
