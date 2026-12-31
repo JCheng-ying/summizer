@@ -34855,16 +34855,17 @@
       "name": "Xcel Energy",
       "type": "company",
       "sectors": [
-        "electric utility"
+        "electric utility",
+        "regulated electric utility"
       ],
       "sector_tags": [
         "能源板块"
       ],
       "hot": null,
       "ticker": "XEL",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-24T02:58:32.929386+00:00",
-      "last_seen": "2026-12-24T02:58:32.929386+00:00"
+      "last_seen": "2026-12-31T17:09:25.689524+00:00"
     },
     "futureenergy ireland": {
       "name": "FutureEnergy Ireland",
@@ -111092,6 +111093,24 @@
       "source_name": "Fight Aging!",
       "published": "Thu, 31 Dec 2026 11:11:38 +0000",
       "added_at": "2026-12-31T12:09:24.702205+00:00"
+    },
+    {
+      "sector": "能源板块",
+      "description": "利好:Xcel Energy 与未具名云厂商签20年供电协议,配套约4.4GW新增发电资源(3GW自有、1.4GW购电)、约80亿美元新增投资,由客户在协议期内承担成本,降低了公用事业扩建的风险;但监管申请要到2027年,电源类型和地点均未披露",
+      "article_title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "article_url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 31 Dec 2026 17:03:00 +0000",
+      "added_at": "2026-12-31T17:09:25.974076+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "中性偏利好:至少有一家云厂商愿意签20年供电长约,说明对长期算力需求仍有信心;但电力成本变成长期固定负担,将来需求放缓时可收缩的余地更小",
+      "article_title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "article_url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 31 Dec 2026 17:03:00 +0000",
+      "added_at": "2026-12-31T17:09:26.263118+00:00"
     }
   ]
 }
