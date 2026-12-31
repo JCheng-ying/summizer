@@ -927,9 +927,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 52,
+      "mentions": 53,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-31T02:09:22.785497+00:00"
+      "last_seen": "2026-12-31T08:09:33.053189+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -3689,9 +3689,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-08-15T06:02:52.655875+00:00",
-      "last_seen": "2026-11-20T16:12:06.408374+00:00"
+      "last_seen": "2026-12-31T08:09:33.053189+00:00"
     },
     "sfera": {
       "name": "Sfera Technologies",
@@ -7112,9 +7112,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-10T05:12:46.233917+00:00",
-      "last_seen": "2026-11-10T05:12:46.233917+00:00"
+      "last_seen": "2026-12-31T08:09:33.053189+00:00"
     },
     "orca aerospace": {
       "name": "Orca Aerospace",
@@ -7143,9 +7143,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-10T05:12:46.233917+00:00",
-      "last_seen": "2026-11-10T05:12:46.233917+00:00"
+      "last_seen": "2026-12-31T08:09:33.053189+00:00"
     },
     "andreessen horowitz": {
       "name": "Andreessen Horowitz",
@@ -9055,9 +9055,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-13T17:11:09.897564+00:00",
-      "last_seen": "2026-11-13T17:11:09.897564+00:00"
+      "last_seen": "2026-12-31T08:09:33.053189+00:00"
     },
     "capnamic": {
       "name": "Capnamic",
@@ -21911,9 +21911,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-02T22:10:25.735274+00:00",
-      "last_seen": "2026-12-02T22:10:25.735274+00:00"
+      "last_seen": "2026-12-31T08:09:33.053189+00:00"
     },
     "qubit pharmaceuticals": {
       "name": "Qubit Pharmaceuticals",
@@ -45303,6 +45303,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Mon, 09 Nov 2026 13:30:30 +0000",
           "added_at": "2026-11-10T05:12:46.233917+00:00"
+        },
+        {
+          "description": "Orbital Compute 与 Reflex Aerospace 合作,由有飞行经验的后者负责卫星工程",
+          "article_title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+          "article_url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 31 Dec 2026 08:00:48 +0000",
+          "added_at": "2026-12-31T08:09:33.053189+00:00"
         }
       ]
     },
@@ -92206,6 +92214,51 @@
           "added_at": "2026-12-31T03:09:24.044744+00:00"
         }
       ]
+    },
+    {
+      "source": "endurosat",
+      "target": "neuralsat",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "EnduroSat 为 NeuralSat 首颗卫星 Neuron-0 提供标准 16U 平台并负责端到端任务",
+          "article_title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+          "article_url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 31 Dec 2026 08:00:48 +0000",
+          "added_at": "2026-12-31T08:09:33.053189+00:00"
+        }
+      ]
+    },
+    {
+      "source": "neuralsat",
+      "target": "spacex",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Neuron-0 计划 2027 年第四季度搭乘 SpaceX Transporter-22 猎鹰 9 号拼车任务发射",
+          "article_title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+          "article_url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 31 Dec 2026 08:00:48 +0000",
+          "added_at": "2026-12-31T08:09:33.053189+00:00"
+        }
+      ]
+    },
+    {
+      "source": "neuralsat",
+      "target": "atmos space cargo",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "双方签署谅解备忘录,探索在 2028 年 Phoenix 2 任务上使用 NeuralSat 的在轨处理与中继能力",
+          "article_title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+          "article_url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+          "source_name": "DataCenterDynamics",
+          "published": "Thu, 31 Dec 2026 08:00:48 +0000",
+          "added_at": "2026-12-31T08:09:33.053189+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110928,6 +110981,24 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 31 Dec 2026 02:45:52 +0000",
       "added_at": "2026-12-31T03:09:24.351045+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "偏利好:NeuralSat 把首颗轨道计算中继卫星 Neuron-0 的平台和任务外包给 EnduroSat,并搭乘 SpaceX 拼车发射,说明轨道算力的验证需求正在变成平台和发射的实际合同,先受益的是标准化卫星平台商;但合同金额未披露,72 颗星座的后续资金没有着落",
+      "article_title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+      "article_url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 31 Dec 2026 08:00:48 +0000",
+      "added_at": "2026-12-31T08:09:33.351212+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "方向上偏利好:16U 平台体积和功耗有限,在轨处理只能依靠低功耗边缘推理,但单颗验证星带来的芯片需求可以忽略,且载荷尚未在轨验证",
+      "article_title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+      "article_url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+      "source_name": "DataCenterDynamics",
+      "published": "Thu, 31 Dec 2026 08:00:48 +0000",
+      "added_at": "2026-12-31T08:09:33.640165+00:00"
     }
   ]
 }
