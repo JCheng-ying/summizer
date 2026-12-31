@@ -927,9 +927,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 51,
+      "mentions": 52,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-31T00:10:17.125453+00:00"
+      "last_seen": "2026-12-31T02:09:22.785497+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -19098,13 +19098,14 @@
       ],
       "sector_tags": [
         "AI板块",
-        "量子计算板块"
+        "量子计算板块",
+        "太空经济板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 7,
+      "mentions": 8,
       "first_seen": "2026-11-26T15:43:08.919154+00:00",
-      "last_seen": "2026-12-24T03:49:37.768047+00:00"
+      "last_seen": "2026-12-31T02:09:22.785497+00:00"
     },
     "rbc signals": {
       "name": "RBC Signals",
@@ -92175,6 +92176,21 @@
           "added_at": "2026-12-31T00:10:17.707064+00:00"
         }
       ]
+    },
+    {
+      "source": "us air force",
+      "target": "spacex",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "SpaceX 称其与美国空军的合同为乌克兰军方提供 Starshield 接入,只允许通信用途、不包括无人机作战,并据此设置 80 英里/小时限速",
+          "article_title": "Russia reportedly threatened to target Starlink satellites over drone strikes",
+          "article_url": "https://siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 01:17:44 +0000",
+          "added_at": "2026-12-31T02:09:22.785497+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110879,6 +110895,15 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 30 Dec 2026 23:30:45 +0000",
       "added_at": "2026-12-31T00:10:18.595201+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "分化:据《华尔街日报》援引两名俄罗斯前官员,俄方曾私下威胁打击 Starlink 卫星(克里姆林宫否认,未经证实),瓶颈是私营运营商独自承担国家级安全风险;偏利好政府自有军用星座、太空态势感知与抗干扰通信、第二来源的主权星座,对同时服务军民两端的商业星座(SpaceX 首当其冲)则是风险溢价上升",
+      "article_title": "Russia reportedly threatened to target Starlink satellites over drone strikes",
+      "article_url": "https://siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 31 Dec 2026 01:17:44 +0000",
+      "added_at": "2026-12-31T02:09:23.066226+00:00"
     }
   ]
 }
