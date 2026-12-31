@@ -593,9 +593,9 @@
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 132,
+      "mentions": 133,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-30T12:09:41.133280+00:00"
+      "last_seen": "2026-12-31T00:10:17.125453+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -927,9 +927,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 50,
+      "mentions": 51,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-29T23:09:48.208859+00:00"
+      "last_seen": "2026-12-31T00:10:17.125453+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -3182,9 +3182,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-08-09T05:41:43.641813+00:00",
-      "last_seen": "2026-12-22T14:10:31.231692+00:00"
+      "last_seen": "2026-12-31T00:10:17.707064+00:00"
     },
     "deepseek": {
       "name": "DeepSeek",
@@ -4024,7 +4024,8 @@
         "foundation models / Grok chatbot",
         "frontier AI",
         "AI lab",
-        "AI models and data centers"
+        "AI models and data centers",
+        "frontier AI models / AI compute"
       ],
       "sector_tags": [
         "AI板块",
@@ -4032,9 +4033,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-23T05:51:54.682460+00:00",
-      "last_seen": "2026-12-30T08:09:29.916830+00:00"
+      "last_seen": "2026-12-31T00:10:17.125453+00:00"
     },
     "cursor": {
       "name": "Cursor",
@@ -23873,7 +23874,8 @@
       "sectors": [
         "US signals intelligence / cybersecurity agency",
         "signals intelligence",
-        "intelligence"
+        "intelligence",
+        "signals intelligence / cybersecurity"
       ],
       "sector_tags": [
         "量子计算板块",
@@ -23881,9 +23883,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-12-07T02:10:29.592844+00:00",
-      "last_seen": "2026-12-17T18:11:04.775367+00:00"
+      "last_seen": "2026-12-31T00:10:17.707064+00:00"
     },
     "qinetiq": {
       "name": "QinetiQ",
@@ -36150,6 +36152,49 @@
       "mentions": 1,
       "first_seen": "2026-12-30T17:09:39.726578+00:00",
       "last_seen": "2026-12-30T17:09:39.726578+00:00"
+    },
+    "atreides management": {
+      "name": "Atreides Management",
+      "type": "company",
+      "sectors": [
+        "investment management"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T00:10:17.125453+00:00",
+      "last_seen": "2026-12-31T00:10:17.125453+00:00"
+    },
+    "cybersecurity and infrastructure security agency cisa": {
+      "name": "Cybersecurity and Infrastructure Security Agency (CISA)",
+      "type": "institution",
+      "sectors": [
+        "cybersecurity agency"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T00:10:17.707064+00:00",
+      "last_seen": "2026-12-31T00:10:17.707064+00:00"
+    },
+    "office of the national cyber director oncd": {
+      "name": "Office of the National Cyber Director (ONCD)",
+      "type": "institution",
+      "sectors": [
+        "cyber policy"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T00:10:17.707064+00:00",
+      "last_seen": "2026-12-31T00:10:17.707064+00:00"
     }
   },
   "edges": [
@@ -45119,6 +45164,14 @@
           "source_name": "DataCenterDynamics",
           "published": "Wed, 11 Nov 2026 12:19:07 +0000",
           "added_at": "2026-11-12T04:06:41.415270+00:00"
+        },
+        {
+          "description": "文章称双方云合同每月价值 31 亿美元,SpaceX 是 Anthropic 最大的基础设施供应商之一",
+          "article_title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+          "article_url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 23:37:16 +0000",
+          "added_at": "2026-12-31T00:10:17.125453+00:00"
         }
       ]
     },
@@ -92047,6 +92100,81 @@
           "added_at": "2026-12-30T22:09:34.672148+00:00"
         }
       ]
+    },
+    {
+      "source": "spacexai",
+      "target": "anthropic",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "据《纽约时报》援引知情人士,xAI 员工曾用 Claude 输出改进竞品模型 Grok(蒸馏),Anthropic 封锁并通知 SpaceX 管理层;马斯克称争议已迅速解决",
+          "article_title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+          "article_url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 23:37:16 +0000",
+          "added_at": "2026-12-31T00:10:17.125453+00:00"
+        }
+      ]
+    },
+    {
+      "source": "atreides management",
+      "target": "spacex",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "文章称 Atreides Management 是 SpaceX 的投资方",
+          "article_title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+          "article_url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 23:37:16 +0000",
+          "added_at": "2026-12-31T00:10:17.125453+00:00"
+        }
+      ]
+    },
+    {
+      "source": "national security agency",
+      "target": "cybersecurity and infrastructure security agency cisa",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "与 NIST、ODNI、ONCD 共同发布联合声明,点名受 AI 实验室数学发现影响最大的四类公钥密码",
+          "article_title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+          "article_url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 23:30:45 +0000",
+          "added_at": "2026-12-31T00:10:17.707064+00:00"
+        }
+      ]
+    },
+    {
+      "source": "cybersecurity and infrastructure security agency cisa",
+      "target": "nist",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "预计未来几天共同就加速向后量子密码迁移发布进一步指引",
+          "article_title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+          "article_url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 23:30:45 +0000",
+          "added_at": "2026-12-31T00:10:17.707064+00:00"
+        }
+      ]
+    },
+    {
+      "source": "office of the national cyber director oncd",
+      "target": "national security agency",
+      "type": "partnership",
+      "evidence": [
+        {
+          "description": "12 月 2 日首份声明和本次后续声明的共同发布机构",
+          "article_title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+          "article_url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+          "source_name": "SiliconANGLE",
+          "published": "Wed, 30 Dec 2026 23:30:45 +0000",
+          "added_at": "2026-12-31T00:10:17.707064+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110715,6 +110843,42 @@
       "source_name": "SiliconANGLE",
       "published": "Wed, 30 Dec 2026 22:24:59 +0000",
       "added_at": "2026-12-30T23:09:20.268061+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "分化:据《纽约时报》援引知情人士,SpaceX 员工用 Claude 输出蒸馏训练 Grok,但双方每月 31 亿美元的算力合同未见中断,说明算力供需黏性强于竞争关系,利好算力基础设施和合规的后训练数据供应;对闭源模型公司偏负面,能力领先窗口可能被蒸馏缩短、防护成本上升;占比数据来自利益相关方,未经独立验证",
+      "article_title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+      "article_url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 30 Dec 2026 23:37:16 +0000",
+      "added_at": "2026-12-31T00:10:17.417352+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "利好量子安全细分方向:美国五家机构点名 DSA、弃用 DH 群组、配对密码以及 P-256/Ed25519 等椭圆曲线,瓶颈从不知道弱点在哪转为执行替换,利好平台级升级、密码资产盘点与证书管理、HSM 和安全芯片;但风险来自 AI 数学发现而非量子硬件进展,对量子计算硬件中性",
+      "article_title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+      "article_url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 30 Dec 2026 23:30:45 +0000",
+      "added_at": "2026-12-31T00:10:18.014454+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "两面:官方声明确认前沿 AI 实验室的数学发现足以影响现役公钥密码,是对模型能力的背书;但也强化了把 AI 密码研究纳入国家安全管控的理由,监管压力更难放松",
+      "article_title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+      "article_url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 30 Dec 2026 23:30:45 +0000",
+      "added_at": "2026-12-31T00:10:18.304496+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "较弱的双向影响:边缘设备安全启动和固件签名大量使用 P-256 类曲线,点名会推动新一代芯片内置后量子算法和可更新信任根,利好安全芯片更新;已部署且无法更新的设备则成为负担",
+      "article_title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+      "article_url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 30 Dec 2026 23:30:45 +0000",
+      "added_at": "2026-12-31T00:10:18.595201+00:00"
     }
   ]
 }
