@@ -279,11 +279,12 @@
         "GPU / AI compute / robotics simulation",
         "accelerated computing",
         "GPU / AI computing",
-        "robot foundation models (GR00T)"
+        "robot foundation models (GR00T)",
+        "GPU/AI 芯片"
       ],
-      "mentions": 223,
+      "mentions": 224,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-30T22:09:34.672148+00:00",
+      "last_seen": "2026-12-31T20:09:57.000614+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -469,7 +470,8 @@
         "AI lab",
         "foundation models / consumer AI agents",
         "与Retro合作的GPT-4b micro蛋白质设计模型",
-        "foundation models / AI devices"
+        "foundation models / AI devices",
+        "前沿大模型"
       ],
       "sector_tags": [
         "AI板块",
@@ -478,9 +480,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 110,
+      "mentions": 111,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-30T22:09:34.672148+00:00"
+      "last_seen": "2026-12-31T20:09:56.402924+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -586,16 +588,17 @@
         "frontier LLM",
         "foundation models / AI agents",
         "AI models",
-        "frontier AI"
+        "frontier AI",
+        "前沿大模型"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "ANT",
-      "mentions": 133,
+      "mentions": 134,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-31T00:10:17.125453+00:00"
+      "last_seen": "2026-12-31T20:09:56.402924+00:00"
     },
     "broadcom": {
       "name": "Broadcom Inc.",
@@ -11823,7 +11826,8 @@
         "AI servers / networking",
         "enterprise servers / private cloud / AI infrastructure",
         "HPC / AI infrastructure",
-        "HPC / servers"
+        "HPC / servers",
+        "服务器与企业 AI 基础设施"
       ],
       "sector_tags": [
         "AI板块",
@@ -11831,9 +11835,9 @@
       ],
       "hot": "hot",
       "ticker": "HPE",
-      "mentions": 13,
+      "mentions": 14,
       "first_seen": "2026-11-17T15:11:12.258072+00:00",
-      "last_seen": "2026-12-24T11:10:02.087717+00:00"
+      "last_seen": "2026-12-31T20:09:57.000614+00:00"
     },
     "lux": {
       "name": "Lux",
@@ -36389,6 +36393,21 @@
       "mentions": 1,
       "first_seen": "2026-12-31T19:09:38.963321+00:00",
       "last_seen": "2026-12-31T19:09:38.963321+00:00"
+    },
+    "era4": {
+      "name": "Era4",
+      "type": "company",
+      "sectors": [
+        "英国本土 AI 基础设施"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T20:09:57.000614+00:00",
+      "last_seen": "2026-12-31T20:09:57.000614+00:00"
     }
   },
   "edges": [
@@ -37634,6 +37653,14 @@
           "source_name": "SiliconANGLE",
           "published": "Tue, 29 Dec 2026 03:32:20 +0000",
           "added_at": "2026-12-29T04:09:51.338739+00:00"
+        },
+        {
+          "description": "据 TechCrunch 转述《纽约时报》,OpenAI 的 AI agent 用“张量几何”方法攻克黎曼猜想,比 Anthropic 研究员用 Claude 宣布的证明晚三周、路线不同,双方对功劳归属有争论",
+          "article_title": "AI is coming up with math that even experts find strange",
+          "article_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 31 Dec 2026 19:27:58 +0000",
+          "added_at": "2026-12-31T20:09:56.402924+00:00"
         }
       ]
     },
@@ -92558,6 +92585,36 @@
           "added_at": "2026-12-31T19:09:38.963321+00:00"
         }
       ]
+    },
+    {
+      "source": "hewlett packard enterprise",
+      "target": "era4",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "HPE 为 Era4 位于英国 Chesterfield 的站点供应搭载 Nvidia B300 的系统(原文为 HPE 赞助的视频系列)",
+          "article_title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+          "article_url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 19:33:27 +0000",
+          "added_at": "2026-12-31T20:09:57.000614+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "era4",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Era4 的 Chesterfield 站点依赖 Nvidia B300 系统,由 HPE 供应,海外芯片是其已计入商业模式的外部依赖",
+          "article_title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+          "article_url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 19:33:27 +0000",
+          "added_at": "2026-12-31T20:09:57.000614+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -111352,6 +111409,24 @@
       "source_name": "TechCrunch - AI",
       "published": "Thu, 31 Dec 2026 18:30:00 +0000",
       "added_at": "2026-12-31T19:09:39.307092+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "弱利好:据报道 OpenAI 的 agent 把同一套“张量几何”方法从芯片逻辑电路问题迁移到代数再到黎曼猜想,支撑前沿模型能力叙事和长时间推理的算力需求;但这是二手转述,文中未说明验证情况,数学家也尚未完全理解,离收入还远",
+      "article_title": "AI is coming up with math that even experts find strange",
+      "article_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "added_at": "2026-12-31T20:09:56.689105+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "弱利好治理软件和本地 AI 基础设施层:theCUBE 访谈的 11 位买家中 9 位希望推理留在主权边界内,只有 4 位部署或试点,7 位没测试过断网、密钥吊销或退出方案,瓶颈是可验证的控制能力。样本很小,且内容由 HPE 赞助,未经独立验证",
+      "article_title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+      "article_url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 31 Dec 2026 19:33:27 +0000",
+      "added_at": "2026-12-31T20:09:57.302726+00:00"
     }
   ]
 }
