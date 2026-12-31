@@ -7151,16 +7151,17 @@
       "name": "Andreessen Horowitz",
       "type": "company",
       "sectors": [
-        "venture capital"
+        "venture capital",
+        "风险投资"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 10,
+      "mentions": 11,
       "first_seen": "2026-11-10T05:12:46.233917+00:00",
-      "last_seen": "2026-12-15T23:10:06.490655+00:00"
+      "last_seen": "2026-12-31T19:09:38.963321+00:00"
     },
     "metr": {
       "name": "METR",
@@ -9725,32 +9726,34 @@
       "type": "company",
       "sectors": [
         "consumer AI chatbot",
-        "consumer companion chatbot"
+        "consumer companion chatbot",
+        "消费级 AI 角色聊天"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-14T18:10:00.752904+00:00",
-      "last_seen": "2026-11-25T21:47:16.077532+00:00"
+      "last_seen": "2026-12-31T19:09:38.963321+00:00"
     },
     "the walt disney": {
       "name": "The Walt Disney Company",
       "type": "company",
       "sectors": [
         "media & entertainment IP",
-        "media / entertainment"
+        "media / entertainment",
+        "娱乐/IP"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": "hot",
       "ticker": "DIS",
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-14T18:10:00.752904+00:00",
-      "last_seen": "2026-11-25T21:47:16.077532+00:00"
+      "last_seen": "2026-12-31T19:09:38.963321+00:00"
     },
     "humane": {
       "name": "Humane",
@@ -18878,14 +18881,17 @@
       "name": "Smirks and Pangs Acquisition LLC",
       "type": "company",
       "sectors": [
-        "anonymous bidder for chat data"
+        "anonymous bidder for chat data",
+        "Character.ai 消费者平台收购方"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T21:47:16.077532+00:00",
-      "last_seen": "2026-11-25T21:47:16.077532+00:00"
+      "last_seen": "2026-12-31T19:09:38.963321+00:00"
     },
     "cognition ai": {
       "name": "Cognition AI",
@@ -23860,14 +23866,17 @@
       "name": "M13",
       "type": "company",
       "sectors": [
-        "venture capital"
+        "venture capital",
+        "风险投资"
       ],
-      "sector_tags": [],
+      "sector_tags": [
+        "AI板块"
+      ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-06T22:09:56.113720+00:00",
-      "last_seen": "2026-12-06T22:09:56.113720+00:00"
+      "last_seen": "2026-12-31T19:09:38.963321+00:00"
     },
     "national security agency": {
       "name": "National Security Agency",
@@ -36335,6 +36344,51 @@
       "mentions": 1,
       "first_seen": "2026-12-31T18:09:53.672889+00:00",
       "last_seen": "2026-12-31T18:09:53.672889+00:00"
+    },
+    "mem": {
+      "name": "Mem",
+      "type": "company",
+      "sectors": [
+        "AI 笔记应用"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T19:09:38.963321+00:00",
+      "last_seen": "2026-12-31T19:09:38.963321+00:00"
+    },
+    "openai startup fund": {
+      "name": "OpenAI Startup Fund",
+      "type": "company",
+      "sectors": [
+        "风险投资"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T19:09:38.963321+00:00",
+      "last_seen": "2026-12-31T19:09:38.963321+00:00"
+    },
+    "sitch": {
+      "name": "Sitch",
+      "type": "company",
+      "sectors": [
+        "AI 约会匹配应用"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T19:09:38.963321+00:00",
+      "last_seen": "2026-12-31T19:09:38.963321+00:00"
     }
   },
   "edges": [
@@ -62362,6 +62416,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 25 Nov 2026 17:35:58 +0000",
           "added_at": "2026-11-25T21:47:16.077532+00:00"
+        },
+        {
+          "description": "2026 年 12 月法院批准其以超过 3200 万美元收购 Character.ai 消费者平台,18 岁以下用户账户及数据不转移,预计 12 月 31 日前后交割",
+          "article_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "article_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+          "added_at": "2026-12-31T19:09:38.963321+00:00"
         }
       ]
     },
@@ -62377,6 +62439,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Wed, 25 Nov 2026 17:35:58 +0000",
           "added_at": "2026-11-25T21:47:16.077532+00:00"
+        },
+        {
+          "description": "法院批准 2000 万美元交易,Disney 获得 Character.ai 部分知识产权的非独家永久授权及某些法律索赔权",
+          "article_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "article_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+          "added_at": "2026-12-31T19:09:38.963321+00:00"
         }
       ]
     },
@@ -92443,6 +92513,51 @@
           "added_at": "2026-12-31T18:09:53.672889+00:00"
         }
       ]
+    },
+    {
+      "source": "openai startup fund",
+      "target": "mem",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "Mem 是 OpenAI Startup Fund 最早四笔投资之一,将于 2027 年 1 月 15 日关闭",
+          "article_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "article_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+          "added_at": "2026-12-31T19:09:38.963321+00:00"
+        }
+      ]
+    },
+    {
+      "source": "andreessen horowitz",
+      "target": "sitch",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "据报道参与 AI 约会应用 Sitch 共 900 万美元融资,该应用 2026 年底关闭",
+          "article_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "article_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+          "added_at": "2026-12-31T19:09:38.963321+00:00"
+        }
+      ]
+    },
+    {
+      "source": "m13",
+      "target": "sitch",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "据报道参与 AI 约会应用 Sitch 共 900 万美元融资,该应用 2026 年底关闭",
+          "article_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "article_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source_name": "TechCrunch - AI",
+          "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+          "added_at": "2026-12-31T19:09:38.963321+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -111228,6 +111343,15 @@
       "source_name": "Fight Aging!",
       "published": "Thu, 31 Dec 2026 17:04:30 +0000",
       "added_at": "2026-12-31T18:09:53.959294+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "独立消费类 AI 应用层偏利空、平台与基础设施层中性:Character.ai 破产出售获批,平台 3200 多万美元加 Disney 授权 2000 万美元,仅约为 2023 年 10 亿美元估值的二十分之一;Mem、Sitch 年底关停,瓶颈在付费留存和持续融资。清单只收录失败案例,不能推算整体失败率",
+      "article_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "article_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source_name": "TechCrunch - AI",
+      "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "added_at": "2026-12-31T19:09:39.307092+00:00"
     }
   ]
 }
