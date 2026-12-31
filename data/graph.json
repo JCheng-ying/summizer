@@ -36196,6 +36196,51 @@
       "mentions": 1,
       "first_seen": "2026-12-31T00:10:17.707064+00:00",
       "last_seen": "2026-12-31T00:10:17.707064+00:00"
+    },
+    "hong kong polytechnic university": {
+      "name": "Hong Kong Polytechnic University",
+      "type": "institution",
+      "sectors": [
+        "chip-based QKD research"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T11:09:23.271142+00:00",
+      "last_seen": "2026-12-31T11:09:23.271142+00:00"
+    },
+    "china mobile hong kong": {
+      "name": "China Mobile Hong Kong",
+      "type": "company",
+      "sectors": [
+        "telecom operator"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T11:09:23.271142+00:00",
+      "last_seen": "2026-12-31T11:09:23.271142+00:00"
+    },
+    "hong kong broadband network": {
+      "name": "Hong Kong Broadband Network",
+      "type": "company",
+      "sectors": [
+        "telecom operator"
+      ],
+      "sector_tags": [
+        "量子计算板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T11:09:23.271142+00:00",
+      "last_seen": "2026-12-31T11:09:23.271142+00:00"
     }
   },
   "edges": [
@@ -92259,6 +92304,36 @@
           "added_at": "2026-12-31T08:09:33.053189+00:00"
         }
       ]
+    },
+    {
+      "source": "hong kong polytechnic university",
+      "target": "china mobile hong kong",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方合作在香港现有商用光纤上建立150公里量子芯片加密网络(QKD+PQC+AES),目前处于部署测试阶段",
+          "article_title": "Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network",
+          "article_url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 31 Dec 2026 09:48:45 +0000",
+          "added_at": "2026-12-31T11:09:23.271142+00:00"
+        }
+      ]
+    },
+    {
+      "source": "hong kong polytechnic university",
+      "target": "hong kong broadband network",
+      "type": "research_collaboration",
+      "evidence": [
+        {
+          "description": "双方合作在香港现有商用光纤上建立150公里量子芯片加密网络(QKD+PQC+AES),目前处于部署测试阶段",
+          "article_title": "Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network",
+          "article_url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+          "source_name": "The Quantum Insider",
+          "published": "Thu, 31 Dec 2026 09:48:45 +0000",
+          "added_at": "2026-12-31T11:09:23.271142+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110999,6 +111074,15 @@
       "source_name": "DataCenterDynamics",
       "published": "Thu, 31 Dec 2026 08:00:48 +0000",
       "added_at": "2026-12-31T08:09:33.640165+00:00"
+    },
+    {
+      "sector": "量子计算板块",
+      "description": "小幅利好:理大与中国移动香港、香港宽频在商用光纤上建成150公里芯片级QKD+PQC混合加密网络,量子通信进入运营商真实网络,并有香港银行业2030年量子安全准备目标作为需求背景;但属校方新闻稿、未经独立验证,未披露成码率和付费客户,且与量子计算机本身进展无关",
+      "article_title": "Hong Kong PolyU Establishes 150-Kilometer Quantum Encryption Network",
+      "article_url": "https://thequantuminsider.com/2026/12/31/hong-kong-polyu-establishes-150-kilometer-quantum-encryption-network/",
+      "source_name": "The Quantum Insider",
+      "published": "Thu, 31 Dec 2026 09:48:45 +0000",
+      "added_at": "2026-12-31T11:09:23.560953+00:00"
     }
   ]
 }
