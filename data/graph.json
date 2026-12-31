@@ -6555,9 +6555,9 @@
       ],
       "hot": "hot",
       "ticker": "ASML",
-      "mentions": 4,
+      "mentions": 5,
       "first_seen": "2026-11-09T06:06:07.837516+00:00",
-      "last_seen": "2026-12-03T16:11:30.518112+00:00"
+      "last_seen": "2026-12-31T03:09:24.044744+00:00"
     },
     "powerchip semiconductor manufacturing": {
       "name": "Powerchip Semiconductor Manufacturing Corporation",
@@ -6588,9 +6588,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 5,
+      "mentions": 6,
       "first_seen": "2026-11-09T06:06:07.837516+00:00",
-      "last_seen": "2026-12-28T03:09:51.259897+00:00"
+      "last_seen": "2026-12-31T03:09:24.044744+00:00"
     },
     "equinix": {
       "name": "Equinix",
@@ -92191,6 +92191,21 @@
           "added_at": "2026-12-31T02:09:22.785497+00:00"
         }
       ]
+    },
+    {
+      "source": "asml",
+      "target": "sk hynix",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "SK hynix 计划未来两年向 ASML 采购约 69.54 亿美元的 DUV 与 EUV 光刻机,用于韩国龙仁新工厂,设备希望在 2028 年初前到位,按台交付付款",
+          "article_title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+          "article_url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
+          "source_name": "SiliconANGLE",
+          "published": "Thu, 31 Dec 2026 02:45:52 +0000",
+          "added_at": "2026-12-31T03:09:24.044744+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -110904,6 +110919,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 31 Dec 2026 01:17:44 +0000",
       "added_at": "2026-12-31T02:09:23.066226+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "利好:SK hynix 向 ASML 采购约 69.54 亿美元 DUV/EUV 光刻机装备龙仁新厂,瓶颈从存储产能上移到光刻机交期,偏利好 ASML 及配套设备商,也确认 AI 存储需求可见度到 2028 年;但新产能集中在 2028 年前后释放,若届时 AI 资本开支放慢有过剩风险",
+      "article_title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+      "article_url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 31 Dec 2026 02:45:52 +0000",
+      "added_at": "2026-12-31T03:09:24.351045+00:00"
     }
   ]
 }
