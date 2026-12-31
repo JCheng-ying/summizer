@@ -30644,46 +30644,49 @@
       "name": "Altos Labs",
       "type": "company",
       "sectors": [
-        "细胞重编程/抗衰老研究(未披露临床候选药)"
+        "细胞重编程/抗衰老研究(未披露临床候选药)",
+        "细胞重编程/抗衰老研究"
       ],
       "sector_tags": [
         "长寿生物医药板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-17T08:45:20.015450+00:00",
-      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
     },
     "retro biosciences": {
       "name": "Retro Biosciences",
       "type": "company",
       "sectors": [
-        "自噬/重编程长寿药物,Alzheimer's一期试验"
+        "自噬/重编程长寿药物,Alzheimer's一期试验",
+        "自噬/重编程长寿药物"
       ],
       "sector_tags": [
         "长寿生物医药板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-17T08:45:20.015450+00:00",
-      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
     },
     "newlimit": {
       "name": "NewLimit",
       "type": "company",
       "sectors": [
-        "表观遗传重编程,2027年首个人体试验"
+        "表观遗传重编程,2027年首个人体试验",
+        "表观遗传重编程"
       ],
       "sector_tags": [
         "长寿生物医药板块"
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-17T08:45:20.015450+00:00",
-      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
     },
     "insilico medicine": {
       "name": "Insilico Medicine",
@@ -30741,9 +30744,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-17T08:45:20.015450+00:00",
-      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
     },
     "loyal": {
       "name": "Loyal",
@@ -30802,9 +30805,9 @@
       ],
       "hot": "cold",
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-17T08:45:20.015450+00:00",
-      "last_seen": "2026-12-17T08:45:20.015450+00:00"
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
     },
     "rejuvenate bio": {
       "name": "Rejuvenate Bio",
@@ -33855,9 +33858,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-22T12:09:43.507862+00:00",
-      "last_seen": "2026-12-22T12:09:43.507862+00:00"
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
     },
     "aflibercept": {
       "name": "Aflibercept",
@@ -36242,6 +36245,96 @@
       "mentions": 1,
       "first_seen": "2026-12-31T11:09:23.271142+00:00",
       "last_seen": "2026-12-31T11:09:23.271142+00:00"
+    },
+    "khl foundation": {
+      "name": "KHL Foundation",
+      "type": "institution",
+      "sectors": [
+        "基因疗法医疗旅游"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T18:09:53.672889+00:00",
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
+    },
+    "triple helix science": {
+      "name": "Triple Helix Science",
+      "type": "company",
+      "sectors": [
+        "基因疗法提供方"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T18:09:53.672889+00:00",
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
+    },
+    "cyclarity therapeutics": {
+      "name": "Cyclarity Therapeutics",
+      "type": "company",
+      "sectors": [
+        "7-酮胆固醇清除"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T18:09:53.672889+00:00",
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
+    },
+    "mitrix bio": {
+      "name": "Mitrix Bio",
+      "type": "company",
+      "sectors": [
+        "线粒体移植"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T18:09:53.672889+00:00",
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
+    },
+    "immunis": {
+      "name": "Immunis",
+      "type": "company",
+      "sectors": [
+        "干细胞分泌组疗法"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T18:09:53.672889+00:00",
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
+    },
+    "repair biotechnologies": {
+      "name": "Repair Biotechnologies",
+      "type": "company",
+      "sectors": [
+        "动脉粥样硬化逆转"
+      ],
+      "sector_tags": [
+        "长寿生物医药板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2026-12-31T18:09:53.672889+00:00",
+      "last_seen": "2026-12-31T18:09:53.672889+00:00"
     }
   },
   "edges": [
@@ -92335,6 +92428,21 @@
           "added_at": "2026-12-31T11:09:23.271142+00:00"
         }
       ]
+    },
+    {
+      "source": "triple helix science",
+      "target": "khl foundation",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "KHL Foundation 通过医疗旅游向老年患者提供多种基因疗法,疗法由 Triple Helix Science 提供",
+          "article_title": "A Look Back at 2026: Progress Towards the Treatment of Aging as a Medical Condition",
+          "article_url": "https://www.fightaging.org/archives/2026/12/a-look-back-at-2026-progress-towards-the-treatment-of-aging-as-a-medical-condition/",
+          "source_name": "Fight Aging!",
+          "published": "Thu, 31 Dec 2026 17:04:30 +0000",
+          "added_at": "2026-12-31T18:09:53.672889+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -111111,6 +111219,15 @@
       "source_name": "DataCenterDynamics",
       "published": "Thu, 31 Dec 2026 17:03:00 +0000",
       "added_at": "2026-12-31T17:09:26.263118+00:00"
+    },
+    {
+      "sector": "长寿生物医药板块",
+      "description": "中性偏利好:2026年重编程、线粒体输注、senolytic、7-酮胆固醇清除等项目陆续进入人体,但行业融资较高点明显收缩且资金集中于重编程,实验室到获批仍需约15年;来源为倡导方且作者是 Repair Biotechnologies 联合创始人,各公司进展未附数据",
+      "article_title": "A Look Back at 2026: Progress Towards the Treatment of Aging as a Medical Condition",
+      "article_url": "https://www.fightaging.org/archives/2026/12/a-look-back-at-2026-progress-towards-the-treatment-of-aging-as-a-medical-condition/",
+      "source_name": "Fight Aging!",
+      "published": "Thu, 31 Dec 2026 17:04:30 +0000",
+      "added_at": "2026-12-31T18:09:53.959294+00:00"
     }
   ]
 }
