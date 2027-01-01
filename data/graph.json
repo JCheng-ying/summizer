@@ -282,9 +282,9 @@
         "robot foundation models (GR00T)",
         "GPU/AI 芯片"
       ],
-      "mentions": 225,
+      "mentions": 226,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2026-12-31T23:10:48.240260+00:00",
+      "last_seen": "2027-01-01T01:09:40.197218+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -2083,9 +2083,9 @@
       ],
       "hot": "hot",
       "ticker": "AMD",
-      "mentions": 36,
+      "mentions": 37,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-28T03:09:51.259897+00:00"
+      "last_seen": "2027-01-01T01:09:40.197218+00:00"
     },
     "mediatek": {
       "name": "MediaTek Inc.",
@@ -3211,9 +3211,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 11,
+      "mentions": 12,
       "first_seen": "2026-08-09T05:41:43.881750+00:00",
-      "last_seen": "2026-12-24T02:58:42.136810+00:00"
+      "last_seen": "2027-01-01T01:09:40.197218+00:00"
     },
     "stanford university": {
       "name": "Stanford University",
@@ -35720,16 +35720,17 @@
       "name": "River AI",
       "type": "company",
       "sectors": [
-        "AI lab"
+        "AI lab",
+        "open-weight foundation models / fine-tuning cloud"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-29T16:10:25.532416+00:00",
-      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+      "last_seen": "2027-01-01T01:09:40.197218+00:00"
     },
     "ami labs": {
       "name": "AMI Labs",
@@ -36456,6 +36457,21 @@
       "mentions": 1,
       "first_seen": "2026-12-31T23:10:48.240260+00:00",
       "last_seen": "2026-12-31T23:10:48.240260+00:00"
+    },
+    "river1base": {
+      "name": "River-1-Base",
+      "type": "product",
+      "sectors": [
+        "open-weight base large language model"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2027-01-01T01:09:40.197218+00:00",
+      "last_seen": "2027-01-01T01:09:40.197218+00:00"
     }
   },
   "edges": [
@@ -91612,6 +91628,14 @@
           "source_name": "TechCrunch - AI",
           "published": "Tue, 29 Dec 2026 16:05:00 +0000",
           "added_at": "2026-12-29T16:10:25.532416+00:00"
+        },
+        {
+          "description": "Nvidia 参与了 River AI 的 11 亿美元融资",
+          "article_title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+          "article_url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 00:25:14 +0000",
+          "added_at": "2027-01-01T01:09:40.197218+00:00"
         }
       ]
     },
@@ -92760,6 +92784,51 @@
           "source_name": "SiliconANGLE",
           "published": "Thu, 31 Dec 2026 22:35:14 +0000",
           "added_at": "2026-12-31T23:10:48.240260+00:00"
+        }
+      ]
+    },
+    {
+      "source": "river ai",
+      "target": "river1base",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "River AI 开源 2.66 万亿参数的基座模型 River-1-Base,自称 60 天、138 万 GPU 小时(约 750 万美元)训练完成",
+          "article_title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+          "article_url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 00:25:14 +0000",
+          "added_at": "2027-01-01T01:09:40.197218+00:00"
+        }
+      ]
+    },
+    {
+      "source": "advanced micro devices",
+      "target": "river ai",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "AMD 旗下 AMD Ventures 参与了 River AI 的 11 亿美元融资",
+          "article_title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+          "article_url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 00:25:14 +0000",
+          "added_at": "2027-01-01T01:09:40.197218+00:00"
+        }
+      ]
+    },
+    {
+      "source": "river ai",
+      "target": "deepseek",
+      "type": "competition",
+      "evidence": [
+        {
+          "description": "River 自称 River-1-Base 在 18 项基准上高于 DeepSeek-V4-Pro-Base(未经独立验证),同时采用了 DeepSeek 研究人员提出的 Engram 条件记忆",
+          "article_title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+          "article_url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 00:25:14 +0000",
+          "added_at": "2027-01-01T01:09:40.197218+00:00"
         }
       ]
     }
@@ -111646,6 +111715,15 @@
       "source_name": "SiliconANGLE",
       "published": "Thu, 31 Dec 2026 22:35:14 +0000",
       "added_at": "2026-12-31T23:10:49.131122+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "分化:River 自称四人团队用 60 天、约 750 万美元算力训练出超过 DeepSeek-V4-Pro-Base 的开源基座模型(厂商数据,未经独立验证),基座训练门槛下降,利好算力基础设施和微调平台,对缺少差异化的模型层偏利空;单个项目的 GPU 用量下降需要两面看",
+      "article_title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+      "article_url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 00:25:14 +0000",
+      "added_at": "2027-01-01T01:09:40.521376+00:00"
     }
   ]
 }
