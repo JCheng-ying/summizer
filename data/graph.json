@@ -282,9 +282,9 @@
         "robot foundation models (GR00T)",
         "GPU/AI 芯片"
       ],
-      "mentions": 226,
+      "mentions": 227,
       "first_seen": "2026-08-03T04:04:08.213293+00:00",
-      "last_seen": "2027-01-01T01:09:40.197218+00:00",
+      "last_seen": "2027-01-01T03:21:11.597055+00:00",
       "sector_tags": [
         "AI板块",
         "量子计算板块",
@@ -923,7 +923,8 @@
         "launch and satellite broadband",
         "launch and satellite internet",
         "launch / lunar lander",
-        "launch / AI infrastructure"
+        "launch / AI infrastructure",
+        "launch / orbital data centers"
       ],
       "sector_tags": [
         "太空经济板块",
@@ -931,9 +932,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 54,
+      "mentions": 55,
       "first_seen": "2026-08-06T04:44:48.296846+00:00",
-      "last_seen": "2026-12-31T23:10:48.240260+00:00"
+      "last_seen": "2027-01-01T03:21:11.597055+00:00"
     },
     "blue origin": {
       "name": "Blue Origin",
@@ -9126,9 +9127,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 6,
+      "mentions": 7,
       "first_seen": "2026-11-13T17:11:09.897564+00:00",
-      "last_seen": "2026-12-29T16:10:25.532416+00:00"
+      "last_seen": "2027-01-01T03:21:11.597055+00:00"
     },
     "california institute of caltech": {
       "name": "California Institute of Technology (Caltech)",
@@ -62702,6 +62703,14 @@
           "source_name": "SiliconANGLE",
           "published": "Wed, 25 Nov 2026 23:00:53 +0000",
           "added_at": "2026-11-26T02:37:36.421572+00:00"
+        },
+        {
+          "description": "FCC 批准 Starcloud 部署 88,000 颗轨道数据中心卫星,数周前 SpaceX 获批最多 100 万颗 Starmind,两者争夺轨道算力市场",
+          "article_title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+          "article_url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 03:04:57 +0000",
+          "added_at": "2027-01-01T03:21:11.597055+00:00"
         }
       ]
     },
@@ -93039,6 +93048,36 @@
           "added_at": "2027-01-01T02:09:54.596945+00:00"
         }
       ]
+    },
+    {
+      "source": "spacex",
+      "target": "starcloud",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Starcloud-2 计划搭乘 SpaceX Falcon 9 拼车任务发射,Starcloud-3 计划 2028 年起由 Starship 发射",
+          "article_title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+          "article_url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 03:04:57 +0000",
+          "added_at": "2027-01-01T03:21:11.597055+00:00"
+        }
+      ]
+    },
+    {
+      "source": "nvidia",
+      "target": "starcloud",
+      "type": "supplier",
+      "evidence": [
+        {
+          "description": "Starcloud-1 搭载一块 Nvidia H100 在轨训练模型,后续卫星设计采用 Blackwell 等高性能 GPU",
+          "article_title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+          "article_url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 03:04:57 +0000",
+          "added_at": "2027-01-01T03:21:11.597055+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -111959,6 +111998,24 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 01 Jan 2027 01:56:12 +0000",
       "added_at": "2027-01-01T02:09:55.194254+00:00"
+    },
+    {
+      "sector": "太空经济板块",
+      "description": "利好:FCC 批准 Starcloud 部署 88,000 颗轨道数据中心卫星,继 SpaceX 之后授权路径第二次被验证,对发射、航天级电源和热控形成更长期的需求预期;但资金、Starship 运力和散热瓶颈都没有解决,最晚开工期限在 2033 年",
+      "article_title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+      "article_url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 03:04:57 +0000",
+      "added_at": "2027-01-01T03:21:11.890837+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "边际利好:轨道算力多了一个获批的长期出口,规划超过 20GW 并采用英伟达 GPU;但 2030 年之前很难影响地面算力供需,目前融资只够支撑验证阶段",
+      "article_title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+      "article_url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 03:04:57 +0000",
+      "added_at": "2027-01-01T03:21:12.183363+00:00"
     }
   ]
 }
