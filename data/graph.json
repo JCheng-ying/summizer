@@ -480,9 +480,9 @@
       ],
       "hot": "hot",
       "ticker": null,
-      "mentions": 112,
+      "mentions": 113,
       "first_seen": "2026-08-06T04:43:25.270278+00:00",
-      "last_seen": "2026-12-31T23:10:48.240260+00:00"
+      "last_seen": "2027-01-01T02:09:54.596945+00:00"
     },
     "amazoncom": {
       "name": "Amazon.com Inc.",
@@ -5240,9 +5240,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 2,
+      "mentions": 3,
       "first_seen": "2026-11-06T06:49:27.270363+00:00",
-      "last_seen": "2026-11-09T06:06:02.806746+00:00"
+      "last_seen": "2027-01-01T02:09:54.020986+00:00"
     },
     "realtimebench": {
       "name": "Realtime-Bench",
@@ -12515,16 +12515,17 @@
       "sectors": [
         "defense",
         "US defense department",
-        "government / defense"
+        "government / defense",
+        "military"
       ],
       "sector_tags": [
         "AI板块"
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 9,
+      "mentions": 10,
       "first_seen": "2026-11-17T18:11:18.536127+00:00",
-      "last_seen": "2026-12-24T23:10:05.536602+00:00"
+      "last_seen": "2027-01-01T02:09:54.020986+00:00"
     },
     "typesafe": {
       "name": "TypeSafe",
@@ -18577,7 +18578,8 @@
       "name": "U.S. Army",
       "type": "institution",
       "sectors": [
-        "US Department of the Army / military land"
+        "US Department of the Army / military land",
+        "military"
       ],
       "sector_tags": [
         "能源板块",
@@ -18585,9 +18587,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-11-25T14:11:31.943819+00:00",
-      "last_seen": "2026-11-25T14:11:31.943819+00:00"
+      "last_seen": "2027-01-01T02:09:54.020986+00:00"
     },
     "dc blox": {
       "name": "DC Blox",
@@ -19116,9 +19118,9 @@
       ],
       "hot": null,
       "ticker": null,
-      "mentions": 8,
+      "mentions": 9,
       "first_seen": "2026-11-26T15:43:08.919154+00:00",
-      "last_seen": "2026-12-31T02:09:22.785497+00:00"
+      "last_seen": "2027-01-01T02:09:54.020986+00:00"
     },
     "rbc signals": {
       "name": "RBC Signals",
@@ -20742,9 +20744,9 @@
       "sector_tags": [],
       "hot": null,
       "ticker": "DAL",
-      "mentions": 1,
+      "mentions": 2,
       "first_seen": "2026-12-01T17:11:41.236359+00:00",
-      "last_seen": "2026-12-01T17:11:41.236359+00:00"
+      "last_seen": "2027-01-01T02:09:54.020986+00:00"
     },
     "duckdb": {
       "name": "DuckDB",
@@ -36472,6 +36474,77 @@
       "mentions": 1,
       "first_seen": "2027-01-01T01:09:40.197218+00:00",
       "last_seen": "2027-01-01T01:09:40.197218+00:00"
+    },
+    "air space intelligence": {
+      "name": "Air Space Intelligence",
+      "type": "company",
+      "sectors": [
+        "AI for air traffic / critical infrastructure operations"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2027-01-01T02:09:54.020986+00:00",
+      "last_seen": "2027-01-01T02:09:54.020986+00:00"
+    },
+    "united airlines": {
+      "name": "United Airlines",
+      "type": "company",
+      "sectors": [
+        "airline"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": "UAL",
+      "mentions": 1,
+      "first_seen": "2027-01-01T02:09:54.020986+00:00",
+      "last_seen": "2027-01-01T02:09:54.020986+00:00"
+    },
+    "alaska airlines": {
+      "name": "Alaska Airlines",
+      "type": "company",
+      "sectors": [
+        "airline"
+      ],
+      "sector_tags": [],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2027-01-01T02:09:54.020986+00:00",
+      "last_seen": "2027-01-01T02:09:54.020986+00:00"
+    },
+    "chatgpt desktop": {
+      "name": "ChatGPT Desktop",
+      "type": "product",
+      "sectors": [
+        "AI desktop client"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2027-01-01T02:09:54.596945+00:00",
+      "last_seen": "2027-01-01T02:09:54.596945+00:00"
+    },
+    "mooth": {
+      "name": "Mooth",
+      "type": "company",
+      "sectors": [
+        "AI cybersecurity risk detection"
+      ],
+      "sector_tags": [
+        "AI板块"
+      ],
+      "hot": null,
+      "ticker": null,
+      "mentions": 1,
+      "first_seen": "2027-01-01T02:09:54.596945+00:00",
+      "last_seen": "2027-01-01T02:09:54.596945+00:00"
     }
   },
   "edges": [
@@ -92831,6 +92904,141 @@
           "added_at": "2027-01-01T01:09:40.197218+00:00"
         }
       ]
+    },
+    {
+      "source": "federal aviation administration",
+      "target": "air space intelligence",
+      "type": "investment",
+      "evidence": [
+        {
+          "description": "FAA 获得认股权证,可在特定窗口期内购买 ASI 10% 的股份,尚未行权,作价和窗口期未披露",
+          "article_title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+          "article_url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+          "added_at": "2027-01-01T02:09:54.020986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "federal aviation administration",
+      "target": "air space intelligence",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "FAA 已使用 ASI 的 SMART 平台管理空中交通,交易还涉及对开发中的 FMDS 平台的优先使用权",
+          "article_title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+          "article_url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+          "added_at": "2027-01-01T02:09:54.020986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "united airlines",
+      "target": "air space intelligence",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "United 与 ASI 合作模拟和管理空中交通以减少延误",
+          "article_title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+          "article_url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+          "added_at": "2027-01-01T02:09:54.020986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "delta air lines",
+      "target": "air space intelligence",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Delta 与 ASI 合作模拟和管理空中交通以减少延误",
+          "article_title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+          "article_url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+          "added_at": "2027-01-01T02:09:54.020986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "alaska airlines",
+      "target": "air space intelligence",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "Alaska Airlines 与 ASI 合作模拟和管理空中交通以减少延误",
+          "article_title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+          "article_url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+          "added_at": "2027-01-01T02:09:54.020986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us army",
+      "target": "air space intelligence",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ASI 为美国陆军提供军事行动指挥控制软件",
+          "article_title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+          "article_url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+          "added_at": "2027-01-01T02:09:54.020986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us air force",
+      "target": "air space intelligence",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ASI 为美国空军提供军事行动指挥控制软件",
+          "article_title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+          "article_url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+          "added_at": "2027-01-01T02:09:54.020986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "us department of defense",
+      "target": "air space intelligence",
+      "type": "customer",
+      "evidence": [
+        {
+          "description": "ASI 为美国战争部提供军事行动指挥控制软件",
+          "article_title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+          "article_url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+          "added_at": "2027-01-01T02:09:54.020986+00:00"
+        }
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "chatgpt desktop",
+      "type": "subsidiary",
+      "evidence": [
+        {
+          "description": "ChatGPT Desktop 是 OpenAI 的桌面客户端,Mooth 发现其 Electron 组件忽略隐私开关,把未提交的代码发到 OpenAI 分析接口,OpenAI 已修复并称已删除数据",
+          "article_title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+          "article_url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+          "source_name": "SiliconANGLE",
+          "published": "Fri, 01 Jan 2027 01:56:12 +0000",
+          "added_at": "2027-01-01T02:09:54.596945+00:00"
+        }
+      ]
     }
   ],
   "sector_signals": [
@@ -111724,6 +111932,33 @@
       "source_name": "SiliconANGLE",
       "published": "Fri, 01 Jan 2027 00:25:14 +0000",
       "added_at": "2027-01-01T01:09:40.521376+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "小幅利好:FAA 获得 AI 空管软件公司 ASI 10% 股份的认股权证(尚未行权),说明关键基础设施的 AI 调度软件有真实的政府买家;但 FAA 同时是监管者、客户和潜在股东,利益冲突和治理风险需要一并计入",
+      "article_title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+      "article_url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+      "added_at": "2027-01-01T02:09:54.310886+00:00"
+    },
+    {
+      "sector": "AI板块",
+      "description": "短期小幅偏利空:ChatGPT Desktop 在用户打开隐私开关后仍上传未提交的代码,问题自 6 月更新起存在,现已修复;影响集中在企业对 AI 桌面端和编程 agent 的信任与合规审查,不涉及算力需求",
+      "article_title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+      "article_url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 01:56:12 +0000",
+      "added_at": "2027-01-01T02:09:54.894642+00:00"
+    },
+    {
+      "sector": "edge AI板块",
+      "description": "轻微利好:AI 客户端外传本地代码的事件让敏感数据留在本机处理的价值更具体,但本地模型能力仍有差距,短期难以直接转化为订单",
+      "article_title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+      "article_url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 01:56:12 +0000",
+      "added_at": "2027-01-01T02:09:55.194254+00:00"
     }
   ]
 }
